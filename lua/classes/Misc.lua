@@ -14,7 +14,7 @@ DirectionalWalkingLandUnit = Class(WalkingLandUnit) {
     end,
 }
 
--- Used primarily by SAB5401, but also others like mines,
+-- Used primarily by TSKAST401, but also others like mines,
 -- for tracking adjacency and making and breaking path blocking.
 FootprintDummyUnit = Class(StructureUnit) {
     OnAdjacentTo = function(self, AdjUnit, TriggerUnit)

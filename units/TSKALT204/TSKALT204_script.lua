@@ -1,36 +1,18 @@
 -----------------------------------------------------------------
--- File     :  /cdimage/mods/TSK/units/TSKULT113/TSKULT113_script.lua
--- Author(s):  Jessica St. Croix, John Comes
--- Summary  :  Aeon Hydrocarbon Power Plant Script
+-- File     :  /cdimage/units/XAL0206/XAL0206_script.lua
+-- Author(s):  John Comes, David Tomandl, Jessica St. Croix
+-- Summary  :  Aeon Mobile Anti-Air Script
 -- Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
 -----------------------------------------------------------------
 
-local AEnergyCreationUnit = import('/lua/aeonunits.lua').AEnergyCreationUnit
-TSKALT204 = Class(AEnergyCreationUnit) {
-    AirEffects = {'/effects/emitters/hydrocarbon_smoke_01_emit.bp',},
-    AirEffectsBones = {'Extension02'},
-    WaterEffects = {'/effects/emitters/underwater_idle_bubbles_01_emit.bp',},
-    WaterEffectsBones = {'Extension02'},
+local AHoverLandUnit = import('/lua/aeonunits.lua').AHoverLandUnit
+local ADFReactonCannon = import('/lua/aeonweapons.lua').ADFReactonCannon
 
-    OnStopBeingBuilt = function(self,builder,layer)
-        AEnergyCreationUnit.OnStopBeingBuilt(self,builder,layer)
-        local effects = {}
-        local bones = {}
-        local scale = 0.75
-        if self:GetCurrentLayer() == 'Land' then
-            effects = self.AirEffects
-            bones = self.AirEffectsBones
-        elseif self:GetCurrentLayer() == 'Seabed' then
-            effects = self.WaterEffects
-            bones = self.WaterEffectsBones
-            scale = 3
-        end
-        for keys, values in effects do
-            for keysbones, valuesbones in bones do
-                self.Trash:Add(CreateAttachedEmitter(self, valuesbones, self:GetArmy(), values):ScaleEmitter(scale):OffsetEmitter(0,-0.2,1))
-            end
-        end
-    end,
+TSKAST209 = Class(AHoverLandUnit) {
+
+    Weapons = {
+        AAGun = Class(ADFReactonCannon) {},
+    },
 }
 
-TypeClass = TSKALT204
+TypeClass = TSKAST209

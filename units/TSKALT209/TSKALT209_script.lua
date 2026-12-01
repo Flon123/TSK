@@ -1,34 +1,32 @@
---------------------------------------------------------------------------------
---  Summary  :  Aeon Engineering Station Script
---  Author   :  Sean 'Balthazar' Wheeldon
---------------------------------------------------------------------------------
-local AConstructionStructureUnit = import('/lua/aeonunits.lua').AConstructionStructureUnit
+local AStructureUnit = import('/lua/aeonunits.lua').ALandUnit
+local AAMWillOWisp = import('/lua/aeonweapons.lua').AAMWillOWisp
 
-TSKALT209 = Class(AConstructionStructureUnit) {
+TSKAST212 = Class(AStructureUnit) {
+    Weapons = {
+        AntiMissile = Class(AAMWillOWisp) {
+            PlayRackRecoil = function(self, rackList)
+                AAMWillOWisp.PlayRackRecoil(self, rackList)
+                --CreateRotator(unit, bone, axis, [goal], [speed], [accel], [goalspeed])
+                if not self.RotatorManipulator then
+                    self.RotatorManipulator = CreateRotator(self.unit, 'Dome', 'z', 20, 40, 40, 40)
+                    self.RotatorManipulator:SetGoal(45)
+                    self.RotatorManipulatorCounter = 1
+                else
+                    self.RotatorManipulatorCounter = self.RotatorManipulatorCounter + 1
+                    self.RotatorManipulator:SetGoal(45 * self.RotatorManipulatorCounter)
+                end
+                self.unit.Trash:Add(self.RotatorManipulator)
+            end,
 
-    OnStartBuild = function(self, unitBeingBuilt, order)
-        AConstructionStructureUnit.OnStartBuild(self, unitBeingBuilt, order)
-        self.PanelsOpen = true
-    end,
-
-    OnStopBuild = function(self, unitBeingBuilt)
-        AConstructionStructureUnit.OnStopBuild(self, unitBeingBuilt)
-        self.PanelsOpen = nil
-    end,
-
-    PlayAnimationThread = function(self, anim, rate)
-        if anim == 'AnimationDeath' then
-            if self.PanelsOpen then
-                local bp = __blueprints.TSKALT209.Display[anim]
-                self.DeathAnimManip = CreateAnimator(self)
-                self.DeathAnimManip:PlayAnim(bp[1].Animation):SetRate(math.random(bp[1].AnimationRateMin, bp[1].AnimationRateMax))
-                self.Trash:Add(self.DeathAnimManip)
-                WaitFor(self.DeathAnimManip)
-            end
-        else
-            AConstructionStructureUnit.PlayAnimationThread(self, anim, rate)
-        end
-    end,
+            PlayRackRecoilReturn = function(self, rackList)
+                AAMWillOWisp.PlayRackRecoilReturn(self, rackList)
+                if self.RotatorManipulatorCounter == 8 then
+                    self.RotatorManipulator:Destroy()
+                    self.RotatorManipulator = nil
+                end
+            end,
+        },
+    },
 }
 
-TypeClass = TSKALT209
+TypeClass = TSKAST212

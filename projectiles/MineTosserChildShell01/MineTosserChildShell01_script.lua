@@ -23,11 +23,11 @@ SIFLaanseTacticalMissile04 = Class(SLaanseTacticalMissile) {
     OnImpact = function(self, targetType, targetEntity)
         SLaanseTacticalMissile.OnImpact(self, targetType, targetEntity)
         local position = self:GetPosition()
-        local spiritUnit1 = CreateUnitHPR('SSB2221', self:GetArmy(), position[1], position[2], position[3], 0, 0, 0)
-        local spiritUnit2 = CreateUnitHPR('SSB2220', self:GetArmy(), position[1]+1, position[2], position[3]+1, 0, 0, 0)
-        local spiritUnit3 = CreateUnitHPR('SSB2220', self:GetArmy(), position[1]-1, position[2], position[3]+1, 0, 0, 0)
-        local spiritUnit4 = CreateUnitHPR('SSB2220', self:GetArmy(), position[1]+1, position[2], position[3]-1, 0, 0, 0)
-        local spiritUnit5 = CreateUnitHPR('SSB2220', self:GetArmy(), position[1]-1, position[2], position[3]-1, 0, 0, 0)
+        local spiritUnit1 = CreateUnitHPR('TSKSST208', self:GetArmy(), position[1], position[2], position[3], 0, 0, 0)
+        local spiritUnit2 = CreateUnitHPR('TSKSST103', self:GetArmy(), position[1]+1, position[2], position[3]+1, 0, 0, 0)
+        local spiritUnit3 = CreateUnitHPR('TSKSST103', self:GetArmy(), position[1]-1, position[2], position[3]+1, 0, 0, 0)
+        local spiritUnit4 = CreateUnitHPR('TSKSST103', self:GetArmy(), position[1]+1, position[2], position[3]-1, 0, 0, 0)
+        local spiritUnit5 = CreateUnitHPR('TSKSST103', self:GetArmy(), position[1]-1, position[2], position[3]-1, 0, 0, 0)
 
         -- Create effects for spawning of energy being
         for k, v in BlackOpsEffectTemplate.SerMineRiftIn_Small do

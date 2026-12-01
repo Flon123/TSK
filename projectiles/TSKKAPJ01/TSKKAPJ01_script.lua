@@ -16,7 +16,7 @@ TSKKAPJ01 = Class(CElectronBolterProjectile) {
             local launcher = self:GetLauncher() 
             local projOri = self:GetOrientation()           
             local projLoc = self:GetPosition()
-            local drone = CreateUnit('tskkat304', launcher:GetArmy(), projLoc[1], projLoc[2], projLoc[3], projOri[1], projOri[2], projOri[3], projOri[4], 'Air')                         
+            local drone = CreateUnit('tskkat123', launcher:GetArmy(), projLoc[1], projLoc[2], projLoc[3], projOri[1], projOri[2], projOri[3], projOri[4], 'Air')                         
                                            
             ### Возвращаем ссылку на носитель (в скрипте дрона это свой метод)
             drone:SetParent(launcher, 'ura0305')

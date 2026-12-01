@@ -1,94 +1,45 @@
-local AMassFabricationUnit = import('/lua/aeonunits.lua').AMassFabricationUnit
+local AConstructionUnit = import('/lua/aeonunits.lua').AConstructionUnit
 
-local bpEco = __blueprints.TSKALT315.Economy
-local Maintenance = bpEco.MaintenanceConsumptionPerSecondEnergy
-local MaintenanceMass = Maintenance * (35/38)
-local MaintenanceShield = Maintenance * (3/38)
+TSKAST324 = Class(AConstructionUnit) {
 
-local function YeetBag(self, bag)
-    if self[bag] then
-        for k, v in self[bag] do
-            v:Destroy()
+    ShieldEffects = { '/effects/emitters/aeon_shield_generator_t3_03_emit.bp', },
+
+    OnCreate = function( self )
+        AConstructionUnit.OnCreate(self)
+    end,
+
+    OnStopBeingBuilt = function(self,builder,layer)
+        AConstructionUnit.OnStopBeingBuilt(self,builder,layer)
+        for i = 1, 3 do
+           CreateRotator(self, 'Tube00' .. i , 'x', nil, 0, 45, -45)
+           CreateRotator(self, 'Tube00' .. i , 'y', nil, 0, 45, -45)
+           CreateRotator(self, 'Tube00' .. i , 'z', nil, 0, 45, -45)
         end
-    end
-end
-
-TSKALT315 = Class(AMassFabricationUnit) {
-
-    ShieldEffects = {
-        '/effects/emitters/aeon_shield_generator_t2_01_emit.bp',
-        '/effects/emitters/aeon_shield_generator_t3_03_emit.bp',
-        '/effects/emitters/aeon_shield_generator_t3_04_emit.bp',
-    },
-
-    ManipulatorsToggle = function(self)
-        local active = self.Production and {
-            {'B01', 'x', 45},
-            {'B02', 'x', -45},
-            {'B03', 'y', Random(60, 100)},
-            {'B04', 'z', Random(60, 100)},
-            {'B04', 'y', Random(60, 100)},
-            {'B04', 'x', Random(60, 100)},
-        }
-        for i = 1, 6 do
-            if active and not (self.Manipulators and self.Manipulators[i]) then
-                self.Manipulators = self.Manipulators or {}
-                self.Manipulators[i] = CreateRotator(self, active[i][1], active[i][2], nil, 0, 15, active[i][3])
-                self.Trash:Add(self.Manipulators[i])
-            elseif self.Manipulators then
-                self.Manipulators[i]:SetSpinDown(not active)
-                if active then
-                    self.Manipulators[i]:SetTargetSpeed(active[i][3])
-                end
-            end
-        end
-    end,
-
-    MainToggle = function(self)
-        self:SetEnergyMaintenanceConsumptionOverride((self.Production and MaintenanceMass or 0)+(self.Shield and MaintenanceShield or 0))
-        self:SetProductionPerSecondMass(self.Production and (bpEco.ProductionPerSecondMass or 0) * (self.MassProdAdjMod or 1) or 0)
-        self['SetMaintenanceConsumption'..((self.Production or self.Shield) and 'Active' or 'Inactive')](self)
-    end,
-
-    OnStopBeingBuilt = function(self, builder, layer)
-        AMassFabricationUnit.OnStopBeingBuilt(self, builder, layer)
-        self.Production, self.Shield = true, true
-        self:ManipulatorsToggle()
-        self:MainToggle()
-    end,
-
-    OnProductionPaused = function(self)
-        AMassFabricationUnit.OnProductionPaused(self)
-        self.Production = nil
-        self:ManipulatorsToggle()
-        self:MainToggle()
-    end,
-
-    OnProductionUnpaused = function(self)
-        AMassFabricationUnit.OnProductionUnpaused(self)
-        self.Production = true
-        self:ManipulatorsToggle()
-        self:MainToggle()
+	     self.ShieldEffectsBag = {}
     end,
 
     OnShieldEnabled = function(self)
-        AMassFabricationUnit.OnIntelEnabled(self)
-        self.Shield = true
-        YeetBag(self, 'ShieldEffectsBag')
-        self.ShieldEffectsBag = {}
-        local army = self:GetArmy()
-        for k, v in self.ShieldEffects do
-            table.insert( self.ShieldEffectsBag, CreateAttachedEmitter( self, 0, army, v ):ScaleEmitter(0.4) )
+        AConstructionUnit.OnShieldEnabled(self)
+        if self.ShieldEffectsBag then
+            for k, v in self.ShieldEffectsBag do
+                v:Destroy()
+            end
+            self.ShieldEffectsBag = {}
         end
-        self:MainToggle()
+        for k, v in self.ShieldEffects do
+            table.insert( self.ShieldEffectsBag, CreateAttachedEmitter( self, 0, self:GetArmy(), v ):ScaleEmitter(0.25):OffsetEmitter(0,-.8,0) )
+        end
     end,
 
     OnShieldDisabled = function(self)
-        AMassFabricationUnit.OnIntelDisabled(self)
-        self.Shield = nil
-        YeetBag(self, 'ShieldEffectsBag')
-        self:MainToggle()
+        AConstructionUnit.OnShieldDisabled(self)
+        if self.ShieldEffectsBag then
+            for k, v in self.ShieldEffectsBag do
+                v:Destroy()
+            end
+            self.ShieldEffectsBag = {}
+        end
     end,
 }
 
-TypeClass = TSKALT315
+TypeClass = TSKAST324

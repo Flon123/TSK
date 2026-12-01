@@ -1,29 +1,47 @@
-local CRadarUnit = import('/lua/cybranunits.lua').CRadarUnit
-local AnimationThread = import('/lua/effectutilities.lua').IntelDishAnimationThread
+--------------------------------------------------------------------------------
+--  Summary  :  Cybran Combat Engineer Script
+--------------------------------------------------------------------------------
+local CConstructionUnit = import('/lua/cybranunits.lua').CConstructionUnit
+local CDFElectronBolterWeapon = import('/lua/cybranweapons.lua').CDFElectronBolterWeapon
+--------------------------------------------------------------------------------
+TSKKST208 = Class(CConstructionUnit) {
+    Weapons = {
+        Bolter = Class(CDFElectronBolterWeapon) {},
+    },
 
-TSKKLT325 = Class(CRadarUnit) {
+    OnCreate = function(self)
+        CConstructionUnit.OnCreate(self)
+        if self:GetAIBrain().BrainType == 'Human' then
+            self:AddBuildRestriction(categories.urb4206)
+        end
+    end,
+
     OnStopBeingBuilt = function(self, ...)
-        CRadarUnit.OnStopBeingBuilt(self, unpack(arg) )
-        self:ForkThread(AnimationThread,{
-            {
-                'Yaw_Pivot',
-                'Yaw_Pivot',
-                --c = 1,
-                bounds = {-180,180,0,0,},
-                speed = 3,
-            },
-        })
+        self:SetMaintenanceConsumptionActive()
+        CConstructionUnit.OnStopBeingBuilt(self, unpack(arg) )
     end,
 
-    OnIntelDisabled = function(self)
-        CRadarUnit.OnIntelDisabled(self)
-        self.Intel = false
+    OnStartBuild = function(self, unitBeingBuilt, order)
+        --Disable the gun while building something
+        self:SetWeaponEnabledByLabel('Bolter', false)
+        CConstructionUnit.OnStartBuild(self, unitBeingBuilt, order)
     end,
 
-    OnIntelEnabled = function(self)
-        CRadarUnit.OnIntelEnabled(self)
-        self.Intel = true
+    OnStopBuild = function(self)
+        --Re-enable the gun after done building
+        self:SetWeaponEnabledByLabel('Bolter', true)
+        CConstructionUnit.OnStopBuild(self)
+    end,
+
+    OnStartReclaim = function(self, target)
+        CConstructionUnit.OnStartReclaim(self, target)
+        self:SetAllWeaponsEnabled(false)
+    end,
+
+    OnStopReclaim = function(self, target)
+        CConstructionUnit.OnStopReclaim(self, target)
+        self:SetAllWeaponsEnabled( true)
     end,
 }
 
-TypeClass = TSKKLT325
+TypeClass = TSKKST208

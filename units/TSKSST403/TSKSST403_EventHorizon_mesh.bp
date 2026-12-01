@@ -1,0 +1,17 @@
+﻿MeshBlueprint {
+    LODs = {
+        {
+            ShaderName = 'SeraphimBuild',
+            SpecularName = '/textures/effects/SeraphimBuildSpecular.dds',
+            NormalsName = '/textures/effects/SeraphimBuildSpecular.dds',
+            LookupName = '/textures/environment/Falloff_seraphim_lookup.dds',
+            MeshName = 'TSKSST403_EventHorizon_lod0.scm',
+            AlbedoName = 'TSKSST403_Albedo.dds',
+            --SpecularName = 'TSKSST403_SpecTeam.dds',
+            --NormalsName = 'TSKSST403_normalsTS.dds',
+            LODCutoff = 1000,
+        },
+    },
+    SortOrder = 1000,
+}
+

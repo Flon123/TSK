@@ -30,7 +30,7 @@ TSKKLPJ19 = Class(SinglePolyTrailProjectile) {
 		SetIgnoreArmyUnitCap(self:GetArmy(), true)
 		-- Check for preventing Land Reinforcements to be spawned in the Water.
 		if SurfaceHeight == TerrainHeight then 
-		local ShieldUnit = CreateUnitHPR('TSKKLT360', self:GetArmy(), location[1], location[2], location[3], 0, 0, 0)
+		local ShieldUnit = CreateUnitHPR('TSKKST336', self:GetArmy(), location[1], location[2], location[3], 0, 0, 0)
 		else
 		
 		end

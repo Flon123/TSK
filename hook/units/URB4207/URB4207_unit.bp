@@ -110,7 +110,7 @@ UnitBlueprint{
         SelectionPriority = 5,
         ToggleCaps = { RULEUTC_ShieldToggle = true },
         UnitName = "<LOC urb4207_name>ED5",
-		UpgradesTo = 'FRB4401',
+		UpgradesTo = 'TSKKST303',
         UpgradesFrom = "urb4206",
         UpgradesFromBase = "urb4202",
     },

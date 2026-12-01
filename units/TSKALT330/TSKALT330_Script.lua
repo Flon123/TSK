@@ -1,15 +1,20 @@
-local CallAirReinforcementBeacon = import('/lua/defaultunits.lua').CallAirReinforcementBeacon
+--****************************************************************************
+--**
+--**  Author(s):  Mikko Tyster
+--**
+--**  Summary  :  Aeon T3 Anti-Air
+--**
+--**  Copyright © 2008 Blade Braver!
+--****************************************************************************
 
-TSKALT330 = Class(CallAirReinforcementBeacon) {
-    FxTransportBeacon = {'/effects/emitters/red_beacon_light_01_emit.bp'},
-    FxTransportBeaconScale = 1,
+local AWalkingLandUnit = import("/lua/aeonunits.lua").AWalkingLandUnit
+local AAAZealotMissileWeapon = import("/lua/aeonweapons.lua").AAAZealotMissileWeapon
+local EffectUtil = import("/lua/effectutilities.lua")
 
-    OnCreate = function(self)
-        CallAirReinforcementBeacon.OnCreate(self)
-        for k, v in self.FxTransportBeacon do
-            self.Trash:Add(CreateAttachedEmitter(self, 0,self:GetArmy(), v):ScaleEmitter(self.FxTransportBeaconScale))
-        end
-    end,
+---@class TSKAST329 : AWalkingLandUnit
+TSKAST329 = Class(AWalkingLandUnit) {
+    Weapons = {
+        Missile = Class(AAAZealotMissileWeapon) {},
+    },
 }
-
-TypeClass = TSKALT330
+TypeClass = TSKAST329

@@ -12,16 +12,16 @@ UnitBlueprint {
     Economy = {
         BuildRate = 10,
         BuildableCategory = {
-            'TSKALT204',
+            'TSKAST209',
         },
         RebuildBonusIds = {
             'TSKULT113',
-            'TSKALT204',
-            'TSKALT308',
+            'TSKAST209',
+            'TSKAST319',
         },
     },
     General = {
-        UpgradesTo = 'TSKALT204',
+        UpgradesTo = 'TSKAST209',
         CommandCaps = {
             RULEUCC_Pause = true,
         },

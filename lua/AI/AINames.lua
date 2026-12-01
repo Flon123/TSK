@@ -2,7 +2,7 @@
 -- Experimental Factories
 --------------------------------------------------------------------------------
 AINames = {
-    seb0401 = {
+    tskult404 = {
         'Tentacles',
         'Fatboys \'R\' Us',
         'Mom\'s Friendly Robot Company',
@@ -18,7 +18,7 @@ AINames = {
         'Robots \'R\' Us',
         'La Creperie',
     },
-    sab0401 = {
+    tskaat401 = {
         'Area 51',
         'CZARs \'R\' Us',
         'Dome',
@@ -33,7 +33,7 @@ AINames = {
         'Donuts \'R\' Us',
         'La Creperie',
     },
-    srb0401 = {
+    tskklt404 = {
         'Monkeys \'R\' Us',
         'Spike',
         'Spiderplant',
@@ -47,7 +47,7 @@ AINames = {
         'Nest',
         'Web',
     },
-    ssb0401 = {
+    tsksnt402 = {
         'Subs \'R\' Us',
         'Factory',
         'A\'wHat?',

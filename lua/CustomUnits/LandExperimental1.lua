@@ -19,7 +19,7 @@ UnitList = {
 			--Tech 4 Buildings	*********************************************
 T4LandExperimental1 = {
    UEF = {'UELB0401', 50}, --  (Experimental Tank) 
-   Cybran = {'tskklex01', 50}, -- Monkeylord (Experimental Bot) 
+   Cybran = {'tskklt405', 50}, -- Monkeylord (Experimental Bot) 
    Aeon = {'WZA7401', 50}, -- Galactic Colossus (Experimental Assault Bot) 
    Seraphim = {'tskslex03', 60}, -- Ythotha (Experimental Assault Bot) 
 },

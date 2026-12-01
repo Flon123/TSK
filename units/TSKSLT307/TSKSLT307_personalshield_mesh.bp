@@ -1,0 +1,19 @@
+﻿MeshBlueprint {
+    IconFadeInZoom = 130,
+    LODs = {
+        {
+            MeshName = '/mods/Antares Unit Pack/units/TSKSLT307/TSKSLT307_lod0.scm',
+            AlbedoName = '/mods/Antares Unit Pack/units/TSKSLT307/TSKSLT307_albedo.dds',
+            NormalsName = '/mods/Antares Unit Pack/units/TSKSLT307/TSKSLT307_normalsTS.dds',
+            SpecularName = '/mods/Antares Unit Pack/units/TSKSLT307/TSKSLT307_specteam.dds',
+            LookupName = '/textures/environment/Falloff_seraphim_lookup.dds',
+            SecondaryName = '/effects/entities/PhaseShield/PhaseShieldLookup.dds',
+
+            LODCutoff = 195,
+            
+            Scrolling = true,
+            ShaderName = 'SeraphimPersonalShield',
+        },
+    },
+}
+

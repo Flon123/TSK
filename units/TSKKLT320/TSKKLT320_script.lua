@@ -1,45 +1,105 @@
---------------------------------------------------------------------------------
--- Summary  :  Cybran Mass Extractor Script
---------------------------------------------------------------------------------
-local CMassCollectionUnit = import('/lua/cybranunits.lua').CMassCollectionUnit
+﻿--****************************************************************************
+--**
+--**  File     :  /cdimage/units/DRL0204/DRL0204_script.lua
+--**  Author(s):  Dru Staltman, Eric Williamson, Gordon Duclos
+--**
+--**  Summary  :  Cybran Rocket Bot Script
+--**
+--**  Copyright В© 2007 Gas Powered Games, Inc.  All rights reserved.
+--****************************************************************************
+local CWalkingLandUnit = import('/lua/cybranunits.lua').CWalkingLandUnit
+local CybranWeaponsFile = import('/mods/TSK/lua/EXBlackOpsweapons.lua')
+local CybranShadowSplitterBeam = CybranWeaponsFile.CybranShadowSplitterBeam
+local EffectUtil = import('/lua/EffectUtilities.lua')
 
-TSKKLT320 = Class(CMassCollectionUnit) {
+TSKKST322 = Class(CWalkingLandUnit) {
+    Weapons = {
+        MainGun = Class(CybranShadowSplitterBeam) {
+            OnWeaponFired = function(self)
+                if self.unit:IsIntelEnabled('Cloak') then
+                    self:ForkThread(self.DecloakForTimeout)
+                end
+            end,
+
+            DecloakForTimeout = function(self)
+                self.unit:DisableUnitIntel('weaponfire', 'Cloak')
+                WaitSeconds(self.unit:GetBlueprint().Intel.RecloakAfterFiringDelay or 10)
+                self.unit:EnableUnitIntel('weaponfire', 'Cloak')
+            end,
+        },
+    },
 
     OnStopBeingBuilt = function(self,builder,layer)
-        self.AnimationManipulator = CreateAnimator(self)
-        self.Trash:Add(self.AnimationManipulator)
-        self.AnimationManipulator:PlayAnim(self:GetBlueprint().Display.AnimationOpen, true)
-        CMassCollectionUnit.OnStopBeingBuilt(self,builder,layer)
-        --Force update of the cloak effect if there is a cloak mesh. For FAF graphics
-        if self:GetBlueprint().Display.CloakMeshBlueprint then
-            self:ForkThread(
-                function()
-                    WaitTicks(1)
-                    self:UpdateCloakEffect(true, 'Cloak')
-                end
-            )
+        CWalkingLandUnit.OnStopBeingBuilt(self,builder,layer)
+        -- bit hacky, but otherwise the shader doesn't apply properly
+        self:DisableUnitIntel('start', 'Cloak')
+        self:DisableUnitIntel('start', 'RadarStealth')
+        self:EnableUnitIntel('start', 'Cloak')
+        self:EnableUnitIntel('start', 'RadarStealth')
+        self.IntelEffectsBag = {}
+    end,
+
+    OnScriptBitSet = function(self, bit)
+        if bit == 8 then -- cloak toggle
+            self:StopUnitAmbientSound('ActiveLoop')
+            self:SetMaintenanceConsumptionInactive()
+            self:DisableUnitIntel('toggle', 'Cloak')
+            self:DisableUnitIntel('toggle', 'RadarStealth')
         end
     end,
 
-    OnStartBuild = function(self, unitBeingBuilt, order)
-        CMassCollectionUnit.OnStartBuild(self, unitBeingBuilt, order)
-        if not self.AnimationManipulator then return end
-        self.AnimationManipulator:SetRate(0)
-        self.AnimationManipulator:Destroy()
-        self.AnimationManipulator = nil
+    OnScriptBitClear = function(self, bit)
+        if bit == 8 then -- cloak toggle
+            self:PlayUnitAmbientSound('ActiveLoop')
+            self:SetMaintenanceConsumptionActive()
+            self:EnableUnitIntel('toggle', 'Cloak')
+            self:EnableUnitIntel('toggle', 'RadarStealth')
+        end
     end,
 
-    OnProductionPaused = function(self)
-        CMassCollectionUnit.OnProductionPaused(self)
-        if not self.AnimationManipulator then return end
-        self.AnimationManipulator:SetRate(0)
+    IntelEffects = {
+        Cloak = {
+            {
+                Bones = {
+                    'ERL302',
+                },
+                Scale = 2.0,
+                Type = 'Cloak01',
+            },
+        },
+        Field = {
+            {
+                Bones = {
+                    'ERL302',
+                },
+                Scale = 1.6,
+                Type = 'Cloak01',
+            },
+        },
+    },
+
+    OnIntelEnabled = function(self, intel)
+        CWalkingLandUnit.OnIntelEnabled(self, intel)
+        if self:IsIntelEnabled('Cloak') then
+            self:SetMaintenanceConsumptionActive()
+            if not self.IntelEffectsBag then
+                self.IntelEffectsBag = {}
+                self.CreateTerrainTypeEffects(self, self.IntelEffects.Cloak, 'FXIdle',  self:GetCurrentLayer(), nil, self.IntelEffectsBag)
+            end
+        end
     end,
 
-    OnProductionUnpaused = function(self)
-        CMassCollectionUnit.OnProductionUnpaused(self)
-        if not self.AnimationManipulator then return end
-        self.AnimationManipulator:SetRate(1)
+    OnIntelDisabled = function(self, intel)
+        CWalkingLandUnit.OnIntelDisabled(self, intel)
+        if self.IntelEffectsBag then
+            EffectUtil.CleanupEffectBag(self,'IntelEffectsBag')
+            self.IntelEffectsBag = nil
+        end
+        if not self:IsIntelEnabled('Cloak') then
+            self:SetMaintenanceConsumptionInactive()
+        end
     end,
+
 }
+TypeClass = TSKKST322
 
-TypeClass = TSKKLT320

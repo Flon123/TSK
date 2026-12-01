@@ -700,13 +700,13 @@ end
 -- Юниты, которые идут только в отдельный раздел «Специальное»:
 -- сапёры/полевые инженеры и морские инженерные корабли.
 local TSKSpecialUnits = {
-    sal0119 = true, sal0209 = true, sal0319 = true,
-    sel0119 = true, sel0319 = true,
-    srl0119 = true, srl0209 = true, srl0319 = true,
-    ssl0119 = true, ssl0219 = true, ssl0319 = true,
-    ses0119 = true, ses0219 = true, ses0319 = true,
-    srs0119 = true, srs0219 = true, srs0319 = true,
-    ssb0104 = true, -- WSB0104 — морской инженер Seraphim
+    tskast107 = true, tskast211 = true, tskast324 = true,
+    tskult102 = true, tskult303 = true,
+    tskkst106 = true, tskkst208 = true, tskkst327 = true,
+    tskslt103 = true, tskslt204 = true, tskslt310 = true,
+    tskunt102 = true, tskunt203 = true, tskunt304 = true,
+    tskknt111 = true, tskknt208 = true, tskknt307 = true,
+    tsksst204 = true, -- WSB0104 — морской инженер Seraphim
     ual0112 = true, uab1108 = true, uab1208 = true,
     ueb1108 = true, ueb1208 = true, urb1108 = true, urb1208 = true,
     xsb1108 = true, usbx202 = true,
@@ -725,7 +725,7 @@ local function TSKCatalogTier(bp, idFallback)
     local cats = bp and bp.Categories or {}
     local id = string.lower(bp and bp.BlueprintId or idFallback or '')
     if id == 'uel0401' then return 4 end -- Fatboy: show in land experimentals
-    -- TECH4 и experimental-апгрейды BrewLAN (FAB/FEB/FRB/FSB4401, SEB3404)
+    -- TECH4 и experimental-апгрейды BrewLAN (FAB/FEB/FRB/TSKSST306, TSKULT405)
     -- попадают в пятую подвкладку T4.
     if TSKCatHas(cats, 'TECH4') then return 5 end
     if TSKCatHas(cats, 'EXPERIMENTAL') then return 4 end

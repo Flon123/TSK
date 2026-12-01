@@ -1,25 +1,25 @@
 #****************************************************************************
-#**
-#**  File     :  /cdimage/mods/TSK/units/TSKALT208/TSKALT208_script.lua
-#**  Author(s):  John Comes
-#**
-#**  Summary  :  Aeon PD
+#**  Summary  :  Aoen Heavy Tank Script
 #**
 #**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
+local ALandUnit = import('/lua/aeonunits.lua').ALandUnit
+local WeaponsFile = import('/lua/aeonweapons.lua')
+local ADFCannonOblivionWeapon = WeaponsFile.ADFCannonOblivionWeapon02
+local ADFQuantumAutogunWeapon = import('/lua/aeonweapons.lua').ADFQuantumAutogunWeapon
 
-local AStructureUnit = import('/lua/aeonunits.lua').AStructureUnit
-local AIFArtillerySonanceShellWeapon = import('/lua/aeonweapons.lua').AIFArtillerySonanceShellWeapon
-
-TSKALT311 = Class(AStructureUnit) {
+MK57 = Class(ALandUnit) {
     Weapons = {
-        MainGun = Class(AIFArtillerySonanceShellWeapon) {
-            FxMuzzleFlash = {
-                '/effects/emitters/aeon_heavy_artillery_flash_01_emit.bp', 
-                '/effects/emitters/aeon_heavy_artillery_flash_02_emit.bp', 
-            },
+        MainGun = Class(import('/lua/aeonweapons.lua').ADFCannonOblivionWeapon) {
+			FxMuzzleFlash = {
+				'/effects/emitters/oblivion_cannon_flash_04_emit.bp',
+				'/effects/emitters/oblivion_cannon_flash_05_emit.bp',				
+				'/effects/emitters/oblivion_cannon_flash_06_emit.bp',
+			},        
         },
+		Turret01 = Class(ADFQuantumAutogunWeapon) {}
+		
     },
 }
 
-TypeClass = TSKALT311
+TypeClass = MK57

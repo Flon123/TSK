@@ -115,7 +115,7 @@ UnitBlueprint{
         SelectionPriority = 5,
         ToggleCaps = { RULEUTC_ShieldToggle = true },
         UnitName = "<LOC uab4301_name>Radiance",
-		UpgradesTo = 'FAB4401',
+		UpgradesTo = 'TSKAST304',
 		UpgradesFrom = 'uab4202',
     },
     Intel = { VisionRadius = 20 },

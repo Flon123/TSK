@@ -30,7 +30,7 @@ do
         TSKEnhancementResearchId = function(self, enh)
             local bp = self:GetBlueprint()
             if not bp then return nil end
-            -- Улучшения EXPERIMENTAL-радара SEB3404 исследуются отдельно.
+            -- Улучшения EXPERIMENTAL-радара TSKULT405 исследуются отдельно.
             local uid = string.lower(bp.BlueprintId or '')
             local unitMap = rawget(_G, 'TSKUnitEnhancementResearchMap')
             if unitMap and unitMap[uid] then

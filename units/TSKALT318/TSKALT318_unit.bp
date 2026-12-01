@@ -1,32 +1,59 @@
-UnitBlueprint {
-    AI = {
-        TargetBones = {
-            'Target',
+﻿UnitBlueprint {
+    Audio = {
+        AmbientMove = Sound {
+            Bank = 'UAL',
+            Cue = 'UAL0307_Move_Loop',
+            LodCutoff = 'UnitMove_LodCutoff',
+        },
+        Destroyed = Sound {
+            Bank = 'UALDestroy',
+            Cue = 'UAL_Destroy_Land',
+            LodCutoff = 'UnitMove_LodCutoff',
+        },
+        ShieldOff = Sound {
+            Bank = 'UAL',
+            Cue = 'UAL0307_Shield_Activate',
+            LodCutoff = 'UnitMove_LodCutoff',
+        },
+        ShieldOn = Sound {
+            Bank = 'UAL',
+            Cue = 'UAL0307_Shield_Activate',
+            LodCutoff = 'UnitMove_LodCutoff',
+        },
+        StartMove = Sound {
+            Bank = 'UAL',
+            Cue = 'UAL0307_Move_Start',
+            LodCutoff = 'UnitMove_LodCutoff',
+        },
+        StopMove = Sound {
+            Bank = 'UAL',
+            Cue = 'UAL0307_Move_Stop',
+            LodCutoff = 'UnitMove_LodCutoff',
+        },
+        UISelection = Sound {
+            Bank = 'Interface',
+            Cue = 'Aeon_Select_Vehicle',
+            LodCutoff = 'UnitMove_LodCutoff',
         },
     },
-    Audio = {
-        Destroyed   = Sound { Bank = 'UALDestroy', Cue = 'UAB_Destroy_Huge',      LodCutoff = 'UnitMove_LodCutoff' },
-        UISelection = Sound { Bank = 'Interface',  Cue = 'Aeon_Select_Structure', LodCutoff = 'UnitMove_LodCutoff' },
-    },
-    BuildIconSortPriority = 150,
+    BuildIconSortPriority = 50,
     Categories = {
         'SELECTABLE',
-        'BUILTBYTIER3FIELD',
-        'STRUCTURE',
-        'DRAGBUILD',
+        'AEON',
+        'MOBILE',
+        'LAND',
         'TECH3',
-        'SIZE4',
+        'SHIELD',
+        'DEFENSE',
         'VISIBLETORECON',
         'RECLAIMABLE',
-        'SORTDEFENSE',
-        'SHIELDWALL',
-        'RESEARCHLOCKED',
-            'AEON',
+        'DUMMYGSRWEAPON',
     },
-    Defense = {
-        ArmorType = 'Structure',
-        Health = 4000,
-        MaxHealth = 4000,
+    Defense = {
+        ArmorType = 'Normal',
+        EconomyThreatLevel = 5,
+        Health = 1000,
+        MaxHealth = 1000,
         Shield = {
             ImpactEffects = 'AeonShieldHit01',
             ImpactMesh = '/effects/entities/ShieldSection01/ShieldSection01_mesh',
@@ -34,117 +61,192 @@ UnitBlueprint {
             MeshZ = '/effects/entities/Shield01/Shield01z_mesh',
             RegenAssistMult = 60,
             ShieldEnergyDrainRechargeTime = 5,
-            ShieldMaxHealth = 20000,
-            ShieldRechargeTime = 12,
-            ShieldRegenRate = 139,
+            ShieldMaxHealth = 6850,
+            ShieldRechargeTime = 10,
+            ShieldRegenRate = 495,
             ShieldRegenStartTime = 1,
-            ShieldSize = 2.5,
-            ShieldVerticalOffset = 1.25-.6,
-        },
-        ThreatLevel = 0,
+            ShieldSize = 28,
+            ShieldSpillOverDamageMod = 0.5,
+            ShieldVerticalOffset = -3,
+        },
     },
-    Description = '<LOC TSKSLT332_desc>Shield Wall Section',
+    Description = '<LOC tskast327_desc>Mobile Shield Generator',
     Display = {
-        AdjacencyConnection = 'TSKALT318',
-        AdjacencyConnectionInfo = {
-            Bones = {
-                North = { Visibility = true, Conflict = 'North' },
-                South = { Visibility = true, Conflict = 'South' },
-                East  = { Visibility = true, Conflict = 'East' },
-                West  = { Visibility = true, Conflict = 'West' },
+        Abilities = {
+            '<LOC ability_amphibious>Amphibious',
+            '<LOC ability_shielddome>Shield Dome',
+        },
+        AnimationDeath = {
+            {
+                Animation = '/mods/TSK/units/tskast327/tskast327_Adeath.sca',
+                AnimationRateMax = 1.6,
+                AnimationRateMin = 1.5,
+                Weight = 100,
             },
         },
-        Abilities = {
-            '<LOC ability_personalshield>Personal Shield',
-        },
-        DamageEffects = {
-            { Bone = 0, OffsetX =  0.25, OffsetY = 0.4, OffsetZ =  0.25 },
-            { Bone = 0, OffsetX = -0.25, OffsetY = 0.4, OffsetZ = -0.25 },
+        AnimationOpen = '/mods/TSK/units/TSKAST327/TSKAST327_aopen.sca',
+        IdleEffects = {
+            Land = {
+                Effects = {
+                    {
+                        Bones = {0},
+                        Offset = {0, -0.25, 0},
+                        Type = 'AeonGroundFX01',
+                    },
+                },
+            },
         },
         Mesh = {
             IconFadeInZoom = 130,
             LODs = {
-                {
-                    LODCutoff = 100,
-                    ShaderName = 'Aeon',
-                    AlbedoName = '/units/UAB4202/UAB4202_albedo.dds',
-                    NormalsName = '/units/UAB4202/UAB4202_normalsts.dds',
-                    SpecularName = '/units/UAB4202/UAB4202_specteam.dds',
+                {LODCutoff = 100, Scrolling = true, ShaderName = 'Aeon'},
+                {LODCutoff = 215, Scrolling = true, ShaderName = 'Aeon'},
+            },
+        },
+        MovementEffects = {
+            Land = {
+                Effects = {
+                    {
+                        Bones = {0},
+                        Type = 'GroundKickup01',
+                    },
+                    {
+                        Bones = {0},
+                        Offset = {0, -0.25, 0},
+                        Type = 'AeonGroundFX01',
+                    },
                 },
-                {
-                    LODCutoff = 215,
-                    ShaderName = 'Aeon',
-                    AlbedoName = '/units/UAB4202/UAB4202_lod1_albedo.dds',
-                    NormalsName = '/units/UAB4202/UAB4202_lod1_normalsts.dds',
-                    SpecularName = '/units/UAB4202/UAB4202_lod1_specteam.dds',
+                Treads = {
+                    ScrollTreads = true,
+                    TreadMarks = {
+                        {
+                            TreadMarks = 'tank_treads03_albedo',
+                            TreadMarksInterval = 0.045,
+                            TreadMarksSizeX = 0.22,
+                            TreadMarksSizeZ = 3.3,
+                            TreadOffset = {-0.33, 0, -1.6},
+                        },
+                        {
+                            TreadMarks = 'tank_treads03_albedo',
+                            TreadMarksInterval = 0.045,
+                            TreadMarksSizeX = 0.22,
+                            TreadMarksSizeZ = 3.3,
+                            TreadOffset = {0.33, 0, -1.6},
+                        },
+                    },
+                },
+            },
+            Water = {
+                Effects = {
+                    {
+                        Bones = {0},
+                        Scale = 0.3,
+                        Type = 'BackWake',
+                    },
                 },
             },
         },
-        Tarmacs = {
-            {
-                Albedo = 'Tarmacs/Tar6x_aeon_01_albedo',
-                DeathLifetime = 300,
-                FadeOut = 150,
-                Length = 6.4,
-                Normal = 'Tarmacs/Tar6x_aeon_01_normals',
-                Orientations = {0, 90, 180, 270},
-                RemoveWhenDead = false,
-                Width = 6.4,
-            },
+        TransportAnimation = {
+            {Weight = 100, Animation = '/mods/TSK/units/TSKAST327/TSKAST327_Atransportfold.sca'},
         },
-        UniformScale = 0.05,
+        TransportDropAnimation = {
+            {Weight = 100, Animation = '/mods/TSK/units/TSKAST327/TSKAST327_Atransportunfold.sca'},
+        },
+        UniformScale = 0.02,
     },
     Economy = {
-        BuildCostEnergy = 1000,
-        BuildCostMass = 20,
-        BuildTime = 40,
-        MaintenanceConsumptionPerSecondEnergy = 5,
-        RebuildBonusIds = {'TSKALT318'},
-    },
-    Footprint = {
-        SizeX = 2,
-        SizeZ = 2,
+        BuildCostEnergy = 5400,
+        BuildCostMass = 320,
+        BuildTime = 2600,
+        MaintenanceConsumptionPerSecondEnergy = 150,
+        TeleportEnergyMod = 0.15,
+        TeleportMassMod = 1,
+        TeleportTimeMod = 0.01,
     },
     General = {
-        CapCost = 0.1,
+        CommandCaps = {
+            RULEUCC_CallTransport = true,
+            RULEUCC_Guard = true,
+            RULEUCC_Move = true,
+            RULEUCC_Patrol = true,
+            RULEUCC_Stop = true,
+        },
         FactionName = 'Aeon',
-        Icon = 'land',
+        Icon = 'amph',
         OrderOverrides = {
             RULEUTC_ShieldToggle = {
                 bitmapId = 'shield-dome',
                 helpText = 'toggle_shield_dome',
             },
         },
-        SelectionPriority = 5,
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = '<LOC TSKALT318_name>Aegis',
+        UnitName = '<LOC tskast327_name>Flame Lotus',
     },
     Intel = {
-        VisionRadius = 0,
-        WaterVisionRadius = 0,
+        VisionRadius = 20,
     },
     LifeBarHeight = 0.075,
-    LifeBarOffset = 0.55,
-    LifeBarSize = 0.96,
-    Physics = {
-        MaxGroundVariation = 50,
-        MeshExtentsX = 1.8,
-        MeshExtentsY = 1.6,
-        MeshExtentsZ = 1.8,
-        MotionType = 'RULEUMT_None',
-        SkirtSizeX = 2,
-        SkirtSizeZ = 2,
+    LifeBarOffset = 0.3,
+    LifeBarSize = 0.8,
+    Physics = {
+        BankingSlope = 0.5,
+        Elevation = 0.25,
+        MaxAcceleration = 4,
+        MaxBrake = 4,
+        MaxSpeed = 4,
+        MaxSpeedReverse = 0,
+        MaxSteerForce = 1000,
+        MeshExtentsX = 1,
+        MeshExtentsY = 0.65,
+        MeshExtentsZ = 1,
+        MotionType = 'RULEUMT_Amphibious',
+        RotateBodyWhileMoving = true,
+        RotateOnSpot = true,
+        RotateOnSpotThreshold = 0.1,
+        TurnFacingRate = 120,
+        TurnRate = 150,
     },
-    SelectionSizeX = 0.72,
-    SelectionSizeZ = 0.72,
-    SelectionThickness = 0.66,
-    SizeX = 1.2,
-    SizeY = 1.6,
-    SizeZ = 1.2,
-    StrategicIconName = 'icon_structure_wall',
-    StrategicIconSortPriority = 210,
+    SelectionSizeX = 0.55,
+    SelectionSizeZ = 0.55,
+    SelectionThickness = 0.68,
+    SizeX = 0.8,
+    SizeY = 0.5,
+    SizeZ = 0.8,
+    StrategicIconName = 'icon_land3_shield',
+    StrategicIconSortPriority = 125,
+    Transport = {
+        TransportClass = 3,
+    },
+    Weapon = {
+        { -- special dummy weapon to make the unit stop a certain distance away
+            Damage = 0,
+            DamageFriendly = false,
+            FireTargetLayerCapsTable = { --what the unit will stop for
+                Land = 'Land|Water',
+                Water = 'Land|Water',
+            },
+            MaxRadius = 33,
+            RackBones = {
+                {
+                    MuzzleBones = {
+                        'GeoSphere', -- when moving to new unit, update these to something that exists on the unit
+                    },
+                    RackBone = 'GeoSphere',
+                },
+            },
+            RateOfFire = 0.5,
+            TargetCheckInterval = 1,
+            TargetPriorities = {
+                'ALLUNITS',
+            },
+            TargetRestrictDisallow = 'UNTARGETABLE',
+            TrackingRadius = 1.2,
+            Turreted = false,
+            SlavedToBody = false,
+        },
+    },
     Wreckage = {
         Blueprint = '/props/DefaultWreckage/DefaultWreckage_prop.bp',
         EnergyMult = 0,
@@ -153,6 +255,8 @@ UnitBlueprint {
         ReclaimTimeMultiplier = 1,
         WreckageLayers = {
             Land = true,
+            Seabed = true,
         },
     },
 }
+
