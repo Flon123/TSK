@@ -1,0 +1,81 @@
+ProjectileBlueprint {
+    Description = "UEF Prototype Nuclear Missile",
+    Audio = {
+        ExistLoop = Sound {
+            Bank = 'UELWeapon',
+            Cue = 'UEF_Nuke_Flight',
+            LodCutoff = 'DefaultLodCutoff',
+        },
+        ImpactTerrain = Sound {
+            Bank = 'Explosions',
+            Cue = 'UEF_Nuke_Impact',
+            LodCutoff = 'Weapon_LodCutoff',
+        },
+        ImpactWater = Sound {
+            Bank = 'Explosions',
+            Cue = 'UEF_Nuke_Impact',
+            LodCutoff = 'Weapon_LodCutoff',
+        },
+        NukeExplosion = Sound {
+            Bank = 'Explosions',
+            Cue = 'UEF_Nuke_Impact',
+            LodCutoff = 'Weapon_LodCutoff',
+        },
+    },
+    Categories = {
+        'INDIRECTFIRE',
+        'KILLAIRONCOLLISION',
+        'MISSILE',
+        'NOSPLASHDAMAGE',
+        'PROJECTILE',
+        'STRATEGIC',
+        'UEF',
+    },
+    Defense = {
+        Health = 16667,
+        MaxHealth = 16667,
+    },
+    DesiredShooterCap = 1,
+    Display = {
+        CameraFollowTimeout = 5,
+        CameraFollowsProjectile = true,
+        Mesh = {
+            IconFadeInZoom = 200,
+            LODs = {
+                {
+                    MeshName = '/mods/TSK/projectiles/TSKUAPJ01/TSKUAPJ01_lod0.scm',
+                    ShaderName = 'TMeshAlpha',
+                },
+            },
+        },
+        UniformScale = 0.15,
+    },
+    Economy = {
+        BuildCostEnergy = 10000,
+        BuildCostMass = 80,
+        BuildTime = 3000,
+    },
+    General = {
+        Category = 'Missile',
+        Faction = 'UEF',
+    },
+    Interface = {
+        HelpText = 'UEF Prototype Nuclear Missile',
+    },
+    Physics = {
+        Acceleration = 18,
+        CollideEntity = false,
+        CollideSurface = false,
+        DestroyOnWater = false,
+        InitialSpeed = 22,
+        Lifetime = 600,
+        MaxSpeed = 40,
+        RotationalVelocity = 0,
+        RotationalVelocityRange = 0,
+        TrackTarget = false,
+        TurnRate = 0,
+        UseGravity = true,
+        VelocityAlign = true,
+    },
+    StrategicIconName = '/textures/ui/common/game/unit-over/icon-nuke_bmp.dds',
+}

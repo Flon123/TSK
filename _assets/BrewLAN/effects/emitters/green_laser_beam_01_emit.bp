@@ -1,0 +1,21 @@
+-----------------------------------------------------------------------------
+--	File	 : /BrewLan/effects/emitters/green_laser_beam_01_emit.bp
+--
+--	Author(s): EbolaSoup, Resin Smoker, Optimus Prime, Vissroid
+--
+--	Summary  : Special effects for use with the Cybran Vampire
+--
+--	Copyright © 2024 4DFAF, All rights reserved.
+-----------------------------------------------------------------------------
+
+BeamBlueprint {
+	Lifetime = 0.1,
+	TextureName = '/mods/TSK/_assets/BrewLAN/textures/particles/Vampire_URA0206/beam_green_01.dds',
+	Thickness = 0.025,
+	StartColor = {x=0.1,y=0.5,z=0.35,w=0.25}, # R,G,B,Glow
+	EndColor = {x=0.1,y=0.5,z=0.35,w=0.25}, # R,G,B,Glow
+	Length = 1000,
+	UShift = 0.0,
+	VShift = 0.0,
+	LODCutoff = 400,
+}

@@ -1,0 +1,307 @@
+UnitBlueprint {
+    AI = {
+        TargetBones = {
+            'Front_Turret',
+            'Back_Turret',
+        },
+    },
+    Audio = {
+        AmbientMove = Sound {
+            Bank = 'URS',
+            Cue = 'URS0103_Move_Loop',
+            LodCutoff = 'UnitMove_LodCutoff',
+        },
+        Killed = Sound {
+            Bank = 'URSDestroy',
+            Cue = 'URS0103_Destroy',
+            LodCutoff = 'UnitMove_LodCutoff',
+        },
+        StartMove = Sound {
+            Bank = 'URS',
+            Cue = 'URS0103_Move_Start',
+            LodCutoff = 'UnitMove_LodCutoff',
+        },
+        StopMove = Sound {
+            Bank = 'URS',
+            Cue = 'URS0103_Move_Stop',
+            LodCutoff = 'UnitMove_LodCutoff',
+        },
+        UISelection = Sound {
+            Bank = 'Interface',
+            Cue = 'Cybran_Select_Naval',
+            LodCutoff = 'UnitMove_LodCutoff',
+        },
+    },
+    Buffs = {
+        {
+            Add = {
+                VeteranLevel2 = true,
+            },
+            BuffType = 'MAXHEALTH',
+            Value = 275,
+        },
+        {
+            Add = {
+                VeteranLevel2 = true,
+            },
+            BuffType = 'HEALTH',
+            Value = 275,
+        },
+        {
+            Add = {
+                VeteranLevel4 = true,
+            },
+            BuffType = 'MAXHEALTH',
+            Value = 275,
+        },
+        {
+            Add = {
+                VeteranLevel4 = true,
+            },
+            BuffType = 'HEALTH',
+            Value = 275,
+        },
+        {
+            Add = {
+                VeteranLevel5 = true,
+            },
+            BuffType = 'HEALTHREGENRATE',
+            Value = 3,
+        },
+    },
+    BuildIconSortPriority = 30,
+    Categories = {
+        'SELECTABLE',
+        'BUILTBYTIER1FACTORY',
+        'BUILTBYTIER2FACTORY',
+        'BUILTBYTIER3FACTORY',
+        'MOBILE',
+        'NAVAL',
+        'TECH1',
+        'DIRECTFIRE',
+        'VISIBLETORECON',
+        'RECLAIMABLE',
+	'urs0103',
+        'RESEARCHLOCKED',
+            'CYBRAN',
+    },
+    CollisionOffsetY = -0.275,
+    Defense = {
+        ArmorType = 'Medium',
+        Health = 775,
+        MaxHealth = 775,
+        RegenRate = 0,
+    },
+    Description = '<LOC tskknt101_desc>Scout Ship',
+    Display = {
+        Icon = '/textures/ui/common/icons/units/TSKKNT101_icon.dds',
+        Icon = '/textures/ui/common/icons/units/TSKKNT101_icon.dds',
+        Icon = '/textures/ui/common/icons/units/TSKKNT101_icon.dds',
+        IdleEffects = {
+            Water = {
+                Effects = {
+                    {
+                        Bones = {
+                            'URS_LAB',
+                        },
+                        Type = 'SeaIdle01',
+                    },
+                },
+            },
+        },
+        Mesh = {
+            IconFadeInZoom = 130,
+            LODs = {
+                {
+                    LODCutoff = 140,
+                    ShaderName = 'Insect',
+                },
+                {
+                    AlbedoName = 'TSKKNT101_lod1_albedo.dds',
+                    LODCutoff = 250,
+                    ShaderName = 'Insect',
+                    SpecularName = 'TSKKNT101_lod1_specteam.dds',
+                },
+            },
+        },
+        MovementEffects = {
+            Water = {
+                Effects = {
+                    {
+                        Bones = {
+                            'Mid_Wake',
+                            'Exhaust01',
+                            'Exhaust02',
+                        },
+                        Scale = 0.3,
+                        Type = 'BackWake',
+                    },
+                },
+            },
+        },
+        PlaceholderMeshName = 'UXS0003',
+        SpawnRandomRotation = true,
+        UniformScale = 0.09,
+    },
+    Economy = {
+        BuildCostEnergy = 1250,
+        BuildCostMass = 150,
+        BuildTime = 335,
+    },
+    Footprint = {
+        SizeX = 1,
+        SizeZ = 3,
+    },
+    General = {
+        Category = 'Ship',
+        Classification = 'RULEUC_MilitaryShip',
+        CommandCaps = {
+            RULEUCC_Attack = true,
+            RULEUCC_CallTransport = false,
+            RULEUCC_Capture = false,
+            RULEUCC_Guard = true,
+            RULEUCC_Move = true,
+            RULEUCC_Nuke = false,
+            RULEUCC_Patrol = true,
+            RULEUCC_Reclaim = false,
+            RULEUCC_Repair = false,
+            RULEUCC_RetaliateToggle = true,
+            RULEUCC_Stop = true,
+            RULEUCC_Transport = false,
+        },
+        FactionName = 'Cybran',
+        TechLevel = 'RULEUTL_Basic',
+        UnitName = '<LOC tskknt101_name>Tridentmk2 Class',
+        UnitWeight = 1,
+    },
+    Intel = {
+        VisionRadius = 40,
+    },
+    Interface = {
+        HelpText = '<LOC tskknt101_help>Scout Ship',
+    },
+    LifeBarHeight = 0.050,
+    LifeBarOffset = 0.8,
+    LifeBarSize = 1,
+    Physics = {
+        BackUpDistance = 0,
+        BankingSlope = 0,
+        BuildOnLayerCaps = {
+            LAYER_Air = false,
+            LAYER_Land = false,
+            LAYER_Orbit = false,
+            LAYER_Seabed = false,
+            LAYER_Sub = false,
+            LAYER_Water = true,
+        },
+        CatchUpAcc = 10,
+        DragCoefficient = 0.2,
+        MaxAcceleration = 1,
+        MaxBrake = 5,
+        MaxSpeed = 8.3,
+        MaxSpeedReverse = 0,
+        MaxSteerForce = 5,
+        MinSpeedPercent = 0,
+        MotionType = 'RULEUMT_Water',
+        TurnRadius = 20,
+        TurnRate = 50,
+    },
+    SelectionSizeX = 0.25,
+    SelectionSizeZ = 1.75,
+    SelectionThickness = 0.2,
+    SizeX = 0.5,
+    SizeY = 0.6,
+    SizeZ = 1.75,
+    StrategicIconName = 'icon_ship1_antinavy',
+    StrategicIconSortPriority = 165,
+    Veteran = {
+        Level1 = 1,
+        Level2 = 5,
+        Level3 = 10,
+        Level4 = 15,
+        Level5 = 20,
+    },
+    Weapon = {
+        {
+            Audio = {
+                Fire = Sound {
+                    Bank = 'URLWeapon',
+                    Cue = 'URB2301_Cannon_Sgl',
+                    LodCutoff = 'Weapon_LodCutoff',
+                },
+            },
+            BallisticArc = 'RULEUBA_None',
+            BeamCollisionDelay = 0.2,
+            BeamLifetime = 0.6,
+            Buffs = {
+                {
+                    Add = {
+                        VeteranLevel1 = true,
+                    },
+                    BuffType = 'DAMAGE',
+                    Value = 2,
+                },
+                {
+                    Add = {
+                        VeteranLevel3 = true,
+                    },
+                    BuffType = 'DAMAGE',
+                    Value = 2,
+                },
+            },
+            CollideFriendly = false,
+            Damage = 5,
+            DamageRadius = 1,
+            DamageType = 'Energy',
+            DisplayName = 'Proton Cannon',
+            FireTargetLayerCapsTable = {
+                Air = 'Land|Water',
+                Land = 'Land|Water',
+                Water = 'Land|Water',
+            },
+            FiringTolerance = 2,
+            Label = 'ParticleGun',
+            MaxRadius = 17,
+            MuzzleSalvoDelay = 0,
+            MuzzleSalvoSize = 1,
+            RackBones = {
+                {
+                    MuzzleBones = {
+                        'Turret_Muzzle',
+                    },
+                    RackBone = 'TURRETEL',
+                },
+            },
+            RackFireTogether = false,
+            RackRecoilDistance = -0.5,
+            RackReloadTimeout = 10,
+            RackSalvoChargeTime = 0,
+            RackSalvoReloadTime = 0,
+            RackSalvoSize = 1,
+            RackSlavedToTurret = false,
+            RateOfFire = 1.5,
+            TargetCheckInterval = 0.3,
+            TargetPriorities = {
+                'SPECIALHIGHPRI',
+                'COMMAND',
+                'NAVAL MOBILE',
+                'SPECIALLOWPRI',
+                'ALLUNITS',
+            },
+            TargetRestrictDisallow = 'UNTARGETABLE',
+            TrackingRadius = 20,
+            TurretBoneMuzzle = 'Turret_Muzzle',
+            TurretBonePitch = 'TURRETEL',
+            TurretBoneYaw = 'TURRET',
+            TurretDualManipulators = false,
+            TurretPitch = 0,
+            TurretPitchRange = 30,
+            TurretPitchSpeed = 100,
+            TurretYaw = 0,
+            TurretYawRange = 160,
+            TurretYawSpeed = 75,
+            Turreted = true,
+            WeaponCategory = 'Direct Fire Naval',
+        },
+    },
+}

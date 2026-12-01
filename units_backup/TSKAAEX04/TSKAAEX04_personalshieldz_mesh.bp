@@ -1,0 +1,12 @@
+MeshBlueprint {
+    --IconFadeInZoom = 130,
+    LODs = {
+        {
+            MeshName = 'TSKAAEX04_personalshield_lod0.scm',
+            ShaderName = 'ShieldFill',
+            LODCutoff = 1000,
+        },
+    },
+    IconFadeInZoom = 4,
+    SortOrder = 999,
+}

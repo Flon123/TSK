@@ -1,0 +1,30 @@
+UnitBlueprint {
+    Merge = true,
+    BlueprintId="TSKULT119",-- T1 cybran hydro
+    AddCategories = {
+        'SHOWQUEUE',
+    },
+    Display = {
+        Abilities = {
+            '<LOC ability_upgradable>Upgradeable',
+        },
+    },
+    Economy = {
+        BuildRate = 10,
+        BuildableCategory = {
+            'TSKKLT202',
+        },
+        RebuildBonusIds = {
+            'TSKULT119',
+            'TSKKLT202',
+            'TSKKLT313',
+        },
+    },
+    General = {
+        UpgradesTo = 'TSKKLT202',
+        CommandCaps = {
+            RULEUCC_Pause = true,
+        },
+    },
+}
+

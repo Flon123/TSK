@@ -1,0 +1,18 @@
+MeshBlueprint {
+    IconFadeInZoom = 130,
+    LODs = {
+        {
+            MeshName = '/mods/Preservation/units/zal0205/zal0205_lod0.scm',
+            AlbedoName ='/mods/Preservation/Units/zal0205/zal0205_albedo.dds',
+            NormalsName = '/mods/Preservation/Units/zal0205/zal0205_normalsTS.dds',
+            SpecularName = '/mods/Preservation/Units/zal0205/zal0205_specteam.dds',
+            LookupName = '/textures/environment/Falloff_seraphim_lookup.dds',
+            SecondaryName = '/effects/entities/PhaseShield/PhaseShieldLookup.dds',
+
+            LODCutoff = 195,
+            
+            Scrolling = true,
+            ShaderName = 'SeraphimPersonalShield',
+        },
+    },
+}

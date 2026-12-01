@@ -1,0 +1,13 @@
+MeshBlueprint {
+    IconFadeInZoom = 130,
+    LODs = {
+        {
+            MeshName = '/mods/TSK/units/TSKKLT310/TSKKLT310_lod0.scm',
+            AlbedoName = '/mods/TSK/units/TSKKLT310/TSKKLT310_albedo.dds',
+            SpecularName = '/mods/TSK/units/TSKKLT310/TSKKLT310_specteam.dds',
+            LookupName = '/effects/entities/PhaseShield/PhaseShieldLookup.dds',
+            ShaderName = 'PhaseShield',
+            LODCutoff = 195,
+        },
+    },
+}

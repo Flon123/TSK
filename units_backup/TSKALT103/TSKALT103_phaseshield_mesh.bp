@@ -1,0 +1,17 @@
+MeshBlueprint {
+    IconFadeInZoom = 130,
+    LODs = {
+        {
+            MeshName = '/mods/TSK/units/TSKALT103/TSKALT103_lod0.scm',
+            AlbedoName = '/mods/TSK/units/TSKALT103/TSKALT103_albedo.dds',
+            NormalsName = '/mods/TSK/units/TSKALT103/TSKALT103_normalsTS.dds',
+            SpecularName = '/mods/TSK/units/TSKALT103/TSKALT103_specteam.dds',
+            LookupName = '/textures/environment/Falloff_seraphim_lookup.dds',
+            SecondaryName = '/effects/entities/PhaseShield/PhaseShieldLookup.dds',
+            LODCutoff = 195,
+            
+            Scrolling = true,
+            ShaderName = 'SeraphimPersonalShield',
+        },
+    },
+}

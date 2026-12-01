@@ -1,0 +1,23 @@
+-- script for projectile Missile
+
+local GargEMPWarheadProjectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').GargEMPWarheadProjectile
+
+TSKKKPJ09 = Class(GargEMPWarheadProjectile) {
+    FxSplashScale = 0.5,
+    FxTrails = {},
+
+    LaunchSound = 'Nuke_Launch',
+    ExplodeSound = 'Nuke_Impact',
+    AmbientSound = 'Nuke_Flight',
+    InitialEffects = {'/effects/emitters/nuke_munition_launch_trail_02_emit.bp',},
+    LaunchEffects = {'/effects/emitters/nuke_munition_launch_trail_03_emit.bp',},
+    ThrustEffects = {'/effects/emitters/nuke_munition_launch_trail_04_emit.bp',},
+
+    OnCreate = function(self)
+        GargEMPWarheadProjectile.OnCreate(self)
+        self:SetCollisionShape('Sphere', 0, 0, 0, 2.0)
+        self.effectEntityPath = '/mods/TSK/_assets/BrewLAN/projectiles/TSKULPJ44/TSKULPJ44_proj.bp'
+    end,
+}
+
+TypeClass = TSKKKPJ09

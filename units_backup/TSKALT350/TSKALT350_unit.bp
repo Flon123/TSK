@@ -1,0 +1,240 @@
+UnitBlueprint {
+    Audio = {
+        AmbientMove = Sound {
+            Bank = 'UAL',
+            Cue = 'UAL0201_Move_Loop',
+            LodCutoff = 'UnitMove_LodCutoff',
+        },
+        Destroyed = Sound {
+            Bank = 'UALDestroy',
+            Cue = 'UAL_Destroy_Land',
+            LodCutoff = 'UnitMove_LodCutoff',
+        },
+        StartMove = Sound {
+            Bank = 'UAL',
+            Cue = 'UAL0201_Move_Start',
+            LodCutoff = 'UnitMove_LodCutoff',
+        },
+        StopMove = Sound {
+            Bank = 'UAL',
+            Cue = 'UAL0201_Move_Stop',
+            LodCutoff = 'UnitMove_LodCutoff',
+        },
+        UISelection = Sound {
+            Bank = 'Interface',
+            Cue = 'Aeon_Select_Tank',
+            LodCutoff = 'UnitMove_LodCutoff',
+        },
+    },
+    Buffs = {
+        Regen = {
+            Level1 = 1,
+            Level2 = 2,
+            Level3 = 3,
+            Level4 = 4,
+            Level5 = 5,
+        },
+    },
+    BuildIconSortPriority = 40,
+    Categories = {
+        'PRODUCTSC1',
+        'SELECTABLE',
+        'BUILTBYTIER3FACTORY',
+		'AMMUNITIONREFUELUNIT',
+        'MOBILE',
+        'LAND',
+        'TECH3',
+        'HOVER',
+        'VISIBLETORECON',
+        'RECLAIMABLE',
+        'TANK',
+        'RESEARCHLOCKED',
+            'AEON',
+    },
+    Defense = {
+        AirThreatLevel = 0,
+        ArmorType = 'Normal',
+        EconomyThreatLevel = 0,
+        Health = 2500,
+        MaxHealth = 2500,
+        RegenRate = 0,
+        SubThreatLevel = 0,
+        SurfaceThreatLevel = 1,
+    },
+    Description = 'Ammunition Tank',
+    Display = {
+        Abilities = {
+            '<LOC ability_hover>Hover',
+        },
+        IdleEffects = {
+            Land = {
+                Effects = {
+                    {
+                        Bones = {
+                            'HoverEffect',
+                        },
+                        Offset = {
+                            0,
+                            -0.05,
+                            0,
+                        },
+                        Type = 'AeonGroundFX01',
+                    },
+                },
+            },
+        },
+        Mesh = {
+            IconFadeInZoom = 130,
+            LODs = {
+                {
+                    LODCutoff = 300,
+                    ShaderName = 'Aeon',
+                },
+            },
+        },
+        MovementEffects = {
+            Land = {
+                Effects = {
+                    {
+                        Bones = {
+                            'HoverEffect',
+                        },
+                        Type = 'GroundKickup01',
+                    },
+                    {
+                        Bones = {
+                            'HoverEffect',
+                        },
+                        Offset = {
+                            0,
+                            -0.05,
+                            0,
+                        },
+                        Type = 'AeonGroundFX01',
+                    },
+                },
+            },
+            Water = {
+                Effects = {
+                    {
+                        Bones = {
+                            'HoverEffect',
+                        },
+                        Scale = 0.5,
+                        Type = 'BackWake',
+                    },
+                },
+            },
+        },
+        PlaceholderMeshName = 'UXL0001',
+        SpawnRandomRotation = true,
+        UniformScale = 0.1,
+    },
+    Economy = {
+        BuildCostEnergy = 2500,
+        BuildCostMass = 500,
+        BuildTime = 1500,
+        TeleportEnergyMod = 0.15,
+        TeleportMassMod = 1,
+        TeleportTimeMod = 0.01,
+		Ammunition = {
+            AmmunitionStorage = 600,
+            MaxAmmunitionStorage = 600,
+        }
+    },
+    General = {
+        Category = 'Direct Fire',
+        Classification = 'RULEUC_MilitaryVehicle',
+        CommandCaps = {
+            RULEUCC_Attack = false,
+            RULEUCC_CallTransport = true,
+            RULEUCC_Capture = false,
+            RULEUCC_Guard = true,
+            RULEUCC_Move = true,
+            RULEUCC_Nuke = false,
+            RULEUCC_Patrol = true,
+            RULEUCC_Reclaim = false,
+            RULEUCC_Repair = false,
+            RULEUCC_RetaliateToggle = false,
+            RULEUCC_Stop = true,
+            RULEUCC_Transport = false,
+        },
+		OrderOverrides = {
+		    RULEUTC_SpecialToggle = {
+                bitmapId = 'tactical',
+				helpText = 'Show/Hide Ammunition Storage',
+            },
+            RULEUTC_WeaponToggle = {
+                bitmapId = 'silo-build-tactical',
+				helpText = 'Enable/Disable Automatic Ammunition Refuel System'
+            },
+        },
+		ToggleCaps = {
+            RULEUTC_WeaponToggle = true,
+			RULEUTC_SpecialToggle = true,
+        },
+        FactionName = 'Aeon',
+        Icon = 'amph',
+        TechLevel = 'RULEUTL_Secret',
+        UnitWeight = 1,
+    },
+    Intel = {
+        VisionRadius = 20,
+    },
+    Interface = {
+        HelpText = '<LOC ual0201_help>Light Tank',
+    },
+    LifeBarHeight = 0.075,
+    LifeBarOffset = 0.4,
+    LifeBarSize = 0.65,
+    Physics = {
+        BankingSlope = 0,
+        BuildOnLayerCaps = {
+            LAYER_Air = false,
+            LAYER_Land = true,
+            LAYER_Orbit = false,
+            LAYER_Seabed = false,
+            LAYER_Sub = false,
+            LAYER_Water = false,
+        },
+        DragCoefficient = 0.2,
+        Elevation = 0.25,
+        MaxAcceleration = 3.1,
+        MaxBrake = 3.1,
+        MaxSpeed = 3.1,
+        MaxSpeedReverse = 0,
+        MaxSteerForce = 1000,
+        MeshExtentsX = 0.75,
+        MeshExtentsY = 0.5,
+        MeshExtentsZ = 0.8,
+        MinSpeedPercent = 0,
+        MotionType = 'RULEUMT_Hover',
+        RotateBodyWhileMoving = true,
+        RotateOnSpot = false,
+        TurnFacingRate = 120,
+        TurnRadius = 0,
+        TurnRate = 90,
+    },
+    SelectionSizeX = 0.5,
+    SelectionSizeZ = 0.9,
+    SelectionThickness = 0.58,
+    SizeX = 0.7,
+    SizeY = 0.5,
+    SizeZ = 0.9,
+    StrategicIconName = 'icon_land3_missile',
+    StrategicIconSortPriority = 135,
+    Wreckage = {
+        Blueprint = '/props/DefaultWreckage/DefaultWreckage_prop.bp',
+        EnergyMult = 0,
+        HealthMult = 0.9,
+        MassMult = 0.9,
+        ReclaimTimeMultiplier = 1,
+        WreckageLayers = {
+            Air = false,
+            Land = true,
+            Seabed = false,
+            Sub = false,
+            Water = false,
+        },
+    },
+}

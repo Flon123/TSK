@@ -1,0 +1,17 @@
+MeshBlueprint {
+    IconFadeInZoom = 130,
+    LODs = {
+        {
+            MeshName = '/mods/TSK/units/TSKANT204/TSKANT204_lod0.scm',
+            AlbedoName = '/mods/TSK/units/TSKANT204/TSKANT204_albedo.dds',
+            NormalsName = '/mods/TSK/units/TSKANT204/TSKANT204_normalsTS.dds',
+            SpecularName = '/mods/TSK/units/TSKANT204/TSKANT204_specteam.dds',
+            LookupName = '/effects/entities/PhaseShield/PhaseShieldLookup.dds',
+
+            LODCutoff = 195,
+            
+            Scrolling = true,
+            ShaderName = 'PhaseShield',
+        },
+    },
+}

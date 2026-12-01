@@ -1,0 +1,36 @@
+-----------------------------------------------------------------------------
+--  File     :  /mods/TSK/projectiles/ual0310_laser_phalanx01/ual0310_laser_phalanx01_proj.bp
+--
+--  Author(s):  EbolaSoup, Resin Smoker, Optimus Prime, Vissroid 
+--
+--  Summary  :  Aeon Phalanx laser 'bolt'
+--
+--  Copyright � 2024 4DFAF, All rights reserved.
+-----------------------------------------------------------------------------
+
+ProjectileBlueprint {
+    Audio = {
+        Impact = Sound {
+            Bank = 'Impacts',
+            Cue = 'AEON_Expl_Med_Impact',
+            LodCutoff = 'Weapon_LodCutoff',
+        },
+    },
+    Categories = {
+        'AEON',
+        'PROJECTILE',
+        'ANTIMISSILE',
+    },
+    Display = {
+        StrategicIconSize = 1,
+    },
+    Interface = {
+        HelpText = 0,
+    },
+    Physics = {
+        DestroyOnWater = true,
+        InitialSpeed = 100,
+        VelocityAlign = true,
+        UseGravity = false,
+    },
+}

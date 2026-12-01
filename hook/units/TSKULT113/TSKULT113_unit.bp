@@ -1,0 +1,30 @@
+UnitBlueprint {
+    Merge = true,
+    BlueprintId="TSKULT113",-- T1 aeon hydro
+    AddCategories = {
+        'SHOWQUEUE',
+    },
+    Display = {
+        Abilities = {
+            '<LOC ability_upgradable>Upgradeable',
+        },
+    },
+    Economy = {
+        BuildRate = 10,
+        BuildableCategory = {
+            'TSKALT204',
+        },
+        RebuildBonusIds = {
+            'TSKULT113',
+            'TSKALT204',
+            'TSKALT308',
+        },
+    },
+    General = {
+        UpgradesTo = 'TSKALT204',
+        CommandCaps = {
+            RULEUCC_Pause = true,
+        },
+    },
+}
+

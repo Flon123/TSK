@@ -1,0 +1,12 @@
+TrailEmitterBlueprint {
+	BlueprintId = 'seraphim_aireau_autocannon_polytrail_01',
+	Lifetime = -1.00,
+    TrailLength = 1.5,
+    Size = 0.05,
+    SortOrder = 0,
+    BlendMode = 3,
+    TextureRepeatRate = 1,
+    LODCutoff = 160,
+	RampTexture = [[/mods/Preservation/textures/particles/gatling_plasma_munition_01.dds]],
+	RepeatTexture = [[/textures/particles/ramp_phalanx_munition_01.dds]],
+}

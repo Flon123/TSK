@@ -1,0 +1,14 @@
+MeshBlueprint {
+    LODs = {
+        {
+            MeshName = '/mods/TSK/_assets/CSK/projectiles/TSKUUPJ20/TSKUUPJ20_lod0.scm',
+            ShaderName = 'TMeshGlow',
+            AlbedoName = '/mods/TSK/_assets/CSK/projectiles/TSKUUPJ20/TSKUUPJ20_Albedo.dds',
+            NormalsName = '/mods/TSK/_assets/CSK/projectiles/TSKUUPJ20/TSKUUPJ20_Normals.dds',
+			SpecularName = '/mods/TSK/_assets/CSK/projectiles/TSKUUPJ20/TSKUUPJ20_Specteam.dds',
+            LODCutoff = 300,
+            
+        },
+    },
+    SortOrder = 999,
+}

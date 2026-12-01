@@ -1,0 +1,13 @@
+MeshBlueprint {
+    IconFadeInZoom = 130,
+    LODs = {
+        {
+            MeshName = '/mods/TSK/units/TSKALEX01/TSKALEX01_lod0.scm',
+            AlbedoName = '/mods/TSK/units/TSKALEX01/TSKALEX01_albedo.dds',
+            SpecularName = '/mods/TSK/units/TSKALEX01/TSKALEX01_specteam.dds',
+            LookupName = '/effects/entities/PhaseShield/PhaseShieldLookup.dds',
+            ShaderName = 'PhaseShield',
+            LODCutoff = 195,
+        },
+    },
+}

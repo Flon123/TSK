@@ -1,0 +1,10 @@
+MeshBlueprint {
+    LODs = {
+        {
+            MeshName = '/mods/TSK/_assets/BrewLAN/projectiles/TSKKKPJ01/BasAAMissileUnPacked01_lod0.scm',
+            AlbedoName = '/mods/TSK/_assets/BrewLAN/projectiles/TSKKKPJ01/BasAAMissileUnPacked01_albedo.dds',
+            ShaderName = 'TMeshAlpha',
+            LODCutoff = 150,
+        },
+    },
+}

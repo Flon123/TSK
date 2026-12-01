@@ -1,0 +1,245 @@
+UnitBlueprint {
+    AI = {
+        GuardScanRadius = 30,
+    },
+    Audio = {
+        AmbientMove = Sound {
+            Bank = 'URL',
+            Cue = 'URL0202_Move_Loop',
+            LodCutoff = 'UnitMove_LodCutoff',
+        },
+        Destroyed = Sound {
+            Bank = 'URLDestroy',
+            Cue = 'URL_Destroy_Land',
+            LodCutoff = 'UnitMove_LodCutoff',
+        },
+        StartMove = Sound {
+            Bank = 'URL',
+            Cue = 'URL0202_Move_Start',
+            LodCutoff = 'UnitMove_LodCutoff',
+        },
+        StopMove = Sound {
+            Bank = 'URL',
+            Cue = 'URL0202_Move_Stop',
+            LodCutoff = 'UnitMove_LodCutoff',
+        },
+        UISelection = Sound {
+            Bank = 'Interface',
+            Cue = 'Cybran_Select_Vehicle',
+            LodCutoff = 'UnitMove_LodCutoff',
+        },
+    },
+    BuildIconSortPriority = 110,
+    Categories = {
+        'PRODUCTSC1',
+        'SELECTABLE',
+        'BUILTBYTIER3FACTORY',
+        'MOBILE',
+        'LAND',
+        'TECH3',
+        'INTELLIGENCE',
+        'TECH3',
+        'OMNI',
+        'VISIBLETORECON',
+        'RECLAIMABLE',
+        'OVERLAYOMNI',
+        'OVERLAYRADAR',
+        'RESEARCHLOCKED',
+            'CYBRAN',
+    },
+    Defense = {
+        ArmorType = 'Normal',
+        Health = 200,
+        MaxHealth = 200,
+        RegenRate = 10,
+    },
+    Description = '<LOC tskklt303_desc>Mobile Omni Sensor Array',
+    Display = {
+        Abilities = {
+            '<LOC ability_omni>Omni Sensor',
+            '<LOC ability_radar>Radar',
+        },
+        BlinkingLights = {
+            {
+                BLBone = 'Light',
+                BLOffsetX = 0,
+                BLOffsetY = 0,
+                BLOffsetZ = 0,
+                BLScale = 1,
+            },
+        },
+        BlinkingLightsFx = {
+            Green = '/effects/emitters/light_green_03_emit.bp',
+            Red = '/effects/emitters/light_red_blinking_02_emit.bp',
+        },
+        IdleEffects = {
+            Land = {
+                Effects = {
+                    {
+                        Bones = {
+                            'Light',
+                        },
+                        Type = 'Radar01',
+                    },
+                },
+            },
+        },
+        Mesh = {
+            IconFadeInZoom = 170,
+            LODs = {
+                {
+                    LODCutoff = 100,
+                    Scrolling = true,
+                    ShaderName = 'Insect',
+                },
+                {
+                    AlbedoName = 'TSKKLT303_lod1_albedo.dds',
+                    LODCutoff = 315,
+                    ShaderName = 'Insect',
+                    SpecularName = 'TSKKLT303_lod1_specteam.dds',
+                },
+            },
+        },
+        MovementEffects = {
+            Land = {
+                Effects = {
+                    {
+                        Bones = {
+                            0,
+                        },
+                        Type = 'GroundKickup01',
+                    },
+                },
+                Treads = {
+                    ScrollTreads = true,
+                    TreadMarks = {
+                        {
+                            BoneName = 0,
+                            TreadMarks = 'tank_treads03_albedo',
+                            TreadMarksInterval = 0.09,
+                            TreadMarksSizeX = 0.5,
+                            TreadMarksSizeZ = 2.5,
+                            TreadOffset = {
+                                0,
+                                0,
+                                -1.5,
+                            },
+                        },
+                    },
+                },
+            },
+            Water = {
+                Effects = {
+                     {
+                        Bones = {
+                            'URL0306',
+                        },
+                        Scale = 1.01,
+                        Type = 'Backwake',
+                     },
+                },
+            },
+        },
+        PlaceholderMeshName = 'UXL0008',
+        SpawnRandomRotation = true,
+        UniformScale = 0.25,
+    },
+    Economy = {
+        BuildCostEnergy = 30000,
+        BuildCostMass = 2400,
+        BuildTime = 1800,
+        MaintenanceConsumptionPerSecondEnergy = 2000,
+    },
+    General = {
+        Category = 'Intelligence',
+        Classification = 'RULEUC_Sensor',
+        CommandCaps = {
+            RULEUCC_Attack = false,
+            RULEUCC_CallTransport = true,
+            RULEUCC_Capture = false,
+            RULEUCC_Guard = true,
+            RULEUCC_Move = true,
+            RULEUCC_Nuke = false,
+            RULEUCC_Patrol = true,
+            RULEUCC_Pause = false,
+            RULEUCC_Reclaim = false,
+            RULEUCC_Repair = false,
+            RULEUCC_RetaliateToggle = false,
+            RULEUCC_Stop = true,
+            RULEUCC_Transport = false,
+        },
+        FactionName = 'Cybran',
+        Icon = 'amph',
+        OrderOverrides = {
+            RULEUTC_IntelToggle = {
+                bitmapId = 'omni',
+                helpText = 'toggle_omni',
+            },
+        },
+        TechLevel = 'RULEUTL_Secret',
+        ToggleCaps = {
+            RULEUTC_IntelToggle = true,
+        },
+        UnitName = '<LOC tskklt303_name>Sharp Blade',
+        UnitWeight = 1,
+    },
+    Intel = {
+        OmniRadius = 170,
+        RadarRadius = 500,
+        VisionRadius = 20,
+    },
+    Interface = {
+        HelpText = '<LOC tskklt303_help>Omni Sensor Array ',
+    },
+    LifeBarHeight = 0.06,
+    LifeBarOffset = 0.60,
+    LifeBarSize = 0.7,
+    Physics = {
+        BankingSlope = 0,
+        BuildOnLayerCaps = {
+            LAYER_Air = false,
+            LAYER_Land = true,
+            LAYER_Orbit = false,
+            LAYER_Seabed = false,
+            LAYER_Sub = false,
+            LAYER_Water = true,
+        },
+        DragCoefficient = 0.2,
+        MaxAcceleration = 1.5,
+        MaxBrake = 3.3,
+        MaxSpeed = 3.3,
+        MaxSpeedReverse = 0,
+        MaxSteerForce = 10,
+        MinSpeedPercent = 0,
+        MotionType = 'RULEUMT_Amphibious',
+        TurnRadius = 25,
+        TurnRate = 23,
+    },
+    SelectionSizeX = 0.55,
+    SelectionSizeZ = 0.85,
+    SelectionCenterOffsetX = 0.0,
+    SelectionCenterOffsetZ = 0.0,
+    SelectionThickness = 0.6,
+    SizeX = 0.05,
+    SizeY = 6.35,
+    SizeZ = 0.8,
+    StrategicIconName = 'icon_land3_intel',
+    StrategicIconSortPriority = 135,
+    Transport = {
+        TransportClass = 3,
+    },
+    Wreckage = {
+        Blueprint = '/props/DefaultWreckage/DefaultWreckage_prop.bp',
+        EnergyMult = 0,
+        HealthMult = 0.9,
+        MassMult = 0.9,
+        ReclaimTimeMultiplier = 1,
+        WreckageLayers = {
+            Air = false,
+            Land = true,
+            Seabed = false,
+            Sub = false,
+            Water = false,
+        },
+    },
+}

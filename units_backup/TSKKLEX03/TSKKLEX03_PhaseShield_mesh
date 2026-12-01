@@ -1,0 +1,14 @@
+MeshBlueprint {
+    IconFadeInZoom = 130,
+    LODs = {
+        {
+            MeshName = '/mods/Preservation/units/WRL04044/WRL04044_lod0.scm',
+            AlbedoName = '/mods/Preservation/units/WRL04044/WRL04044_albedo.dds',
+            NormalsName = '/mods/Preservation/units/WRL04044/WRL04044_normalsTS.dds',
+            SpecularName = '/mods/Preservation/units/WRL04044/WRL04044_specteam.dds',
+            LookupName = '/effects/entities/PhaseShield/PhaseShieldLookup.dds',
+            ShaderName = 'PhaseShield',
+            LODCutoff = 195,
+        },
+    },
+}

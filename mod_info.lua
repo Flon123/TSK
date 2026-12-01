@@ -1,0 +1,15 @@
+name = "TSK"
+uid = "a061aeaa-b769-4afc-b2ec-3cbcf9f05b40"
+version = 5
+description = "TSK Mod v3"
+author = "Egorich"
+url = ""
+selectable = true
+enabled = true
+exclusive = false
+ui_only = false
+requires = {}
+requiresNames = {}
+conflicts = {}
+before = {}
+after = {}
