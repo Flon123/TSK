@@ -7,9 +7,13 @@
 --------------------------------------------------------------------------------
 do
     local OldFormatData = FormatData
-    local OldCreateTabs = rawget(_G, 'CreateTabs')
-    local OldOnSelection = rawget(_G, 'OnSelection')
-    local OldOnNestedTabCheck = rawget(_G, 'OnNestedTabCheck')
+    -- NOTE: direct global references, NOT rawget(_G, ...) - in the FA UI
+    -- sandbox _G is not the real globals table and rawget sees nothing
+    -- (the log proved it: rawget missed the base-file globals while the
+    -- direct capture in the gamemain hook works).
+    local OldCreateTabs = CreateTabs
+    local OldOnSelection = OnSelection
+    local OldOnNestedTabCheck = OnNestedTabCheck
     local bLoggedHide = false
     local bTabsInited = false
     local bTabsFailed = false
@@ -56,8 +60,7 @@ do
     end
 
     local function GetUpvalue(fn, name)
-        local debuglib = rawget(_G, 'debug')
-        local getter = debuglib and rawget(debuglib, 'getupvalue')
+        local getter = debug and debug.getupvalue or nil
         if not getter or not fn then return nil end
         local i = 1
         while true do
@@ -69,13 +72,13 @@ do
     end
 
     local function TSKResearchFinished(id)
-        local done = rawget(_G, 'TSKResearchDoneForUI')
+        local done = TSKResearchDoneForUI
         if not done then return false end
         return done[string.lower(tostring(id))] == true
     end
 
     local function TSKBlueprints()
-        return rawget(_G, '__blueprints')
+        return __blueprints
     end
 
     -- ueb1203 -> ueb1202 -> ueb1102; radar/factory chains work the same way.
@@ -119,7 +122,7 @@ do
         if enh == '' or string.find(enh, 'remove', 1, true) then return false end
         local rid = nil
         local unitId = string.lower(tostring(item and item.unitID or ''))
-        local umap = rawget(_G, 'TSKUnitEnhancementResearchMap')
+        local umap = TSKUnitEnhancementResearchMap
         if umap and umap[unitId] then rid = umap[unitId][enh] end
         if not rid then
             local fac = ''
@@ -128,7 +131,7 @@ do
             local bp = sel and sel.GetBlueprint and sel:GetBlueprint()
             local name = bp and bp.General and bp.General.FactionName or ''
             fac = ({UEF = 'ser', AEON = 'sar', CYBRAN = 'srr', SERAPHIM = 'ssr'})[string.upper(name)] or ''
-            local cmap = rawget(_G, 'TSKEnhancementResearchMap')
+            local cmap = TSKEnhancementResearchMap
             if cmap and fac ~= '' and cmap[fac] then
                 for key, mapId in pairs(cmap[fac]) do
                     if string.lower(key) == enh then rid = mapId break end
@@ -244,7 +247,7 @@ do
         so.exp = exp
         so.special = special
         local active = GetUpvalue(OldOnNestedTabCheck, 'activeTab')
-        local controls = rawget(_G, 'controls')
+        local controls = controls
         if active and controls and controls.choices
            and (active.ID == 't4' or active.ID == 'exp' or active.ID == 'special') then
             controls.choices:Refresh(FormatData(so[active.ID], 'construction'))
@@ -253,9 +256,9 @@ do
 
     -- Масштабируем ширину вкладок под панель, чтобы не накладывались
     local function TSKScaleTabBar()
-        local controls = rawget(_G, 'controls')
+        local controls = controls
         if not controls then return end
-        local tabBar = controls.tabGroup or controls.tabBar or rawget(_G, 'constructionTabsBar')
+        local tabBar = controls.tabGroup or controls.tabBar or constructionTabsBar
         if not tabBar then return end
         local tabs = GetUpvalue(OldCreateTabs, 'constructionTabs')
         if not tabs then return end
@@ -269,7 +272,7 @@ do
         -- Каждая вкладка получает равную долю ширины, минимум 70px
         local tabWidth = math.max(70, math.floor(panelWidth / tabCount))
         -- Применяем к каждой кнопке вкладки
-        local tabButtons = rawget(_G, 'constructionTabButtons') or {}
+        local tabButtons = constructionTabButtons or {}
         if table.getn(tabButtons) > 0 then
             for _, btn in ipairs(tabButtons) do
                 if btn and btn.Width then
@@ -300,8 +303,8 @@ do
         nested.special = 'construction'
 
         -- Пересчитываем ширину вкладок при изменении размера панели
-        if rawget(_G, 'controls') and rawget(_G, 'controls').bg then
-            local bg = rawget(_G, 'controls').bg
+        if controls and controls.bg then
+            local bg = controls.bg
             local oldWidth = bg.Width
             if oldWidth then
                 bg.Width = function(self)
@@ -316,7 +319,7 @@ do
     end
 
     local function TSKApplyTabIcons()
-        local controls = rawget(_G, 'controls')
+        local controls = controls
         if not controls or not controls.tabs then return end
         local okUI, UIUtil = pcall(import, '/lua/ui/uiutil.lua')
         if not okUI or not UIUtil then return end
