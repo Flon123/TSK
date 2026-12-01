@@ -121,7 +121,7 @@ UnitBlueprint {
                 {
                     LODCutoff = 400,
                     Scrolling = true,
-                    SecondaryName = '/mods/TSK/units/TSKAAEX05/TSKAAEX05_secondary.dds',
+                    SecondaryName = '/mods/TSK/units/TSKAAT403/TSKAAT403_secondary.dds',
                     ShaderName = 'AeonCZAR',
                 },
             },

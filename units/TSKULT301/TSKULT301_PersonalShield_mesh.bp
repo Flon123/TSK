@@ -1,0 +1,18 @@
+﻿MeshBlueprint {
+    IconFadeInZoom = 130,
+    LODs = {
+        {
+            MeshName = '/units/TSKULT301/TSKULT301_lod0.scm',
+            AlbedoName = '/units/TSKULT301/TSKULT301_albedo.dds',
+            NormalsName = '/units/TSKULT301/TSKULT301_normalsTS.dds',
+            SpecularName = '/units/TSKULT301/TSKULT301_specteam.dds',
+            LookupName = '/effects/entities/ClearShield/ClearShieldLookup.dds',
+
+
+            ShaderName = 'PhaseShield',
+            Scrolling = true,
+            LODCutoff = 195,
+        },
+    },
+}
+

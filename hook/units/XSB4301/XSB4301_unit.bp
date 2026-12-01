@@ -117,7 +117,7 @@ UnitBlueprint{
         SelectionPriority = 5,
         ToggleCaps = { RULEUTC_ShieldToggle = true },
         UnitName = "<LOC xsb4301_name>Athanuhthe",
-		UpgradesTo = 'FSB4401',
+		UpgradesTo = 'TSKSST306',
         UpgradesFrom = "xsb4202",
     },
     Intel = { VisionRadius = 20 },

@@ -45,7 +45,7 @@ UnitBlueprint {
         },
         AmbientMove = Sound {
             Bank = 'UAA',
-            Cue = 'TSKAAEX05_Move_Loop',
+            Cue = 'TSKAAT403_Move_Loop',
             LodCutoff = 'UnitMove_LodCutoff',
         },
         Destroyed = Sound {
@@ -65,12 +65,12 @@ UnitBlueprint {
         },
         StopMove = Sound {
             Bank = 'UAA',
-            Cue = 'TSKAAEX05_Move_Stop',
+            Cue = 'TSKAAT403_Move_Stop',
             LodCutoff = 'UnitMove_LodCutoff',
         },
         TakeOff = Sound {
             Bank = 'UAA',
-            Cue = 'TSKAAEX05_Move_Start',
+            Cue = 'TSKAAT403_Move_Start',
             LodCutoff = 'UnitMove_LodCutoff',
         },
         Thruster = Sound {

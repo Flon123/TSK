@@ -200,7 +200,7 @@ UnitBlueprint {
     Weapon = {
         {
             Audio = {
-                Fire = Sound{ Bank = 'UAAWeapon', Cue = 'TSKAAEX05_AA_Fizz', LodCutoff = 'Weapon_LodCutoff' },
+                Fire = Sound{ Bank = 'UAAWeapon', Cue = 'TSKAAT403_AA_Fizz', LodCutoff = 'Weapon_LodCutoff' },
             },
             BallisticArc = 'RULEUBA_None',
             CannotAttackGround = true,
@@ -267,7 +267,7 @@ UnitBlueprint {
         },
         {
             Audio = {
-                Fire = Sound{ Bank = 'UAAWeapon', Cue = 'TSKAAEX05_AA_Fizz', LodCutoff = 'Weapon_LodCutoff' },
+                Fire = Sound{ Bank = 'UAAWeapon', Cue = 'TSKAAT403_AA_Fizz', LodCutoff = 'Weapon_LodCutoff' },
             },
             BallisticArc = 'RULEUBA_None',
             CannotAttackGround = true,
@@ -334,7 +334,7 @@ UnitBlueprint {
         },
         {
             Audio = {
-                Fire = Sound{ Bank = 'UAAWeapon', Cue = 'TSKAAEX05_AA_Fizz', LodCutoff = 'Weapon_LodCutoff' },
+                Fire = Sound{ Bank = 'UAAWeapon', Cue = 'TSKAAT403_AA_Fizz', LodCutoff = 'Weapon_LodCutoff' },
             },
             BallisticArc = 'RULEUBA_None',
             CannotAttackGround = true,
@@ -401,7 +401,7 @@ UnitBlueprint {
         },
         {
             Audio = {
-                Fire = Sound{ Bank = 'UAAWeapon', Cue = 'TSKAAEX05_AA_Fizz', LodCutoff = 'Weapon_LodCutoff' },
+                Fire = Sound{ Bank = 'UAAWeapon', Cue = 'TSKAAT403_AA_Fizz', LodCutoff = 'Weapon_LodCutoff' },
             },
             BallisticArc = 'RULEUBA_None',
             CannotAttackGround = true,
@@ -468,7 +468,7 @@ UnitBlueprint {
         },
         {
             Audio = {
-                Fire = Sound{ Bank = 'UAAWeapon', Cue = 'TSKAAEX05_AA_Fizz', LodCutoff = 'Weapon_LodCutoff' },
+                Fire = Sound{ Bank = 'UAAWeapon', Cue = 'TSKAAT403_AA_Fizz', LodCutoff = 'Weapon_LodCutoff' },
             },
             BallisticArc = 'RULEUBA_None',
             CannotAttackGround = true,
@@ -535,7 +535,7 @@ UnitBlueprint {
         },
         {
             Audio = {
-                Fire = Sound{ Bank = 'UAAWeapon', Cue = 'TSKAAEX05_AA_Fizz', LodCutoff = 'Weapon_LodCutoff' },
+                Fire = Sound{ Bank = 'UAAWeapon', Cue = 'TSKAAT403_AA_Fizz', LodCutoff = 'Weapon_LodCutoff' },
             },
             BallisticArc = 'RULEUBA_None',
             CannotAttackGround = true,

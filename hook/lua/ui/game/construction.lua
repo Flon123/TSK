@@ -1,8 +1,9 @@
 --------------------------------------------------------------------------------
 -- Hook File: /lua/ui/game/construction.lua
 -- TSK: hide structure upgrade buttons (T2/T3 mex, radar, etc.) until EVERY
--- research in the upgrade chain is completed. Also adds separate construction
--- tabs for BrewLAN T4 buildings and mines (sappers / naval engineers only).
+-- research in the upgrade chain is completed. Also splits the build menu into
+-- tabs: T1 / T2 / T3 / T4 (TECH4 buildings) / Experimental / Special
+-- (SORTSPECIAL units + BrewLAN mines), in addition to the vanilla templates tab.
 --------------------------------------------------------------------------------
 do
     local OldFormatData = FormatData
@@ -12,6 +13,43 @@ do
     local bLoggedHide = false
     local bTabsInited = false
     local bTabsFailed = false
+
+    -- Tooltip entries for the TSK tabs. Vanilla's t4 tab holds EXPERIMENTAL
+    -- units, so its tooltip is overridden to say Tech 4.
+    local TSKTabTooltips = {
+        construction_tab_t4 = {
+            title = '<LOC construction_tab_t4>Tech 4',
+            description = '<LOC construction_tab_t4_help>Displays the available Tech 4 structures and units.',
+        },
+        construction_tab_t4_dis = {
+            title = '<LOC construction_tab_t4_dis>Tech 4',
+            description = '<LOC construction_tab_t4_dis_help>No Tech 4 units available for the selected builder.',
+        },
+        construction_tab_exp = {
+            title = '<LOC construction_tab_exp>Experimental',
+            description = '<LOC construction_tab_exp_help>Displays the available experimental units.',
+        },
+        construction_tab_exp_dis = {
+            title = '<LOC construction_tab_exp_dis>Experimental',
+            description = '<LOC construction_tab_exp_dis_help>No experimental units available for the selected builder.',
+        },
+        construction_tab_special = {
+            title = '<LOC construction_tab_special>Special',
+            description = '<LOC construction_tab_special_help>Displays special units and mines.',
+        },
+        construction_tab_special_dis = {
+            title = '<LOC construction_tab_special_dis>Special',
+            description = '<LOC construction_tab_special_dis_help>No special units available for the selected builder.',
+        },
+    }
+
+    local function TSKInstallTabTooltips()
+        local ok, TooltipInfo = pcall(import, '/lua/ui/help/tooltips.lua')
+        if not ok or not TooltipInfo or not TooltipInfo.Tooltips then return end
+        for key, tip in TSKTabTooltips do
+            TooltipInfo.Tooltips[key] = tip
+        end
+    end
 
     local function GetUpvalue(fn, name)
         local debuglib = rawget(_G, 'debug')
@@ -133,7 +171,7 @@ do
             end
             out = clean
         elseif type ~= 'selection' and type ~= 'templates' then
-            -- Enhancement tab: commander/SACU upgrades and SEB3404 dishes.
+            -- Enhancement tab: commander/SACU upgrades and TSKULT405 dishes.
             for _, item in data do
                 local blocked, missing = false, nil
                 if item.type == 'enhancement' then blocked, missing = TSKEnhancementLocked(item) end
@@ -154,7 +192,7 @@ do
         return out
     end
 
-    -- ===== separate construction tabs: T4 and mines =====
+    -- ===== separate construction tabs: T4 / experimental / special =====
     local function RemoveFromTabs(so, tabs, uid)
         for _, tab in tabs do
             local list = so[tab]
@@ -178,24 +216,33 @@ do
         local built = GetUpvalue(OldOnSelection, 'prevBuildables')
         local bps = TSKBlueprints()
         if not so or not built or not bps then return end
-        local t4, mines, special = {}, {}, {}
+        -- Vanilla fills t4 with EXPERIMENTAL; TSK splits it:
+        -- t4 = TECH4 units (BrewLAN-style tech 4), exp = EXPERIMENTAL,
+        -- special = SORTSPECIAL units + mines. Units matching several
+        -- groups land in the first matching tab.
+        local t4, exp, special = {}, {}, {}
         for _, uid in built do
             local bp = bps[uid]
             local cats = bp and bp.Categories or {}
-            if table.find(cats, 'MINE') then table.insert(mines, uid) end
-            if table.find(cats, 'TECH4') then table.insert(t4, uid) end
-            if table.find(cats, 'SORTSPECIAL') then table.insert(special, uid) end
+            if table.find(cats, 'TECH4') then
+                table.insert(t4, uid)
+            elseif table.find(cats, 'EXPERIMENTAL') then
+                table.insert(exp, uid)
+            end
+            if table.find(cats, 'MINE') or table.find(cats, 'SORTSPECIAL') then
+                table.insert(special, uid)
+            end
         end
         for _, uid in t4 do RemoveFromTabs(so, {'t1', 't2', 't3', 't4'}, uid) end
-        for _, uid in mines do RemoveFromTabs(so, {'t1', 't2', 't3', 't4', 't5'}, uid) end
-        for _, uid in special do RemoveFromTabs(so, {'t1', 't2', 't3', 't4', 't5', 'mines'}, uid) end
-        so.t5 = t4
-        so.mines = mines
+        for _, uid in exp do RemoveFromTabs(so, {'t1', 't2', 't3', 't4'}, uid) end
+        for _, uid in special do RemoveFromTabs(so, {'t1', 't2', 't3', 't4', 'exp'}, uid) end
+        so.t4 = t4
+        so.exp = exp
         so.special = special
         local active = GetUpvalue(OldOnNestedTabCheck, 'activeTab')
         local controls = rawget(_G, 'controls')
         if active and controls and controls.choices
-           and (active.ID == 't5' or active.ID == 'mines' or active.ID == 'special') then
+           and (active.ID == 't4' or active.ID == 'exp' or active.ID == 'special') then
             controls.choices:Refresh(FormatData(so[active.ID], 'construction'))
         end
     end
@@ -231,21 +278,21 @@ do
     local function TSKInstallTabs()
         if bTabsInited or bTabsFailed then return end
         bTabsInited = true
+        TSKInstallTabTooltips()
         local tabs = GetUpvalue(OldCreateTabs, 'constructionTabs')
         local nested = GetUpvalue(OldOnNestedTabCheck, 'nestedTabKey')
         if not tabs or not nested then
             bTabsFailed = true
-            LOG('TSK construction: could not install T4/mine tabs (upvalues unavailable)')
+            LOG('TSK construction: could not install T4/experimental/special tabs (upvalues unavailable)')
             return
         end
-        for _, id in {'t5', 'mines', 'special'} do
+        for _, id in {'exp', 'special'} do
             if not table.find(tabs, id) then
                 -- insert before the trailing templates tab
                 table.insert(tabs, math.max(1, table.getn(tabs)), id)
             end
         end
-        nested.t5 = 'construction'
-        nested.mines = 'construction'
+        nested.exp = 'construction'
         nested.special = 'construction'
 
         if OldOnSelection then
@@ -262,15 +309,15 @@ do
             local bg = rawget(_G, 'controls').bg
             local oldWidth = bg.Width
             if oldWidth then
-                bg.Width = function(self, ...)
-                    local result = oldWidth(self, ...)
+                bg.Width = function(self)
+                    local result = oldWidth(self)
                     TSKScaleTabBar()
                     return result
                 end
             end
         end
 
-        LOG('TSK construction: installed T4 + mines + special construction tabs')
+        LOG('TSK construction: installed T4 + experimental + special construction tabs')
     end
 
     if OldCreateTabs then

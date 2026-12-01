@@ -3,147 +3,147 @@ UnitList = {
 -- Field Engineers
 --------------------------------------------------------------------------------
 T1BuildEngineer = {
-    UEF = {'sel0119', 10},
-    Aeon = {'sal0119', 10},
-    Cybran = {'srl0119', 10},
-    Seraphim = {'ssl0119', 10},
+    UEF = {'tskult102', 10},
+    Aeon = {'tskast107', 10},
+    Cybran = {'tskkst106', 10},
+    Seraphim = {'tskslt103', 10},
 },
 T2BuildEngineer = {
     UEF = {'xel0209', 10},
-    Aeon = {'sal0209', 10},
-    Cybran = {'srl0209', 10},
-    Seraphim = {'ssl0219', 10},
+    Aeon = {'tskast211', 10},
+    Cybran = {'tskkst208', 10},
+    Seraphim = {'tskslt204', 10},
 },
 T3BuildEngineer = {
-    UEF = {'sel0319', 10},
-    Aeon = {'sal0319', 10},
-    Cybran = {'srl0319', 10},
-    Seraphim = {'ssl0319', 10},
+    UEF = {'tskult303', 10},
+    Aeon = {'tskast324', 10},
+    Cybran = {'tskkst327', 10},
+    Seraphim = {'tskslt310', 10},
 },
 --------------------------------------------------------------------------------
 -- Salvation/Scathis 2
 --------------------------------------------------------------------------------
-T4ArtilleryStructure =       {Aeon = {'xab2307', 100},Cybran = {'srb2401', 100},Seraphim = {'ssb2404',50 },},
-T4ArtilleryStructureSorian = {Aeon = {'xab2307', 100},Cybran = {'srb2401', 100},Seraphim = {'ssb2404',50 },},
-T4Artillery =                {Aeon = {'xab2307', 100},Cybran = {'srb2401', 100},Seraphim = {'ssb2404',50 },},
+T4ArtilleryStructure =       {Aeon = {'xab2307', 100},Cybran = {'srb2401', 100},Seraphim = {'tsksst402',50 },},
+T4ArtilleryStructureSorian = {Aeon = {'xab2307', 100},Cybran = {'srb2401', 100},Seraphim = {'tsksst402',50 },},
+T4Artillery =                {Aeon = {'xab2307', 100},Cybran = {'srb2401', 100},Seraphim = {'tsksst402',50 },},
 --------------------------------------------------------------------------------
 -- Absolution
 --------------------------------------------------------------------------------
 T4LandExperimental1 = {
-    Aeon = {'sal0401', 50},
-    Seraphim = {'ssl0405', 40},
+    Aeon = {'tskalt404', 50},
+    Seraphim = {'tskslt404', 40},
 },
 T4LandExperimental2 = {
-    Aeon = {'sal0401', 50},
-    Seraphim = {'ssl0404', 30},
+    Aeon = {'tskalt404', 50},
+    Seraphim = {'tskslt403', 30},
 },
 T4LandExperimental3 = {
-    Seraphim = {'ssl0405', 60},
+    Seraphim = {'tskslt404', 60},
 },
 T4LandExperimental4 = {
-    Seraphim = {'ssl0405', 90},
+    Seraphim = {'tskslt404', 90},
 },
 T4SeaExperimental1 =  {
-    Aeon = {'sal0401', 25},
-    Seraphim = {'ssl0405', 90},
+    Aeon = {'tskalt404', 25},
+    Seraphim = {'tskslt404', 90},
 },
 --------------------------------------------------------------------------------
 -- Centurion
 --------------------------------------------------------------------------------
-T4AirExperimental1 = {UEF = {'sea0401', 1},},
+T4AirExperimental1 = {UEF = {'tskuat402', 1},},
 --------------------------------------------------------------------------------
 -- T3 Aircraft
 --------------------------------------------------------------------------------
 T3AirTransport = {
-    Aeon = {'saa0306', 100},
-    Cyrban = {'sra0306', 100},
-    Seraphim = {'ssa0306', 100},
+    Aeon = {'tskaat330', 100},
+    Cyrban = {'tskkst331', 100},
+    Seraphim = {'tsksat304', 100},
 },
 T3AirGunship = {
-    Seraphim = {'ssa0305', 100},
+    Seraphim = {'tsksat303', 100},
 },
 T3AirBomber = {
-    Seraphim = {'ssa0305', 20},
-    Aeon = {'saa0211', 30},
+    Seraphim = {'tsksat303', 20},
+    Aeon = {'tskaat218', 30},
 },
 T3TorpedoBomber = {
-    Cybran = {'sra0307', 100},
-    UEF = {'sea0307', 100},
-    Seraphim = {'ssa0307', 100},
+    Cybran = {'tskkst332', 100},
+    UEF = {'tskuat302', 100},
+    Seraphim = {'tsksat305', 100},
 },
 T2TorpedoBomber = {
-    Cybran = {'sra0307', 33},
-    UEF = {'sea0307', 33},
-    Seraphim = {'ssa0307', 33},
+    Cybran = {'tskkst332', 33},
+    UEF = {'tskuat302', 33},
+    Seraphim = {'tsksat305', 33},
 },
 T3AirScout = {
-    Aeon = {'saa0201', 10},
+    Aeon = {'tskaat217', 10},
 },
 T3AirFighter = {
-    Aeon = {'saa0201', 10},
+    Aeon = {'tskaat217', 10},
 },
 --------------------------------------------------------------------------------
 -- T3 Land units
 --------------------------------------------------------------------------------
 T3LandBot = {
-    Aeon = {'sal0311', 50},
-    Seraphim = {'ssl0311', 50},
+    Aeon = {'tskast322', 50},
+    Seraphim = {'tskslt309', 50},
 },
 T3ArmoredAssault = {
-    Aeon = {'sal0311', 100},
-    Seraphim = {'ssl0311', 100},
+    Aeon = {'tskast322', 100},
+    Seraphim = {'tskslt309', 100},
 },
 T3ArmoredAssaultSorian = {
-    Aeon = {'sal0311', 100},
-    Seraphim = {'ssl0311', 100},
+    Aeon = {'tskast322', 100},
+    Seraphim = {'tskslt309', 100},
 },
 T3LandAA = {
-    Cybran = {'srl0320', 100},
+    Cybran = {'tskkst328', 100},
 },
 T3SniperBots = {
-    Cybran = {'srl0320', 100},
-    UEF = {'sel0320', 100},
+    Cybran = {'tskkst328', 100},
+    UEF = {'tskult304', 100},
 },
 T3LandArtillery = {
-    Cybran = {'srl0320', 20},
-    UEF = {'sel0320', 40},
+    Cybran = {'tskkst328', 20},
+    UEF = {'tskult304', 40},
 },
 T3MobileShields = {
-    UEF = {'sel0322', 100},
+    UEF = {'tskult306', 100},
 },
 T2MobileShields = {
-    UEF = {'sel0322', 30},
+    UEF = {'tskult306', 30},
 },
 T3LandAA = {
-    Aeon = {'sal0320', 100},
+    Aeon = {'tskast325', 100},
 },
 --------------------------------------------------------------------------------
 -- Aeon T2 Bomber
 --------------------------------------------------------------------------------
-T1AirBomber =     {Aeon = {'saa0211', 40},},
-T2FighterBomber = {Aeon = {'saa0211', 30},},
+T1AirBomber =     {Aeon = {'tskaat218', 40},},
+T2FighterBomber = {Aeon = {'tskaat218', 30},},
 --------------------------------------------------------------------------------
 -- T1 Aircraft
 --------------------------------------------------------------------------------
 T1Gunship = {
-    Aeon = {'saa0105', 100},
-    Seraphim = {'ssa0105', 100},
-    UEF = {'sea0105', 100},
+    Aeon = {'tskaat117', 100},
+    Seraphim = {'tsksat107', 100},
+    UEF = {'tskuat102', 100},
 },
 T1AirTransport = {
-    UEF = {'sea0105', 10},
+    UEF = {'tskuat102', 10},
 },
 --------------------------------------------------------------------------------
 -- Buildings from the other because overlap fucks it up
 --------------------------------------------------------------------------------
 T2RadarJammer = {
-    Cybran =	{'srb4313', 45},
+    Cybran =	{'tskkst312', 45},
 },
 T2Artillery = {
-    UEF =		{'seb2401', 10},
+    UEF =		{'tskust402', 10},
 },
 T3Artillery = {
-    UEF =		{'seb2401', 20},
+    UEF =		{'tskust402', 20},
 },
 --------------------------------------------------------------------------------
 -- End

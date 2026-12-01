@@ -371,10 +371,10 @@ end
 --------------------------------------------------------------------------------
 function RebalanceExistingBlueprints(all_bps)
     local t3radars = {
-        uab3104 = 'sab3301',
-        ueb3104 = 'seb3301',
-        urb3104 = 'srb3301',
-        xsb3104 = 'ssb3302',--Forgot the optics tracking facility was already SSB3301
+        uab3104 = 'tskast313',
+        ueb3104 = 'tskust311',
+        urb3104 = 'tskkst311',
+        xsb3104 = 'tsksst315',--Forgot the optics tracking facility was already TSKSST314
     }
     for id, omniID in t3radars do
         local bp = all_bps[id]
@@ -646,10 +646,10 @@ function GenerateTSKUpgradeResearchBPs(all_bps)
             map[prefix][e.key] = string.lower('tsk' .. prefix .. '9' .. tostring(techid) .. '00')
         end
     end
-    -- EXPERIMENTAL-радар ОФЗ SEB3404: каждая его активная «тарелка»
+    -- EXPERIMENTAL-радар ОФЗ TSKULT405: каждая его активная «тарелка»
     -- исследуется отдельно. Remove-кнопки исследования не требуют.
     local unitMap = {}
-    local panopticon = all_bps.seb3404
+    local panopticon = all_bps.tskult405
     if panopticon and panopticon.Enhancements then
         local n = 0
         for key, def in pairs(panopticon.Enhancements) do
@@ -658,14 +658,14 @@ function GenerateTSKUpgradeResearchBPs(all_bps)
                 local techid = 900 + n
                 local rid = TSKMakeUpgradeBP(all_bps, 'ser', 'UEF', techid, key,
                     'EXPERIMENTAL', 1200, 600,
-                    'SEB3404 · ' .. key,
-                    'Разблокирует улучшение ' .. key .. ' радара SEB3404.',
+                    'TSKULT405 · ' .. key,
+                    'Разблокирует улучшение ' .. key .. ' радара TSKULT405.',
                     1, 'SORTINTEL', 200 + n)
                 unitMap[string.lower(key)] = rid
             end
         end
     end
-    _G.TSKUnitEnhancementResearchMap = {seb3404 = unitMap}
+    _G.TSKUnitEnhancementResearchMap = {tskult405 = unitMap}
     _G.TSKEnhancementResearchMap = map
     _G.TSKEnhancementDefs = TSKEnhancementDefs
 end
@@ -681,12 +681,12 @@ tskMkCosts = {
 
 
 -- BrewLAN добавляет T4-апгрейды ванильных зданий через UpgradesTo
--- (например, T3-щит → FAB/FEB/FRB/FSB4401). Помечаем их категорией TECH4,
+-- (например, T3-щит → FAB/FEB/FRB/TSKSST306). Помечаем их категорией TECH4,
 -- чтобы research-обёртка и меню строительства попадали в отдельный T4.
--- SEB3404 — experimental omni-радар ОФЗ, остаётся в «Эксп.».
+-- TSKULT405 — experimental omni-радар ОФЗ, остаётся в «Эксп.».
 local TSKExtraT4Upgrades = {
-    fab4401 = true, feb4401 = true, frb4401 = true, fsb4401 = true,
-    seb3404 = true, -- BrewLAN experimental omni радар
+    tskast304 = true, tskust303 = true, tskkst303 = true, tsksst306 = true,
+    tskult405 = true, -- BrewLAN experimental omni радар
 }
 
 local function TSKIsExtraT4Upgrade(id)
@@ -697,13 +697,13 @@ end
 -- внутри TSK, чтобы мод работал без отдельного включённого BrewLAN.
 local TSKExtraT4Links = {
     -- T3 → T4 shields (already existed)
-    uab4301 = 'fab4401', ueb4301 = 'feb4401',
-    urb4207 = 'frb4401', xsb4301 = 'fsb4401',
+    uab4301 = 'tskast304', ueb4301 = 'tskust303',
+    urb4207 = 'tskkst303', xsb4301 = 'tsksst306',
     -- T3 → T4 economy: extractors, mass fabricators, generators
-    ueb1301 = 'seb1311', ueb1302 = 'seb1312', ueb1303 = 'seb1313',
-    uab1301 = 'sab1311', uab1302 = 'sab1312', uab1303 = 'sab1313',
-    urb1301 = 'srb1311', urb1302 = 'srb1312', urb1303 = 'srb1313',
-    xsb1301 = 'ssb1311', xsb1302 = 'ssb1312', xsb1303 = 'ssb1313',
+    ueb1301 = 'tskust305', ueb1302 = 'tskust306', ueb1303 = 'tskust307',
+    uab1301 = 'tskast306', uab1302 = 'tskast307', uab1303 = 'tskast308',
+    urb1301 = 'tskkst305', urb1302 = 'tskkst306', urb1303 = 'tskkst307',
+    xsb1301 = 'tsksst308', xsb1302 = 'tsksst309', xsb1303 = 'tsksst310',
 }
 
 function TSKInstallBrewLANUpgradeLinks(all_bps)
@@ -725,21 +725,21 @@ end
 -------------------------------------------------------------------------------
 local TSKBrewLANBuildings = {
     -- UEF T4 shields & economy
-    FEB4401 = true,
-    seb1311 = true, seb1312 = true, seb1313 = true,
+    TSKUST303 = true,
+    tskust305 = true, tskust306 = true, tskust307 = true,
     -- Aeon T4 shields & economy
-    FAB4401 = true,
-    sab1311 = true, sab1312 = true, sab1313 = true,
+    TSKAST304 = true,
+    tskast306 = true, tskast307 = true, tskast308 = true,
     -- Cybran T4 shields & economy
-    FRB4401 = true,
-    srb1311 = true, srb1312 = true, srb1313 = true,
+    TSKKST303 = true,
+    tskkst305 = true, tskkst306 = true, tskkst307 = true,
     -- Seraphim T4 shields & economy
-    FSB4401 = true,
-    SRB4401 = true,
+    TSKSST306 = true,
+    TSKKST402 = true,
     XRB4401 = true,
-    ssb1311 = true, ssb1312 = true, ssb1313 = true,
+    tsksst308 = true, tsksst309 = true, tsksst310 = true,
     -- Experimental omni radar (Seraphim) — stays in Experimental tab
-    SEB3404 = true,
+    TSKULT405 = true,
 }
 
 function TSKInstallBrewLANBuildings(all_bps)
@@ -751,7 +751,7 @@ function TSKInstallBrewLANBuildings(all_bps)
         local isBrewLAN = (not TSKIsVanillaId(id)) and bp and bp.Categories
         
         -- Known T4 buildings (shields + economy) always get TECH4 category,
-        -- even if their ID accidentally matches the vanilla pattern (e.g. XRB4401, SRB4401).
+        -- even if their ID accidentally matches the vanilla pattern (e.g. XRB4401, TSKKST402).
         if TSKBrewLANBuildings[sid] then
             if not TSKHas(bp.Categories, 'TECH4') then
                 table.insert(bp.Categories, 'TECH4')
@@ -814,13 +814,13 @@ end
 -------------------------------------------------------------------------------
 local TSKBrewLANSpecialUnits = {
     -- UEF field engineers
-    SEL0119 = true, SEL0209 = true, SEL0319 = true,
+    TSKULT102 = true, SEL0209 = true, TSKULT303 = true,
     -- Aeon field engineers
-    SAL0119 = true, SAL0209 = true, SAL0319 = true,
+    TSKAST107 = true, TSKAST211 = true, TSKAST324 = true,
     -- Cybran field engineers
-    SRL0119 = true, SRL0209 = true, SRL0319 = true,
+    TSKKST106 = true, TSKKST208 = true, TSKKST327 = true,
     -- Seraphim field engineers
-    SSL0119 = true, SSL0219 = true, SSL0319 = true,
+    TSKSLT103 = true, TSKSLT204 = true, TSKSLT310 = true,
     -- Naval engineers (engineer ships)
     XSL0105 = true, XSL0208 = true, XSL0309 = true,
 }
@@ -853,7 +853,7 @@ function GenerateResearchItemBPs(all_bps)
             or (string.sub(sid, 1, 3) == 'tsk' and string.sub(sid, 7, 7) == '9'
                 and string.sub(sid, -2) == '00')
         local shouldHave = bp.Categories and table.find(bp.Categories, 'RESEARCHLOCKED')
-        if TSKIsExtraT4Upgrade(sid) and sid ~= 'seb3404'
+        if TSKIsExtraT4Upgrade(sid) and sid ~= 'tskult405'
            and not TSKHas(bp.Categories, 'TECH4') then
             table.insert(bp.Categories, 'TECH4')
         end

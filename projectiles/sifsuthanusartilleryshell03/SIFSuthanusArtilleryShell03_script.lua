@@ -64,7 +64,7 @@ SIFSuthanusArtilleryShell03 = Class(SLaanseTacticalMissile) {
 		local location = self:GetPosition()
 		local AssaultUnit =CreateUnitHPR('XSA0306', self:GetArmy(), location[1], location[2], location[3], 0, 0, 0)
 		local AssaultUnit =CreateUnitHPR('XSL0309', self:GetArmy(), location[1], location[2], location[3], 0, 0, 0)
-		local AssaultUnit =CreateUnitHPR('SSL0320', self:GetArmy(), location[1], location[2], location[3], 0, 0, 0)
+		local AssaultUnit =CreateUnitHPR('TSKSLT311', self:GetArmy(), location[1], location[2], location[3], 0, 0, 0)
     end,
 }
 

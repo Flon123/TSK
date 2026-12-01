@@ -1,0 +1,21 @@
+MeshBlueprint {
+    LODs = {
+        {
+            MeshName = 'TSKANT402_death01_lod0.scm',
+            AlbedoName = 'TSKANT402_albedo.dds',
+            NormalsName = 'TSKANT402_normalsts.dds',
+            SpecularName = 'TSKANT402_specteam.dds',
+            ShaderName = 'Aeon',
+            LODCutoff = 512,
+        },
+        {
+            MeshName = 'TSKANT402_death01_lod1.scm',
+            AlbedoName = 'TSKANT402_albedo.dds',
+            NormalsName = 'TSKANT402_normalsts.dds',
+            SpecularName = 'TSKANT402_specteam.dds',
+            ShaderName = 'Aeon',
+            LODCutoff = 2048,
+        },
+    },
+    --SortOrder = 500,
+}

@@ -27,9 +27,9 @@ ProjectileBlueprint {
                 {
                     LODCutoff = 150,
                     ShaderName = 'TMeshNoLighting',
-                    AlbedoName = '../../mods/TSK/units/TSKKAT312/TSKKAT312_albedo.dds',
-                    NormalsName = '../../mods/TSK/units/TSKKAT312/TSKKAT312_normalsts.dds',
-                    SpecularName = '../../mods/TSK/units/TSKKAT312/TSKKAT312_specteam.dds',
+                    AlbedoName = '../../mods/TSK/units/TSKKST331/TSKKST331_albedo.dds',
+                    NormalsName = '../../mods/TSK/units/TSKKST331/TSKKST331_normalsts.dds',
+                    SpecularName = '../../mods/TSK/units/TSKKST331/TSKKST331_specteam.dds',
                 },
             },
         },

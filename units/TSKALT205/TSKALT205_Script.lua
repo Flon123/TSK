@@ -1,48 +1,63 @@
------------------------------------------------------------------
--- File     :  /cdimage/units/UAB2303/UAB2303_script.lua
--- Author(s):  John Comes, David Tomandl, Jessica St. Croix
--- Summary  :  Aeon Light Artillery Installation Script
--- Copyright � 2005 Gas Powered Games, Inc.  All rights reserved.
------------------------------------------------------------------
+﻿----------------------------------------------------------------------------
+--
+--  File     :  /cdimage/units/UEL0201/UEL0201_script.lua
+--  Author(s):  John Comes, David Tomandl, Jessica St. Croix
+--
+--  Summary  :  BRN Scavenger Medium Tank
+--
+--  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+----------------------------------------------------------------------------
 
-local AStructureUnit = import('/lua/aeonunits.lua').AStructureUnit
-local AIFArtilleryMiasmaShellWeapon = import('/lua/aeonweapons.lua').AIFArtilleryMiasmaShellWeapon
+local TLandUnit = import('/lua/terranunits.lua').TLandUnit
+local WeaponsFile = import('/lua/terranweapons.lua')
+local TDFGaussCannonWeapon = WeaponsFile.TDFLandGaussCannonWeapon
+local SCUDeathWeapon = import('/lua/sim/defaultweapons.lua').SCUDeathWeapon
+local EffectTemplate = import('/lua/EffectTemplates.lua')
+local TMEffectTemplate = import('/mods/TSK/lua/TMEffectTemplates.lua')
 
-TSKALT205 = Class(AStructureUnit) {
+TSKAST210 = Class(TLandUnit) {
+
     Weapons = {
-        MainGun = Class(AIFArtilleryMiasmaShellWeapon) {
-            PlayFxWeaponPackSequence = function(self)
-                if self.SpinManip then
-                    self.SpinManip:SetTargetSpeed(0)
-                end
-                if self.SpinManip2 then
-                    self.SpinManip2:SetTargetSpeed(0)
-                end
-                AIFArtilleryMiasmaShellWeapon.PlayFxWeaponPackSequence(self)
-            end,
-
-            PlayFxWeaponUnpackSequence = function(self)
-                if not self.SpinManip then
-                    self.SpinManip = CreateRotator(self.unit, 'Rotator1', 'y', nil, 270, 180, 60)
-                    self.unit.Trash:Add(self.SpinManip)
-                end
-
-                if self.SpinManip then
-                    self.SpinManip:SetTargetSpeed(400)
-                end
-
-                if not self.SpinManip2 then
-                    self.SpinManip2 = CreateRotator(self.unit, 'Rotator2', 'y', nil, -270, -180, -60)
-                    self.unit.Trash:Add(self.SpinManip2)
-                end
-
-                if self.SpinManip2 then
-                    self.SpinManip2:SetTargetSpeed(-400)
-                end
-                AIFArtilleryMiasmaShellWeapon.PlayFxWeaponUnpackSequence(self)
-            end,
+        autoattack = Class(TDFGaussCannonWeapon) {
+            FxMuzzleFlashScale = 0.0,
+        },
+        MainGun = Class(TDFGaussCannonWeapon) {
+            FxMuzzleFlashScale = 1.7,
+            FxMuzzleFlash = EffectTemplate.ASDisruptorCannonMuzzle01,
+        },
+        DeathWeapon = Class(SCUDeathWeapon) {
         },
     },
+
+    OnStopBeingBuilt = function(self,builder,layer)
+        TLandUnit.OnStopBeingBuilt(self,builder,layer)
+        self.SetAIAutoattackWeapon(self)
+    end,
+
+    OnDetachedFromTransport = function(self, transport, bone)
+        TLandUnit.OnDetachedFromTransport(self, transport, bone)
+        self.SetAIAutoattackWeapon(self)
+    end,
+
+    SetAIAutoattackWeapon = function(self)
+        if self:GetAIBrain().BrainType == 'Human' and IsUnit(self) then
+            self:SetWeaponEnabledByLabel('autoattack', false)
+        else
+            self:SetWeaponEnabledByLabel('autoattack', true)
+        end
+    end,
+
+    OnKilled = function(self, instigator, damagetype, overkillRatio)
+        TLandUnit.OnKilled(self, instigator, damagetype, overkillRatio)
+        self:CreatTheEffectsDeath()
+    end,
+
+    CreatTheEffectsDeath = function(self)
+        local army =  self:GetArmy()
+        for k, v in TMEffectTemplate['AeonUnitDeathRing03'] do
+            self.Trash:Add(CreateAttachedEmitter(self, 'TSKAST210', army, v):ScaleEmitter(1.60))
+        end
+    end,
 }
 
-TypeClass = TSKALT205
+TypeClass = TSKAST210

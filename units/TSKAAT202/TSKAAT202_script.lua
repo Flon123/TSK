@@ -12,11 +12,11 @@ TSKAAT202 = Class(AAirUnit) {
             local speedMult = 0.26666666666667
             local accelMult = 0.25
             local turnMult = 0.25
-            if __blueprints.TSKAAEX05
-            and __blueprints.TSKAAEX05.MaxAirspeed
+            if __blueprints.TSKAAT403
+            and __blueprints.TSKAAT403.MaxAirspeed
             and __blueprints.TSKAAT202
             and __blueprints.TSKAAT202.MaxAirspeed then
-                speedMult = __blueprints.TSKAAEX05.MaxAirspeed / __blueprints.TSKAAT202.MaxAirspeed
+                speedMult = __blueprints.TSKAAT403.MaxAirspeed / __blueprints.TSKAAT202.MaxAirspeed
             end
             self:SetSpeedMult(speedMult)
             self:SetAccMult(accelMult)

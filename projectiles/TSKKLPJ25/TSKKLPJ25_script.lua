@@ -32,7 +32,7 @@ TSKKLPJ25 = Class(SinglePolyTrailProjectile) {
 		if SurfaceHeight == TerrainHeight then 
 		
 		else
-		local ShieldUnit =CreateUnitHPR('TSKKLT367', self:GetArmy(), location[1], location[2], location[3], 0, 0, 0)
+		local ShieldUnit =CreateUnitHPR('TSKKST343', self:GetArmy(), location[1], location[2], location[3], 0, 0, 0)
 		end
 		SetIgnoreArmyUnitCap(self:GetArmy(), false)
 	end,

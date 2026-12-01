@@ -104,7 +104,7 @@ UnitBlueprint{
         SelectionPriority = 5,
         ToggleCaps = { RULEUTC_ShieldToggle = true },
         UnitName = "<LOC ueb4301_name>HSD Pulse",
-		UpgradesTo = 'FEB4401',
+		UpgradesTo = 'TSKUST303',
         UpgradesFrom = "ueb4202",
     },
     Intel = { VisionRadius = 20 },

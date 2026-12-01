@@ -1,5 +1,8 @@
 ---------------------------------------------------------------------------
 -- TSK research tree window -- stage 1 (08.11): display + live state + tooltips.
+-- v7 (user: "окантовка как у интерфейса фракции"): the engine mini-map frame
+-- is hidden and replaced by the faction-skinned orders-panel texture -- the
+-- same skin the unit info panel and the compact research bar already use.
 -- v6 (08.11, user: "у неё своя рамка, скейл работает с любого угла"): the
 -- shell is now the ENGINE Window class -- the same one the minimap uses
 -- (mini-map-brd frame textures, native title drag, 8-point resize from any
@@ -1559,6 +1562,30 @@ local function BuildWindow()
     -- whole subtree (grey dead window, GAF log game_499292).
     pcall(function()
         Win.Depth:Set(2000)
+    end)
+
+    -- окантовка как у интерфейса фракции: тот же скин, что у уже работающих
+    -- окошек мода (панель юнита, компактная панель исследований) --
+    -- UIUtil.SkinnableFile('/game/orders-panel/order-panel_bmp.dds'), который
+    -- сам подхватывает скин текущей фракции. Движковую рамку миникарты
+    -- прячет полностью, наша текстура лежит под контентом (ClientGroup
+    -- рисуется поверх), ресайз/перетаскивание/кнопки движка не тронуты.
+    pcall(function()
+        for _, k in {'window_tl', 'window_tr', 'window_tm', 'window_ml',
+                     'window_m', 'window_mr', 'window_bl', 'window_bm', 'window_br'} do
+            local b = Win[k]
+            if b then b:SetAlpha(0, true) end
+        end
+        local frame = Bitmap(Win)
+        frame:SetTexture(UIUtil.SkinnableFile('/game/orders-panel/order-panel_bmp.dds'))
+        LayoutHelpers.FillParent(frame, Win)
+        frame:DisableHitTest()
+        local wg = rawget(Win, '_windowGroup')
+        if wg then
+            frame.Depth:Set(function() return wg.Depth() - 1 end)
+        else
+            frame.Depth:Set(1)
+        end
     end)
 
     -- title text: the engine _title exists even with a nil title param; style

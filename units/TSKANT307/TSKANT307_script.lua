@@ -243,7 +243,7 @@ SpawnSubDrone = function(self)
             local location = self:GetPosition('Drone_Launch05')
 
             ### Creates our drone in the left launch bay and directs the unit to face the same direction as its parent unit
-            local drone = CreateUnit('TSKAAT107', self:GetArmy(), location[1], location[2], location[3], myOrientation[1], myOrientation[2], myOrientation[3], myOrientation[4], 'Sub') 
+            local drone = CreateUnit('TSKANT109', self:GetArmy(), location[1], location[2], location[3], myOrientation[1], myOrientation[2], myOrientation[3], myOrientation[4], 'Sub') 
 
             ### Adds the newly created drone to the parent carriers drone table
             table.insert (self.DroneTable, drone)
@@ -267,7 +267,7 @@ SpawnSubDrone = function(self)
             local location = self:GetPosition('Drone_Launch05')
 
             ### Creates our drone in the right launch bay and directs the unit to face the same direction as its parent unit
-            local drone = CreateUnit('TSKAAT107', self:GetArmy(), location[1], location[2], location[3], myOrientation[1], myOrientation[2], myOrientation[3], myOrientation[4], 'Sub') 
+            local drone = CreateUnit('TSKANT109', self:GetArmy(), location[1], location[2], location[3], myOrientation[1], myOrientation[2], myOrientation[3], myOrientation[4], 'Sub') 
 
             ### Adds the newly created drone to the parent carriers drone table
             table.insert (self.DroneTable, drone)

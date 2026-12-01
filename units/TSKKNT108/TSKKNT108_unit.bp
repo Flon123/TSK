@@ -116,7 +116,7 @@ UnitBlueprint {
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Basic',
         UnitWeight = 1,
-	    UpgradesTo = 'TSKKNT202',
+	    UpgradesTo = 'TSKKST221',
     },
     Interface = {
         HelpText = '<LOC TSKKNT108_help>Hydroelectric Power Generator',
