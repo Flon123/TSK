@@ -309,8 +309,8 @@ do
             local bg = rawget(_G, 'controls').bg
             local oldWidth = bg.Width
             if oldWidth then
-                bg.Width = function(self, ...)
-                    local result = oldWidth(self, ...)
+                bg.Width = function(self)
+                    local result = oldWidth(self)
                     TSKScaleTabBar()
                     return result
                 end
