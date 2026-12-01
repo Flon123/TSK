@@ -320,10 +320,50 @@ do
         LOG('TSK construction: installed T4 + experimental + special construction tabs')
     end
 
+    local function TSKApplyTabIcons()
+        local controls = rawget(_G, 'controls')
+        if not controls or not controls.tabs then return end
+        local okUI, UIUtil = pcall(import, '/lua/ui/uiutil.lua')
+        if not okUI or not UIUtil then return end
+        for _, tab in controls.tabs do
+            local id = tostring(tab.ID or '')
+            local pre = nil
+            if id == 't4' then
+                pre = '/mods/tsk/textures/ui/construction/t4_btn_'
+            elseif id == 'special' then
+                pre = '/mods/tsk/textures/ui/construction/special_btn_'
+            end
+            if pre ~= nil then
+                pcall(function()
+                    tab:SetNewTextures(
+                        UIUtil.UIFile(pre .. 'up.png'),
+                        UIUtil.UIFile(pre .. 'selected.png'),
+                        UIUtil.UIFile(pre .. 'over.png'),
+                        UIUtil.UIFile(pre .. 'down.png'),
+                        UIUtil.UIFile(pre .. 'dis.png'),
+                        UIUtil.UIFile(pre .. 'dis.png'))
+                end)
+            elseif id == 'exp' then
+                pcall(function()
+                    local sp = '/game/construct-tech_btn/t4_btn_'
+                    tab:SetNewTextures(
+                        UIUtil.UIFile(sp .. 'up.dds'),
+                        UIUtil.UIFile(sp .. 'selected.dds'),
+                        UIUtil.UIFile(sp .. 'over.dds'),
+                        UIUtil.UIFile(sp .. 'down.dds'),
+                        UIUtil.UIFile(sp .. 'dis.dds'),
+                        UIUtil.UIFile(sp .. 'dis.dds'))
+                end)
+            end
+        end
+    end
+
     if OldCreateTabs then
         function CreateTabs(kind)
             TSKInstallTabs()
-            return OldCreateTabs(kind)
+            local res = OldCreateTabs(kind)
+            pcall(TSKApplyTabIcons)
+            return res
         end
     end
 end
