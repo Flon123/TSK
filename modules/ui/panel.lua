@@ -83,7 +83,7 @@ local TPL = {}
 local KeyMapper = import('/lua/keymap/keymapper.lua')
 
 local ICON_DIR = '/mods/tsk/textures/icons/'
-local LAUNCHER = '/mods/tsk/RMicon.png'
+local LAUNCHER = '/mods/tsk/textures/tskhbar/research_btn_up.dds'
 
 local LAUNCHER_PREF = 'ResearchModeIcon'
 local PANEL_PREF    = 'ResearchModePanel'
