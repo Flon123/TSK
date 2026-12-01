@@ -973,7 +973,9 @@ local function CreatePlate(parent, x, y, w, h, data, fs)
     else
         box:SetSolidColor('FF26303B')
     end
-    local inset = math.max(1, math.floor(slot * 0.09))
+    -- frame border is ~12.5% of the 64px tile; 15% keeps the icon clear of it
+    -- (12.12 playtest: icons were drawing over the frame)
+    local inset = math.max(2, math.floor(slot * 0.15))
     local iside = slot - 2 * inset
     if data.iconId and iside > 4 then
         pcall(function()
@@ -994,8 +996,20 @@ local function CreatePlate(parent, x, y, w, h, data, fs)
                 end
                 if not drawn then
                     local fb = data.iconPath
+                    local drawnFb = false
+                    if fb then
+                        local okp, p2 = pcall(UIUtil.UIFile, fb, true)
+                        if okp and p2 and DiskGetFileInfo(p2) then
+                            local ic = Bitmap(box)
+                            ic:SetTexture(p2)
+                            ic.Width:Set(iside)
+                            ic.Height:Set(iside)
+                            LayoutHelpers.AtLeftTopIn(ic, box, inset, inset)
+                            drawnFb = true
+                        end
+                    end
                     local suf = string.sub(iconid, 8)
-                    if not fb then
+                    if not drawnFb and not fb then
                         if suf == '100' then fb = '/icons/units/ueb0101_icon.dds'
                         elseif suf == '200' then fb = '/icons/units/ueb0201_icon.dds'
                         elseif suf == '300' then fb = '/icons/units/ueb0301_icon.dds'
@@ -1020,9 +1034,9 @@ local function CreatePlate(parent, x, y, w, h, data, fs)
                             end
                         end
                     end
-                    if fb then
-                        local p2 = UIUtil.UIFile(fb)
-                        if p2 and DiskGetFileInfo(p2) then
+                    if fb and not drawnFb then
+                        local okp, p2 = pcall(UIUtil.UIFile, fb)
+                        if okp and p2 and DiskGetFileInfo(p2) then
                             local ic = Bitmap(box)
                             ic:SetTexture(p2)
                             ic.Width:Set(iside)

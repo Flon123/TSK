@@ -42,7 +42,6 @@
         'BUILTBYTIER1FACTORY',
         'BUILTBYTIER2FACTORY',
         'BUILTBYTIER3FACTORY',
-        'CONSTRUCTION',
         'ENGINEER',
         'REPAIR',
         'RECLAIM',
@@ -58,11 +57,15 @@
         'RECLAIMABLE',
     },
     CollisionOffsetY = -0.25,
-    Defense = {
+    Defense = {
+
         ArmorType = 'Normal',
         EconomyThreatLevel = 35,
         Health = 650,
-        MaxHealth = 650,
+        MaxHealth = 650,
+
+
+
     },
     Description = '<LOC ss0119_desc>Field Engineering Boat',
     Display = {
@@ -179,8 +182,10 @@
     LifeBarOffset = 1.1,
     LifeBarSize = 0.7,
     Physics = {
-        BackUpDistance = 5,
-        CatchUpAcc = 10,
+        BackUpDistance = 5,
+
+        CatchUpAcc = 10,
+
         MaxAcceleration = 7,
         MaxBrake = 7,
         MaxSpeed = 7,
@@ -188,7 +193,8 @@
         MaxSteerForce = 5,
         MeshExtentsX = 2.25,
         MeshExtentsY = 2,
-        MeshExtentsZ = 12,
+        MeshExtentsZ = 12,
+
         MotionType = 'RULEUMT_Water',
         TurnRadius = 10,
         TurnRate = 60,

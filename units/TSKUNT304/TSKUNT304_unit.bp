@@ -79,7 +79,6 @@
     Categories = {
         'SELECTABLE',
         'BUILTBYTIER3FACTORY',
-        'CONSTRUCTION',
         'ENGINEER',
         'REPAIR',
         'RECLAIM',
@@ -93,9 +92,11 @@
         'NAVAL',
         'TECH3',
         'VISIBLETORECON',
-        'RECLAIMABLE',
+        'RECLAIMABLE',
+
         'OVERLAYRADAR',
-        'OVERLAYSONAR',
+        'OVERLAYSONAR',
+
     },
     CollisionOffsetY = -0.375,
     Defense = {
@@ -103,8 +104,10 @@
         ArmorType = 'Normal',
         EconomyThreatLevel = 241,
         Health = 6525,
-        MaxHealth = 6525,
-        SubThreatLevel = 2,
+        MaxHealth = 6525,
+
+        SubThreatLevel = 2,
+
     },
     Description = '<LOC ss0319_desc>Field Engineering Ship',
     Display = {
@@ -240,8 +243,10 @@
     LifeBarOffset = 3.5,
     LifeBarSize = 1.5,
     Physics = {
-        BackUpDistance = 5,
-        CatchUpAcc = 10,
+        BackUpDistance = 5,
+
+        CatchUpAcc = 10,
+
         MaxAcceleration = 5,
         MaxBrake = 5,
         MaxSpeed = 5,
@@ -249,7 +254,8 @@
         MaxSteerForce = 5,
         MeshExtentsX = 1.3,
         MeshExtentsY = 3.9,
-        MeshExtentsZ = 8.45,
+        MeshExtentsZ = 8.45,
+
         MotionType = 'RULEUMT_Water',
         TurnRadius = 15,
         TurnRate = 50,

@@ -20,6 +20,7 @@ function ModBlueprints(all_blueprints)
     TSKPrepareBrewLANMines(all_blueprints.Unit)
     TSKInstallBrewLANBuildings(all_blueprints.Unit)
     TSKInstallBrewLANSpecialUnits(all_blueprints.Unit)
+    TSKGateFactoriesByEngineer(all_blueprints.Unit)
     GenerateResearchItemBPs(all_blueprints.Unit)
     GenerateTSKUpgradeResearchBPs(all_blueprints.Unit)
 end
@@ -613,8 +614,6 @@ function GenerateTSKUpgradeResearchBPs(all_bps)
         {12, 'Флот — оружие', 'SORTSTRATEGIC'},
         {13, 'Турели — оружие', 'SORTDEFENSE'},
         {14, 'Турели — живучесть', 'SORTDEFENSE'},
-        {15, 'Мины', 'SORTDEFENSE'},
-        {16, 'Специальное (сапёры, флот-инженеры)', 'SORTCONSTRUCTION'},
     }
     for faction, prefix in pairs({UEF = 'ser', Aeon = 'sar', Cybran = 'srr', Seraphim = 'ssr'}) do
         map[prefix] = map[prefix] or {}
@@ -840,6 +839,50 @@ function TSKInstallBrewLANSpecialUnits(all_bps)
         end
     end
     LOG('TSK research: BrewLAN special units locked (' .. tostring(n) .. ' units)')
+end
+
+--------------------------------------------------------------------------------
+-- 12.12 (user): T2/T3 factories are upgrade-only in vanilla, so no engineer
+-- can ever build them directly. Give every T2/T3 factory the engineer-tier
+-- build categories ('BUILTBYTIER2ENGINEER <FAC>' etc.) that T2/T3 engineers
+-- already match through their own BuildableCategory. The TSK research lock
+-- still blocks them until the matching factory research is completed, and the
+-- tier gate stays per-builder: a T1 engineer (BUILTBYTIER1ENGINEER) can never
+-- build them, a T2 engineer can build T2 factories, a T3 engineer T2+T3.
+--------------------------------------------------------------------------------
+function TSKGateFactoriesByEngineer(all_bps)
+    local n = 0
+    for id, bp in pairs(all_bps) do
+        local sid = string.lower(id or '')
+        if string.sub(sid, -3) ~= 'rnd'
+           and not (string.sub(sid, 1, 3) == 'tsk' and string.sub(sid, 7, 7) == '9'
+                    and string.sub(sid, -2) == '00')
+           and bp.Categories and bp.Economy then
+            local cats = bp.Categories
+            if table.find(cats, 'FACTORY') and table.find(cats, 'STRUCTURE') then
+                local fac = string.upper((bp.General and bp.General.FactionName) or '')
+                if fac == '' then
+                    if table.find(cats, 'UEF') then fac = 'UEF'
+                    elseif table.find(cats, 'AEON') then fac = 'AEON'
+                    elseif table.find(cats, 'CYBRAN') then fac = 'CYBRAN'
+                    elseif table.find(cats, 'SERAPHIM') then fac = 'SERAPHIM' end
+                end
+                if fac ~= '' then
+                    local tier2 = table.find(cats, 'TECH2')
+                    local tier3 = table.find(cats, 'TECH3')
+                    if tier3 and not table.find(cats, 'BUILTBYTIER3ENGINEER ' .. fac) then
+                        table.insert(cats, 'BUILTBYTIER3ENGINEER ' .. fac)
+                        n = n + 1
+                    end
+                    if (tier2 or tier3) and not table.find(cats, 'BUILTBYTIER2ENGINEER ' .. fac) then
+                        table.insert(cats, 'BUILTBYTIER2ENGINEER ' .. fac)
+                        n = n + 1
+                    end
+                end
+            end
+        end
+    end
+    LOG('TSK research: factory engineer-tier gate added to ' .. tostring(n) .. ' T2/T3 factories')
 end
 
 function GenerateResearchItemBPs(all_bps)

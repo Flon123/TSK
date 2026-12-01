@@ -73,7 +73,6 @@
     Categories = {
         'SELECTABLE',
         'BUILTBYTIER3FACTORY',
-        'CONSTRUCTION',
         'ENGINEER',
         'REPAIR',
         'RECLAIM',
@@ -254,8 +253,10 @@
     LifeBarSize = 1.5,
     Physics = {
         AltMotionType = 'RULEUMT_Water',
-        BackUpDistance = 5,
-        CatchUpAcc = 10,
+        BackUpDistance = 5,
+
+        CatchUpAcc = 10,
+
         LandSpeedMultiplier = 0.5,
         LayerChangeOffsetHeight = -1,
         LayerTransitionDuration = 4,
@@ -263,7 +264,8 @@
         MaxBrake = 5,
         MaxSpeed = 5,
         MaxSpeedReverse = 5,
-        MaxSteerForce = 5,
+        MaxSteerForce = 5,
+
         MotionType = 'RULEUMT_AmphibiousFloating',
         TurnRadius = 15,
         TurnRate = 50,

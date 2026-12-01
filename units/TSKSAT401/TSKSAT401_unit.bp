@@ -631,7 +631,7 @@
             RackSalvoReloadTime = 0,
             RackSalvoSize = 4,
             RackSlavedToTurret = false,
-            RateOfFire = 0.1,#0.08
+            RateOfFire = 0.1,
             TargetCheckInterval = 2.5,
             TargetPriorities = {
                 'COMMAND',

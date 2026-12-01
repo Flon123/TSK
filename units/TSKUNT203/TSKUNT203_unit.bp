@@ -46,7 +46,6 @@
         'SELECTABLE',
         'BUILTBYTIER2FACTORY',
         'BUILTBYTIER3FACTORY',
-        'CONSTRUCTION',
         'ENGINEER',
         'REPAIR',
         'RECLAIM',
@@ -59,7 +58,8 @@
         'NAVAL',
         'TECH2',
         'VISIBLETORECON',
-        'RECLAIMABLE',
+        'RECLAIMABLE',
+
         'OVERLAYCOUNTERINTEL',
         'OVERLAYRADAR',
         'OVERLAYSONAR',
@@ -204,8 +204,10 @@
     LifeBarOffset = 2.295,
     LifeBarSize = 1.25,
     Physics = {
-        BackUpDistance = 5,
-        CatchUpAcc = 10,
+        BackUpDistance = 5,
+
+        CatchUpAcc = 10,
+
         MaxAcceleration = 6,
         MaxBrake = 6,
         MaxSpeed = 6,
@@ -213,7 +215,8 @@
         MaxSteerForce = 5,
         MeshExtentsX = 1.1475,
         MeshExtentsY = 2.0925,
-        MeshExtentsZ = 6.75,
+        MeshExtentsZ = 6.75,
+
         MotionType = 'RULEUMT_Water',
         TurnRadius = 10,
         TurnRate = 60,

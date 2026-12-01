@@ -43,7 +43,7 @@ do
         },
         construction_tab_special = {
             title = '<LOC construction_tab_special>Special',
-            description = '<LOC construction_tab_special_help>Displays special units and mines.',
+            description = '<LOC construction_tab_special_help>Displays mines, walls, sappers and naval engineers.',
         },
         construction_tab_special_dis = {
             title = '<LOC construction_tab_special_dis>Special',
@@ -236,7 +236,11 @@ do
             elseif table.find(cats, 'EXPERIMENTAL') then
                 table.insert(exp, uid)
             end
-            if table.find(cats, 'MINE') or table.find(cats, 'SORTSPECIAL') then
+            -- 12.12 (user): the special tab holds mines AND walls for all
+            -- races, plus the sapper/field engineers (so mine layers are
+            -- actually findable).
+            if table.find(cats, 'MINE') or table.find(cats, 'SORTSPECIAL')
+               or table.find(cats, 'WALL') or table.find(cats, 'FIELDENGINEER') then
                 table.insert(special, uid)
             end
         end

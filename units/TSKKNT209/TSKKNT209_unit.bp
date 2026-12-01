@@ -46,7 +46,6 @@ UnitBlueprint {
         'SELECTABLE',
         'BUILTBYTIER2FACTORY',
         'BUILTBYTIER3FACTORY',
-        'CONSTRUCTION',
         'ENGINEER',
         'REPAIR',
         'RECLAIM',
@@ -195,13 +194,16 @@ UnitBlueprint {
     LifeBarOffset = 2.43,
     LifeBarSize = 1.25,
     Physics = {
-        BackUpDistance = 5,
-        CatchUpAcc = 10,
+        BackUpDistance = 5,
+
+        CatchUpAcc = 10,
+
         MaxAcceleration = 6,
         MaxBrake = 6,
         MaxSpeed = 6,
         MaxSpeedReverse = 6,
-        MaxSteerForce = 5,
+        MaxSteerForce = 5,
+
         MotionType = 'RULEUMT_Water',
         TurnRadius = 10,
         TurnRate = 60,

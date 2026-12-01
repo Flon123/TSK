@@ -676,16 +676,20 @@ local function TSKCatalogClass(bp, id)
     if sid == 'uel0401' or (TSKCatHas(cats, 'MOBILE') and TSKCatHas(cats, 'FACTORY') and TSKCatHas(cats, 'LAND')) then
         return 'land'
     end
+    -- STRUCTURE first (12.12): ENGINEERSTATION buildings (Mass Pump 3E,
+    -- Bessemer Reactor, ...) carry ENGINEER but are buildings, not command
+    -- units -- the extractor/generator/fabricator improvements must not
+    -- land in the command tab.
+    if TSKCatHas(cats, 'STRUCTURE') or TSKCatHas(cats, 'SORTSTRUCTURE')
+       or TSKCatHas(cats, 'SORTECONOMY') or TSKCatHas(cats, 'SORTDEFENSE')
+       or TSKCatHas(cats, 'SORTCONSTRUCTION') or TSKCatHas(cats, 'SORTINTEL') then
+        return 'buildings'
+    end
     -- Командные = только ACU/SACU и инженеры. Транспорты и амфибии — обычные
     -- наземные/воздушные юниты, а неCommand tab (Percival xel0305 — T3 land).
     if TSKCatHas(cats, 'COMMAND') or TSKCatHas(cats, 'COMMANDER')
        or TSKCatHas(cats, 'ENGINEER') then
         return 'command'
-    end
-    if TSKCatHas(cats, 'STRUCTURE') or TSKCatHas(cats, 'SORTSTRUCTURE')
-       or TSKCatHas(cats, 'SORTECONOMY') or TSKCatHas(cats, 'SORTDEFENSE')
-       or TSKCatHas(cats, 'SORTCONSTRUCTION') or TSKCatHas(cats, 'SORTINTEL') then
-        return 'buildings'
     end
     if TSKCatHas(cats, 'NAVAL') then return 'fleet' end
     if TSKCatHas(cats, 'AIR') then return 'air' end
@@ -718,6 +722,9 @@ local function TSKCatalogSpecial(bp, id)
     local cats = bp and bp.Categories or {}
     if TSKCatHas(cats, 'FIELDENGINEER') then return true end
     if TSKCatHas(cats, 'ENGINEER') and TSKCatHas(cats, 'NAVAL') then return true end
+    -- 12.12 (user): mines and walls of every race live in the special tab.
+    if TSKCatHas(cats, 'MINE') then return true end
+    if TSKCatHas(cats, 'WALL') then return true end
     return false
 end
 
@@ -727,6 +734,13 @@ local function TSKCatalogTier(bp, idFallback)
     if id == 'uel0401' then return 4 end -- Fatboy: show in land experimentals
     -- TECH4 и experimental-апгрейды BrewLAN (FAB/FEB/FRB/TSKSST306, TSKULT405)
     -- попадают в пятую подвкладку T4.
+    -- 12.12 (user): T3 extractor/generator/fabricator improvements
+    -- (ENGINEERSTATION structures) are tier-4 (T4) researches.
+    if TSKCatHas(cats, 'TECH3') and TSKCatHas(cats, 'ENGINEERSTATION')
+       and (TSKCatHas(cats, 'MASSEXTRACTION') or TSKCatHas(cats, 'ENERGYPRODUCTION')
+            or TSKCatHas(cats, 'MASSFABRICATION') or TSKCatHas(cats, 'MASSRECLAIMER')) then
+        return 5
+    end
     if TSKCatHas(cats, 'TECH4') then return 5 end
     if TSKCatHas(cats, 'EXPERIMENTAL') then return 4 end
     if TSKCatHas(cats, 'TECH3') then return 3 end
@@ -854,11 +868,26 @@ TSKResearchPublishCatalog = function()
                 if n >= 21 then tier = 2 end
                 if n >= 31 then tier = 3 end
                 local icon = sid
-                -- vanilla-ish icon fallback by enhancement kind
+                -- 12.12 (user): commander/SACU enhancement researches use the
+                -- vanilla in-game enhancement icons
+                -- (/game/<fac>-enhancements/<Icon>_btn_up.dds) instead of
+                -- building icons. The icon name comes from the vanilla ACU
+                -- Enhancements[key].Icon of the same faction.
                 local iconPath = '/icons/units/uel0301_icon.dds'
-                if n <= 2 then iconPath = '/icons/units/ueb0105_icon.dds'
-                elseif n == 3 or n == 25 or n == 22 then iconPath = '/icons/units/ueb1104_icon.dds'
-                elseif n == 12 or n == 11 or n == 28 or n == 27 then iconPath = '/icons/units/ueb0304_icon.dds'
+                do
+                    local defs = rawget(_G, 'TSKEnhancementDefs') or {}
+                    local defKey = nil
+                    for _, e in (defs[prefix] or {}) do
+                        if e.n == n then defKey = e.key break end
+                    end
+                    local acuId = ({ser = 'uel0301', sar = 'uab0301', srr = 'url0301', ssr = 'xsl0301'})[prefix]
+                    local facDir = ({ser = 'uef', sar = 'aeon', srr = 'cybran', ssr = 'seraphim'})[prefix]
+                    local acuBp = acuId and __blueprints[acuId] or nil
+                    if defKey and facDir and acuBp and acuBp.Enhancements
+                       and acuBp.Enhancements[defKey] and acuBp.Enhancements[defKey].Icon then
+                        iconPath = '/game/' .. facDir .. '-enhancements/'
+                            .. tostring(acuBp.Enhancements[defKey].Icon) .. '_btn_up.dds'
+                    end
                 end
                 table.insert(list, {
                     id = sid,
