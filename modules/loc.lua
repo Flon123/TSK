@@ -58,6 +58,14 @@ local S = {
     page_buffs       = { en = 'UPGRADES',            ru = 'БАФФЫ' },
     page_tiers       = { en = 'TIERS',               ru = 'ТИРЫ' },
     page_units       = { en = 'UNITS',               ru = 'ЮНИТЫ' },
+    page_econ        = { en = 'ECONOMY',            ru = 'ЭКОНОМИКА' },
+
+    -- economy page: research spending sliders
+    econ_title       = { en = 'RESEARCH SPENDING',  ru = 'РАСХОД НА ИССЛЕДОВАНИЯ' },
+    econ_hint        = { en = 'How much of your income goes to research (0-100%). Click or drag the bars.',
+                         ru = 'Какая часть дохода уходит на исследования (0-100%). Кликни или потяни ползунок.' },
+    econ_mass        = { en = 'MASS',               ru = 'МАССА' },
+    econ_energy      = { en = 'ENERGY',             ru = 'ЭНЕРГИЯ' },
 
     buffs_title      = { en = 'UPGRADES',            ru = 'УЛУЧШЕНИЯ' },
     units_title      = { en = 'UNIT RESEARCH',       ru = 'ИССЛЕДОВАНИЕ ЮНИТОВ' },

@@ -341,13 +341,12 @@ local function CT(parent, text, size, font, shadow)
     return UIUtil.CreateText(parent, text, F(size), font, shadow)
 end
 
--- Panel pages (the last opened one is remembered). v74: 3 -> 5 - the
--- ABILITY passives and the SUPPORT actives joined between the buffs
--- and the tiers.
+-- Panel pages (the last opened one is remembered). Owner order 01.12:
+-- the RM-only BUFF/ABILITY/SUPPORT tabs left the tab row - the panel
+-- carries the TSK pages (tiers, units) plus the economy spending
+-- sliders brought back from the old compact research panel.
 local PAGES = {
-    { key = 'BUFF',    tabKey = 'page_buffs' },
-    { key = 'ABILITY', tabKey = 'page_abilities' },
-    { key = 'SUPPORT', tabKey = 'page_support' },
+    { key = 'ECON',    tabKey = 'page_econ' },
     { key = 'TIER',    tabKey = 'page_tiers' },
     { key = 'UNIT',    tabKey = 'page_units' },
 }
@@ -360,6 +359,7 @@ local PAGES = {
 local BUFF_ORDER = { 'LAND', 'AIR', 'NAVY', 'BASE', 'ACU', 'ECON', 'INTEL', 'SPEC' }
 
 local PAGE_TINT = {
+    ECON    = COL.accent,
     BUFF    = COL.accent,
     ABILITY = 'ffb06cf5',
     SUPPORT = 'ffff8c5a',
@@ -387,7 +387,7 @@ local S = {
     built     = false,
     isReplay  = false,
     keyDone   = false,
-    page      = 'BUFF',   -- last opened page is remembered
+    page      = 'ECON',   -- last opened page is remembered
     panelOpen = false,
     tick      = nil,
     tickAt    = 0,
@@ -400,6 +400,9 @@ local S = {
 
     cfg        = nil,   -- effective lobby settings (Sync.RSR.Cfg)
     costSynced = false, -- price multiplier applied to the local DATA copy
+    rateM      = 15,    -- research spending rate, mass %
+    rateE      = 15,    -- research spending rate, energy %
+    econSent   = false, -- rates pushed to the sim at least once
     lastInstant = 0,    -- INSTANT button debounce
 
     -- v20 page cache: tabs and pages are built ONCE, a switch only
@@ -1456,8 +1459,8 @@ local function ClearParts()
     S.unitChips = {}
     S.unitCountTx = nil
     S.unitScrollTx = nil
-    local wins = { S.buffWin, S.unitWin, S.tierWin }
-    for i = 1, 3 do
+    local wins = { S.buffWin, S.unitWin, S.tierWin, S.econWin }
+    for i = 1, 4 do
         if wins[i] ~= nil and not IsDestroyed(wins[i]) then
             wins[i]:Destroy()
         end
@@ -1465,6 +1468,7 @@ local function ClearParts()
     S.buffWin = nil
     S.unitWin = nil
     S.tierWin = nil
+    S.econWin = nil
     S.pageBuilt = {}
 end
 
@@ -5426,6 +5430,125 @@ end
 -- v20: the three persistent page containers. Identical geometry: the
 -- page area under the tabs, above the dynamic footer. Created hidden;
 -- ShowPage reveals the active one.
+-- ---------------------------------------------------------------------
+-- ECONOMY page: research spending sliders (mass / energy). Ported from
+-- the old compact left research panel (owner order 01.12: the sliders
+-- return as a panel tab, the RM-only tabs left the tab row).
+-- ---------------------------------------------------------------------
+local function EconSendRates()
+    local fa = GetFocusArmy()
+    if not fa or fa <= 0 or not SimCallback then return end
+    pcall(function()
+        SimCallback({Func = 'TSKResearchSetRates',
+            Args = {army = fa, mass = S.rateM, energy = S.rateE}}, false)
+    end)
+end
+
+function RM_BuildEconWindow()
+    local win = S.econWin
+    if win == nil or IsDestroyed(win) then return end
+
+    local title = Track(CT(win, T('econ_title'), 19, FONT_H, true))
+    title:SetColor(COL.accent)
+    title:DisableHitTest()
+    LayoutHelpers.AtLeftTopIn(title, win, M(12), M(8))
+
+    local hint = Track(CT(win, T('econ_hint'), 13, FONT_B, true))
+    hint:SetColor(COL.dim)
+    hint:DisableHitTest()
+    LayoutHelpers.AtLeftTopIn(hint, win, M(12), M(36))
+
+    local function GetRate(key)
+        if key == 'm' then return S.rateM end
+        return S.rateE
+    end
+
+    local function SetRate(key, n)
+        n = math.floor(tonumber(n) or 0)
+        if n < 0 then n = 0 elseif n > 100 then n = 100 end
+        if key == 'm' then S.rateM = n else S.rateE = n end
+        EconSendRates()
+        return n
+    end
+
+    local function Slider(top, iconPath, labelTx, key, fillColor)
+        local icon = Track(Bitmap(win))
+        pcall(function()
+            if DiskGetFileInfo(iconPath) then icon:SetTexture(iconPath) end
+        end)
+        icon.Width:Set(M(26))
+        icon.Height:Set(M(26))
+        icon:DisableHitTest()
+        LayoutHelpers.AtLeftTopIn(icon, win, M(14), top + M(4))
+
+        local name = Track(CT(win, labelTx, 14, FONT_B, true))
+        name:SetColor(COL.dim)
+        name:DisableHitTest()
+        LayoutHelpers.AtLeftTopIn(name, win, M(48), top + M(6))
+
+        local track = Track(Bitmap(win))
+        track:SetSolidColor('FF1B242E')
+        track.Width:Set(math.max(M(120), win.Width() - M(200)))
+        track.Height:Set(M(16))
+        LayoutHelpers.AtLeftTopIn(track, win, M(48), top + M(30))
+
+        local fill = Track(Bitmap(track))
+        fill:SetSolidColor(fillColor)
+        fill.Height:Set(math.max(1, M(16) - 2))
+        LayoutHelpers.AtLeftTopIn(fill, track, 1, 1)
+
+        local thumb = Track(Bitmap(track))
+        thumb:SetSolidColor('FFD8E8F5')
+        thumb.Width:Set(M(6))
+        thumb.Height:Set(M(16))
+        LayoutHelpers.AtLeftTopIn(thumb, track, 0, 0)
+
+        local pct = Track(CT(win, '', 14, FONT_B, true))
+        pct:SetColor('FFE8F4FF')
+        pct:DisableHitTest()
+        LayoutHelpers.AtLeftTopIn(pct, win,
+            M(48) + track.Width() + M(10), top + M(30) - M(2))
+
+        local function Refresh(v)
+            local n = math.floor(tonumber(v) or 0)
+            if n < 0 then n = 0 elseif n > 100 then n = 100 end
+            local tw = track.Width()
+            fill.Width:Set(math.floor((tw - 2) * n / 100))
+            LayoutHelpers.AtLeftTopIn(thumb, track,
+                math.floor((tw - M(6)) * n / 100), 0)
+            pcall(function() pct:SetText(tostring(n) .. '%') end)
+        end
+
+        local function FromMouse(mx)
+            local tw = track.Width()
+            if not tw or tw <= 0 then return GetRate(key) end
+            local f = (mx - track.Left()) / tw
+            if f < 0 then f = 0 elseif f > 1 then f = 1 end
+            return math.floor(f * 100 + 0.5)
+        end
+
+        track.HandleEvent = function(self, event)
+            if event.Type == 'ButtonPress' or event.Type == 'ButtonDrag' then
+                Refresh(SetRate(key, FromMouse(event.MouseX)))
+                return true
+            end
+            return Bitmap.HandleEvent(self, event)
+        end
+
+        Refresh(GetRate(key))
+    end
+
+    Slider(M(70), '/mods/tsk/textures/tskhbar/mass_btn_up.dds',
+        T('econ_mass'), 'm', 'FF5FA85B')
+    Slider(M(136), '/mods/tsk/textures/tskhbar/energy_btn_up.dds',
+        T('econ_energy'), 'e', 'FFC89A2B')
+
+    if not S.econSent then
+        S.econSent = true
+        EconSendRates()
+    end
+end
+
 local function EnsurePageWins()
     local function mkWin()
         local win = Track(Group(S.body))
@@ -5458,6 +5581,10 @@ local function EnsurePageWins()
         S.supWin = mkWin()
         S.pageBuilt.support = false
     end
+    if S.econWin == nil or IsDestroyed(S.econWin) then
+        S.econWin = mkWin()
+        S.pageBuilt.econ = false
+    end
     local function pageGeom(win)
         LayoutHelpers.LayoutFor(win)
             :Left(function() return S.panel.Left() + L.PAD end)
@@ -5474,6 +5601,7 @@ local function EnsurePageWins()
     pageGeom(S.tierWin)
     if S.abWin ~= nil then pageGeom(S.abWin) end
     if S.supWin ~= nil then pageGeom(S.supWin) end
+    if S.econWin ~= nil then pageGeom(S.econWin) end
 end
 
 -- ---------------------------------------------------------------------
@@ -6376,7 +6504,7 @@ local function BuildCluster(root)
         local b1 = pingBtn(LAUNCHER, T('clu_tab_rm_t'),
             T('clu_tab_rm_h'),
             function()
-                SwitchPage('BUFF')
+                SwitchPage('ECON')
                 TogglePanel()
             end, nil, nil, TIP_RM)
         place(b1)
@@ -6460,6 +6588,7 @@ ShowPage = function()
     flip(S.tierWin, S.page == 'TIER')
     flip(S.abWin, S.page == 'ABILITY')
     flip(S.supWin, S.page == 'SUPPORT')
+    flip(S.econWin, S.page == 'ECON')
 end
 
 -- v20: instant re-skin of the tab row for the current S.page (Refresh
@@ -6520,6 +6649,10 @@ end
 
 BuildPage = function()
     EnsurePageWins()
+    if S.page == 'ECON' and not S.pageBuilt.econ then
+        pcall(function() RM_BuildEconWindow() end)
+        S.pageBuilt.econ = true
+    end
     if S.page == 'UNIT' and not S.pageBuilt.unit then
         BuildUnitsWindow()
     end
@@ -8559,6 +8692,8 @@ Refresh = function()
         RefreshTier(t)
     elseif S.page == 'ABILITY' or S.page == 'SUPPORT' then
         pcall(function() RefreshAbilities(t) end)
+    elseif S.page == 'ECON' then
+        -- static sliders page, nothing per-tick
     else
         RefreshUnits(t)
     end

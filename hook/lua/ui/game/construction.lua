@@ -14,6 +14,10 @@ do
     local bTabsInited = false
     local bTabsFailed = false
 
+    LOG('TSK construction: hook loaded (CreateTabs=' .. tostring(OldCreateTabs ~= nil)
+        .. ', OnSelection=' .. tostring(OldOnSelection ~= nil)
+        .. ', OnNestedTabCheck=' .. tostring(OldOnNestedTabCheck ~= nil) .. ')')
+
     -- Tooltip entries for the TSK tabs. Vanilla's t4 tab holds EXPERIMENTAL
     -- units, so its tooltip is overridden to say Tech 4.
     local TSKTabTooltips = {
@@ -295,16 +299,7 @@ do
         nested.exp = 'construction'
         nested.special = 'construction'
 
-        if OldOnSelection then
-            function OnSelection(a, b, c)
-                OldOnSelection(a, b, c)
-                TSKPopulateCustomTabs()
-                TSKScaleTabBar()
-            end
-        end
-
         -- Пересчитываем ширину вкладок при изменении размера панели
-        local oldOnSelection = OnSelection
         if rawget(_G, 'controls') and rawget(_G, 'controls').bg then
             local bg = rawget(_G, 'controls').bg
             local oldWidth = bg.Width
@@ -363,6 +358,21 @@ do
             TSKInstallTabs()
             local res = OldCreateTabs(kind)
             pcall(TSKApplyTabIcons)
+            return res
+        end
+    else
+        LOG('TSK construction: CreateTabs not found, TSK build tabs disabled')
+    end
+
+    -- The install must not depend on CreateTabs being called through the
+    -- wrapper: OnSelection fires on EVERY selection change and triggers
+    -- the vanilla tab creation via constructionTab:SetCheck(true).
+    if OldOnSelection then
+        function OnSelection(a, b, c)
+            TSKInstallTabs()
+            local res = OldOnSelection(a, b, c)
+            pcall(TSKPopulateCustomTabs)
+            pcall(TSKScaleTabBar)
             return res
         end
     end
