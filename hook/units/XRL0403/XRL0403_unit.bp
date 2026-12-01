@@ -1,4 +1,4 @@
-UnitBlueprint {
+﻿UnitBlueprint {
     Description = "<LOC xrl0403_desc>Experimental Megabot",
     AI = {
         TargetBones = {
@@ -79,10 +79,10 @@ UnitBlueprint {
             "<LOC ability_torpedodef>Torpedo Defense",
             "<LOC ability_deathaoe>Volatile",
         },
-        AnimationActivate = "/mods/TSK/hock/unit/xrl0403/xrl0403_awake.sca",	
+        AnimationActivate = "/units/XRL0403/xrl0403_awake.sca",	
         AnimationDeath = {
             {
-                Animation = "/mods/TSK/hock/unit/xrl0403/xrl0403_adeath.sca",
+                Animation = "/units/XRL0403/XRL0403_Adeath.sca",
                 HitBox = {
                     CollisionOffsetX = 1,
                     CollisionOffsetY = 0,
@@ -94,9 +94,9 @@ UnitBlueprint {
                 Weight = 100,
             },
         },
-		AnimationBuild = "/mods/TSK/hock/unit/xrl0403/xrl0403_aactivate.sca",
+		AnimationBuild = "/units/XRL0403/xrl0403_aactivate.sca",
 		AnimationBuildRate = 0.001,
-        AnimationWalk = "/mods/TSK/hock/unit/xrl0403/xrl0403_awalk01.sca",
+        AnimationWalk = "/units/XRL0403/xrl0403_awalk01.sca",
         AnimationWalkRate = 0.77,
         Mesh = {
             IconFadeInZoom = 130,
@@ -104,12 +104,12 @@ UnitBlueprint {
                 {
                     LODCutoff = 200,
                     ShaderName = "Insect",
-                    MeshName = "/mods/TSK/hock/unit/xrl0403/xrl0403_LOD0.scm",
+                    MeshName = "/units/XRL0403/xrl0403_LOD0.scm",
                 },
                 {
                     LODCutoff = 400,
                     ShaderName = "Insect",
-                    MeshName = "/mods/TSK/hock/unit/xrl0403/xrl0403_LOD1.scm",
+                    MeshName = "/units/XRL0403/XRL0403_lod1.scm",
                     AlbedoName = "xrl0403_lod1_albedo.dds",
                     SpecularName = "xrl0403_lod1_specteam.dds",
                 },

@@ -147,8 +147,8 @@
         Mesh = {
             IconFadeInZoom = 130,
             LODs = {
-                {LODCutoff = 130, ShaderName = 'Insect'},
-                {LODCutoff = 260, ShaderName = 'Insect'},
+                {LODCutoff = 130, MeshName = '/units/TSKKAT228/TSKKAT228_lod0.scm', ShaderName = 'Insect'},
+                {LODCutoff = 260, MeshName = '/units/TSKKAT228/TSKKAT228_lod1.scm', ShaderName = 'Insect'},
             },
         },
         MovementEffects = {
