@@ -233,7 +233,7 @@ UnitBlueprint {
             MuzzleSalvoSize = 1,
             MuzzleVelocity = 0,
             MuzzleVelocityReduceDistance = 0,
-            ProjectileId = '/mods/TSK/_assets/CSK/Dropcapsules/Cybran/TSKKLPJ26/TSKKLPJ26_proj.bp',
+            ProjectileId = '/mods/TSK/projectiles/TSKKLPJ26/TSKKLPJ26_proj.bp',
             ProjectileLifetime = 5,
             RackBones = {
                 {MuzzleBones = {0}, RackBone = 0},

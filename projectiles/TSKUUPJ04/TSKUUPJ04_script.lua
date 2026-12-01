@@ -5,7 +5,7 @@
 -- Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
 -----------------------------------------------------------------------------------------------------------
 
-local RailGun01Projectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').RailGun01Projectile
+local RailGun01Projectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').RailGun01Projectile
 
 TSKUUPJ04 = Class(RailGun01Projectile) {
     OnImpact = function(self, TargetType, TargetEntity)

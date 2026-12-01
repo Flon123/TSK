@@ -513,7 +513,7 @@ UnitBlueprint {
             Turreted = true,
             WeaponCategory = 'Direct Fire',
 			WeaponRepackTimeout = 1,
-            WeaponUnpackAnimation = '/mods/TSK/_assets/CSK/units/Drop Stuff/Aeon/Turrets/TSKALT336/TSKALT336_aactivate.sca',
+            WeaponUnpackAnimation = '/mods/TSK/units/TSKALT336/TSKALT336_aactivate.sca',
             WeaponUnpackAnimationRate = 2,
             WeaponUnpackLocksMotion = false,
             WeaponUnpacks = true,

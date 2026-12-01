@@ -1,7 +1,7 @@
 local DefaultProjectileFile = import("/lua/sim/defaultprojectiles.lua")
-local ModEffectTemplate = import('/mods/TSK/_assets/CSK/lua/FireSupportEffects.lua')
+local ModEffectTemplate = import('/mods/TSK/lua/csk/firesupporteffects.lua')
 local SingleBeamProjectile = DefaultProjectileFile.SingleBeamProjectile
-local TSKULPJ137 = '/mods/TSK/_assets/CSK/effects/Entities/TSKULPJ137/TSKULPJ137_proj.bp'
+local TSKULPJ137 = '/mods/TSK/effects/entities/tskulpj137/tskulpj137_proj.bp'
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 
 TSKASPJ01 = Class(SingleBeamProjectile) {

@@ -5,7 +5,7 @@
 -- Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
 -----------------------------------------------------------------
 
-local GoldAAProjectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').GoldAAProjectile
+local GoldAAProjectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').GoldAAProjectile
 local RandF = import('/lua/utilities.lua').GetRandomFloat
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 
@@ -28,7 +28,7 @@ GoldAA = Class(GoldAAProjectile) {
         local numProjectiles = 8
         local angle = (2*math.pi) / numProjectiles
         local angleInitial = RandF(0, angle)
-        local ChildProjectileBP = '/mods/TSK/_assets/BrewLAN/projectiles/TSKAAPJ11/TSKAAPJ11_proj.bp'
+        local ChildProjectileBP = '/mods/TSK/projectiles/TSKAAPJ11/TSKAAPJ11_proj.bp'
         local spreadMul = 0.4 -- Adjusts the width of the dispersal
 
         local xVec = 0

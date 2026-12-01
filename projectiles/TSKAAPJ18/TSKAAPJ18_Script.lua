@@ -23,7 +23,7 @@ TSKAAPJ18 = Class(AMissileSerpentineProjectile) {
                 self:PlaySound(myBlueprint.Audio.Explosion)
             end
            
-			nukeProjectile = self:CreateProjectile('/mods/TSK/_assets/CSK/effects/Entities/Aeon/TSKULPJ70/TSKULPJ70_proj.bp', 0, 0, 0, nil, nil, nil):SetCollision(false)
+			nukeProjectile = self:CreateProjectile('/mods/TSK/effects/entities/aeon/tskulpj70/tskulpj70_proj.bp', 0, 0, 0, nil, nil, nil):SetCollision(false)
             nukeProjectile:PassData(self.Data)
         end
         AMissileSerpentineProjectile.OnImpact(self, TargetType, TargetEntity)

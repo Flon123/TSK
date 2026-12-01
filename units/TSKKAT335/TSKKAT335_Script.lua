@@ -13,7 +13,7 @@ local TIFSmallYieldNuclearBombWeapon = import('/lua/terranweapons.lua').TIFSmall
 local CWeapons = import('/lua/cybranweapons.lua')
 local CDFHeavyDisintegratorWeapon = CWeapons.CDFLaserDisintegratorWeapon02
 local CAAMissileNaniteWeapon = import('/lua/cybranweapons.lua').CAAMissileNaniteWeapon
-local CDFHeavyMicrowaveLaserGeneratorCom = import('/mods/TSK/_assets/CSK/lua/FireSupportBarrages.lua').CDFHeavyPurpleMicrowaveLaserGenerator
+local CDFHeavyMicrowaveLaserGeneratorCom = import('/mods/TSK/lua/csk/firesupportbarrages.lua').CDFHeavyPurpleMicrowaveLaserGenerator
 local AirStrikeMechanic = ScenarioInfo.Options.AirStrikeMechanic
 
 TSKKAT335 = Class(CAirUnit) {

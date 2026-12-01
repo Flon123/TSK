@@ -12,9 +12,9 @@ TSKULPJ87 = Class(Projectile) {
     FxTrails = {
 	'/effects/emitters/nuke_munition_launch_trail_04_emit.bp',
 	'/effects/emitters/nuke_munition_launch_trail_06_emit.bp',
-    '/mods/TSK/_assets/CSK/effects/emitters/fire_trail_08_emit.bp',
+    '/mods/TSK/effects/emitters/fire_trail_08_emit.bp',
 	},
-	BeamName = '/mods/TSK/_assets/CSK/effects/emitters/empty_exhaust_beam_emit.bp',
+	BeamName = '/mods/TSK/effects/emitters/empty_exhaust_beam_emit.bp',
     FxImpactTrajectoryAligned = false,
     FxTrailOffset = 1,
     FxImpactUnit = Hit1,
@@ -88,7 +88,7 @@ TSKULPJ87 = Class(Projectile) {
                 self:PlaySound(myBlueprint.Audio.Explosion)
             end
            
-			nukeProjectile = self:CreateProjectile('/mods/TSK/_assets/CSK/effects/Entities/TSKULPJ124/TSKULPJ124_proj.bp', 0, 0, 0, nil, nil, nil):SetCollision(false)
+			nukeProjectile = self:CreateProjectile('/mods/TSK/effects/entities/tskulpj124/tskulpj124_proj.bp', 0, 0, 0, nil, nil, nil):SetCollision(false)
             nukeProjectile:PassDamageData(self.DamageData)
             nukeProjectile:PassData(self.Data)
         Projectile.OnImpact(self, impactType, targetEntity)
@@ -268,9 +268,9 @@ TSKULPJ87 = Class(Projectile) {
     FxTrails = {
 	'/effects/emitters/nuke_munition_launch_trail_04_emit.bp',
 	'/effects/emitters/nuke_munition_launch_trail_06_emit.bp',
-    '/mods/TSK/_assets/CSK/effects/emitters/fire_trail_08_emit.bp',
+    '/mods/TSK/effects/emitters/fire_trail_08_emit.bp',
 	},
-	BeamName = '/mods/TSK/_assets/CSK/effects/emitters/empty_exhaust_beam_emit.bp',
+	BeamName = '/mods/TSK/effects/emitters/empty_exhaust_beam_emit.bp',
     FxImpactTrajectoryAligned = false,
     FxTrailOffset = 1,
     FxImpactUnit = Hit1,
@@ -290,7 +290,7 @@ TSKULPJ87 = Class(Projectile) {
 
     OnCreate = function(self)
         Projectile.OnCreate(self)
-        self.effectEntityPath = '/mods/TSK/_assets/CSK/effects/Entities/TSKULPJ124/TSKULPJ124_proj.bp'
+        self.effectEntityPath = '/mods/TSK/effects/entities/tskulpj124/tskulpj124_proj.bp'
         self:LauncherCallbacks()
     end,
 

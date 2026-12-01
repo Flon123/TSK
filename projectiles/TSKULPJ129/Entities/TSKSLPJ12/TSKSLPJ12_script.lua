@@ -8,7 +8,7 @@
 #**
 #**  Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
-local ModsEffectTemplate = import('/mods/TSK/_assets/CSK/lua/FireSupportEffects.lua')
+local ModsEffectTemplate = import('/mods/TSK/lua/csk/firesupporteffects.lua')
 local EmitterProjectile = import('/lua/sim/defaultprojectiles.lua').EmitterProjectile
 
 TSKSLPJ12 = Class(EmitterProjectile) {

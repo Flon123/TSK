@@ -5,7 +5,7 @@
 -- Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
 -----------------------------------------------------------------------------------
 
-local AMTorpedoCluster = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').AMTorpedoCluster
+local AMTorpedoCluster = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').AMTorpedoCluster
 local VizMarker = import('/lua/sim/VizMarker.lua').VizMarker
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
 
@@ -23,7 +23,7 @@ AANTorpedoCluster01 = Class(AMTorpedoCluster) {
     OnEnterWater = function(self)
         local Velx, Vely, Velz = self:GetVelocity()
         local NumberOfChildProjectiles = 1
-        local ChildProjectileBP = '/mods/TSK/_assets/BrewLAN/projectiles/TSKANPJ04/TSKANPJ04_proj.bp'
+        local ChildProjectileBP = '/mods/TSK/projectiles/TSKANPJ04/TSKANPJ04_proj.bp'
         local angleRange = math.pi * 0.25
         local angleInitial = -angleRange / 2
         local angleIncrement = angleRange / NumberOfChildProjectiles

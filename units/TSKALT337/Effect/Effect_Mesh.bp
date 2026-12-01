@@ -4,7 +4,7 @@ MeshBlueprint {
 		    AlbedoName = '/effects/Entities/AeonBuildEffect/AeonBuildEffect01_albedo.dds',
 			NormalsName = '/effects/Entities/AeonBuildEffect/AeonBuildEffect01_NormalsTS.dds',
 			SpecularName = '/effects/Entities/AeonBuildEffect/AeonBuildEffect01_SpecTeam.dds',
-            MeshName = '/mods/TSK/_assets/CSK/units/Drop Stuff/Aeon/Supply Station/TSKALT337/Effect/Mesh.scm',
+            MeshName = '/mods/TSK/units/TSKALT336/Effect/Mesh.scm',
             ShaderName = 'AeonBuildPuddle',
             LODCutoff = 1000,
         },

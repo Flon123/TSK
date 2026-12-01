@@ -16,7 +16,7 @@ TSKAKPJ02 = Class(CLOATacticalMissileProjectile) {
         WaitSeconds(0.1)
         local Velx, Vely, Velz = self:GetVelocity()
         local NumberOfChildProjectiles = 2
-        local ChildProjectileBP = '/mods/TSK/_assets/BrewLAN/projectiles/TSKAAPJ12/TSKAAPJ12_proj.bp'
+        local ChildProjectileBP = '/mods/TSK/projectiles/TSKAAPJ12/TSKAAPJ12_proj.bp'
         local angleRange = math.pi * 0.25
         local angleInitial = -angleRange / 2
         local angleIncrement = angleRange / NumberOfChildProjectiles
@@ -41,7 +41,7 @@ TSKAKPJ02 = Class(CLOATacticalMissileProjectile) {
 
         local Velx, Vely, Velz = self:GetVelocity()
         local NumberOfChildProjectiles = 1
-        local ChildProjectileBP = '/mods/TSK/_assets/BrewLAN/projectiles/TSKAAPJ12/TSKAAPJ12_proj.bp'
+        local ChildProjectileBP = '/mods/TSK/projectiles/TSKAAPJ12/TSKAAPJ12_proj.bp'
         local angleRange = math.pi * 0.25
         local angleInitial = -angleRange / 2
         local angleIncrement = angleRange / NumberOfChildProjectiles

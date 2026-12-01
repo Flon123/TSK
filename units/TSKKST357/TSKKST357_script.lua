@@ -12,7 +12,7 @@
 
 local StructureUnit = import('/lua/defaultunits.lua').StructureUnit
 local DefaultProjectileWeapon = import('/lua/sim/DefaultWeapons.lua').DefaultProjectileWeapon
-local ModEffectpath = '/mods/TSK/_assets/CSK/effects/emitters/'
+local ModEffectpath = '/mods/TSK/effects/emitters/'
 local R, Ceil = Random, math.ceil
 local Util = import('/lua/utilities.lua')
 local RandomFloat = Util.GetRandomFloat

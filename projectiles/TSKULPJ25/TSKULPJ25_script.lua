@@ -1,6 +1,6 @@
 -- Flamethrower Projectile
 
-local CNaniteCloud02 = import('/mods/TSK/_assets/BrewLAN/lua/CSKUnitsProjectiles.lua').CNaniteCloud02
+local CNaniteCloud02 = import('/mods/TSK/lua/brewlan/cskunitsprojectiles.lua').CNaniteCloud02
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
 
 TSKULPJ25 = Class(CNaniteCloud02) {

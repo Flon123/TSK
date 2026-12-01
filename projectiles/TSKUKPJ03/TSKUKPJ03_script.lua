@@ -2,7 +2,7 @@
 # Terran Gauss Cannon Projectile
 #
 local TDFGaussCannonProjectile = import('/lua/terranprojectiles.lua').TDFGaussCannonProjectile
-local ModEffectTemplate = import('/mods/TSK/_assets/CSK/lua/FireSupportEffects.lua')
+local ModEffectTemplate = import('/mods/TSK/lua/csk/firesupporteffects.lua')
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 
 TSKUKPJ03 = Class(TDFGaussCannonProjectile) {
@@ -24,7 +24,7 @@ TSKUKPJ03 = Class(TDFGaussCannonProjectile) {
     FxUnitHitScale = 1,
     FxWaterHitScale = 1,
     FxOnKilledScale = 1,
-    BeamName = '/mods/TSK/_assets/CSK/effects/emitters/aeromissile_exhaust_fire_beam_01_emit.bp',
+    BeamName = '/mods/TSK/effects/emitters/aeromissile_exhaust_fire_beam_01_emit.bp',
     FxTrails = ModEffectTemplate.CPhotonMissileFxtrails,
 	FxTrailScale = 0.5,
     

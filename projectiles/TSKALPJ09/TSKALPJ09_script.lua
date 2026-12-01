@@ -9,10 +9,10 @@ local NullShell = import('/lua/sim/defaultprojectiles.lua').NullShell
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
 local RandomInt = import('/lua/utilities.lua').GetRandomInt
 local EffectTemplate = import('/lua/EffectTemplates.lua')
-local BlackOpsEffectTemplate = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsEffectTemplates.lua')
+local BlackOpsEffectTemplate = import('/mods/TSK/lua/brewlan/blackopseffecttemplates.lua')
 local Util = import('/lua/utilities.lua')
-local BasiliskNukeEffect04 = '/mods/TSK/_assets/BrewLAN/projectiles/TSKKKPJ10/TSKKKPJ10_proj.bp'
-local TSKULPJ23 = '/mods/TSK/_assets/BrewLAN/effects/Entities/TSKULPJ23/CybranNukeEffect05_proj.bp'
+local BasiliskNukeEffect04 = '/mods/TSK/projectiles/TSKKKPJ10/TSKKKPJ10_proj.bp'
+local TSKULPJ23 = '/mods/TSK/effects/Entities/BasiliskNukeEffect05/BasiliskNukeEffect05_proj.bp'
 
 TSKALPJ09 = Class(NullShell) {
     PassData = function(self, Data)
@@ -103,7 +103,7 @@ TSKALPJ09 = Class(NullShell) {
 
         -- Create initial fireball dome effect
         local FireballDomeYOffset = -20
-        self:CreateProjectile('/mods/TSK/_assets/BrewLAN/effects/entities/TSKULPJ21/TSKULPJ21_proj.bp',0,FireballDomeYOffset,0,0,0,1)
+        self:CreateProjectile('/mods/TSK/effects/entities/tskulpj21/tskulpj21_proj.bp',0,FireballDomeYOffset,0,0,0,1)
         WaitSeconds(1.1)
 
         -- These include waits

@@ -4,7 +4,7 @@
 local DefaultProjectileFile = import('/lua/sim/defaultprojectiles.lua')
 local SingleBeamProjectile = DefaultProjectileFile.SingleBeamProjectile
 local Explosion = import('/lua/defaultexplosions.lua')
-local ModEffectTemplate = import('/mods/TSK/_assets/CSK/lua/FireSupportEffects.lua')
+local ModEffectTemplate = import('/mods/TSK/lua/csk/firesupporteffects.lua')
 
 TSKULPJ147 = Class(SingleBeamProjectile) {
 	
@@ -12,14 +12,14 @@ TSKULPJ147 = Class(SingleBeamProjectile) {
     FxImpactLand = ModEffectTemplate.TornadoEffects,
 	FxImpactNone = ModEffectTemplate.TornadoEffects,
     FxImpactProp = ModEffectTemplate.TornadoEffects,
-	BeamName = '/mods/TSK/_assets/CSK/effects/emitters/empty_exhaust_beam_emit.bp',
+	BeamName = '/mods/TSK/effects/emitters/empty_exhaust_beam_emit.bp',
     FxLandHitScale = 1.25,
     FxNoneHitScale = 1.25,
     FxPropHitScale = 1.25,
 
     FxTrails = {
-	'/mods/TSK/_assets/CSK/effects/emitters/tornado01_emit.bp', 
-    '/mods/TSK/_assets/CSK/effects/emitters/tornado02_emit.bp',
+	'/mods/TSK/effects/emitters/tornado01_emit.bp', 
+    '/mods/TSK/effects/emitters/tornado02_emit.bp',
 	},
 	
     FxTrailScale = 0.5,

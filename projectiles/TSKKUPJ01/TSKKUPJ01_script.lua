@@ -8,8 +8,8 @@
 local NullShell = import('/lua/sim/defaultprojectiles.lua').NullShell
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
 local Util = import('/lua/utilities.lua')
-local BasiliskNukeEffect04 = '/mods/TSK/_assets/BrewLAN/projectiles/TSKKKPJ10/TSKKKPJ10_proj.bp'
-local TSKULPJ23 = '/mods/TSK/_assets/BrewLAN/effects/Entities/TSKULPJ23/TSKULPJ23_proj.bp'
+local BasiliskNukeEffect04 = '/mods/TSK/projectiles/TSKKKPJ10/TSKKKPJ10_proj.bp'
+local TSKULPJ23 = '/mods/TSK/effects/Entities/BasiliskNukeEffect05/BasiliskNukeEffect05_proj.bp'
 
 TSKALPJ09 = Class(NullShell) {
     -- Create inner explosion plasma
@@ -51,7 +51,7 @@ TSKALPJ09 = Class(NullShell) {
 
         -- Create initial fireball dome effect
         local FireballDomeYOffset = -15
-        self:CreateProjectile('/mods/TSK/_assets/BrewLAN/effects/entities/TSKULPJ21/TSKULPJ21_proj.bp',0,FireballDomeYOffset,0,0,0,1)
+        self:CreateProjectile('/mods/TSK/effects/entities/tskulpj21/tskulpj21_proj.bp',0,FireballDomeYOffset,0,0,0,1)
 
         WaitSeconds(1.1)
 
@@ -186,7 +186,7 @@ TSKALPJ09 = Class(NullShell) {
         for i = 0, (sides-1) do
             local x = math.sin(i*angle) * OffsetMod
             local z = math.cos(i*angle) * OffsetMod
-            local proj = self:CreateProjectile('/mods/TSK/_assets/BrewLAN/effects/entities/TSKULPJ22/TSKULPJ22_proj.bp', x, HeightOffset, z, x, 0, z)
+            local proj = self:CreateProjectile('/mods/TSK/effects/entities/tskulpj22/tskulpj22_proj.bp', x, HeightOffset, z, x, 0, z)
                 :SetVelocity(velocity)
             table.insert(projectiles, proj)
         end

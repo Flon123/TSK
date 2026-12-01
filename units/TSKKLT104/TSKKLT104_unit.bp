@@ -295,7 +295,7 @@ UnitBlueprint {
             MuzzleSalvoSize = 1,
             MuzzleVelocity = 14,
             PrefersPrimaryWeaponTarget = true,
-            ProjectileId = '/mods/TSK/_assets/BrewLAN/projectiles/NapalmProjectile02/TSKULPJ62_proj.bp',
+            ProjectileId = '/mods/TSK/projectiles/TSKULPJ62/TSKULPJ62_proj.bp',
             ProjectilesPerOnFire = 1,
             RackBones = {
                 {

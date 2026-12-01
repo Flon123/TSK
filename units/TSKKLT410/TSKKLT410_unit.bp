@@ -103,7 +103,7 @@ UnitBlueprint {
         },
         AnimationDeath = {
             {
-                Animation = '/mods/TSK/_assets/BrewLAN/units/BRMT1BEETLE/BRMT1BEETLE_Death1.sca',
+                Animation = '/mods/TSK/units/TSKKLT410/TSKKLT410_Death1.sca',
                 AnimationRateMax = 1.47,
                 AnimationRateMin = 1.47,
                 Weight = 100,

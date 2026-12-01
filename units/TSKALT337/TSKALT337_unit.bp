@@ -421,7 +421,7 @@ UnitBlueprint {
             MuzzleSalvoDelay = 0,
             MuzzleSalvoSize = 1,
             MuzzleVelocity = 0,
-            ProjectileId = '/mods/TSK/_assets/CSK/effects/Entities/AeonDeath/TSKULPJ70/TSKULPJ70_proj.bp',
+            ProjectileId = '/mods/TSK/projectiles/TSKULPJ70/TSKULPJ70_proj.bp',
             RackBones = {
                 {
                     MuzzleBones = {

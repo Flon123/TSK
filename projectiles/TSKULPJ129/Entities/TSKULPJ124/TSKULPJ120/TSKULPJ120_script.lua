@@ -8,7 +8,7 @@
 #**  Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local EffectTemplate = import('/lua/EffectTemplates.lua')
-local ModEmtPath = '/mods/TSK/_assets/CSK/effects/emitters/'
+local ModEmtPath = '/mods/TSK/effects/emitters/'
 TSKULPJ120 = Class(import('/lua/sim/defaultprojectiles.lua').EmitterProjectile) {
 
 

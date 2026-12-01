@@ -67,7 +67,7 @@ UnitBlueprint {
             ImpactEffects = 'AeonShieldHit01',
             Mesh = '/mods/TSK/units/tskant402/tskant402_personalshield_mesh',
             MeshZ = '/mods/TSK/units/tskant402/tskant402_personalshieldz_mesh',
-            ImpactMesh = '/mods/TSK/_assets/BrewLAN/units/TSKANT402/TSKANT402_psimpact_',
+            ImpactMesh = '/mods/TSK/units/tskant401/tskant401_psimpact_',
             RegenAssistMult = 60,
             ShieldEnergyDrainRechargeTime = 5,
             ShieldMaxHealth = 727000,

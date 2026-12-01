@@ -1,7 +1,7 @@
 -- Nomads singularity effects entity
 
 local NullShell = import('/lua/sim/defaultprojectiles.lua').NullShell
-local CSKEffectTemplate = import('/mods/TSK/_assets/CSK/lua/FireSupportEffects.lua')
+local CSKEffectTemplate = import('/mods/TSK/lua/csk/firesupporteffects.lua')
 local EffectUtilities = import('/lua/EffectUtilities.lua')
 local Util = import('/lua/utilities.lua')
 local RandomFloat = Util.GetRandomFloat
@@ -73,7 +73,7 @@ TSKULPJ138 = Class(NullShell) {
     
     -- wreckages
     CreateWreckage = function(self)
-        local wreckBp = '/mods/TSK/_assets/CSK/effects/Entities/InstableTendiumLeftover/InstableTendiumLeftover_prop.bp'
+        local wreckBp = '/mods/TSK/effects/entities/instabletendiumleftover/instabletendiumleftover_prop.bp'
         local wreckScale = 1
 
         local pos = self:GetPosition()
@@ -321,7 +321,7 @@ TSKULPJ138 = Class(NullShell) {
 
     CloudsThread = function(self, bag, lifetime)
         -- creates the grey clouds moving in the hole
-        local projBp = '/mods/TSK/_assets/CSK/effects/entities/TSKULPJ114/TSKULPJ114_proj.bp'
+        local projBp = '/mods/TSK/effects/entities/tskulpj114/tskulpj114_proj.bp'
 
         local clouds = 2
         local angle = (2*math.pi) / clouds
@@ -353,7 +353,7 @@ TSKULPJ138 = Class(NullShell) {
 
     CloudsThread2 = function(self, bag, lifetime)
         -- creates the white clouds moving in the hole
-        local projBp = '/mods/TSK/_assets/CSK/effects/entities/TSKULPJ115/TSKULPJ115_proj.bp'
+        local projBp = '/mods/TSK/effects/entities/tskulpj115/tskulpj115_proj.bp'
 
         local clouds = 1
         local angle = (2*math.pi) / clouds
@@ -594,7 +594,7 @@ TSKULPJ138 = Class(NullShell) {
             return
         end
 
-        local projBp = '/mods/TSK/_assets/CSK/effects/entities/TSKULPJ116/TSKULPJ116_proj.bp'
+        local projBp = '/mods/TSK/effects/entities/tskulpj116/tskulpj116_proj.bp'
 
         local angle = (2*math.pi) / fireballs
         local velocity = 8

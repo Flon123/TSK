@@ -1,7 +1,7 @@
 #
 # Terran Napalm Carpet Bomb
 #
-local TShieldProjectile = import('/mods/TSK/_assets/BrewLAN/lua/cybranmodprojectiles.lua').TShieldProjectile
+local TShieldProjectile = import('/mods/TSK/lua/brewlan/cybranmodprojectiles.lua').TShieldProjectile
 
 TSKUUPJ10 = Class(TShieldProjectile) {
     OnImpact = function(self, TargetType, targetEntity)

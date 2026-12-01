@@ -11,8 +11,8 @@
 #****************************************************************************
 
 local AAirUnit = import('/lua/defaultunits.lua').AirUnit
-local AIFMediumArtilleryStrike = import('/mods/TSK/_assets/CSK/lua/FireSupportBarrages.lua').AIFMediumArtilleryStrike
-local ModeffectPath = '/mods/TSK/_assets/CSK/effects/emitters/'
+local AIFMediumArtilleryStrike = import('/mods/TSK/lua/csk/firesupportbarrages.lua').AIFMediumArtilleryStrike
+local ModeffectPath = '/mods/TSK/effects/emitters/'
 TSKAAT325 = Class(AAirUnit) {
 
     OnCreate = function(self)
@@ -48,7 +48,7 @@ TSKAAT325 = Class(AAirUnit) {
 						self.Effect7:Destroy()
 						CreateLightParticle( self, 0, self:GetArmy(), 6, 10, 'glow_03', 'ramp_white_01' ) 
 						self.Sphere = import('/lua/sim/Entity.lua').Entity()
-						SphereMesh = '/mods/TSK/_assets/CSK/units/Fire Support/Special/Aeon/TSKAAT325/Sphere01/Sphere01_mesh',
+						SphereMesh = '/mods/TSK/units/TSKAAT325/Sphere01/Sphere01_mesh',
 						self.Sphere:AttachBoneTo( -1, self, 0 )
 						self.Sphere:SetMesh(SphereMesh)
 						self.Sphere:SetDrawScale(3.0)

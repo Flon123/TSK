@@ -4,7 +4,7 @@
 local EmitterProjectile = import('/lua/sim/defaultprojectiles.lua').EmitterProjectile
 
 TSKULPJ73 = Class(EmitterProjectile) {
-    FxTrails = {'/mods/TSK/_assets/CSK/effects/emitters/aeon_blanket_smoke_01_emit.bp',},
+    FxTrails = {'/mods/TSK/effects/emitters/aeon_blanket_smoke_01_emit.bp',},
     FxTrailScale = 0.2,
     FxTrailOffset = 0,
 }

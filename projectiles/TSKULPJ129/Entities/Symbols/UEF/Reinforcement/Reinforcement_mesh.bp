@@ -3,8 +3,8 @@ MeshBlueprint {
         {
             MeshName = 'Reinforcement_lod0.scm',
             ShaderName = 'PhalanxEffect',
-            AlbedoName = '/mods/TSK/_assets/CSK/effects/Entities/Symbols/HologramTexture/Blue_Albedo.dds',
-            NormalsName = '/mods/TSK/_assets/CSK/effects/Entities/Symbols/HologramTexture/Hologram_Normals.dds',
+            AlbedoName = '/mods/TSK/effects/entities/symbols/hologramtexture/blue_albedo.dds',
+            NormalsName = '/mods/TSK/effects/entities/symbols/hologramtexture/hologram_normals.dds',
             LODCutoff = 200,
             
         },

@@ -7,7 +7,7 @@
 
 local AAirUnit = import('/lua/aeonunits.lua').AAirUnit
 local aWeapons = import('/lua/aeonweapons.lua')
-local WeaponsFile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsWeapons.lua')
+local WeaponsFile = import('/mods/TSK/lua/brewlan/blackopsweapons.lua')
 local AQuantumBeamGenerator = aWeapons.AQuantumBeamGenerator
 local AAAZealotMissileWeapon = aWeapons.AAAZealotMissileWeapon
 local AANDepthChargeBombWeapon = aWeapons.AANDepthChargeBombWeapon

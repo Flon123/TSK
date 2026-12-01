@@ -1,6 +1,6 @@
 -- Aeon Artillery Projectile
 
-local MGHeadshotProjectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').MGHeadshotProjectile
+local MGHeadshotProjectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').MGHeadshotProjectile
 
 TSKAKPJ01 = Class(MGHeadshotProjectile) {}
 

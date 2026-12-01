@@ -4,7 +4,7 @@
 local TNapalmCarpetBombProjectile = import('/lua/terranprojectiles.lua').TNapalmCarpetBombProjectile
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
 local EffectTemplate = import('/lua/EffectTemplates.lua')
-local CSKEffectTemplate = import('/mods/TSK/_assets/CSK/lua/FireSupportEffects.lua')
+local CSKEffectTemplate = import('/mods/TSK/lua/csk/firesupporteffects.lua')
 local EffectUtilities = import('/lua/EffectUtilities.lua')
 
 TSKULPJ110 = Class(TNapalmCarpetBombProjectile) {

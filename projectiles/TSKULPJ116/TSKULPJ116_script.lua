@@ -1,5 +1,5 @@
 local EmitterProjectile = import('/lua/sim/defaultprojectiles.lua').EmitterProjectile
-local CSKEffectTemplate = import('/mods/TSK/_assets/CSK/lua/FireSupportEffects.lua')
+local CSKEffectTemplate = import('/mods/TSK/lua/csk/firesupporteffects.lua')
 local Util = import('/lua/utilities.lua')
 local RandomFloat = Util.GetRandomFloat
 

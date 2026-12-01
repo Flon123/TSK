@@ -12,7 +12,7 @@ SDFHeavyQuarnonCannon01 = Class(SHeavyQuarnonCannon) {
     OnImpact = function(self, TargetType, TargetEntity)
         SHeavyQuarnonCannon.OnImpact(self, TargetType, TargetEntity)
         local FxFragEffect = EffectTemplate.SThunderStormCannonProjectileSplitFx
-        nukeProjectile = self:CreateProjectile('/mods/TSK/_assets/BrewLAN/projectiles/TSKSLPJ10/TSKSLPJ10_proj.bp', 0, 0, 0, nil, nil, nil)
+        nukeProjectile = self:CreateProjectile('/mods/TSK/projectiles/TSKSLPJ10/TSKSLPJ10_proj.bp', 0, 0, 0, nil, nil, nil)
         local pos = self:GetPosition()
         pos[2] = pos[2] + 4
         Warp(nukeProjectile, pos)

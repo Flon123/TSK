@@ -69,7 +69,7 @@ UnitBlueprint {
     },
     Description = '<LOC TSKKLT378_desc>Drop Supply Station',
     Display = {
-		AnimationActivate = '/mods/TSK/_assets/CSK/units/Drop Stuff/Cybran/Supply Station/TSKKLT378/TSKKLT378_aopen.sca',
+		AnimationActivate = '/mods/TSK/units/TSKKLT378/TSKKLT378_aopen.sca',
 	    Abilities = {
 			'Comes with 4 Booster (Nanite Clouds)',
             '<LOC ability_customizable>Customizable',
@@ -456,7 +456,7 @@ UnitBlueprint {
             Turreted = false,
             WeaponCategory = 'Missile',
             WeaponRepackTimeout = 3,
-            WeaponUnpackAnimation = '/mods/TSK/_assets/CSK/units/Drop Stuff/Cybran/Supply Station/TSKKLT378/TSKKLT378_launcher_aopen.sca',
+            WeaponUnpackAnimation = '/mods/TSK/units/TSKKLT378/TSKKLT378_launcher_aopen.sca',
             WeaponUnpackAnimationRate = 2,
             WeaponUnpacks = true,
         },
@@ -474,7 +474,7 @@ UnitBlueprint {
             MuzzleSalvoDelay = 0,
             MuzzleSalvoSize = 1,
             MuzzleVelocity = 0,
-            ProjectileId = '/mods/TSK/_assets/CSK/effects/Entities/CybranDeath/TSKULPJ70/TSKULPJ70_proj.bp',
+            ProjectileId = '/mods/TSK/projectiles/TSKULPJ70/TSKULPJ70_proj.bp',
             RackBones = {
                 {
                     MuzzleBones = {

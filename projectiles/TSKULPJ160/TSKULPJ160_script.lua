@@ -9,9 +9,9 @@ TSKULPJ160 = Class(CLOATacticalMissileProjectile) {
 	FxTrails = {
 	'/effects/emitters/nuke_munition_launch_trail_04_emit.bp',
 	'/effects/emitters/nuke_munition_launch_trail_06_emit.bp',
-    '/mods/TSK/_assets/CSK/effects/emitters/fire_trail_08_emit.bp',
+    '/mods/TSK/effects/emitters/fire_trail_08_emit.bp',
 	},
-	BeamName = '/mods/TSK/_assets/CSK/effects/emitters/empty_exhaust_beam_emit.bp',
+	BeamName = '/mods/TSK/effects/emitters/empty_exhaust_beam_emit.bp',
     FxImpactTrajectoryAligned = false,
     FxTrailOffset = 2,
     FxImpactUnit = Hit1,

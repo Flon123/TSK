@@ -7,7 +7,7 @@
 
 local AirTransport = import('/lua/defaultunits.lua').AirTransport
 local explosion = import('/lua/defaultexplosions.lua')
-local weaponfile2 = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsWeapons.lua')
+local weaponfile2 = import('/mods/TSK/lua/brewlan/blackopsweapons.lua')
 local MartyrHeavyMicrowaveLaserGenerator = weaponfile2.MartyrHeavyMicrowaveLaserGenerator
 local CIFMissileStrategicWeapon = import('/lua/cybranweapons.lua').CIFMissileStrategicWeapon
 local RedHeavyTurboLaserWeapon = weaponfile2.RedHeavyTurboLaserWeapon
@@ -148,7 +148,7 @@ TSKKAT403 = Class(AirTransport) {
                 '/effects/emitters/dirty_exhaust_smoke_01_emit.bp',
                 '/effects/emitters/dirty_exhaust_sparks_01_emit.bp',
             }
-            local ExhaustBeamLarge = '/mods/TSK/_assets/BrewLAN/effects/emitters/missile_exhaust_fire_beam_10_emit.bp'
+            local ExhaustBeamLarge = '/mods/TSK/effects/emitters/missile_exhaust_fire_beam_10_emit.bp'
             local ExhaustBeamSmall = '/effects/emitters/missile_exhaust_fire_beam_03_emit.bp'
             local army = self:GetArmy()
 

@@ -21,7 +21,7 @@ TSKULPJ44 = Class(NullShell) {
 
     EffectThread = function(self)
         -- Mesh effects
-        self.Plumeproj = self:CreateProjectile('/mods/TSK/_assets/BrewLAN/effects/GargEMPWarHead/TSKULPJ45_proj.bp')
+        self.Plumeproj = self:CreateProjectile('/mods/TSK/effects/gargempwarhead/tskulpj45_proj.bp')
 
         -- Emitter Effects
         self:ForkThread(self.EmitterEffectsThread, self.Plumeproj)

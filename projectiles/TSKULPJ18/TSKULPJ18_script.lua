@@ -7,7 +7,7 @@
 
 local NullShell = import('/lua/sim/defaultprojectiles.lua').NullShell
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
-local BlackOpsEffectTemplate = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsEffectTemplates.lua')
+local BlackOpsEffectTemplate = import('/mods/TSK/lua/brewlan/blackopseffecttemplates.lua')
 
 TSKULPJ17 = Class(NullShell) {
     NukeInnerRingDamage = 0,
@@ -22,7 +22,7 @@ TSKULPJ17 = Class(NullShell) {
     NukeMeshScale = 8.5725,
     PlumeVelocityScale = 0.1,
 
-    NormalEffects = {'/mods/TSK/_assets/BrewLAN/effects/emitters/artemis_warhead_01_emit.bp',},
+    NormalEffects = {'/mods/TSK/effects/emitters/artemis_warhead_01_emit.bp',},
     ArtemisCloudFlareEffects = BlackOpsEffectTemplate.ArtemisCloudFlareEffects01,
 
     PassData = function(self, Data)
@@ -135,11 +135,11 @@ TSKULPJ17 = Class(NullShell) {
         end
 
         CreateLightParticle(self, -1, army, 13, 3, 'beam_white_01', 'ramp_quantum_warhead_flash_01')
-        CreateEmitterAtEntity(self, army, '/mods/TSK/_assets/BrewLAN/effects/emitters/artemis_warhead_ring_01_emit.bp')
+        CreateEmitterAtEntity(self, army, '/mods/TSK/effects/emitters/artemis_warhead_ring_01_emit.bp')
     end,
 
     DistortionField = function(self)
-        local proj = self:CreateProjectile('/mods/TSK/_assets/BrewLAN/effects/ArtemisWarhead/TSKULPJ19_proj.bp')
+        local proj = self:CreateProjectile('/mods/TSK/effects/artemiswarhead/tskulpj19_proj.bp')
         local scale = proj:GetBlueprint().Display.UniformScale
 
         proj:SetScaleVelocity(0.123 * scale,0.123 * scale,0.123 * scale)

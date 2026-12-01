@@ -15,7 +15,7 @@ TSKUUPJ14 = Class(TIFMissileNuke) {
 
     OnCreate = function(self)
         TIFMissileNuke.OnCreate(self)
-        self.effectEntityPath = '/mods/TSK/_assets/BrewLAN/effects/Entities/TSKULPJ38/TSKULPJ38_proj.bp'
+        self.effectEntityPath = '/mods/TSK/effects/entities/tskulpj38/tskulpj38_proj.bp'
         self:LauncherCallbacks()
     end,
 

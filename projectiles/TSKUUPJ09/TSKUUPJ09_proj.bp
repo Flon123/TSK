@@ -34,8 +34,8 @@ ProjectileBlueprint {
         Mesh = {
             LODs = {
                 {
-                    AlbedoName = '/mods/TSK/_assets/BrewLAN/projectiles/TSKUUPJ09/TSKUUPJ09_albedo.dds',
-                    MeshName = '/mods/TSK/_assets/BrewLAN/projectiles/TSKUUPJ09/TSKUUPJ09_lod0.scm',
+                    AlbedoName = '/mods/TSK/projectiles/TSKUUPJ09/TSKUUPJ09_albedo.dds',
+                    MeshName = '/mods/TSK/projectiles/TSKUUPJ09/TSKUUPJ09_lod0.scm',
                     ShaderName = 'TMeshAlpha',
                 },
             },

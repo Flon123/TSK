@@ -1,7 +1,7 @@
 local DefaultProjectileFile = import("/lua/sim/defaultprojectiles.lua")
-local ModEffectTemplate = import('/mods/TSK/_assets/CSK/lua/FireSupportEffects.lua')
+local ModEffectTemplate = import('/mods/TSK/lua/csk/firesupporteffects.lua')
 local SingleBeamProjectile = DefaultProjectileFile.SingleBeamProjectile
-local TSKULPJ138 = '/mods/TSK/_assets/CSK/effects/Entities/TSKULPJ138/TSKULPJ138_proj.bp'
+local TSKULPJ138 = '/mods/TSK/effects/entities/tskulpj138/tskulpj138_proj.bp'
 TSKALPJ13 = Class(SingleBeamProjectile) {
 	
 	PolyTrail = ModEffectTemplate.ATeniumPolytrail01,

@@ -1,5 +1,5 @@
 local DefaultProjectileFile = import("/lua/sim/defaultprojectiles.lua")
-local ModEffectTemplate = import('/mods/TSK/_assets/CSK/lua/FireSupportEffects.lua')
+local ModEffectTemplate = import('/mods/TSK/lua/csk/firesupporteffects.lua')
 local SingleBeamProjectile = DefaultProjectileFile.SingleBeamProjectile
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
@@ -19,7 +19,7 @@ TSKULPJ135 = Class(SingleBeamProjectile) {
  OnImpact = function(self, TargetType, TargetEntity) 
         
         local FxFragEffect = EffectTemplate.TFragmentationSensorShellFrag 
-        local ChildProjectileBP = '/mods/TSK/_assets/CSK/projectiles/TSKASPJ01/TSKASPJ01_proj.bp'  
+        local ChildProjectileBP = '/mods/TSK/projectiles/TSKASPJ01/TSKASPJ01_proj.bp'  
               
         
         # Split effects

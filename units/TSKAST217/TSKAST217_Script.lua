@@ -11,9 +11,9 @@ local AEnergyCreationUnit = import('/lua/aeonunits.lua').AEnergyCreationUnit
 
 TSKAST217 = Class(AEnergyCreationUnit) {
     ProductionEffects = {
-	'/mods/TSK/_assets/BrewLAN/effects/emitters/illuminate_researchstation_02_emit.bp',
-	'/mods/TSK/_assets/BrewLAN/effects/emitters/illuminate_researchstation_03_emit.bp',
-	'/mods/TSK/_assets/BrewLAN/effects/emitters/illuminate_researchstation_04_emit.bp',
+	'/mods/TSK/effects/emitters/brewlan/illuminate_researchstation_02_emit.bp',
+	'/mods/TSK/effects/emitters/brewlan/illuminate_researchstation_03_emit.bp',
+	'/mods/TSK/effects/emitters/brewlan/illuminate_researchstation_04_emit.bp',
     },
 
     OnStopBeingBuilt = function(self, builder, layer)

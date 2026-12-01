@@ -10,7 +10,7 @@
 
 local NullShell = import('/lua/sim/defaultprojectiles.lua').NullShell
 local EffectTemplate = import('/lua/EffectTemplates.lua')
-local ModEffectTemplate = import('/mods/TSK/_assets/CSK/lua/FireSupportEffects.lua')
+local ModEffectTemplate = import('/mods/TSK/lua/csk/firesupporteffects.lua')
 local Util = import('/lua/utilities.lua')
 local RandomFloat = Util.GetRandomFloat
 
@@ -59,7 +59,7 @@ TSKULPJ70 = Class(NullShell) {
         
         # Create projectile that controls plume effects
         local PlumeEffectYOffset = -0.25
-        self:CreateProjectile('/mods/TSK/_assets/CSK/effects/Entities/AeonDeath/TSKULPJ66/TSKULPJ66_proj.bp',0,PlumeEffectYOffset,0,0,0,0)        
+        self:CreateProjectile('/mods/TSK/effects/entities/aeondeath/tskulpj66/tskulpj66_proj.bp',0,PlumeEffectYOffset,0,0,0,0)        
         
         
         for k, v in ModEffectTemplate.ANukeRings02 do
@@ -97,7 +97,7 @@ TSKULPJ70 = Class(NullShell) {
         for i = 0, (sides-1) do
             local x = math.sin(i*angle) * OffsetMod
             local z = math.cos(i*angle) * OffsetMod
-            local proj = self:CreateProjectile('/mods/TSK/_assets/CSK/effects/Entities/AeonDeath/TSKULPJ67/TSKULPJ67_proj.bp', x, HeightOffset, z, x, 0, z)
+            local proj = self:CreateProjectile('/mods/TSK/effects/entities/aeondeath/tskulpj67/tskulpj67_proj.bp', x, HeightOffset, z, x, 0, z)
                 :SetVelocity(velocity)
             table.insert(projectiles, proj)
         end   

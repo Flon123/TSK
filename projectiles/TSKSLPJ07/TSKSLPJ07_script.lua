@@ -6,7 +6,7 @@
 -------------------------------------------------------------------------------------------------
 
 local SLaanseTacticalMissile = import('/lua/seraphimprojectiles.lua').SLaanseTacticalMissile
-local BlackOpsEffectTemplate = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsEffectTemplates.lua')
+local BlackOpsEffectTemplate = import('/mods/TSK/lua/brewlan/blackopseffecttemplates.lua')
 
 SIFLaanseTacticalMissile04 = Class(SLaanseTacticalMissile) {
     FxImpactUnit = BlackOpsEffectTemplate.MGHeadshotHit01,

@@ -6,26 +6,26 @@
 -----------------------------------------------------------------
 
 local AWalkingLandUnit = import('/lua/aeonunits.lua').AWalkingLandUnit
-local WeaponsFile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsWeapons.lua')
+local WeaponsFile = import('/mods/TSK/lua/brewlan/blackopsweapons.lua')
 local GoldenLaserGenerator = WeaponsFile.GoldenLaserGenerator
 local cWeapons = import('/lua/cybranweapons.lua')
 local CDFLaserHeavyWeapon = cWeapons.CDFLaserHeavyWeapon
 local explosion = import('/lua/defaultexplosions.lua')
-local BlackOpsEffectTemplate = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsEffectTemplates.lua')
+local BlackOpsEffectTemplate = import('/mods/TSK/lua/brewlan/blackopseffecttemplates.lua')
 
 TSKALT407 = Class(AWalkingLandUnit) {
     ChargeEffects01 = {
-        '/mods/TSK/_assets/BrewLAN/effects/emitters/g_laser_flash_01_emit.bp',
-        '/mods/TSK/_assets/BrewLAN/effects/emitters/g_laser_muzzle_01_emit.bp',
+        '/mods/TSK/effects/emitters/brewlan/g_laser_flash_01_emit.bp',
+        '/mods/TSK/effects/emitters/g_laser_muzzle_01_emit.bp',
     },
 
     ChargeEffects02 = {
-        '/mods/TSK/_assets/BrewLAN/effects/emitters/g_laser_charge_01_emit.bp',
+        '/mods/TSK/effects/emitters/brewlan/g_laser_charge_01_emit.bp',
     },
 
     ChargeEffects03 = {
-        '/mods/TSK/_assets/BrewLAN/effects/emitters/g_laser_flash_01_emit.bp',
-        '/mods/TSK/_assets/BrewLAN/effects/emitters/g_laser_muzzle_01_emit.bp',
+        '/mods/TSK/effects/emitters/brewlan/g_laser_flash_01_emit.bp',
+        '/mods/TSK/effects/emitters/g_laser_muzzle_01_emit.bp',
     },
 
     Weapons = {
@@ -110,9 +110,9 @@ TSKALT407 = Class(AWalkingLandUnit) {
                 end
             self.MaelstromEffects01 = {}
         end
-        table.insert(self.MaelstromEffects01, CreateAttachedEmitter(self, 'Spinner_Rack', self:GetArmy(), '/mods/TSK/_assets/BrewLAN/effects/emitters/inqu_glow_effect03.bp'):ScaleEmitter(0.7):OffsetEmitter(0, -2.1, 0))
-        table.insert(self.MaelstromEffects01, CreateAttachedEmitter(self, 'Spinner_Rack', self:GetArmy(), '/mods/TSK/_assets/BrewLAN/effects/emitters/inqu_glow_effect01.bp'):ScaleEmitter(3):OffsetEmitter(0, 0, 0))
-        table.insert(self.MaelstromEffects01, CreateAttachedEmitter(self, 'Spinner_Rack', self:GetArmy(), '/mods/TSK/_assets/BrewLAN/effects/emitters/inqu_glow_effect02.bp'):ScaleEmitter(3):OffsetEmitter(0, 0, 0))
+        table.insert(self.MaelstromEffects01, CreateAttachedEmitter(self, 'Spinner_Rack', self:GetArmy(), '/mods/TSK/effects/emitters/inqu_glow_effect03.bp'):ScaleEmitter(0.7):OffsetEmitter(0, -2.1, 0))
+        table.insert(self.MaelstromEffects01, CreateAttachedEmitter(self, 'Spinner_Rack', self:GetArmy(), '/mods/TSK/effects/emitters/inqu_glow_effect01.bp'):ScaleEmitter(3):OffsetEmitter(0, 0, 0))
+        table.insert(self.MaelstromEffects01, CreateAttachedEmitter(self, 'Spinner_Rack', self:GetArmy(), '/mods/TSK/effects/emitters/brewlan/inqu_glow_effect02.bp'):ScaleEmitter(3):OffsetEmitter(0, 0, 0))
     end,
 
     OnKilled = function(self, instigator, type, overkillRatio)
@@ -151,7 +151,7 @@ TSKALT407 = Class(AWalkingLandUnit) {
             WaitFor(self.DeathAnimManip)
         end
 
-        self:CreateProjectileAtBone('/mods/TSK/_assets/BrewLAN/effects/entities/TSKSLPJ06/TSKSLPJ06_proj.bp', 'Body'):SetCollision(false)
+        self:CreateProjectileAtBone('/mods/TSK/projectiles/TSKSLPJ06/TSKSLPJ06_proj.bp', 'Body'):SetCollision(false)
 
         local bp = self:GetBlueprint()
         for i, numWeapons in bp.Weapon do

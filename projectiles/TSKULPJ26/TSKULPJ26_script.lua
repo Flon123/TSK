@@ -1,5 +1,5 @@
 -- Terran Anti Air Missile
-local CitadelHVM01Projectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').CitadelHVM01Projectile
+local CitadelHVM01Projectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').CitadelHVM01Projectile
 
 TSKULPJ26 = Class(CitadelHVM01Projectile) {
     OnImpact = function(self, TargetType, TargetEntity)

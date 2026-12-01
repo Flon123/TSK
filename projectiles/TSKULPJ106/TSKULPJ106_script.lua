@@ -3,7 +3,7 @@
 local NullShell = import("/lua/sim/defaultprojectiles.lua").NullShell
 local Util = import('/lua/utilities.lua')
 local RandomFloat = Util.GetRandomFloat
-local ModeffectPath = '/mods/TSK/_assets/CSK/effects/emitters/'
+local ModeffectPath = '/mods/TSK/effects/emitters/'
 
 TSKULPJ106 = Class(NullShell) {
 

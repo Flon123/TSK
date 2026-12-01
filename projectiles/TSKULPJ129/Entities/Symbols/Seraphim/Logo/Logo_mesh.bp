@@ -3,8 +3,8 @@ MeshBlueprint {
         {
             MeshName = 'Logo_lod0.scm',
             ShaderName = 'PhalanxEffect',
-            AlbedoName = '/mods/TSK/_assets/CSK/effects/Entities/Symbols/HologramTexture/White_Albedo.dds',
-            NormalsName = '/mods/TSK/_assets/CSK/effects/Entities/Symbols/HologramTexture/Hologram_Normals.dds',
+            AlbedoName = '/mods/TSK/effects/entities/symbols/hologramtexture/white_albedo.dds',
+            NormalsName = '/mods/TSK/effects/entities/symbols/hologramtexture/hologram_normals.dds',
             LODCutoff = 600,
             
         },

@@ -15,7 +15,7 @@ TSKKLT221 = Class(StructureUnit) {
         StructureUnit.OnStopBeingBuilt(self,builder,layer)
 		self.Entity = import('/lua/sim/Entity.lua').Entity({Owner = self,})
         self.Entity:AttachBoneTo( -1, self, 'Spinner' )
-        self.Entity:SetMesh('/mods/TSK/_assets/CSK/effects/entities/Symbols/Cybran/Reinforcement/Reinforcement_mesh')
+        self.Entity:SetMesh('/mods/TSK/projectiles/TSKULPJ129/Entities/Symbols/Cybran/Reinforcement/Reinforcement_mesh')
         self.Entity:SetDrawScale(0.25)
         self.Entity:SetVizToAllies('Intel')
         self.Entity:SetVizToNeutrals('Intel')

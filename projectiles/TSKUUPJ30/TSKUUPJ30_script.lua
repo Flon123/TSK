@@ -3,7 +3,7 @@
 #
 local TIFMissileNuke = import('/lua/terranprojectiles.lua').TMissileCruiseProjectile
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
-local ModEffectTemplate = '/mods/TSK/_assets/CSK/lua/FireSupportEffects.lua'
+local ModEffectTemplate = '/mods/TSK/lua/csk/firesupporteffects.lua'
 
 TSKUUPJ30 = Class(TIFMissileNuke) {
 
@@ -20,7 +20,7 @@ TSKUUPJ30 = Class(TIFMissileNuke) {
                      '/effects/emitters/nuke_munition_launch_trail_06_emit.bp',
     },
 	
-	PolyTrail = '/mods/TSK/_assets/CSK/effects/emitters/empty_trail_emit.bp',
+	PolyTrail = '/mods/TSK/effects/emitters/empty_trail_emit.bp',
     
     OnImpact = function(self, TargetType, TargetEntity)
         if not TargetEntity or not EntityCategoryContains(categories.PROJECTILE, TargetEntity) then

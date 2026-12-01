@@ -5,7 +5,7 @@
 -- Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
 -------------------------------------------------------------------
 
-local XCannonProjectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').XCannonProjectile
+local XCannonProjectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').XCannonProjectile
 
 TSKKLPJ16 = Class(XCannonProjectile) {
     OnImpact = function(self, TargetType, TargetEntity)

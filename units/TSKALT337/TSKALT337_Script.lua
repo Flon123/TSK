@@ -12,7 +12,7 @@ local ALandUnit = import('/lua/defaultunits.lua').ConstructionUnit
 local EffectUtils = import('/lua/effectutilities.lua')
 local Explosion = import("/lua/defaultexplosions.lua")
 local Effects = import('/lua/effecttemplates.lua')
-local ModeffectPath = '/mods/TSK/_assets/CSK/effects/emitters/'
+local ModeffectPath = '/mods/TSK/effects/emitters/'
 local Buff = import('/lua/sim/Buff.lua')
 local AIUtils = import('/lua/ai/aiutilities.lua')
 local CreateAeonCommanderBuildingEffects = import('/lua/EffectUtilities.lua').CreateAeonCommanderBuildingEffects
@@ -151,7 +151,7 @@ TSKALT337 = Class(ALandUnit) {
 		if number == 0 then
 		self.OpenAnimManip = CreateAnimator(self)
         self.Trash:Add(self.OpenAnimManip)
-        self.OpenAnimManip:PlayAnim('/mods/TSK/_assets/CSK/units/Drop Stuff/Aeon/Supply Station/TSKALT337/TSKALT337_activate.sca', false):SetRate(1)
+        self.OpenAnimManip:PlayAnim('/mods/TSK/units/TSKALT337/TSKALT337_activate.sca', false):SetRate(1)
 		self.Effect1 = CreateAttachedEmitter(self,'Gravity_Effect',self:GetArmy(), ModeffectPath .. 'aeon_Ring_01_emit.bp'):ScaleEmitter(0.65)
 		self.Effect2 = CreateAttachedEmitter(self,'Gravity_Effect',self:GetArmy(), ModeffectPath .. 'aeon_Ring_02_emit.bp'):ScaleEmitter(0.65)
 		self.Effect3 = CreateAttachedEmitter(self,'Gravity_Effect',self:GetArmy(), '/effects/emitters/aeon_t1power_ambient_02_emit.bp'):ScaleEmitter(0.65)
@@ -557,7 +557,7 @@ TSKALT337 = Class(ALandUnit) {
 		--self.Effect1 = CreateAttachedEmitter(self,'C',self:GetArmy(), ModeffectPath .. 'aeon_stargate_splash_01_emit.bp'):ScaleEmitter(0.45)
 		self.GateEffectEntity = import('/lua/sim/Entity.lua').Entity()
 		self.GateEffectEntity:AttachBoneTo(-1, self,'C')
-		self.GateEffectEntity:SetMesh('/mods/TSK/_assets/CSK/units/Drop Stuff/Aeon/Supply Station/TSKALT337/Effect/Effect_Mesh')
+		self.GateEffectEntity:SetMesh('/mods/TSK/units/TSKALT336/Effect/Effect_Mesh')
 		self.GateEffectEntity:SetDrawScale(0.4)
 		self.GateEffectEntity:SetVizToAllies('Intel')
 		self.GateEffectEntity:SetVizToNeutrals('Intel')

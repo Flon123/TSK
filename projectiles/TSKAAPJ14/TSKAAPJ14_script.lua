@@ -1,6 +1,6 @@
 -- Aeon Artillery Projectile
 
-local WraithProjectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').WraithProjectile
+local WraithProjectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').WraithProjectile
 
 AIFSonanceShell01 = Class(WraithProjectile) {}
 

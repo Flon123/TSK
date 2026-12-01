@@ -12,7 +12,7 @@ local CLandUnit = import('/lua/defaultunits.lua').MobileUnit
 local CDFHeavyMicrowaveLaserGeneratorCom = import('/lua/cybranweapons.lua').CDFHeavyMicrowaveLaserGeneratorCom
 local EffectUtils = import('/lua/effectutilities.lua')
 local Effects = import('/lua/effecttemplates.lua')
-local ModeffectPath = '/mods/TSK/_assets/CSK/effects/emitters/'
+local ModeffectPath = '/mods/TSK/effects/emitters/'
 local CreateCybranBuildBeams = EffectUtils.CreateCybranBuildBeams
 
 TSKKLT377 = Class(CLandUnit) {

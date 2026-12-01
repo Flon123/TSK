@@ -6,7 +6,7 @@
 ---------------------------------------------------------------------------------------------
 
 TSKULPJ47 = Class(import('/lua/sim/defaultprojectiles.lua').EmitterProjectile) {
-    FxTrails = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsEffectTemplates.lua').GoldLaserBombHitRingProjectileFxTrails03,
+    FxTrails = import('/mods/TSK/lua/brewlan/blackopseffecttemplates.lua').GoldLaserBombHitRingProjectileFxTrails03,
 }
 
 TypeClass = TSKULPJ47

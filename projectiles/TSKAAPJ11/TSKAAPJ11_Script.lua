@@ -5,7 +5,7 @@
 -- Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
 -----------------------------------------------------------------
 
-local GoldAAProjectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').GoldAAProjectile
+local GoldAAProjectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').GoldAAProjectile
 
 TSKAAPJ11 = Class(GoldAAProjectile) {}
 

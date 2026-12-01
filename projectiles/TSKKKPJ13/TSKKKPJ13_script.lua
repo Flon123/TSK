@@ -8,6 +8,6 @@
 #**  Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
-TSKKKPJ13 = Class(import('/mods/TSK/_assets/CSK/lua/CSKProjectiles.lua').CExperimentalDisintegratorPulseLaser) {
+TSKKKPJ13 = Class(import('/mods/TSK/lua/csk/cskprojectiles.lua').CExperimentalDisintegratorPulseLaser) {
 }
 TypeClass = TSKKKPJ13

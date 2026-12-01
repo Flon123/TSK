@@ -1,17 +1,17 @@
 local Projectile = import('/lua/terranprojectiles.lua').TArtilleryProjectilePolytrail
 local Hit1 = import('/lua/EffectTemplates.lua').ExplosionEffectsLrg02
-local ModEffectTemplate = import('/mods/TSK/_assets/CSK/lua/FireSupportEffects.lua')
-local Modpath = '/mods/TSK/_assets/CSK/effects/emitters/'
+local ModEffectTemplate = import('/mods/TSK/lua/csk/firesupporteffects.lua')
+local Modpath = '/mods/TSK/effects/emitters/'
 TSKKAPJ09 = Class(Projectile) {
 
     FxTrails = {
-	'/mods/TSK/_assets/CSK/effects/emitters/ion_cannon_fxtrail_01_emit.bp',
-	'/mods/TSK/_assets/CSK/effects/emitters/ion_cannon_fxtrail_02_emit.bp',
-	'/mods/TSK/_assets/CSK/effects/emitters/ion_cannon_fxtrail_03_emit.bp',
+	'/mods/TSK/effects/emitters/ion_cannon_fxtrail_01_emit.bp',
+	'/mods/TSK/effects/emitters/ion_cannon_fxtrail_02_emit.bp',
+	'/mods/TSK/effects/emitters/ion_cannon_fxtrail_03_emit.bp',
 	},
-	BeamName = '/mods/TSK/_assets/CSK/effects/emitters/empty_exhaust_beam_emit.bp',
+	BeamName = '/mods/TSK/effects/emitters/empty_exhaust_beam_emit.bp',
     FxImpactTrajectoryAligned = false,
-    PolyTrail = '/mods/TSK/_assets/CSK/effects/emitters/empty_trail_emit.bp',
+    PolyTrail = '/mods/TSK/effects/emitters/empty_trail_emit.bp',
     FxTrailOffset = 0,
     FxImpactUnit = Hit1,
     FxImpactLand = Hit1,
@@ -81,7 +81,7 @@ TSKKAPJ09 = Class(Projectile) {
     OnImpact = function(self, impactType, targetEntity)
 	    Projectile.OnImpact(self, impactType, targetEntity)
         local pos = self:GetPosition()
-        --self:CreateProjectile('/mods/TSK/_assets/CSK/effects/entities/TSKULPJ88/TSKULPJ88_proj.bp', 0, 0, 0, 0, 0, 1)
+        --self:CreateProjectile('/mods/TSK/effects/entities/tskulpj88/tskulpj88_proj.bp', 0, 0, 0, 0, 0, 1)
 		if impactType == 'Terrain' then
             CreateSplat(
                 pos,

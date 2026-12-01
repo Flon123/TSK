@@ -5,8 +5,8 @@ ProjectileBlueprint {
                 {
                     MeshName = '/effects/Entities/Sphere01/Sphere01_lod0.scm',
                     ShaderName = 'NukeUEF',
-                    AlbedoName = '/mods/TSK/_assets/BrewLAN/effects/Entities/TSKULPJ21/BLUECybranNukeEffect01_albedo.dds',
-                    NormalsName = '/mods/TSK/_assets/BrewLAN/effects/Entities/TSKULPJ21/TSKULPJ21_normals.dds',
+                    AlbedoName = '/mods/TSK/effects/entities/tskulpj21/bluecybrannukeeffect01_albedo.dds',
+                    NormalsName = '/mods/TSK/effects/entities/tskulpj21/tskulpj21_normals.dds',
                     LODCutoff = 1000.0,
                 },
             },

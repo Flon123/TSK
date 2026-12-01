@@ -5,6 +5,6 @@
 -- Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
 -----------------------------------------------------------------------------------------
 
-TSKSLPJ08 = Class(import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').SOmegaCannonOverCharge) {}
+TSKSLPJ08 = Class(import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').SOmegaCannonOverCharge) {}
 
 TypeClass = TSKSLPJ08

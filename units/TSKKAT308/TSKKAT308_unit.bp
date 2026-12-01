@@ -144,7 +144,7 @@ UnitBlueprint {
 			WalkEnd = '/mods/TSK/units/TSKKAT308/TSKKAT308_AWings.sca',
 			TotalFly = {Animation = '/mods/TSK/units/TSKKAT308/TSKKAT308_AWings.sca', Rate = 2.0},
         },
-		AnimationLand = '/mods/TSK/_assets/BrewLAN/units/Cybran/Air/TSKKAT308/TSKKAT308_Aland.sca',
+		AnimationLand = '/mods/TSK/units/TSKKAT308/TSKKAT308_Aland.sca',
         AnimationTakeOff = '/mods/TSK/units/TSKKAT308/TSKKAT308_Atakeoff.sca',
         LayerChangeEffects = {
             AirLand = {

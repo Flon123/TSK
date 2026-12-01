@@ -19,7 +19,7 @@ TSKULPJ159 = Class(SingleBeamProjectile) {
 	
     
 	
-	BeamName = '/mods/TSK/_assets/CSK/effects/emitters/empty_exhaust_beam_emit.bp',
+	BeamName = '/mods/TSK/effects/emitters/empty_exhaust_beam_emit.bp',
 
 	
 	

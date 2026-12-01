@@ -77,8 +77,8 @@ TSKALT408 = Class(AHoverLandUnit) {
                 end
             self.MaelstromEffects01 = {}
         end
-            table.insert(self.MaelstromEffects01, CreateAttachedEmitter(self, 'Maelstrom', self:GetArmy(), '/mods/TSK/_assets/BrewLAN/effects/emitters/genmaelstrom_aura_01_emit.bp'):ScaleEmitter(1):OffsetEmitter(0, -2, 0))
-            table.insert(self.MaelstromEffects01, CreateAttachedEmitter(self, 'Maelstrom', self:GetArmy(), '/mods/TSK/_assets/BrewLAN/effects/emitters/genmaelstrom_aura_02_emit.bp'):ScaleEmitter(1):OffsetEmitter(0, -2.75, 0))
+            table.insert(self.MaelstromEffects01, CreateAttachedEmitter(self, 'Maelstrom', self:GetArmy(), '/mods/TSK/effects/emitters/genmaelstrom_aura_01_emit.bp'):ScaleEmitter(1):OffsetEmitter(0, -2, 0))
+            table.insert(self.MaelstromEffects01, CreateAttachedEmitter(self, 'Maelstrom', self:GetArmy(), '/mods/TSK/effects/emitters/genmaelstrom_aura_02_emit.bp'):ScaleEmitter(1):OffsetEmitter(0, -2.75, 0))
             table.insert(self.MaelstromEffects01, CreateAttachedEmitter(self, 'Effect01', self:GetArmy(), '/effects/emitters/seraphim_being_built_ambient_02_emit.bp'):ScaleEmitter(0.35):OffsetEmitter(0, -0.05, 0))
             table.insert(self.MaelstromEffects01, CreateAttachedEmitter(self, 'Effect01', self:GetArmy(), '/effects/emitters/seraphim_being_built_ambient_03_emit.bp'):ScaleEmitter(0.35):OffsetEmitter(0, -0.05, 0))
             table.insert(self.MaelstromEffects01, CreateAttachedEmitter(self, 'Effect01', self:GetArmy(), '/effects/emitters/seraphim_being_built_ambient_04_emit.bp'):ScaleEmitter(0.35):OffsetEmitter(0, -0.05, 0))

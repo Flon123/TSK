@@ -9,7 +9,7 @@
 #****************************************************************************
 
 local NullShell = import('/lua/sim/defaultprojectiles.lua').NullShell
-local ModEffectTemplate = import('/mods/TSK/_assets/CSK/lua/FireSupportEffects.lua')
+local ModEffectTemplate = import('/mods/TSK/lua/csk/firesupporteffects.lua')
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 local Util = import('/lua/utilities.lua')
 local RandomFloat = Util.GetRandomFloat
@@ -55,7 +55,7 @@ OnCreate = function(self)
         
         # Create projectile that controls plume effects
         local PlumeEffectYOffset = -0.25
-        self:CreateProjectile('/mods/TSK/_assets/CSK/effects/Entities/SeraphimDeath/TSKULPJ66/TSKULPJ66_proj.bp',0,PlumeEffectYOffset,0,0,0,1)        
+        self:CreateProjectile('/mods/TSK/effects/entities/seraphimdeath/tskulpj66/tskulpj66_proj.bp',0,PlumeEffectYOffset,0,0,0,1)        
         
         
         for k, v in ModEffectTemplate.SNukeRings01 do
@@ -84,7 +84,7 @@ OnCreate = function(self)
         for i = 0, (sides-1) do
             local X = math.sin(i*angle)
             local Z = math.cos(i*angle)
-            self:CreateProjectile('/mods/TSK/_assets/CSK/effects/Entities/SeraphimDeath/TSKULPJ72/TSKULPJ72_proj.bp', X * OffsetMod , 0.25, Z * OffsetMod, X, 0, Z)
+            self:CreateProjectile('/mods/TSK/effects/entities/seraphimdeath/tskulpj72/tskulpj72_proj.bp', X * OffsetMod , 0.25, Z * OffsetMod, X, 0, Z)
                 :SetVelocity(velocity):SetAcceleration(-0.25)
         end   
     end,  
@@ -99,7 +99,7 @@ OnCreate = function(self)
         for i = 0, (sides-1) do
             local X = math.sin(i*angle)
             local Z = math.cos(i*angle)
-            local proj =  self:CreateProjectile('/mods/TSK/_assets/CSK/effects/Entities/SeraphimDeath/TSKULPJ73/TSKULPJ73_proj.bp', X * OffsetMod , 0.5, Z * OffsetMod, X, 0, Z)
+            local proj =  self:CreateProjectile('/mods/TSK/effects/entities/seraphimdeath/tskulpj73/tskulpj73_proj.bp', X * OffsetMod , 0.5, Z * OffsetMod, X, 0, Z)
                 :SetVelocity(velocity)
             table.insert( projectiles, proj )
         end  
@@ -123,7 +123,7 @@ OnCreate = function(self)
         for i = 0, (sides-1) do
             local x = math.sin(i*angle) * OffsetMod
             local z = math.cos(i*angle) * OffsetMod
-            local proj = self:CreateProjectile('/mods/TSK/_assets/CSK/effects/Entities/SeraphimDeath/TSKULPJ67/TSKULPJ67_proj.bp', x, HeightOffset, z, x, 0, z)
+            local proj = self:CreateProjectile('/mods/TSK/effects/entities/seraphimdeath/tskulpj67/tskulpj67_proj.bp', x, HeightOffset, z, x, 0, z)
                 :SetVelocity(velocity)
             table.insert(projectiles, proj)
         end   
@@ -167,7 +167,7 @@ OnCreate = function(self)
 			local x = math.sin(i*angle+RandomFloat(-angle/2, angle/4)) * magnitude
 			local z = math.cos(i*angle+RandomFloat(-angle/2, angle/4)) * magnitude
 			local velocity = RandomFloat( 1, 3 ) * 0.5
-			self:CreateProjectile('/mods/TSK/_assets/CSK/effects/Entities/SeraphimDeath/TSKULPJ69/TSKULPJ69_proj.bp', x, RandomFloat(outer_lower_height, outer_upper_height), z, x, 0, z)
+			self:CreateProjectile('/mods/TSK/effects/entities/seraphimdeath/tskulpj69/tskulpj69_proj.bp', x, RandomFloat(outer_lower_height, outer_upper_height), z, x, 0, z)
 				:SetVelocity(x * velocity, 0, z * velocity)
 		end 
     end,

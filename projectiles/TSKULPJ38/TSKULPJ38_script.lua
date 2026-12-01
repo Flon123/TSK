@@ -1,6 +1,6 @@
 --****************************************************************************
 --**
---**  File     :  /mods/TSK/_assets/BrewLAN/effects/Entities/EXBillyEffectController01/EXBillyEffectController01_script.lua
+--**  File     :  /mods/TSK/projectiles/TSKULPJ38/TSKULPJ38_script.lua
 --**  Author(s):  Gordon Duclos
 --**
 --**  Summary  :  Nuclear explosion script
@@ -105,11 +105,11 @@ TSKULPJ38 = Class(NullShell) {
 
         -- Create initial fireball dome effect
         local FireballDomeYOffset = -0.5-- Exavier Modified Offset
-        self:CreateProjectile('/mods/TSK/_assets/BrewLAN/effects/Entities/TSKULPJ33/TSKULPJ33_proj.bp',0,FireballDomeYOffset,0,0,0,1)
+        self:CreateProjectile('/mods/TSK/effects/entities/tskulpj33/tskulpj33_proj.bp',0,FireballDomeYOffset,0,0,0,1)
 
         -- Create projectile that controls plume effects
         local PlumeEffectYOffset = -0.25
-        self:CreateProjectile('/mods/TSK/_assets/BrewLAN/effects/Entities/TSKULPJ34/TSKULPJ34_proj.bp',0,PlumeEffectYOffset,0,0,0,1)
+        self:CreateProjectile('/mods/TSK/effects/entities/tskulpj34/tskulpj34_proj.bp',0,PlumeEffectYOffset,0,0,0,1)
 
 
         for k, v in EffectTemplate.TNukeRings01 do
@@ -141,7 +141,7 @@ TSKULPJ38 = Class(NullShell) {
         for i = 0, (sides-1) do
             local X = math.sin(i*angle)
             local Z = math.cos(i*angle)
-            self:CreateProjectile('/mods/TSK/_assets/BrewLAN/effects/Entities/TSKULPJ40/TSKULPJ40_proj.bp', X * OffsetMod , 0.25, Z * OffsetMod, X, 0, Z)
+            self:CreateProjectile('/mods/TSK/effects/entities/tskulpj40/tskulpj40_proj.bp', X * OffsetMod , 0.25, Z * OffsetMod, X, 0, Z)
                 :SetVelocity(velocity):SetAcceleration(-0.25)-- Exavier Modified Acceleration
         end
     end,
@@ -156,7 +156,7 @@ TSKULPJ38 = Class(NullShell) {
         for i = 0, (sides-1) do
             local X = math.sin(i*angle)
             local Z = math.cos(i*angle)
-            local proj =  self:CreateProjectile('/mods/TSK/_assets/BrewLAN/effects/Entities/TSKULPJ41/TSKULPJ41_proj.bp', X * OffsetMod , 0.5, Z * OffsetMod, X, 0, Z)
+            local proj =  self:CreateProjectile('/mods/TSK/effects/entities/tskulpj41/tskulpj41_proj.bp', X * OffsetMod , 0.5, Z * OffsetMod, X, 0, Z)
                 :SetVelocity(velocity)
             table.insert(projectiles, proj)
         end
@@ -180,7 +180,7 @@ TSKULPJ38 = Class(NullShell) {
         for i = 0, (sides-1) do
             local x = math.sin(i*angle) * OffsetMod
             local z = math.cos(i*angle) * OffsetMod
-            local proj = self:CreateProjectile('/mods/TSK/_assets/BrewLAN/effects/Entities/TSKULPJ35/TSKULPJ35_proj.bp', x, HeightOffset, z, x, 0, z)
+            local proj = self:CreateProjectile('/mods/TSK/effects/entities/tskulpj35/tskulpj35_proj.bp', x, HeightOffset, z, x, 0, z)
                 :SetVelocity(velocity)
             table.insert(projectiles, proj)
         end
@@ -221,7 +221,7 @@ TSKULPJ38 = Class(NullShell) {
             local x = math.sin(i*angle+RandomFloat(-angle/2, angle/4)) * magnitude
             local z = math.cos(i*angle+RandomFloat(-angle/2, angle/4)) * magnitude
             local velocity = RandomFloat(1, 3) * 0.5-- Exavier Modified Last Number
-            self:CreateProjectile('/mods/TSK/_assets/BrewLAN/effects/Entities/TSKULPJ37/TSKULPJ37_proj.bp', x, RandomFloat(outer_lower_height, outer_upper_height), z, x, 0, z)
+            self:CreateProjectile('/mods/TSK/effects/entities/tskulpj37/tskulpj37_proj.bp', x, RandomFloat(outer_lower_height, outer_upper_height), z, x, 0, z)
                 :SetVelocity(x * velocity, 0, z * velocity)
         end
     end,

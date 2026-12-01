@@ -8,7 +8,7 @@
 local CWalkingLandUnit = import('/lua/cybranunits.lua').CWalkingLandUnit
 local Weapon = import('/lua/sim/Weapon.lua').Weapon
 local cWeapons = import('/lua/cybranweapons.lua')
-local CybranWeaponsFile2 = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsWeapons.lua')
+local CybranWeaponsFile2 = import('/mods/TSK/lua/brewlan/blackopsweapons.lua')
 local CDFLaserHeavyWeapon = cWeapons.CDFLaserHeavyWeapon
 local BassieCannonWeapon01 = CybranWeaponsFile2.BassieCannonWeapon01
 local BasiliskAAMissile01 = CybranWeaponsFile2.BasiliskAAMissile01
@@ -19,13 +19,13 @@ local CIFMissileLoaWeapon = import('/lua/cybranweapons.lua').CIFMissileLoaWeapon
 local CDFElectronBolterWeapon = cWeapons.CDFElectronBolterWeapon
 
 local BasiliskNukeEffect04 = '/mods/TSK/projectiles/TSKKKPJ10/TSKKKPJ10_proj.bp'
-local TSKULPJ23 = '/mods/TSK/_assets/BrewLAN/effects/Entities/TSKULPJ23/TSKULPJ23_proj.bp'
+local TSKULPJ23 = '/mods/TSK/effects/Entities/BasiliskNukeEffect05/BasiliskNukeEffect05_proj.bp'
 
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
 local Util = import('/lua/utilities.lua')
 local explosion = import('/lua/defaultexplosions.lua')
 local EffectTemplate = import('/lua/EffectTemplates.lua')
-local BlacOpsEffectTemplate = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsEffectTemplates.lua')
+local BlacOpsEffectTemplate = import('/mods/TSK/lua/brewlan/blackopseffecttemplates.lua')
 local CreateDeathExplosion = explosion.CreateDefaultHitExplosionAtBone
 
 TSKKLT409 = Class(CWalkingLandUnit) {
@@ -335,7 +335,7 @@ TSKKLT409 = Class(CWalkingLandUnit) {
         for i = 0, (sides-1) do
             local x = math.sin(i*angle) * OffsetMod
             local z = math.cos(i*angle) * OffsetMod
-            local proj = self:CreateProjectile('/mods/TSK/_assets/BrewLAN/effects/entities/TSKULPJ22/TSKULPJ22_proj.bp', x, HeightOffset, z, x, 0, z)
+            local proj = self:CreateProjectile('/mods/TSK/effects/entities/tskulpj22/tskulpj22_proj.bp', x, HeightOffset, z, x, 0, z)
                 :SetVelocity(velocity)
             table.insert(projectiles, proj)
         end
@@ -440,7 +440,7 @@ TSKKLT409 = Class(CWalkingLandUnit) {
         CreateLightParticle(self, -1, self:GetArmy(), 50, 100, 'beam_white_01', 'ramp_blue_16')
         self:PlayUnitSound('NukeExplosion')
         local FireballDomeYOffset = -7
-        self:CreateProjectile('/mods/TSK/_assets/BrewLAN/effects/entities/TSKULPJ21/TSKULPJ21_proj.bp',0,FireballDomeYOffset,0,0,0,1)
+        self:CreateProjectile('/mods/TSK/effects/entities/tskulpj21/tskulpj21_proj.bp',0,FireballDomeYOffset,0,0,0,1)
 
         local bp = self:GetBlueprint()
         for i, numWeapons in bp.Weapon do

@@ -10,10 +10,10 @@ TSKKST320 = Class(CConstructionStructureUnit) {
     RecycleEffectBones = { 'arm_fl', 'arm_fr', 'arm_cl', 'arm_cr', 'arm_bl', 'arm_br' },
 
     RecycleEffects = {
-        'aim', '/mods/TSK/_assets/BrewLAN/effects/emitters/cybran_recycler_01_rings_emit.bp',
-        'aim', '/mods/TSK/_assets/BrewLAN/effects/emitters/cybran_recycler_06_top_electricity_emit.bp',
-        'shaft_spin', '/mods/TSK/_assets/BrewLAN/effects/emitters/cybran_recycler_04_debris_ring_emit.bp',
-        'shaft_spin', '/mods/TSK/_assets/BrewLAN/effects/emitters/cybran_recycler_03_line_emit.bp'
+        'aim', '/mods/TSK/effects/emitters/brewlan/cybran_recycler_01_rings_emit.bp',
+        'aim', '/mods/TSK/effects/emitters/brewlan/cybran_recycler_06_top_electricity_emit.bp',
+        'shaft_spin', '/mods/TSK/effects/emitters/brewlan/cybran_recycler_04_debris_ring_emit.bp',
+        'shaft_spin', '/mods/TSK/effects/emitters/brewlan/cybran_recycler_03_line_emit.bp'
     },
 
     OnStopBeingBuilt = function(self, builder, layer)

@@ -11,8 +11,8 @@
 #****************************************************************************
 
 local SAirUnit = import('/lua/defaultunits.lua').AirUnit
-local AIFMediumArtilleryStrike = import('/mods/TSK/_assets/CSK/lua/FireSupportBarrages.lua').AIFMediumArtilleryStrike
-local ModeffectPath = '/mods/TSK/_assets/CSK/effects/emitters/'
+local AIFMediumArtilleryStrike = import('/mods/TSK/lua/csk/firesupportbarrages.lua').AIFMediumArtilleryStrike
+local ModeffectPath = '/mods/TSK/effects/emitters/'
 
 TSKAAT328 = Class(SAirUnit) {
     OnCreate = function(self)
@@ -48,7 +48,7 @@ TSKAAT328 = Class(SAirUnit) {
 						self.Effect7:Destroy()
 						CreateLightParticle( self, 0, self:GetArmy(), 6, 10, 'glow_03', 'ramp_white_01' ) 
 						self.Sphere = import('/lua/sim/Entity.lua').Entity()
-						SphereMesh = '/mods/TSK/_assets/CSK/effects/Entities/Symbols/Seraphim/Logo/Logo_mesh',
+						SphereMesh = '/mods/TSK/projectiles/TSKULPJ129/Entities/Symbols/Aeon/Logo/Logo_mesh',
 						self.Sphere:AttachBoneTo( -1, self, 0 )
 						self.Sphere:SetMesh(SphereMesh)
 						self.Sphere:SetDrawScale(2.0)
@@ -103,7 +103,7 @@ TSKAAT328 = Class(SAirUnit) {
 			self:Destroy()
 			elseif enemyunits[1] and not enemyunits[1].Dead and self:IsIdleState() then  
 			self.Sphere1 = import('/lua/sim/Entity.lua').Entity()
-			SphereMesh = '/mods/TSK/_assets/CSK/effects/Entities/Symbols/Seraphim/Logo/Logo_mesh',
+			SphereMesh = '/mods/TSK/projectiles/TSKULPJ129/Entities/Symbols/Aeon/Logo/Logo_mesh',
 			self.Sphere1:AttachBoneTo( -1, enemyunits[1], 0 )
 			self.Sphere1:SetParentOffset({0,2,0})
 			self.Sphere1:SetMesh(SphereMesh)

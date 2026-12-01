@@ -7,11 +7,11 @@ TSKULPJ84 = Class(Projectile) {
     FxTrails = {
 	'/effects/emitters/nuke_munition_launch_trail_04_emit.bp',
 	'/effects/emitters/nuke_munition_launch_trail_06_emit.bp',
-    '/mods/TSK/_assets/CSK/effects/emitters/fire_trail_08_emit.bp',
+    '/mods/TSK/effects/emitters/fire_trail_08_emit.bp',
 	},
-	BeamName = '/mods/TSK/_assets/CSK/effects/emitters/empty_exhaust_beam_emit.bp',
+	BeamName = '/mods/TSK/effects/emitters/empty_exhaust_beam_emit.bp',
     FxImpactTrajectoryAligned = false,
-    PolyTrail = '/mods/TSK/_assets/CSK/effects/emitters/empty_trail_emit.bp',
+    PolyTrail = '/mods/TSK/effects/emitters/empty_trail_emit.bp',
     FxTrailOffset = 1,
     FxImpactUnit = Hit1,
     FxImpactLand = Hit1,
@@ -84,7 +84,7 @@ TSKULPJ84 = Class(Projectile) {
                 self:PlaySound(myBlueprint.Audio.Explosion)
             end
            
-			nukeProjectile = self:CreateProjectile('/mods/TSK/_assets/CSK/effects/Entities/Blu3000/TSKULPJ93/TSKULPJ93_proj.bp', 0, 0, 0, nil, nil, nil):SetCollision(false)
+			nukeProjectile = self:CreateProjectile('/mods/TSK/effects/entities/blu3000/tskulpj93/tskulpj93_proj.bp', 0, 0, 0, nil, nil, nil):SetCollision(false)
             nukeProjectile:PassData(self.Data)
         local dam = self.DamageData.DamageAmount
         self.DamageData.DamageAmount = (dam*0.5)+(dam*0.5*Random())

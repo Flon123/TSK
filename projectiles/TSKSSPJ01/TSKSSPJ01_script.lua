@@ -7,7 +7,7 @@
 
 local SLaanseTacticalMissile = import('/lua/seraphimprojectiles.lua').SLaanseTacticalMissile
 local EffectTemplate = import('/lua/EffectTemplates.lua')
-local BlackOpsEffectTemplate = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsEffectTemplates.lua')
+local BlackOpsEffectTemplate = import('/mods/TSK/lua/brewlan/blackopseffecttemplates.lua')
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
 local VizMarker = import('/lua/sim/VizMarker.lua').VizMarker
 
@@ -26,7 +26,7 @@ SIFLaanseTacticalMissile04 = Class(SLaanseTacticalMissile) {
     OnImpact = function(self, TargetType, TargetEntity)
 
         local FxFragEffect = EffectTemplate.SThunderStormCannonProjectileSplitFx
-        local ChildProjectileBP = '/mods/TSK/_assets/BrewLAN/projectiles/TSKSLPJ07/TSKSLPJ07_proj.bp'
+        local ChildProjectileBP = '/mods/TSK/projectiles/TSKSLPJ07/TSKSLPJ07_proj.bp'
 
         -- Split effects
         for k, v in FxFragEffect do

@@ -329,7 +329,7 @@ UnitBlueprint {
             Turreted = false,
             WeaponCategory = 'Indirect Fire',
             WeaponRepackTimeout = 2,
-            WeaponUnpackAnimation = '/mods/TSK/_assets/CSK/units/Fire Support/Air Strikes/Cybran/Bombers/TSKKAT333/TSKKAT333_aactivate.sca',
+            WeaponUnpackAnimation = '/mods/TSK/units/TSKKAT333/TSKKAT333_aactivate.sca',
             WeaponUnpackAnimationRate = 2,
             WeaponUnpackLocksMotion = false,
             WeaponUnpacks = true,

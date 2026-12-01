@@ -1,7 +1,7 @@
 
 local DefaultProjectileFile = import("/lua/sim/defaultprojectiles.lua")
 local SinglePolyTrailProjectile = DefaultProjectileFile.SinglePolyTrailProjectile
-local ModEffectTemplate = import('/mods/TSK/_assets/CSK/lua/FireSupportEffects.lua')
+local ModEffectTemplate = import('/mods/TSK/lua/csk/firesupporteffects.lua')
 local EffectTemplate = import("/lua/effecttemplates.lua")
 
 TSKAAPJ17 = Class(SinglePolyTrailProjectile) {
@@ -26,7 +26,7 @@ TSKAAPJ17 = Class(SinglePolyTrailProjectile) {
                 self:PlaySound(myBlueprint.Audio.Explosion)
             end
            
-			nukeProjectile = self:CreateProjectile('/mods/TSK/_assets/CSK/effects/Entities/ATeniumImpact/TSKULPJ140/TSKULPJ140_proj.bp', 0, 0, 0, nil, nil, nil):SetCollision(false)
+			nukeProjectile = self:CreateProjectile('/mods/TSK/effects/entities/ateniumimpact/tskulpj140/tskulpj140_proj.bp', 0, 0, 0, nil, nil, nil):SetCollision(false)
             nukeProjectile:PassData(self.Data)
         end
         SinglePolyTrailProjectile.OnImpact(self, TargetType, TargetEntity)

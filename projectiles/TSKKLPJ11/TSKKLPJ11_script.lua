@@ -5,6 +5,6 @@
 -- Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
 --------------------------------------------------------------------------------
 
-TSKKLPJ11 = Class(import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').ScorpPulseLaser) {}
+TSKKLPJ11 = Class(import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').ScorpPulseLaser) {}
 
 TypeClass = TSKKLPJ11

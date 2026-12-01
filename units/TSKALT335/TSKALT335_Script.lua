@@ -17,7 +17,7 @@ local AAAZealotMissileWeapon = import('/lua/aeonweapons.lua').AAAZealotMissileWe
 local ADFLaserLightWeapon = import('/lua/aeonweapons.lua').ADFLaserLightWeapon
 local EffectUtils = import('/lua/effectutilities.lua')
 local Effects = import('/lua/effecttemplates.lua')
-local ModeffectPath = '/mods/TSK/_assets/CSK/effects/emitters/'
+local ModeffectPath = '/mods/TSK/effects/emitters/'
 
 TSKALT335 = Class(ALandUnit) {
 

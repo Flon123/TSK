@@ -5,7 +5,7 @@
 -- Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
 -------------------------------------------------------------------------
 
-local ShieldTauCannonProjectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').ShieldTauCannonProjectile
+local ShieldTauCannonProjectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').ShieldTauCannonProjectile
 
 STauCannon = Class(ShieldTauCannonProjectile) {
     OnImpact = function(self, TargetType, TargetEntity)

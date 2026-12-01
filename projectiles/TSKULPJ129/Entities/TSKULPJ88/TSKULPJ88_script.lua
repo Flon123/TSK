@@ -23,7 +23,7 @@ TSKULPJ88 = Class(NullShell) {
 		
         # Create projectile that controls plume effects
         local PlumeEffectYOffset = -0.02
-        self:CreateProjectile('/mods/TSK/_assets/CSK/effects/entities/TSKULPJ88/TSKULPJ89/TSKULPJ89_proj.bp',0,PlumeEffectYOffset,0,0,0,1)        
+        self:CreateProjectile('/mods/TSK/effects/entities/tskulpj88/tskulpj89/tskulpj89_proj.bp',0,PlumeEffectYOffset,0,0,0,1)        
         
         self:ForkThread(self.CreateHeadConvectionSpinners)
         --self:ForkThread(self.CreateFlavorPlumes) 
@@ -61,7 +61,7 @@ TSKULPJ88 = Class(NullShell) {
         for i = 0, (sides-1) do
             local X = math.sin(i*angle)
             local Z = math.cos(i*angle)
-            self:CreateProjectile('/mods/TSK/_assets/CSK/effects/entities/Blu3000/TSKULPJ95/TSKULPJ95_proj.bp', X * OffsetMod , 0.1, Z * OffsetMod, X, 0, Z)
+            self:CreateProjectile('/mods/TSK/effects/entities/blu3000/tskulpj95/tskulpj95_proj.bp', X * OffsetMod , 0.1, Z * OffsetMod, X, 0, Z)
                 :SetVelocity(velocity):SetAcceleration(-0.1)
         end   
     end,  
@@ -76,7 +76,7 @@ TSKULPJ88 = Class(NullShell) {
         for i = 0, (sides-1) do
             local X = math.sin(i*angle)
             local Z = math.cos(i*angle)
-            local proj =  self:CreateProjectile('/mods/TSK/_assets/CSK/effects/entities/Blu3000/TSKULPJ96/TSKULPJ96_proj.bp', X * OffsetMod , 0.1, Z * OffsetMod, X, 0, Z)
+            local proj =  self:CreateProjectile('/mods/TSK/effects/entities/blu3000/tskulpj96/tskulpj96_proj.bp', X * OffsetMod , 0.1, Z * OffsetMod, X, 0, Z)
                 :SetVelocity(velocity)
             table.insert( projectiles, proj )
         end  
@@ -112,7 +112,7 @@ TSKULPJ88 = Class(NullShell) {
             yVec = RandomFloat(0.2, 1)
             zVec = math.cos(angleInitial + (i*angle) + RandomFloat(-angleVariation, angleVariation)) 
             velocity = 0.1 + (yVec * RandomFloat(2,5))
-            table.insert(projectiles, self:CreateProjectile('/mods/TSK/_assets/CSK/effects/entities/TSKULPJ88/TSKULPJ94/TSKULPJ94_proj.bp', 0, 0, 0, xVec, yVec, zVec):SetVelocity(velocity) )
+            table.insert(projectiles, self:CreateProjectile('/mods/TSK/effects/entities/tskulpj88/tskulpj94/tskulpj94_proj.bp', 0, 0, 0, xVec, yVec, zVec):SetVelocity(velocity) )
         end
 
         WaitSeconds( 3 )
@@ -134,7 +134,7 @@ TSKULPJ88 = Class(NullShell) {
         for i = 0, (sides-1) do
             local x = math.sin(i*angle) * OffsetMod
             local z = math.cos(i*angle) * OffsetMod
-            local proj = self:CreateProjectile('/mods/TSK/_assets/CSK/effects/entities/TSKULPJ88/TSKULPJ90/TSKULPJ90_proj.bp', x, HeightOffset, z, x, 0, z)
+            local proj = self:CreateProjectile('/mods/TSK/effects/entities/tskulpj88/tskulpj90/tskulpj90_proj.bp', x, HeightOffset, z, x, 0, z)
                 :SetVelocity(velocity)
             table.insert(projectiles, proj)
         end   
@@ -175,7 +175,7 @@ TSKULPJ88 = Class(NullShell) {
         local x = math.sin(i*angle+RandomFloat(-angle/1, angle/2)) * magnitude
         local z = math.cos(i*angle+RandomFloat(-angle/1, angle/2)) * magnitude
         local velocity = RandomFloat( 1, 0.1 ) * 0.1
-        self:CreateProjectile('/mods/TSK/_assets/CSK/effects/entities/TSKULPJ88/TSKULPJ92/TSKULPJ92_proj.bp', x, RandomFloat(outer_lower_height, outer_upper_height), z, x, 0, z)
+        self:CreateProjectile('/mods/TSK/effects/entities/tskulpj88/tskulpj92/tskulpj92_proj.bp', x, RandomFloat(outer_lower_height, outer_upper_height), z, x, 0, z)
             :SetVelocity(x * velocity, 0, z * velocity)
     end 
     end,

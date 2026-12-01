@@ -2,7 +2,7 @@
 # UEF Nuke Flavor Plume effect
 #
 local EmitterProjectile = import('/lua/sim/defaultprojectiles.lua').EmitterProjectile
-local ModEffectTemplate = import('/mods/TSK/_assets/CSK/lua/FireSupportEffects.lua')
+local ModEffectTemplate = import('/mods/TSK/lua/csk/firesupporteffects.lua')
 
 TSKULPJ71 = Class(EmitterProjectile) {
     FxTrails = ModEffectTemplate.SNukeFlavorPlume01,

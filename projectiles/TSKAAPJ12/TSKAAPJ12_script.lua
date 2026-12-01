@@ -1,6 +1,6 @@
 -- Aeon Serpentine Missile
 
-local MGQAIRocketChildProjectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').MGQAIRocketChildProjectile
+local MGQAIRocketChildProjectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').MGQAIRocketChildProjectile
 
 TSKAKPJ02 = Class(MGQAIRocketChildProjectile) {
     OnCreate = function(self)

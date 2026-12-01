@@ -1,16 +1,16 @@
 local Projectile = import('/lua/terranprojectiles.lua').TArtilleryProjectilePolytrail
 local Hit1 = import('/lua/EffectTemplates.lua').ExplosionEffectsLrg02
-local ModEffectTemplate = import('/mods/TSK/_assets/CSK/lua/FireSupportEffects.lua')
+local ModEffectTemplate = import('/mods/TSK/lua/csk/firesupporteffects.lua')
 TSKKAPJ09 = Class(Projectile) {
 
     FxTrails = {
 	'/effects/emitters/nuke_munition_launch_trail_04_emit.bp',
 	'/effects/emitters/nuke_munition_launch_trail_06_emit.bp',
-    '/mods/TSK/_assets/CSK/effects/emitters/AeonOrbitalLaser_trail_08_emit.bp',
+    '/mods/TSK/effects/emitters/aeonorbitallaser_trail_08_emit.bp',
 	},
-	BeamName = '/mods/TSK/_assets/CSK/effects/emitters/empty_exhaust_beam_emit.bp',
+	BeamName = '/mods/TSK/effects/emitters/empty_exhaust_beam_emit.bp',
     FxImpactTrajectoryAligned = false,
-    PolyTrail = '/mods/TSK/_assets/CSK/effects/emitters/empty_trail_emit.bp',
+    PolyTrail = '/mods/TSK/effects/emitters/empty_trail_emit.bp',
 	FxTrailScale = 10,
     FxTrailOffset = 0,
     FxImpactUnit = Hit1,
@@ -81,7 +81,7 @@ TSKKAPJ09 = Class(Projectile) {
     OnImpact = function(self, impactType, targetEntity)
 	    Projectile.OnImpact(self, impactType, targetEntity)
         local pos = self:GetPosition()
-        self:CreateProjectile('/mods/TSK/_assets/CSK/effects/entities/TSKULPJ88/TSKULPJ88_proj.bp', 0, 0, 0, 0, 0, 1)
+        self:CreateProjectile('/mods/TSK/effects/entities/tskulpj88/tskulpj88_proj.bp', 0, 0, 0, 0, 0, 1)
 		if impactType == 'Terrain' then
             CreateSplat(
                 pos,

@@ -1,6 +1,6 @@
 -- Cybran Artillery Projectile
 
-local SeaDragonShell = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').SeaDragonShell
+local SeaDragonShell = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').SeaDragonShell
 TSKKNPJ06 = Class(SeaDragonShell) {
 
     OnImpact = function(self, targetType, targetEntity)

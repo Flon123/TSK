@@ -5,7 +5,7 @@
 -- Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
 -----------------------------------------------------------------------------
 
-local AssaultTorpedoSubProjectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').AssaultTorpedoSubProjectile
+local AssaultTorpedoSubProjectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').AssaultTorpedoSubProjectile
 
 CANKrilTorpedo01 = Class(AssaultTorpedoSubProjectile) {
 

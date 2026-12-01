@@ -1,7 +1,7 @@
 #
 # Terran Artillery Projectile
 #
-local ModEffectTemplate = import('/mods/TSK/_assets/CSK/lua/FireSupportEffects.lua')
+local ModEffectTemplate = import('/mods/TSK/lua/csk/firesupporteffects.lua')
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 local TArtilleryProjectilePolytrail = import('/lua/terranprojectiles.lua').TArtilleryProjectilePolytrail
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
@@ -11,7 +11,7 @@ TSKUUPJ24 = Class(TArtilleryProjectilePolytrail) {
  OnImpact = function(self, TargetType, TargetEntity) 
         
         local FxFragEffect = EffectTemplate.TFragmentationSensorShellFrag 
-        local ChildProjectileBP = '/mods/TSK/_assets/CSK/projectiles/TSKKKPJ19/TSKKKPJ19_proj.bp'  
+        local ChildProjectileBP = '/mods/TSK/projectiles/TSKKKPJ19/TSKKKPJ19_proj.bp'  
               
         
         # Split effects

@@ -6,12 +6,12 @@
 -------------------------------------------------------------------------------
 
 local CDFHvyProtonCannonProjectile = import('/lua/cybranprojectiles.lua').CDFHvyProtonCannonProjectile
-local BlackOpsEffectTemplate = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsEffectTemplates.lua')
+local BlackOpsEffectTemplate = import('/mods/TSK/lua/brewlan/blackopseffecttemplates.lua')
 
 CDFProtonCannon05 = Class(CDFHvyProtonCannonProjectile) {
     PolyTrails = {
         BlackOpsEffectTemplate.BassieCannonPolyTrail,
-        '/mods/TSK/_assets/BrewLAN/effects/emitters/bassie_cannon_trail_01_emit.bp',
+        '/mods/TSK/effects/emitters/brewlan/bassie_cannon_trail_01_emit.bp',
     },
 
     FxTrails = BlackOpsEffectTemplate.BassieCannonFxTrail,
