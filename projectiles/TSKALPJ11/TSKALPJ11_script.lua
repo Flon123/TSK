@@ -1,6 +1,6 @@
 -- Aeon Artillery Projectile
 
-local NovaStunProjectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').NovaStunProjectile
+local NovaStunProjectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').NovaStunProjectile
 
 NovaStun01 = Class(NovaStunProjectile) {}
 

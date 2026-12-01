@@ -10,7 +10,7 @@
 
 local NullShell = import('/lua/sim/defaultprojectiles.lua').NullShell
 local EffectTemplate = import('/lua/EffectTemplates.lua')
-local ModEffectTemplate = import('/mods/TSK/_assets/CSK/lua/FireSupporteffects.lua')
+local ModEffectTemplate = import('/mods/TSK/lua/csk/firesupporteffects.lua')
 local Util = import('/lua/utilities.lua')
 local RandomFloat = Util.GetRandomFloat
 
@@ -92,7 +92,7 @@ TSKULPJ70 = Class(NullShell) {
         for i = 0, (sides-1) do
             local X = math.sin(i*angle)
             local Z = math.cos(i*angle)
-            self:CreateProjectile('/mods/TSK/_assets/CSK/effects/Entities/ATeniumImpact/TSKULPJ72/TSKULPJ72_proj.bp', X * OffsetMod , 1.5, Z * OffsetMod, X, 0, Z)
+            self:CreateProjectile('/mods/TSK/effects/entities/ateniumimpact/tskulpj72/tskulpj72_proj.bp', X * OffsetMod , 1.5, Z * OffsetMod, X, 0, Z)
                 :SetVelocity(velocity):SetAcceleration(-0.5)
         end   
     end,  
@@ -107,7 +107,7 @@ TSKULPJ70 = Class(NullShell) {
         for i = 0, (sides-1) do
             local X = math.sin(i*angle)
             local Z = math.cos(i*angle)
-            local proj =  self:CreateProjectile('/mods/TSK/_assets/CSK/effects/Entities/ATeniumImpact/TSKULPJ73/TSKULPJ73_proj.bp', X * OffsetMod , 2.5, Z * OffsetMod, X, 0, Z)
+            local proj =  self:CreateProjectile('/mods/TSK/effects/entities/ateniumimpact/tskulpj73/tskulpj73_proj.bp', X * OffsetMod , 2.5, Z * OffsetMod, X, 0, Z)
                 :SetVelocity(velocity)
             table.insert( projectiles, proj )
         end  
@@ -130,7 +130,7 @@ TSKULPJ70 = Class(NullShell) {
         for i = 0, (sides-1) do
             local X = math.sin(i*angle)
             local Z = math.cos(i*angle)
-            local proj =  self:CreateProjectile('/mods/TSK/_assets/CSK/effects/Entities/ATeniumImpact/TSKULPJ141/TSKULPJ141_proj.bp', X * OffsetMod , 2.5, Z * OffsetMod, X, 0, Z)
+            local proj =  self:CreateProjectile('/mods/TSK/effects/entities/ateniumimpact/tskulpj141/tskulpj141_proj.bp', X * OffsetMod , 2.5, Z * OffsetMod, X, 0, Z)
                 :SetVelocity(velocity)
             table.insert( projectiles, proj )
         end  
@@ -153,7 +153,7 @@ TSKULPJ70 = Class(NullShell) {
         for i = 0, (sides-1) do
             local X = math.sin(i*angle)
             local Z = math.cos(i*angle)
-            local proj =  self:CreateProjectile('/mods/TSK/_assets/CSK/effects/Entities/ATeniumImpact/TSKULPJ141/TSKULPJ141_proj.bp', X * OffsetMod , 1.5, Z * OffsetMod, X, 0, Z)
+            local proj =  self:CreateProjectile('/mods/TSK/effects/entities/ateniumimpact/tskulpj141/tskulpj141_proj.bp', X * OffsetMod , 1.5, Z * OffsetMod, X, 0, Z)
                 :SetVelocity(velocity)
             table.insert( projectiles, proj )
         end  
@@ -177,7 +177,7 @@ TSKULPJ70 = Class(NullShell) {
         for i = 0, (sides-1) do
             local x = math.sin(i*angle) * OffsetMod
             local z = math.cos(i*angle) * OffsetMod
-            local proj = self:CreateProjectile('/mods/TSK/_assets/CSK/effects/Entities/ATeniumImpact/TSKULPJ67/TSKULPJ67_proj.bp', x, HeightOffset, z, x, 0, z)
+            local proj = self:CreateProjectile('/mods/TSK/effects/entities/ateniumimpact/tskulpj67/tskulpj67_proj.bp', x, HeightOffset, z, x, 0, z)
                 :SetVelocity(velocity)
             table.insert(projectiles, proj)
         end   

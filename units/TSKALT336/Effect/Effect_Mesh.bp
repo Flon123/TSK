@@ -1,10 +1,10 @@
 MeshBlueprint {
     LODs = {
         {
-		    AlbedoName = '/mods/TSK/_assets/CSK/units/Drop Stuff/Aeon/Turrets/TSKALT336/Effect/Mesh_Albedo.dds',
-			NormalsName = '/mods/TSK/_assets/CSK/units/Drop Stuff/Aeon/Turrets/TSKALT336/Effect/Mesh_Normals.dds',
-			SpecularName = '/mods/TSK/_assets/CSK/units/Drop Stuff/Aeon/Turrets/TSKALT336/Effect/Mesh_Specular.dds',
-            MeshName = '/mods/TSK/_assets/CSK/units/Drop Stuff/Aeon/Turrets/TSKALT336/Effect/Mesh.scm',
+		    AlbedoName = '/mods/TSK/units/TSKALT336/Effect/Mesh_Albedo.dds',
+			NormalsName = '/mods/TSK/units/TSKALT336/Effect/Mesh_Normals.dds',
+			SpecularName = '/mods/TSK/units/TSKALT336/Effect/Mesh_Specular.dds',
+            MeshName = '/mods/TSK/units/TSKALT336/Effect/Mesh.scm',
             ShaderName = 'AeonBuildPuddle',
             LODCutoff = 1000,
         },

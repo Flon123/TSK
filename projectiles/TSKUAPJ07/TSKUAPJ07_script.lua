@@ -1,7 +1,7 @@
 #
 # Terran Artillery Projectile
 #
-local ModEffectTemplate = import('/mods/TSK/_assets/CSK/lua/FireSupportEffects.lua')
+local ModEffectTemplate = import('/mods/TSK/lua/csk/firesupporteffects.lua')
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 local TArtilleryProjectilePolytrail = import('/lua/aeonprojectiles.lua').AGravitonBombProjectile
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
@@ -11,7 +11,7 @@ TSKUAPJ07 = Class(TArtilleryProjectilePolytrail) {
  OnImpact = function(self, TargetType, TargetEntity) 
         
         local FxFragEffect = EffectTemplate.ALightMortarHit01 
-        local ChildProjectileBP = '/mods/TSK/_assets/CSK/projectiles/TSKAAPJ19/TSKAAPJ19_proj.bp'  
+        local ChildProjectileBP = '/mods/TSK/projectiles/TSKAAPJ19/TSKAAPJ19_proj.bp'  
               
         
         # Split effects

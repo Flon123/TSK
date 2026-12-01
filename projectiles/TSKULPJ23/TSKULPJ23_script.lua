@@ -6,7 +6,7 @@
 -----------------------------------------------------------------------------------
 
 local EffectTemplate = import('/lua/EffectTemplates.lua')
-local BlackOpsUnleashedEffectTemplate = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsEffectTemplates.lua')
+local BlackOpsUnleashedEffectTemplate = import('/mods/TSK/lua/brewlan/blackopseffecttemplates.lua')
 
 TSKULPJ23 = Class(import('/lua/sim/defaultprojectiles.lua').EmitterProjectile) {
     FxTrails = BlackOpsUnleashedEffectTemplate.BasiliskNukePlumeFxTrails01,

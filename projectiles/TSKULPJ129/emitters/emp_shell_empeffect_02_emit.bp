@@ -23,7 +23,7 @@ EmitterBlueprint {
 	LowFidelity = true,
 	MedFidelity = true,
 	HighFidelity = true, 
-	Texture = [[/mods/TSK/_assets/CSK/textures/particles/mini_electricity_01.dds]],
+	Texture = [[/mods/TSK/textures/particles/mini_electricity_01.dds]],
 	RampTexture = [[/textures/particles/ramp_blue_05.dds]],
 	XDirectionCurve = {
 		XRange = 20.00,

@@ -1,9 +1,9 @@
 --
 -- UEF Small Yield Nuclear Bomb
 --
-local TIFSmallYieldNuclearBombProjectile = import('/mods/TSK/_assets/BrewLAN/lua/EXBlackopsprojectiles.lua').UEFACUClusterMIssileProjectile02
+local TIFSmallYieldNuclearBombProjectile = import('/mods/TSK/lua/brewlan/exblackopsprojectiles.lua').UEFACUClusterMIssileProjectile02
 local TMissileCruiseProjectile = import('/lua/terranprojectiles.lua').TMissileCruiseProjectile02
-local CybranHailfire01Projectile = import('/mods/TSK/_assets/BrewLAN/lua/EXBlackOpsprojectiles.lua').CybranHailfire01ChildProjectile
+local CybranHailfire01Projectile = import('/mods/TSK/lua/brewlan/exblackopsprojectiles.lua').CybranHailfire01ChildProjectile
 
 TSKULPJ27 = Class(CybranHailfire01Projectile) {
 

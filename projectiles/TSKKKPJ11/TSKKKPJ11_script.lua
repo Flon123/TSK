@@ -5,7 +5,7 @@
 -- Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
 -----------------------------------------------------------------------------
 
-local ShadowCannonProjectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').ShadowCannonProjectile
+local ShadowCannonProjectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').ShadowCannonProjectile
 
 TSKKKPJ11 = Class(ShadowCannonProjectile) {}
 

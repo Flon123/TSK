@@ -19,7 +19,7 @@ TSKKKPJ16 = Class(CDFProtonCannonProjectile) {
     OnImpact = function(self, TargetType, TargetEntity) 
         
         local FxFragEffect = EffectTemplate.CBrackmanCrabPegPodSplit01 
-        local ChildProjectileBP = '/mods/TSK/_assets/CSK/projectiles/TSKKLPJ18/TSKKLPJ18_proj.bp'  
+        local ChildProjectileBP = '/mods/TSK/projectiles/TSKKLPJ18/TSKKLPJ18_proj.bp'  
               
         ### Play split effects
         for k, v in FxFragEffect do

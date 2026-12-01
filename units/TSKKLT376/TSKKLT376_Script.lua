@@ -14,7 +14,7 @@ local CIFGrenadeWeapon = import('/lua/cybranweapons.lua').CIFGrenadeWeapon
 local CIFArtilleryWeapon = import('/lua/cybranweapons.lua').CIFArtilleryWeapon
 local EffectUtils = import('/lua/effectutilities.lua')
 local Effects = import('/lua/effecttemplates.lua')
-local ModeffectPath = '/mods/TSK/_assets/CSK/effects/emitters/'
+local ModeffectPath = '/mods/TSK/effects/emitters/'
 
 TSKKLT376 = Class(CLandUnit) {
 
@@ -69,7 +69,7 @@ TSKKLT376 = Class(CLandUnit) {
         wep4:SetEnabled(false)
 		self.OpenAnimManip = CreateAnimator(self)
         self.Trash:Add(self.OpenAnimManip)
-        self.OpenAnimManip:PlayAnim('/mods/TSK/_assets/CSK/units/Drop Stuff/Cybran/Turrets/TSKKLT376/TSKKLT376_aactivate.sca', false):SetRate(0)
+        self.OpenAnimManip:PlayAnim('/mods/TSK/units/TSKKLT376/TSKKLT376_aactivate.sca', false):SetRate(0)
 						WaitSeconds(5)
 						self.OpenAnimManip:SetRate(1)
 						WaitFor(self.OpenAnimManip)

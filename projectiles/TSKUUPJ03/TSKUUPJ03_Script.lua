@@ -1,4 +1,4 @@
-local MiniRocket03PRojectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').MiniRocket03PRojectile
+local MiniRocket03PRojectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').MiniRocket03PRojectile
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 
 TSKULPJ05 = Class(MiniRocket03PRojectile) {

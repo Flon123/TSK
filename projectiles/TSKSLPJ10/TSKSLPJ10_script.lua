@@ -10,14 +10,14 @@
 
 local DefaultProjectileFile = import('/lua/sim/defaultprojectiles.lua')
 local EmitterProjectile = DefaultProjectileFile.EmitterProjectile
-local SeraHeavyLightningCannonChildProjectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').SeraHeavyLightningCannonChildProjectile
+local SeraHeavyLightningCannonChildProjectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').SeraHeavyLightningCannonChildProjectile
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
 local utilities = import('/lua/utilities.lua')
 
 TSKSLPJ10 = Class(SeraHeavyLightningCannonChildProjectile) {
-    AttackBeams = {'/mods/TSK/_assets/BrewLAN/effects/emitters/seraphim_lightning_beam_02_emit.bp'},
-    FxBeam = {'/mods/TSK/_assets/BrewLAN/effects/emitters/seraphim_lightning_beam_02_emit.bp'},
+    AttackBeams = {'/mods/TSK/effects/emitters/seraphim_lightning_beam_02_emit.bp'},
+    FxBeam = {'/mods/TSK/effects/emitters/seraphim_lightning_beam_02_emit.bp'},
     FxBeamScale = 0.01,
     OnCreate = function(self)
         SeraHeavyLightningCannonChildProjectile.OnCreate(self)

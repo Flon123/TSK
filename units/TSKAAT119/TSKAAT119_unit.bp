@@ -369,7 +369,7 @@ UnitBlueprint {
             NukeOuterRingTotalTime = 0,
             NukeWeapon = true,
             PrefersPrimaryWeaponTarget = true,
-            ProjectileId = '/mods/TSK/_assets/BrewLAN/projectiles/TSKAAPJ08/TSKAAPJ08_proj.bp',
+            ProjectileId = '/mods/TSK/projectiles/TSKAAPJ08/TSKAAPJ08_proj.bp',
             ProjectilesPerOnFire = 1,
             RackBones = {
                 {

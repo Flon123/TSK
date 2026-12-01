@@ -5,7 +5,7 @@
 -- Copyright © 2006 Gas Powered Games, Inc.  All rights reserved.
 -----------------------------------------------------------------------------------
 
-local ArtemisCannonProjectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').ArtemisCannonProjectile
+local ArtemisCannonProjectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').ArtemisCannonProjectile
 
 ADFReactonCannon01 = Class(ArtemisCannonProjectile) {
     OnImpact = function(self, TargetType, TargetEntity)
@@ -16,7 +16,7 @@ ADFReactonCannon01 = Class(ArtemisCannonProjectile) {
                 self:PlaySound(myBlueprint.Audio.Explosion)
             end
 
-            nukeProjectile = self:CreateProjectile('/mods/TSK/_assets/BrewLAN/effects/entities/TSKSLPJ02/TSKSLPJ02_proj.bp', 0, 0, 0, 0, 0, 0):SetCollision(false)
+            nukeProjectile = self:CreateProjectile('/mods/TSK/effects/entities/tskslpj02/tskslpj02_proj.bp', 0, 0, 0, 0, 0, 0):SetCollision(false)
             local pos = self:GetPosition()
             pos[2] = pos[2] + 10
             Warp(nukeProjectile, pos)
@@ -33,7 +33,7 @@ ADFReactonCannon01 = Class(ArtemisCannonProjectile) {
                 self:PlaySound(myBlueprint.Audio.Explosion)
             end
 
-            nukeProjectile = self:CreateProjectile('/mods/TSK/_assets/BrewLAN/projectiles/TSKULPJ17/TSKULPJ17_proj.bp', 0, 0, 0, nil, nil, nil):SetCollision(false)
+            nukeProjectile = self:CreateProjectile('/mods/TSK/projectiles/TSKULPJ17/TSKULPJ17_proj.bp', 0, 0, 0, nil, nil, nil):SetCollision(false)
             nukeProjectile:PassData(self.Data)
         end
         ArtemisCannonProjectile.DoTakeDamage(self, instigator, amount, vector, damageType)

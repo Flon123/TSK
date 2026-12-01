@@ -35,9 +35,9 @@ TSKKLPJ18 = Class(import('/lua/cybranprojectiles.lua').CDFProtonCannonProjectile
     WaitingForDeath = function(self)
         local WaitTime
         local PrimaryHackProjectiles = {
-                  '/mods/TSK/_assets/CSK/effects/Entities/TSKSLPJ12/TSKSLPJ12_proj.bp',
-                  '/mods/TSK/_assets/CSK/effects/Entities/TSKSLPJ13/TSKSLPJ13_proj.bp',
-                  '/mods/TSK/_assets/CSK/effects/Entities/TSKSLPJ14/TSKSLPJ14_proj.bp',
+                  '/mods/TSK/effects/entities/tskslpj12/tskslpj12_proj.bp',
+                  '/mods/TSK/effects/entities/tskslpj13/tskslpj13_proj.bp',
+                  '/mods/TSK/effects/entities/tskslpj14/tskslpj14_proj.bp',
         }
         local num_projectiles= 50
         for i = 0, num_projectiles do

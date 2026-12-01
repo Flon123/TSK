@@ -1,6 +1,6 @@
 -- Flamethrower Projectile
 
-local TSKULPJ09 = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').TSKULPJ09
+local TSKULPJ09 = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').TSKULPJ09
 
 Napalm = Class(TSKULPJ09) {}
 

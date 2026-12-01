@@ -5,7 +5,7 @@
 -- Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
 ---------------------------------------------------------------------------------------------
 
-local AMTorpedoCluster = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').AMTorpedoCluster
+local AMTorpedoCluster = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').AMTorpedoCluster
 local VizMarker = import('/lua/sim/VizMarker.lua').VizMarker
 
 AANTorpedoCluster01 = Class(AMTorpedoCluster) {

@@ -1,6 +1,6 @@
 -- script for projectile Missile
 
-local GargEMPWarheadProjectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').GargEMPWarheadProjectile
+local GargEMPWarheadProjectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').GargEMPWarheadProjectile
 
 TSKKKPJ09 = Class(GargEMPWarheadProjectile) {
     FxSplashScale = 0.5,
@@ -16,7 +16,7 @@ TSKKKPJ09 = Class(GargEMPWarheadProjectile) {
     OnCreate = function(self)
         GargEMPWarheadProjectile.OnCreate(self)
         self:SetCollisionShape('Sphere', 0, 0, 0, 2.0)
-        self.effectEntityPath = '/mods/TSK/_assets/BrewLAN/projectiles/TSKULPJ44/TSKULPJ44_proj.bp'
+        self.effectEntityPath = '/mods/TSK/projectiles/TSKULPJ44/TSKULPJ44_proj.bp'
     end,
 }
 

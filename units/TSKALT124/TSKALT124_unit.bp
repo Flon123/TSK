@@ -71,16 +71,16 @@ UnitBlueprint {
     },
     Description = '<LOC ual0104_desc>Mobile Anti-Air Gun',
     Display = {
-        AnimationOpen = '/mods/TSK/_assets/CSK/units/Reinforcements/Land/Cybran/DropDrillCapsules/Mesh/Mesh_aopen.sca',
+        AnimationOpen = '/mods/TSK/meshes/Reinforcements/Land/Cybran/DropDrillCapsules/Mesh/Mesh_aopen.sca',
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,
             LODs = {
 				{
-					MeshName = '/mods/TSK/_assets/CSK/units/Reinforcements/Land/Aeon/DropTelRing/Mesh/Mesh_lod0.scm',
-                    AlbedoName = '/mods/TSK/_assets/CSK/units/Reinforcements/Land/Aeon/DropTelRing/Mesh/Mesh_albedo.dds',
-					NormalsName = '/mods/TSK/_assets/CSK/units/Reinforcements/Land/Aeon/DropTelRing/Mesh/Mesh_normalsTS.dds',
-                    SpecularName = '/mods/TSK/_assets/CSK/units/Reinforcements/Land/Aeon/DropTelRing/Mesh/Mesh_specteam.dds',
+					MeshName = '/mods/TSK/meshes/Reinforcements/Land/Aeon/DropTelRing/Mesh/Mesh_lod0.scm',
+                    AlbedoName = '/mods/TSK/meshes/Reinforcements/Land/Aeon/DropTelRing/Mesh/Mesh_Albedo.dds',
+					NormalsName = '/mods/TSK/meshes/Reinforcements/Land/Aeon/DropTelRing/Mesh/Mesh_normalsTS.dds',
+                    SpecularName = '/mods/TSK/meshes/Reinforcements/Land/Aeon/DropTelRing/Mesh/Mesh_SpecTeam.dds',
                     LODCutoff = 200,
                     ShaderName = 'Unit',
 				},	

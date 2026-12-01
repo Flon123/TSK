@@ -9,14 +9,14 @@ local NullShell = import('/lua/sim/defaultprojectiles.lua').NullShell
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
 local RandomInt = import('/lua/utilities.lua').GetRandomInt
 local EffectTemplate = import('/lua/EffectTemplates.lua')
-local BlackOpsEffectTemplate = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsEffectTemplates.lua')
-local TSKULPJ46 = '/mods/TSK/_assets/BrewLAN/effects/Entities/TSKULPJ46/TSKULPJ46_proj.bp'
-local TSKULPJ50 = '/mods/TSK/_assets/BrewLAN/effects/Entities/TSKULPJ50/TSKULPJ50_proj.bp'
+local BlackOpsEffectTemplate = import('/mods/TSK/lua/brewlan/blackopseffecttemplates.lua')
+local TSKULPJ46 = '/mods/TSK/effects/entities/tskulpj46/tskulpj46_proj.bp'
+local TSKULPJ50 = '/mods/TSK/effects/entities/tskulpj50/tskulpj50_proj.bp'
 
 local BaseRingRiftEffects = {
-    '/mods/TSK/_assets/BrewLAN/effects/Entities/TSKULPJ47/TSKULPJ47_proj.bp',
-    '/mods/TSK/_assets/BrewLAN/effects/Entities/TSKULPJ48/TSKULPJ48_proj.bp',
-    '/mods/TSK/_assets/BrewLAN/effects/Entities/TSKULPJ49/TSKULPJ49_proj.bp',
+    '/mods/TSK/effects/entities/tskulpj47/tskulpj47_proj.bp',
+    '/mods/TSK/effects/entities/tskulpj48/tskulpj48_proj.bp',
+    '/mods/TSK/effects/entities/tskulpj49/tskulpj49_proj.bp',
 }
 
 TSKSLPJ04 = Class(NullShell) {

@@ -23,7 +23,7 @@ TSKKLT122 = Class(CLandUnit) {
 	
 	UpdateButtonThread = function(self)
 	while true do
-	import("/mods/TSK/_assets/CSK_Ammo/UI/Main.lua").ManageButton(self)
+	import("/mods/TSK/lua/CSK_Ammo/Main.lua").ManageButton(self)
 	WaitSeconds(0.1)	
 	end	
     end,
@@ -44,7 +44,7 @@ TSKKLT122 = Class(CLandUnit) {
         end
 		if bit == 7 then
 		local ammo = self.UpdateAmmoDialogValueThread(self.AmmunitionStorage)
-		import("/mods/TSK/_assets/CSK_Ammo/UI/Main.lua").UnitDialog(self, tostring(ammo) ..'/' .. tostring(self.MaxAmmunitionStorage), true)
+		import("/mods/TSK/lua/CSK_Ammo/Main.lua").UnitDialog(self, tostring(ammo) ..'/' .. tostring(self.MaxAmmunitionStorage), true)
         end
     end,
 

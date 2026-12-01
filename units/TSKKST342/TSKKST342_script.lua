@@ -12,7 +12,7 @@
 
 local StructureUnit = import('/lua/defaultunits.lua').StructureUnit
 local DefaultProjectileWeapon = import('/lua/sim/DefaultWeapons.lua').DefaultProjectileWeapon
-local ModEffectpath = '/mods/TSK/_assets/CSK/effects/emitters/'
+local ModEffectpath = '/mods/TSK/effects/emitters/'
 local R, Ceil = Random, math.ceil
 local Util = import('/lua/utilities.lua')
 local RandomFloat = Util.GetRandomFloat
@@ -45,7 +45,7 @@ TSKKST342 = Class(StructureUnit) {
 				LOG(interval)
 				if interval == 2 then
 				entity:SetPosition(Vector(location[1], location[2], location[3]), true)
-				entity:SetMesh('/mods/TSK/_assets/CSK/meshes/Cybran/Submarine_Mesh')
+				entity:SetMesh('/mods/TSK/meshes/Cybran/Submarine_Mesh')
 				entity:SetDrawScale(0.05)
 				entity:SetVizToAllies'Intel'
 				entity:SetVizToNeutrals'Intel'
@@ -56,9 +56,9 @@ TSKKST342 = Class(StructureUnit) {
 						entity:Destroy()
 						local ShieldUnit =CreateUnitHPR('URS0203', self:GetArmy(), location[1], location[2], location[3], 0, 0, 0)
 					end
-					self.Effect1 = CreateAttachedEmitter(self,0,self:GetArmy(), '/mods/TSK/_assets/CSK/effects/emitters/TSKULPJ130_01_emit.bp')
+					self.Effect1 = CreateAttachedEmitter(self,0,self:GetArmy(), '/mods/TSK/effects/emitters/tskulpj130_01_emit.bp')
 					self.Trash:Add(self.Effect1)
-					self.Effect2 = CreateAttachedEmitter(self,0,self:GetArmy(), '/mods/TSK/_assets/CSK/effects/emitters/TSKULPJ130_03_emit.bp')
+					self.Effect2 = CreateAttachedEmitter(self,0,self:GetArmy(), '/mods/TSK/effects/emitters/tskulpj130_03_emit.bp')
 					self.Trash:Add(self.Effect2)
 					interval = interval + 1
 					WaitSeconds(1)

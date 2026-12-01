@@ -11,7 +11,7 @@
 #****************************************************************************
 
 local AAirUnit = import('/lua/defaultunits.lua').AirUnit
-local ModWeaponsFile = import("/mods/TSK/_assets/CSK/lua/FireSupportBarrages.lua")
+local ModWeaponsFile = import("/mods/TSK/lua/csk/firesupportbarrages.lua")
 local ADFTeniumLaser = ModWeaponsFile.ADFTeniumLaser
 local ADFTeniumCannonWeapon = ModWeaponsFile.ADFTeniumCannonWeapon
 local R, Ceil = Random, math.ceil

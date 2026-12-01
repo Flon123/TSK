@@ -15,9 +15,9 @@ local NullShell = DefaultProjectileFile.NullShell
 
 CNaniteCloud01 = Class(EmitterProjectile) {
     FxTrails = {
-	'/mods/TSK/Effects/Emitters/NaniteTrailFX.bp',
-	'/mods/TSK/Effects/Emitters/NaniteTrailFX2.bp',
-	'/mods/TSK/Effects/Emitters/NaniteTrailFX3.bp',
+	'/mods/TSK/effects/emitters/NaniteTrailFX.bp',
+	'/mods/TSK/effects/emitters/NaniteTrailFX2.bp',
+	'/mods/TSK/effects/emitters/NaniteTrailFX3.bp',
 	},
 	
 	FxTrailScale = 2,
@@ -33,9 +33,9 @@ CNaniteCloud01 = Class(EmitterProjectile) {
 
 CNaniteCloud02 = Class(EmitterProjectile) {
     FxTrails = {
-	'/mods/TSK/Effects/Emitters/NaniteTrailFX.bp',
-	'/mods/TSK/Effects/Emitters/NaniteTrailFX2.bp',
-	'/mods/TSK/Effects/Emitters/NaniteTrailFX3.bp',
+	'/mods/TSK/effects/emitters/NaniteTrailFX.bp',
+	'/mods/TSK/effects/emitters/NaniteTrailFX2.bp',
+	'/mods/TSK/effects/emitters/NaniteTrailFX3.bp',
 	},
 	
 	FxTrailScale = 0.5,

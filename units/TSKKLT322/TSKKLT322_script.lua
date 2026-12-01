@@ -5,7 +5,7 @@ local CDFProtonCannonWeapon = CybranWeaponsFile.CDFProtonCannonWeapon
 local CAANanoDartWeapon = CybranWeaponsFile.CAANanoDartWeapon
 local CIFSmartCharge = CybranWeaponsFile.CIFSmartCharge
 CybranWeaponsFile = nil
-local meshfile = string.gsub(__blueprints.tskkst324.Source, 'units/tskkst324/tskkst324_unit.bp', '') .. 'projectiles/ciftoxmissiletactical01/ciftoxmissiletactical01_mesh'
+local meshfile = string.gsub(__blueprints.tskkst324.Source, '/mods/TSK/units/tskkst324/tskkst324_unit.bp', '') .. 'projectiles/ciftoxmissiletactical01/ciftoxmissiletactical01_mesh'
 
 TSKKST324 = Class(CLandUnit) {
     Weapons = {

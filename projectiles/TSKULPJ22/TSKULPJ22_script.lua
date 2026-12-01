@@ -6,7 +6,7 @@
 --------------------------------------------------------------------------------
 
 local NullShell = import('/lua/sim/defaultprojectiles.lua').NullShell
-local BlackOpsBalanceEffectTemplate = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsEffectTemplates.lua')
+local BlackOpsBalanceEffectTemplate = import('/mods/TSK/lua/brewlan/blackopseffecttemplates.lua')
 
 TSKULPJ22 = Class(NullShell) {
 

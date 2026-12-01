@@ -8,7 +8,7 @@
 #**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
-local TShieldProjectile = import('/mods/TSK/_assets/BrewLAN/lua/cybranmodprojectiles.lua').TShieldProjectile
+local TShieldProjectile = import('/mods/TSK/lua/brewlan/cybranmodprojectiles.lua').TShieldProjectile
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
 local VizMarker = import('/lua/sim/VizMarker.lua').VizMarker
 local EffectTemplate = import('/lua/EffectTemplates.lua')

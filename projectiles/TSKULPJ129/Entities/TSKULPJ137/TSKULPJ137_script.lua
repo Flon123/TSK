@@ -1,7 +1,7 @@
 -- Nomads singularity effects entity
 
 local NullShell = import('/lua/sim/defaultprojectiles.lua').NullShell
-local CSKEffectTemplate = import('/mods/TSK/_assets/CSK/lua/FireSupportEffects.lua')
+local CSKEffectTemplate = import('/mods/TSK/lua/csk/firesupporteffects.lua')
 local EffectUtilities = import('/lua/EffectUtilities.lua')
 local Util = import('/lua/utilities.lua')
 local RandomFloat = Util.GetRandomFloat
@@ -42,7 +42,7 @@ TSKULPJ137 = Class(NullShell) {
     
     -- wreckages
     CreateWreckage = function(self)
-        local wreckBp = '/mods/TSK/_assets/CSK/effects/Entities/DimensionalLeftover/DimensionalLeftover_prop.bp'
+        local wreckBp = '/mods/TSK/effects/entities/dimensionalleftover/dimensionalleftover_prop.bp'
         local wreckScale = 1
 
         local pos = self:GetPosition()
@@ -300,7 +300,7 @@ TSKULPJ137 = Class(NullShell) {
 
     CloudsThread = function(self, bag, lifetime)
         -- creates the grey clouds moving in the hole
-        local projBp = '/mods/TSK/_assets/CSK/effects/entities/TSKULPJ107/TSKULPJ107_proj.bp'
+        local projBp = '/mods/TSK/effects/entities/tskulpj107/tskulpj107_proj.bp'
 
         local clouds = 2
         local angle = (2*math.pi) / clouds
@@ -332,7 +332,7 @@ TSKULPJ137 = Class(NullShell) {
 
     CloudsThread2 = function(self, bag, lifetime)
         -- creates the white clouds moving in the hole
-        local projBp = '/mods/TSK/_assets/CSK/effects/entities/TSKULPJ108/TSKULPJ108_proj.bp'
+        local projBp = '/mods/TSK/effects/entities/tskulpj108/tskulpj108_proj.bp'
 
         local clouds = 1
         local angle = (2*math.pi) / clouds
@@ -533,7 +533,7 @@ TSKULPJ137 = Class(NullShell) {
     end,
 	
 	SecondaryExplosion = function(self)
-		self:CreateProjectile('/mods/TSK/_assets/CSK/effects/Entities/TSKULPJ106/TSKULPJ106_proj.bp',0,0,0,0,0,1) 
+		self:CreateProjectile('/mods/TSK/effects/entities/tskulpj106/tskulpj106_proj.bp',0,0,0,0,0,1) 
 		
     end,
 
@@ -579,7 +579,7 @@ TSKULPJ137 = Class(NullShell) {
             return
         end
 
-        local projBp = '/mods/TSK/_assets/CSK/effects/entities/TSKULPJ109/TSKULPJ109_proj.bp'
+        local projBp = '/mods/TSK/effects/entities/tskulpj109/tskulpj109_proj.bp'
 
         local angle = (2*math.pi) / fireballs
         local velocity = 8

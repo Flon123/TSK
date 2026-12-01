@@ -1,6 +1,6 @@
 -- Cybran laser 'bolt'
 
-local MGQAILaserHeavyProjectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').MGQAILaserHeavyProjectile
+local MGQAILaserHeavyProjectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').MGQAILaserHeavyProjectile
 
 TSKKLPJ10 = Class(MGQAILaserHeavyProjectile) {}
 

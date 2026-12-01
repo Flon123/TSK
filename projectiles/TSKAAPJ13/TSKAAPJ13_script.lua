@@ -13,7 +13,7 @@ AIFMissileSerpentine01 = Class(AMissileSerpentineProjectile) {
 
     OnImpact = function(self, TargetType, TargetEntity)
         local FxFragEffect = EffectTemplate.TFragmentationSensorShellFrag
-        local ChildProjectileBP = '/mods/TSK/_assets/BrewLAN/projectiles/TSKALPJ10/TSKALPJ10_proj.bp'
+        local ChildProjectileBP = '/mods/TSK/projectiles/TSKALPJ10/TSKALPJ10_proj.bp'
 
         -- Split effects
         for k, v in FxFragEffect do

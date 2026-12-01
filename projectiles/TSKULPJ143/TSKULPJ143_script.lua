@@ -1,7 +1,7 @@
 #
 # Terran Artillery Projectile
 #
-local ModEffectTemplate = import('/mods/TSK/_assets/CSK/lua/FireSupportEffects.lua')
+local ModEffectTemplate = import('/mods/TSK/lua/csk/firesupporteffects.lua')
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 local TArtilleryProjectile = import('/lua/terranprojectiles.lua').TArtilleryProjectile
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
@@ -11,7 +11,7 @@ TIFNarpalmMotherShell01 = Class(TArtilleryProjectile) {
  OnImpact = function(self, TargetType, TargetEntity) 
         
         local FxFragEffect = EffectTemplate.TFragmentationSensorShellFrag 
-        local ChildProjectileBP = '/mods/TSK/_assets/CSK/projectiles/TSKULPJ146/TSKULPJ146_proj.bp'  
+        local ChildProjectileBP = '/mods/TSK/projectiles/TSKULPJ146/TSKULPJ146_proj.bp'  
               
         
         # Split effects

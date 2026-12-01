@@ -99,7 +99,7 @@ UnitBlueprint {
             '<LOC ability_deathaoe>Volatile',
         },
         --AnimationDeath = {},
-        --AnimationOpen = '/mods/TSK/_assets/BrewLAN/units/srl0401/srl0401_Aopen.sca',
+        --AnimationOpen = '/mods/TSK/units/TSKKLT413/TSKKLT413_Aopen.sca',
         ForcedBuildSpin = 0,
         LayerChangeEffects = {
             SeabedLand = {

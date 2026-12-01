@@ -5,6 +5,6 @@
 -- Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
 -------------------------------------------------------------------
 
-TSKKKPJ10 = Class(import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').MGQAIPlasmaArtyProjectile) {}
+TSKKKPJ10 = Class(import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').MGQAIPlasmaArtyProjectile) {}
 
 TypeClass = TSKKKPJ10

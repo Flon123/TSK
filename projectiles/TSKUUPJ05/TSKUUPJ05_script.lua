@@ -1,6 +1,6 @@
 -- UEF Anti-Matter Shells
 
-local RapierNapalmShellProjectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').RapierNapalmShellProjectile
+local RapierNapalmShellProjectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').RapierNapalmShellProjectile
 
 TSKUUPJ05 = Class(RapierNapalmShellProjectile) {}
 

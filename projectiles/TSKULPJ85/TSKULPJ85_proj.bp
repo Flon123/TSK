@@ -19,8 +19,8 @@ ProjectileBlueprint {
             LODs = {
                 {
                     ShaderName = 'TMeshNoNormals',
-                    MeshName = '/mods/TSK/_assets/CSK/projectiles/Asteroid/Mesh/Asteroid_lod0.scm',
-                    AlbedoName = '/mods/TSK/_assets/CSK/projectiles/Asteroid/Mesh/Asteroid_albedo.dds',
+                    MeshName = '/mods/TSK/projectiles/asteroid/mesh/asteroid_lod0.scm',
+                    AlbedoName = '/mods/TSK/projectiles/asteroid/mesh/asteroid_albedo.dds',
                     LODCutoff = 5000,
                 },
             },

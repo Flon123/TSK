@@ -5,6 +5,6 @@
 -- Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
 -------------------------------------------------------------------------
 
-TSKULPJ60 = Class(import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').TSKULPJ60) {}
+TSKULPJ60 = Class(import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').TSKULPJ60) {}
 
 TypeClass = TSKULPJ60

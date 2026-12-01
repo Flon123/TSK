@@ -10,7 +10,7 @@
 
 local AAirUnit = import('/lua/defaultunits.lua').AirUnit
 local AIFBombQuarkWeapon = import('/lua/aeonweapons.lua').AIFBombQuarkWeapon
-local ADFMiniPhasonLaser = import('/mods/TSK/_assets/CSK/lua/FireSupportBarrages.lua').ADFMiniPhasonLaser
+local ADFMiniPhasonLaser = import('/mods/TSK/lua/csk/firesupportbarrages.lua').ADFMiniPhasonLaser
 local AirStrikeMechanic = ScenarioInfo.Options.AirStrikeMechanic
 
 TSKAAT312 = Class(AAirUnit) {

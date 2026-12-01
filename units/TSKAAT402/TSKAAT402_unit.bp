@@ -160,9 +160,9 @@ UnitBlueprint {
         },
         Tarmacs = {
             {
-                Albedo = '/mods/TSK/_assets/BrewLAN/env/common/decals/Tarmacs/Tar48x_aeon_01_albedo.dds',
-                Normal = '/mods/TSK/_assets/BrewLAN/env/common/decals/Tarmacs/Tar48x_aeon_01_normals.dds',
-                Glow = '/mods/TSK/_assets/BrewLAN/env/common/decals/Tarmacs/Tar48x_aeon_01_spec.dds',
+                Albedo = '/mods/TSK/env/Common/decals/Tarmacs/Tar48x_aeon_01_albedo.dds',
+                Normal = '/mods/TSK/env/Common/decals/Tarmacs/Tar48x_aeon_01_normals.dds',
+                Glow = '/mods/TSK/env/Common/decals/Tarmacs/Tar48x_aeon_01_spec.dds',
                 DeathLifetime = 300,  FadeOut = 450,
                 Length = 40.32,   Width = 40.32,
                 Orientations = {0, 90, 180, 270},

@@ -1,6 +1,6 @@
 -- Aeon laser 'bolt'
 
-local RedTurbolaserProjectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').ShadowCannonProjectile
+local RedTurbolaserProjectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').ShadowCannonProjectile
 
 TSKUKPJ02 = Class(RedTurbolaserProjectile) {}
 

@@ -38,9 +38,9 @@ ProjectileBlueprint {
         Mesh = {
             LODs = {
                 {
-                    AlbedoName = '/mods/TSK/_assets/BrewLAN/projectiles/TSKKKPJ04/TSKKKPJ04_albedo.dds',
+                    AlbedoName = '/mods/TSK/projectiles/TSKKKPJ04/TSKKKPJ04_Albedo.dds',
                     LODCutoff = 150,
-                    MeshName = '/mods/TSK/_assets/BrewLAN/projectiles/TSKKKPJ04/TSKKKPJ04_lod0.scm',
+                    MeshName = '/mods/TSK/projectiles/TSKKKPJ04/TSKKKPJ04_LOD0.scm',
                     ShaderName = 'Insect',
                 },
             },

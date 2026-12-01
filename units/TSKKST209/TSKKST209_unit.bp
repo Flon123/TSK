@@ -124,11 +124,11 @@ UnitBlueprint {
         },
         Tarmacs = {
             {
-                Albedo = '/mods/TSK/_assets/BrewLAN/env/Common/decals/Tarmacs/Tar7x_cybran_01_albedo.dds',
+                Albedo = '/mods/TSK/env/Common/decals/Tarmacs/Tar7x_cybran_01_albedo.dds',
                 DeathLifetime = 300,
                 FadeOut = 150,
                 Length = 12.8,
-                Normal = '/mods/TSK/_assets/BrewLAN/env/Common/decals/Tarmacs/Tar7x_cybran_01_normals.dds',
+                Normal = '/mods/TSK/env/Common/decals/Tarmacs/Tar7x_cybran_01_normals.dds',
                 Orientations = {0, 90, 180, 270},
                 RemoveWhenDead = false,
                 Width = 12.8,

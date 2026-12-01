@@ -6,9 +6,9 @@
 -----------------------------------------------------------------
 
 local AAirUnit = import('/lua/aeonunits.lua').AAirUnit
-local ArtemisLaserGenerator = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsWeapons.lua').ArtemisLaserGenerator
+local ArtemisLaserGenerator = import('/mods/TSK/lua/brewlan/blackopsweapons.lua').ArtemisLaserGenerator
 local TDFMachineGunWeapon = import('/lua/terranweapons.lua').TDFMachineGunWeapon
-local BlackOpsEffectTemplate = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsEffectTemplates.lua')
+local BlackOpsEffectTemplate = import('/mods/TSK/lua/brewlan/blackopseffecttemplates.lua')
 local explosion = import('/lua/defaultexplosions.lua')
 local Effects = import('/lua/effecttemplates.lua')
 local EffectTemplate = import('/lua/EffectTemplates.lua')

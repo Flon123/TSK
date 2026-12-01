@@ -39,7 +39,7 @@ CAAMissileNanite02 = Class(CAAMissileNaniteProjectile) {
 
     SplitThread = function(self)
         local FxFragEffect = EffectTemplate.TFragmentationSensorShellFrag
-        local ChildProjectileBP = '/mods/TSK/_assets/BrewLAN/projectiles/TSKKLPJ15/TSKKLPJ15_proj.bp'
+        local ChildProjectileBP = '/mods/TSK/projectiles/TSKKLPJ15/TSKKLPJ15_proj.bp'
 
         -- Split effects
         for k, v in FxFragEffect do

@@ -154,7 +154,7 @@ UnitBlueprint {
             NukeOuterRingDamage = 500,
             NukeOuterRingRadius = 40,
 
-            ProjectileId = '/mods/TSK/_assets/BrewLAN/effects/entities/TSKULPJ29/TSKULPJ29_proj.bp',
+            ProjectileId = '/mods/TSK/projectiles/TSKULPJ29/TSKULPJ29_proj.bp',
             RackBones = {
                 {MuzzleBones = {0}, RackBone = 0},
             },

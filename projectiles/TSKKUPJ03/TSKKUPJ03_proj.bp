@@ -19,8 +19,8 @@ ProjectileBlueprint {
             LODs = {
                 {
                     ShaderName = 'TMeshNoNormals',
-                    MeshName = '/mods/TSK/_assets/CSK/projectiles/TSKKUPJ03/Mesh/TSKKUPJ03_lod0.scm',
-                    AlbedoName = '/mods/TSK/_assets/CSK/projectiles/TSKKUPJ03/Mesh/TSKKUPJ03_albedo.dds',
+                    MeshName = '/mods/TSK/projectiles/TSKKUPJ03/Mesh/TSKKUPJ03_LOD0.scm',
+                    AlbedoName = '/mods/TSK/projectiles/TSKKUPJ03/Mesh/TSKKUPJ03_Albedo.dds',
                     LODCutoff = 5000,
                 },
             },

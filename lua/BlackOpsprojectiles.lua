@@ -569,7 +569,7 @@ Juggfire01 = Class(MultiPolyTrailProjectile) {
 
 -- Flamethrower Projectile
 NapalmProjectile01 = Class(EmitterProjectile) {
-    FxTrails = {'/mods/TSK/Effects/Emitters/NapalmTrailFX.bp',},
+    FxTrails = {'/mods/TSK/effects/emitters/NapalmTrailFX.bp',},
 
     FxImpactTrajectoryAligned = false,
 
@@ -581,7 +581,7 @@ NapalmProjectile01 = Class(EmitterProjectile) {
     FxImpactUnderWater = {},
 }
 NapalmProjectile02 = Class(EmitterProjectile) {
-    FxTrails = {'/mods/TSK/Effects/Emitters/NapalmTrailFX.bp',},
+    FxTrails = {'/mods/TSK/effects/emitters/NapalmTrailFX.bp',},
        FxTrailScale = 0.5,
 
     FxImpactTrajectoryAligned = false,

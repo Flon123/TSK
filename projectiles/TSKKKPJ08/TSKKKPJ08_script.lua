@@ -1,6 +1,6 @@
 -- Cybran Anti Air Projectile
 
-local CybranHailfire03Projectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').CybranHailfire03Projectile
+local CybranHailfire03Projectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').CybranHailfire03Projectile
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
 
@@ -26,7 +26,7 @@ CAANanoDart02 = Class(CybranHailfire03Projectile) {
         if dist > 0 and dist <= 15 then
             WaitSeconds(0.1)
             local FxFragEffect = EffectTemplate.SThunderStormCannonProjectileSplitFx
-            local ChildProjectileBP = '/mods/TSK/_assets/BrewLAN/projectiles/TSKULPJ27/TSKULPJ27_proj.bp'
+            local ChildProjectileBP = '/mods/TSK/projectiles/TSKULPJ27/TSKULPJ27_proj.bp'
 
             for k, v in FxFragEffect do
                 CreateEmitterAtEntity(self, self:GetArmy(), v)

@@ -7,7 +7,7 @@
 --**
 --**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
 --****************************************************************************
-local CybranHailfire01ChildProjectile = import('/mods/TSK/_assets/BrewLAN/lua/EXBlackOpsprojectiles.lua').CybranHailfire01ChildProjectile
+local CybranHailfire01ChildProjectile = import('/mods/TSK/lua/brewlan/exblackopsprojectiles.lua').CybranHailfire01ChildProjectile
 
 TSKKLPJ06 = Class(CybranHailfire01ChildProjectile) {
 

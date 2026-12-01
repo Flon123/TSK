@@ -11,7 +11,7 @@
 local AAirUnit = import('/lua/defaultunits.lua').AirUnit
 local ADFLaserLightWeapon = import('/lua/aeonweapons.lua').ADFLaserLightWeapon
 local ADFCannonOblivionWeapon = import('/lua/aeonweapons.lua').ADFCannonOblivionWeapon
-local ADFPhasonLaser = import('/mods/TSK/_assets/CSK/lua/FireSupportBarrages.lua').ADFMiniPhasonLaser
+local ADFPhasonLaser = import('/mods/TSK/lua/csk/firesupportbarrages.lua').ADFMiniPhasonLaser
 
 TSKAAT313 = Class(AAirUnit) {
     Weapons = {

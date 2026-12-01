@@ -11,12 +11,12 @@ local CStructureUnit = import('/lua/cybranunits.lua').CStructureUnit
 
 TSKKST213 = Class(CStructureUnit) {
     ProductionEffects = {
-        '/mods/TSK/_assets/BrewLAN/effects/emitters/cybran_researchstation_01_emit.bp',
-        '/mods/TSK/_assets/BrewLAN/effects/emitters/cybran_researchstation_02_emit.bp',
-        '/mods/TSK/_assets/BrewLAN/effects/emitters/cybran_researchstation_03_emit.bp',
-        '/mods/TSK/_assets/BrewLAN/effects/emitters/cybran_researchstation_04_emit.bp',
-        '/mods/TSK/_assets/BrewLAN/effects/emitters/cybran_researchstation_05_emit.bp',
-        '/mods/TSK/_assets/BrewLAN/effects/emitters/cybran_researchstation_06_emit.bp',
+        '/mods/TSK/effects/emitters/brewlan/cybran_researchstation_01_emit.bp',
+        '/mods/TSK/effects/emitters/brewlan/cybran_researchstation_02_emit.bp',
+        '/mods/TSK/effects/emitters/brewlan/cybran_researchstation_03_emit.bp',
+        '/mods/TSK/effects/emitters/brewlan/cybran_researchstation_04_emit.bp',
+        '/mods/TSK/effects/emitters/brewlan/cybran_researchstation_05_emit.bp',
+        '/mods/TSK/effects/emitters/brewlan/cybran_researchstation_06_emit.bp',
     },
 
 	EffectBones01 = {

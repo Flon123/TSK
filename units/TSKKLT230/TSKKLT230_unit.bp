@@ -74,10 +74,10 @@ UnitBlueprint {
             IconFadeInZoom = 130,
             LODs = {
                 {
-					AlbedoName = '/mods/TSK/_assets/CSK/units/Centers/TSKKLT226/TSKKLT226_Albedo.dds',
-                    MeshName = '/mods/TSK/_assets/CSK/units/Centers/TSKKLT226/TSKKLT226_lod0.scm',
-                    NormalsName = '/mods/TSK/_assets/CSK/units/Centers/TSKKLT226/TSKKLT226_NormalsTS.dds',
-                    SpecularName = '/mods/TSK/_assets/CSK/units/Centers/TSKKLT226/TSKKLT226_SpecTeam.dds',
+					AlbedoName = '/mods/TSK/units/TSKKLT226/TSKKLT226_Albedo.dds',
+                    MeshName = '/mods/TSK/units/TSKKLT226/TSKKLT226_lod0.scm',
+                    NormalsName = '/mods/TSK/units/TSKKLT226/TSKKLT226_normalsTS.dds',
+                    SpecularName = '/mods/TSK/units/TSKKLT226/TSKKLT226_SpecTeam.dds',
                     LODCutoff = 300,
                     Scrolling = true,
                     ShaderName = 'Insect',

@@ -18,7 +18,7 @@ TSKUAPJ10 = Class(TMissileCruiseProjectile) {
     FxUnitHitScale = 1,
     FxWaterHitScale = 1,
     FxOnKilledScale = 1,
-    BeamName = '/mods/TSK/_assets/CSK/effects/emitters/aeromissile_exhaust_fire_beam_01_emit.bp',
+    BeamName = '/mods/TSK/effects/emitters/aeromissile_exhaust_fire_beam_01_emit.bp',
     FxTrails = EffectTemplate.TMissileExhaust03,
 	FxTrailScale = 0.5,
     

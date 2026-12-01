@@ -5,7 +5,7 @@
 -- Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
 -------------------------------------------------------------------------------------------------
 
-local SLaanseTacticalMissile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').SLaanseTacticalMissile
+local SLaanseTacticalMissile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').SLaanseTacticalMissile
 
 SIFLaanseTacticalMissile01 = Class(SLaanseTacticalMissile) {
 

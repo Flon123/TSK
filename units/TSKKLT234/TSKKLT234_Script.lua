@@ -27,7 +27,7 @@ TSKKLT234 = Class(CLandUnit) {
 			if self.unit:GetScriptBit('RULEUTC_SpecialToggle') == false then
 			
 			elseif self.unit:GetScriptBit('RULEUTC_SpecialToggle') == true then
-			import("/mods/TSK/_assets/CSK_Ammo/UI/Main.lua").UnitDialog(self.unit, tostring(self.unit.CurrentAmmunition) ..'/' .. tostring(self.unit.MaxAmmunition), true)
+			import("/mods/TSK/lua/CSK_Ammo/Main.lua").UnitDialog(self.unit, tostring(self.unit.CurrentAmmunition) ..'/' .. tostring(self.unit.MaxAmmunition), true)
 			end
 			Sync.CurrentAmmunition = self.unit.CurrentAmmunition
 			end
@@ -57,7 +57,7 @@ TSKKLT234 = Class(CLandUnit) {
 	
 	UpdateButtonThread = function(self)
 	while true do
-	import("/mods/TSK/_assets/CSK_Ammo/UI/Main.lua").ManageButton(self)
+	import("/mods/TSK/lua/CSK_Ammo/Main.lua").ManageButton(self)
 	WaitSeconds(0.1)	
 	end	
     end,
@@ -74,7 +74,7 @@ TSKKLT234 = Class(CLandUnit) {
         CLandUnit.OnScriptBitSet(self, bit)
         if bit == 7 then
 		local ammo = self.UpdateAmmoDialogValueThread(self.CurrentAmmunition)
-		import("/mods/TSK/_assets/CSK_Ammo/UI/Main.lua").UnitDialog(self, tostring(ammo) ..'/' .. tostring(self.MaxAmmunition), true)
+		import("/mods/TSK/lua/CSK_Ammo/Main.lua").UnitDialog(self, tostring(ammo) ..'/' .. tostring(self.MaxAmmunition), true)
         end
     end,
 

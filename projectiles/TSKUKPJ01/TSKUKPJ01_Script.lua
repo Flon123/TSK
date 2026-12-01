@@ -20,7 +20,7 @@ TSKUKPJ01 = Class(CLOATacticalMissileProjectile) {
                 self:PlaySound(myBlueprint.Audio.Explosion)
             end
            
-			nukeProjectile = self:CreateProjectile('/mods/TSK/_assets/BrewLAN/effects/Entities/Cybran/TSKULPJ70/TSKULPJ70_proj.bp', 0, 0, 0, nil, nil, nil):SetCollision(false)
+			nukeProjectile = self:CreateProjectile('/mods/TSK/effects/entities/cybran/tskulpj70/tskulpj70_proj.bp', 0, 0, 0, nil, nil, nil):SetCollision(false)
             nukeProjectile:PassData(self.Data)
         end
         CLOATacticalMissileProjectile.OnImpact(self, TargetType, TargetEntity)

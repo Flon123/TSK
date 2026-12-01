@@ -19,10 +19,10 @@ ProjectileBlueprint {
             LODs = {
                 {
                     ShaderName = 'Insect',
-					MeshName = '/mods/TSK/_assets/CSK/Dropcapsules/Cybran/Mesh/DropDrillCapsule_LOD0.scm',
-                    AlbedoName = '/mods/TSK/_assets/CSK/Dropcapsules/Cybran/Mesh/DropDrillCapsule_albedo.dds',
-					NormalsName = '/mods/TSK/_assets/CSK/Dropcapsules/Cybran/Mesh/DropDrillCapsule_normalsTS.dds',
-                    SpecularName = '/mods/TSK/_assets/CSK/Dropcapsules/Cybran/Mesh/DropDrillCapsule_specteam.dds',
+					MeshName = '/mods/TSK/meshes/Dropcapsules/cybran/mesh/dropdrillcapsule_lod0.scm',
+                    AlbedoName = '/mods/TSK/meshes/Dropcapsules/cybran/mesh/dropdrillcapsule_albedo.dds',
+					NormalsName = '/mods/TSK/meshes/Dropcapsules/cybran/mesh/dropdrillcapsule_normalsts.dds',
+                    SpecularName = '/mods/TSK/meshes/Dropcapsules/cybran/mesh/dropdrillcapsule_specteam.dds',
                     LODCutoff = 5000,
                 },
             },

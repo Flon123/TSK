@@ -5,7 +5,7 @@
 -- Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
 -----------------------------------------------------------------------------
 
-local EyeBlast01Projectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').EyeBlast01Projectile
+local EyeBlast01Projectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').EyeBlast01Projectile
 
 EyeBlast01Proj01 = Class(EyeBlast01Projectile) {}
 

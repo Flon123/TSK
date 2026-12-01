@@ -12,7 +12,7 @@ local CWalkingLandUnit = import('/lua/cybranunits.lua').CWalkingLandUnit
 TSKKLT211 = Class(CWalkingLandUnit) {
 
 	ShieldEffects = {
-			'/mods/TSK/_assets/BrewLAN/effects/emitters/ex_cybran_shieldgen_01_emit.bp',
+			'/mods/TSK/effects/emitters/ex_cybran_shieldgen_01_emit.bp',
     },
 
 	OnStopBeingBuilt = function(self,builder,layer)

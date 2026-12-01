@@ -1,6 +1,6 @@
 -- Cybran Anti Air Projectile
 
-local CybranHailfire04Projectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').CybranHailfire04Projectile
+local CybranHailfire04Projectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').CybranHailfire04Projectile
 
 CAANanoDart02 = Class(CybranHailfire04Projectile) {
    OnCreate = function(self)

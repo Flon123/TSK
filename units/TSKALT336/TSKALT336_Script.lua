@@ -9,10 +9,10 @@
 #****************************************************************************
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 local ALandUnit = import('/lua/defaultunits.lua').MobileUnit
-local ADFPhasonLaser = import('/mods/TSK/_assets/CSK/lua/FireSupportBarrages.lua').ADFMiniPhasonLaser
+local ADFPhasonLaser = import('/mods/TSK/lua/csk/firesupportbarrages.lua').ADFMiniPhasonLaser
 local EffectUtils = import('/lua/effectutilities.lua')
 local Effects = import('/lua/effecttemplates.lua')
-local ModeffectPath = '/mods/TSK/_assets/CSK/effects/emitters/'
+local ModeffectPath = '/mods/TSK/effects/emitters/'
 local Buff = import('/lua/sim/Buff.lua')
 local AIUtils = import('/lua/ai/aiutilities.lua')
 
@@ -192,7 +192,7 @@ TSKALT336 = Class(ALandUnit) {
 		self.Effect1 = CreateAttachedEmitter(self,'Ring_Effect1',self:GetArmy(), ModeffectPath .. 'aeon_stargate_splash_01_emit.bp'):ScaleEmitter(0.45)
 		self.GateEffectEntity = import('/lua/sim/Entity.lua').Entity()
 		self.GateEffectEntity:AttachBoneTo(-1, self,'Muzzle')
-		self.GateEffectEntity:SetMesh('/mods/TSK/_assets/CSK/units/Drop Stuff/Aeon/Turrets/TSKALT336/Effect/Effect_Mesh')
+		self.GateEffectEntity:SetMesh('/mods/TSK/units/TSKALT336/Effect/Effect_Mesh')
 		self.GateEffectEntity:SetDrawScale(0.4)
 		self.GateEffectEntity:SetVizToAllies('Intel')
 		self.GateEffectEntity:SetVizToNeutrals('Intel')
@@ -222,7 +222,7 @@ TSKALT336 = Class(ALandUnit) {
 		self:HideBone('Ring_B03', false)
 		self.OpenAnimManip = CreateAnimator(self)
         self.Trash:Add(self.OpenAnimManip)
-        self.OpenAnimManip:PlayAnim('/mods/TSK/_assets/CSK/units/Drop Stuff/Aeon/Turrets/TSKALT336/TSKALT336_aactivate2.sca', false):SetRate(1)
+        self.OpenAnimManip:PlayAnim('/mods/TSK/units/TSKALT336/TSKALT336_aactivate2.sca', false):SetRate(1)
 		WaitFor(self.OpenAnimManip)
 		self.Effect1 = CreateAttachedEmitter(self,'Ring_Effect1',self:GetArmy(), ModeffectPath .. 'aeon_Ring_01_emit.bp'):ScaleEmitter(0.55)
 		self.Effect2 = CreateAttachedEmitter(self,'Ring_Effect1',self:GetArmy(), ModeffectPath .. 'aeon_Ring_02_emit.bp'):ScaleEmitter(0.55)

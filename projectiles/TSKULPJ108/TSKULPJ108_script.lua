@@ -1,5 +1,5 @@
 local NullShell = import('/lua/sim/defaultprojectiles.lua').NullShell
-local CSKEffectTemplate = import('/mods/TSK/_assets/CSK/lua/FireSupportEffects.lua')
+local CSKEffectTemplate = import('/mods/TSK/lua/csk/firesupporteffects.lua')
 
 TSKULPJ108 = Class(NullShell) {
 

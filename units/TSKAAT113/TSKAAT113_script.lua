@@ -11,7 +11,7 @@
 #****************************************************************************
 
 local AAirUnit = import('/lua/defaultunits.lua').AirUnit
-local AIFMediumArtilleryStrike = import('/mods/TSK/_assets/CSK/lua/FireSupportBarrages.lua').AIFMediumArtilleryStrike
+local AIFMediumArtilleryStrike = import('/mods/TSK/lua/csk/firesupportbarrages.lua').AIFMediumArtilleryStrike
 
 TSKAAT113 = Class(AAirUnit) {
 

@@ -5,7 +5,7 @@
 -- Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
 -----------------------------------------------------------------------
 
-local SonicWaveProjectile = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsProjectiles.lua').SonicWaveProjectile
+local SonicWaveProjectile = import('/mods/TSK/lua/brewlan/blackopsprojectiles.lua').SonicWaveProjectile
 
 TSKKLPJ13 = Class(SonicWaveProjectile) {}
 

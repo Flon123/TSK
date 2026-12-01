@@ -1,7 +1,7 @@
 
 
 local NullShell = import("/lua/sim/defaultprojectiles.lua").NullShell
-local Modpath = '/mods/TSK/_assets/CSK/effects/emitters/'
+local Modpath = '/mods/TSK/effects/emitters/'
 
 TSKULPJ136 = Class(NullShell) {
 

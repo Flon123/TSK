@@ -75,10 +75,10 @@ UnitBlueprint {
             IconFadeInZoom = 130,
             LODs = {
                 {
-					AlbedoName = '/mods/TSK/_assets/CSK/units/Centers/TSKALT228/TSKALT228_Albedo.dds',
-                    MeshName = '/mods/TSK/_assets/CSK/units/Centers/TSKALT228/TSKALT228_lod0.scm',
-                    NormalsName = '/mods/TSK/_assets/CSK/units/Centers/TSKALT228/TSKALT228_NormalsTS.dds',
-                    SpecularName = '/mods/TSK/_assets/CSK/units/Centers/TSKALT228/TSKALT228_SpecTeam.dds',
+					AlbedoName = '/mods/TSK/units/TSKALT228/TSKALT228_Albedo.dds',
+                    MeshName = '/mods/TSK/units/TSKALT228/TSKALT228_lod0.scm',
+                    NormalsName = '/mods/TSK/units/TSKALT228/TSKALT228_normalsTS.dds',
+                    SpecularName = '/mods/TSK/units/TSKALT228/TSKALT228_SpecTeam.dds',
                     LODCutoff = 300,
                     Scrolling = true,
                     ShaderName = 'Aeon',

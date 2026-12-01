@@ -9,10 +9,10 @@ local NullShell = import('/lua/sim/defaultprojectiles.lua').NullShell
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
 local RandomInt = import('/lua/utilities.lua').GetRandomInt
 local EffectTemplate = import('/lua/EffectTemplates.lua')
-local BlackOpsEffectTemplate = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsEffectTemplates.lua')
-local TSKULPJ14 = '/mods/TSK/_assets/BrewLAN/effects/Entities/TSKULPJ14/TSKULPJ14_proj.bp'
-local TSKULPJ15 = '/mods/TSK/_assets/BrewLAN/effects/Entities/TSKULPJ15/TSKULPJ15_proj.bp'
-local TSKULPJ16 = '/mods/TSK/_assets/BrewLAN/effects/Entities/TSKULPJ16/TSKULPJ16_proj.bp'
+local BlackOpsEffectTemplate = import('/mods/TSK/lua/brewlan/blackopseffecttemplates.lua')
+local TSKULPJ14 = '/mods/TSK/effects/entities/tskulpj14/tskulpj14_proj.bp'
+local TSKULPJ15 = '/mods/TSK/effects/entities/tskulpj15/tskulpj15_proj.bp'
+local TSKULPJ16 = '/mods/TSK/effects/entities/tskulpj16/tskulpj16_proj.bp'
 
 TSKSLPJ02 = Class(NullShell) {
     NukeInnerRingDamage = 70000,

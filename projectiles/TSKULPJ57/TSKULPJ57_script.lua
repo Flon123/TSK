@@ -7,7 +7,7 @@
 
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 local RandomInt = import('/lua/utilities.lua').GetRandomInt
-local BlackOpsEffectTemplate = import('/mods/TSK/_assets/BrewLAN/lua/BlackOpsEffectTemplates.lua')
+local BlackOpsEffectTemplate = import('/mods/TSK/lua/brewlan/blackopseffecttemplates.lua')
 
 TSKULPJ57 = Class(import('/lua/sim/defaultprojectiles.lua').EmitterProjectile) {
     FxTrails = BlackOpsEffectTemplate.GoldLaserBombHitRingProjectileFxTrails04,

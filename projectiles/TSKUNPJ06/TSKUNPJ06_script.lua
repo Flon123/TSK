@@ -8,6 +8,6 @@
 --**  Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
 --****************************************************************************
 
-TSKUNPJ06 = Class(import('/mods/TSK/_assets/BrewLAN/lua/EXBlackOpsprojectiles.lua').UEFHeavyPlasmaGatlingCannon01) {
+TSKUNPJ06 = Class(import('/mods/TSK/lua/brewlan/exblackopsprojectiles.lua').UEFHeavyPlasmaGatlingCannon01) {
 }
 TypeClass = TSKUNPJ06
