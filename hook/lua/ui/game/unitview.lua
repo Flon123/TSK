@@ -4674,3 +4674,50 @@ end
 -- Move vanilla unit info/health panel above orders buttons panel.
 -- Disabled for now: Above() on controls.bg caused LazyVar circular dependency in some layouts.
 
+-- Research Mode - unit view: the shield line for the PERSONAL shields
+-- made by the ab_shieldall passive (modules/sim/abilities.lua).
+--
+-- v102 (owner 25.11: "the shield buff gives shields, but the shield HP
+-- is not shown on them"): the passive calls unit:CreateShield() at
+-- runtime, so the unit BLUEPRINT carries no Defense.Shield, and the
+-- stock UpdateWindow - which takes ShieldMaxHealth from the blueprint
+-- or from an installed enhancement - leaves the "X / Y" line hidden
+-- (the bar itself is ratio-driven and was already visible). The line is
+-- now derived exactly like the sim passive derives the shield: max HP
+-- x level multiplier. The multiplier per army arrives through
+-- hook/lua/UserSync.lua as the global RSR_ShieldMult (army -> number).
+-- Stock behaviour for blueprint / enhancement shields is untouched.
+local RSR_OldUpdateWindow = UpdateWindow
+
+local function RSR_PersonalShieldLine(info)
+    -- stock shows the line only with the detailed unit view
+    if options.gui_detailed_unitview == 0 then return end
+    if info.blueprintId == 'unknown' then return end
+    if info.shieldRatio <= 0 then return end
+    local u = info.userUnit
+    if u == nil then return end
+    -- a blueprint or enhancement shield is already on the line
+    if not controls.shieldText:IsHidden() then return end
+    local tMult = rawget(_G, 'RSR_ShieldMult')
+    if tMult == nil then return end
+    local iArmy = info.armyIndex
+    local mult = nil
+    if iArmy ~= nil then
+        -- engine army index vs the 1-based army slot the panel keys by
+        mult = tMult[iArmy + 1]
+        if mult == nil then mult = tMult[iArmy] end
+    end
+    if mult == nil or mult <= 0 then return end
+    local iMaxHp = info.maxHealth
+    if iMaxHp == nil or iMaxHp <= 0 then return end
+    local iMax = math.floor(iMaxHp * mult)
+    local iRegen = math.max(5, math.floor(iMax * 0.01))
+    controls.shieldText:Show()
+    controls.shieldText:SetText(string.format('%d / %d +%d/s',
+        math.floor(iMax * info.shieldRatio), iMax, iRegen))
+end
+
+function UpdateWindow(info)
+    RSR_OldUpdateWindow(info)
+    pcall(RSR_PersonalShieldLine, info)
+end

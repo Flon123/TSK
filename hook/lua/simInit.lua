@@ -3,6 +3,20 @@
 -- importing engine modules any earlier breaks the engine state behind them.
 local TSKOldBeginSession = BeginSession
 function BeginSession()
+    -- Research Mode: start the RSR control thread BEFORE the base
+    -- BeginSession (same order the standalone mod used), so a broken
+    -- map script cannot abort it.
+    ForkThread(function()
+        local ok, err = pcall(import, '/mods/tsk/modules/sim/control.lua')
+        if not ok then
+            LOG('Research Mode: ERROR loading control.lua: ' .. tostring(err))
+        end
+        local M = rawget(_G, 'RSR_Control')
+        if type(M) == 'table' and type(M.Start) == 'function' then
+            M.Start()
+        end
+    end)
+
     TSKOldBeginSession()
 
     ForkThread(function()
