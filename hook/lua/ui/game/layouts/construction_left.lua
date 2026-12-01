@@ -391,14 +391,18 @@ function LayoutTabs(controls)
         for id, control in controls.tabs do
             SetupTab(control)
 
-            if not prevControl then
+            -- hidden (empty) tabs keep their textures but drop out of
+            -- the layout chain so no gap is left behind
+            if not control:IsHidden() then
+                if not prevControl then
                 LayoutHelpers.AtLeftTopIn(control, controls.minBG, 134, 60)
-            else
-                local offset = 0
-                LayoutHelpers.Below(control, prevControl, offset)
-            end
+                else
+                    local offset = 0
+                    LayoutHelpers.Below(control, prevControl, offset)
+                end
 
-            prevControl = control
+                prevControl = control
+            end
         end
     end
 

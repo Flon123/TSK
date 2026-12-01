@@ -405,14 +405,18 @@ function LayoutTabs(controls)
         for id, control in controls.tabs do
             SetupTab(control)
 
-            if not prevControl then
+            -- hidden (empty) tabs keep their textures but drop out of
+            -- the layout chain so no gap is left behind
+            if not control:IsHidden() then
+                if not prevControl then
                 LayoutHelpers.AtLeftTopIn(control, controls.minBG, 82, 0)
-            else
-                local offset = 0
-                LayoutHelpers.RightOf(control, prevControl, offset)
-            end
+                else
+                    local offset = 0
+                    LayoutHelpers.RightOf(control, prevControl, offset)
+                end
 
-            prevControl = control
+                prevControl = control
+            end
         end
         controls.midBG1:SetTexture(UIUtil.UIFile('/game/construct-panel/construct-panel_bmp_m1.dds'))
         controls.midBG1.Right:Set(prevControl.Right)

@@ -282,6 +282,48 @@ do
         end
     end
 
+    -- Пустые вкладки прячутся целиком (ванила оставляет их серыми).
+    -- После скрытия вкладки перестраиваются, чтобы не оставалось дыр.
+    local function TSKHideEmptyTabs()
+        local so = GetUpvalue(OldFormatData, 'sortedOptions')
+            or GetUpvalue(OldOnSelection, 'sortedOptions')
+        if not so or not controls or not controls.tabs then return end
+        local bChanged = false
+        local checkedHidden = false
+        for _, tab in controls.tabs do
+            local id = tab.ID
+            local empty = not (so[id] and not table.empty(so[id]))
+            if empty then
+                if not tab:IsHidden() then
+                    local wasChecked = false
+                    pcall(function() wasChecked = tab:IsChecked() end)
+                    tab:Hide()
+                    if tab.disabledGroup then tab.disabledGroup:Hide() end
+                    if wasChecked then checkedHidden = true end
+                    bChanged = true
+                end
+            elseif tab:IsHidden() then
+                tab:Show()
+                if tab.disabledGroup then tab.disabledGroup:Show() end
+                bChanged = true
+            end
+        end
+        if bChanged then
+            pcall(function()
+                import(UIUtil.GetLayoutFilename('construction')).LayoutTabs(controls)
+            end)
+            if checkedHidden then
+                for _, tab in controls.tabs do
+                    local so2 = so[tab.ID]
+                    if not tab:IsHidden() and so2 and not table.empty(so2) then
+                        pcall(function() tab:SetCheck(true) end)
+                        break
+                    end
+                end
+            end
+        end
+    end
+
     local function TSKInstallTabs()
         if bTabsInited or bTabsFailed then return end
         bTabsInited = true
@@ -321,7 +363,9 @@ do
     if OldCreateTabs then
         function CreateTabs(kind)
             TSKInstallTabs()
-            return OldCreateTabs(kind)
+            local res = OldCreateTabs(kind)
+            pcall(TSKHideEmptyTabs)
+            return res
         end
     else
         LOG('TSK construction: CreateTabs not found, TSK build tabs disabled')
@@ -335,6 +379,7 @@ do
             TSKInstallTabs()
             local res = OldOnSelection(a, b, c)
             pcall(TSKPopulateCustomTabs)
+            pcall(TSKHideEmptyTabs)
             pcall(TSKScaleTabBar)
             return res
         end
