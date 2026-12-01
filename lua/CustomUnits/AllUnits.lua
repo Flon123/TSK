@@ -24,10 +24,10 @@ UnitList = {
             T3SeaBattleship = {
                 UEF = {'tskunt302', 50}, -- Name: Seawolf (Advanced Tactical Submarine)
                 Cybran = {'ers0302', 50}, -- Name: <LOC XRS0304_name>Aries Class (<LOC ERS0302_desc>Attack Frigate)
-                Aeon = {'tskant305', 50}, -- Name: <LOC TSKANT305_name>Messiah Class (<LOC TSKANT305_desc>Escort Frigate)
+                Aeon = {'tskant305', 50}, -- Name: Flash Flood (Aeon T3 Naval)
             },
             T3ArmoredAssault = {
-                Aeon = {'tskalt309', 50}, -- Name: Faithbreaker (Teleport Harassment Bot)
+                Aeon = {'tskalt309', 50}, -- Name: Purifier (Aeon T3 Assault Bot)
             },
             T4EconExperimental = {
                 UEF = {'tskust302', 50}, -- Name: Philadelphia (<LOC TSKUST302_desc>Stellar Generator)
