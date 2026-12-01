@@ -915,3 +915,33 @@ CitadelHVM01Trails = {
     EmtBpPath .. 'missile_munition_trail_02_emit.bp',
     #EmtBpPath .. 'missile_smoke_exhaust_02_emit.bp',
 }
+
+-- Merged from the duplicate lua/lua copy: templates used by Goliath / Lambda / Red turbo laser weapons
+LambdaRedirector = {
+    EmtBpPathAlt .. 'lambda_distortion_01.bp',
+    EmtBpPathAlt .. 'lambda_destroy_dark_01.bp',
+    EmtBpPathAlt .. 'lambda_destroy_bright_01.bp',
+}
+
+LambdaDestroyer = {
+    EmtBpPathAlt .. 'lambda_distortion_01.bp',
+    EmtBpPathAlt .. 'lambda_destroy_dark_01.bp',
+    EmtBpPathAlt .. 'lambda_destroy_dark_02.bp',
+    EmtBpPathAlt .. 'lambda_destroy_dark_03b.bp',
+    EmtBpPathAlt .. 'lambda_destroy_dark_04.bp',
+    EmtBpPathAlt .. 'lambda_destroy_bright_01.bp',
+    EmtBpPathAlt .. 'lambda_destroy_bright_01.bp',
+    EmtBpPathAlt .. 'lambda_distortion_01.bp',
+}
+
+RedTurboLaser01 = {
+    EmtBpPathAlt .. 'Turboredbeam_polytrail_04_emit.bp',
+}
+
+RedTurboLaser02 = {
+    EmtBpPathAlt .. 'Turboredbeam_polytrail_04_emit.bp',
+}
+
+GoliathTMD01 = {
+    EmtBpPathAlt .. 'goliath_tmd_01_emit.bp',
+}

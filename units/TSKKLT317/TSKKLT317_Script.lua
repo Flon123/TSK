@@ -3,7 +3,7 @@
 -- Totally rewritten by Balthazar
 --------------------------------------------------------------------------------
 local CConstructionStructureUnit = import('/lua/cybranunits.lua').CConstructionStructureUnit
-local EffectUtil = import('/mods/TSK/_assets/BrewLAN/lua/MKEffectUtillities.lua')
+local EffectUtil = import('/mods/TSK/lua/MKEffectUtillities.lua')
 
 TSKKLT317 = Class(CConstructionStructureUnit) {
 

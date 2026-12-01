@@ -11,7 +11,7 @@
 --local CWalkingLandUnit = import('/lua/cybranunits.lua').CWalkingLandUnit
 
 local CWalkingLandUnit = import('/lua/cybranunits.lua').CWalkingLandUnit
-TerrainCamo_CWalkingLandUnit = import('/mods/TSK/_assets/BrewLAN/lua/CustomUnits/4D_TerrainCamo/4D_TerrainCamo.lua').TerrainCamo( CWalkingLandUnit )
+TerrainCamo_CWalkingLandUnit = import('/mods/TSK/lua/CustomUnits/4D_TerrainCamo/4D_TerrainCamo.lua').TerrainCamo( CWalkingLandUnit )
 
 local CDFLaserHeavyWeapon = import('/lua/cybranweapons.lua').CDFLaserHeavyWeapon
 local EffectUtil = import('/lua/EffectUtilities.lua')
