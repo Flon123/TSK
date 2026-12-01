@@ -6806,7 +6806,6 @@ local function BuildPanel(root)
     S.win.OnMoveSet = function(control)
         RMSaveWindow()
     end
-    pcall(function() RM_FactionFrame(S.win) end)
     RMSyncContent()
 
     -- Контент: прежняя панель ВНУТРИ клиентской области окна - все
