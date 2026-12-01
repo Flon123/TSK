@@ -1344,10 +1344,12 @@ local function BuildContent()
     local mainTabY = 2 + TABH + TABGAP
     local tierTabY = 2 + 2 * TABH + 2 * TABGAP
     local mx = CX
+    -- keep the whole tab row inside the client area on narrow windows
+    local maxMainW = math.max(120, math.floor((availW - (table.getn(ModeOrder) - 1) * TABGAP) / table.getn(ModeOrder)))
     for mi = 1, table.getn(ModeOrder) do
         local md = ModeOrder[mi]
         local active = (sMode == md)
-        local mbw = math.max(120, math.floor(200 * kf))
+        local mbw = math.min(math.max(120, math.floor(200 * kf)), maxMainW)
         local mb = NewBox(Content, active and 'FF2C4A66' or 'FF1A222C', mbw, TABH, mx, mainTabY)
         if mb then
             local mt = NewText(mb, ModeNames[md], math.max(10, math.floor(19 * kf)),
@@ -1369,9 +1371,10 @@ local function BuildContent()
     end
 
     local tx = CX
+    local maxTierW = math.max(96, math.floor((availW - (table.getn(TierNames) - 1) * TABGAP) / table.getn(TierNames)))
     for ti = 1, table.getn(TierNames) do
         local active = (sTier == ti)
-        local tbw = math.max(96, math.floor(160 * kf))
+        local tbw = math.min(math.max(96, math.floor(160 * kf)), maxTierW)
         local tb = NewBox(Content, active and 'FF2C4A66' or 'FF1A222C', tbw, TABH, tx, tierTabY)
         if tb then
             local tt = NewText(tb, TierNames[ti], math.max(10, math.floor(19 * kf)),
@@ -1456,8 +1459,25 @@ local function BuildContent()
         local gapy0 = math.max(8, math.floor(14 * kf))
         local fitW = (availW - (cols - 1) * gapx0) / cols
         local fitH = (availH - (rows - 1) * gapy0) / rows
-        local uw = math.min(uw0, math.max(140, math.floor(fitW)))
-        local uh = math.min(uh0, math.max(48, math.floor(fitH)))
+        -- many units on one sheet: add columns instead of letting the grid
+        -- run past the window bottom (playtest 01.12: plates overlapped the
+        -- frame and spilled outside it)
+        local minUH = 34
+        while fitH < minUH and cols < 10 do
+            cols = cols + 1
+            rows = math.max(1, math.ceil(n / cols))
+            fitW = (availW - (cols - 1) * gapx0) / cols
+            fitH = (availH - (rows - 1) * gapy0) / rows
+        end
+        local uw = math.min(uw0, math.max(120, math.floor(fitW)))
+        local uh = math.min(uh0, math.max(minUH, math.floor(fitH)))
+        -- hard guarantee: the whole grid stays inside the client area
+        if cols * uw + (cols - 1) * gapx0 > availW then
+            uw = math.max(48, math.floor((availW - (cols - 1) * gapx0) / cols))
+        end
+        if rows * uh + (rows - 1) * gapy0 > availH then
+            uh = math.max(20, math.floor((availH - (rows - 1) * gapy0) / rows))
+        end
         local ux0, uy0 = CX, CY
         local function UX(c) return ux0 + (c - 1) * (uw + gapx0) end
         local function UY(r) return uy0 + (r - 1) * (uh + gapy0) end
@@ -1465,7 +1485,7 @@ local function BuildContent()
         local ct = NewText(Content, ModeNames[sMode] .. ' · ' .. TierNames[sTier] ..
             ' · ' .. tostring(n) .. ' ед.',
             math.max(8, math.floor(12 * kf)), 'FF8A97A6')
-        if ct then LayoutHelpers.AtLeftTopIn(ct, Content, CX + 4 * (112 * kf + TABGAP), tierTabY + 4) end
+        if ct then LayoutHelpers.AtRightTopIn(ct, Content, CX + 4, tierTabY + 6) end
 
         if n == 0 then
             local et = NewText(Content, 'Нет исследований для этой вкладки',
