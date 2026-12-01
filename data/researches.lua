@@ -85,7 +85,7 @@ CONFIG = {
     -- 'resources' mass + energy drained from storage while researching;
     --             the kill bank (share of destroyed mass) is spent first
     --             and also covers energy at Resource.EnergyRatio:1.
-    Economy = 'rp',
+    Economy = 'resources',
 
     -- ---------------------------------------------------------------
     -- Research speed-up from army build power

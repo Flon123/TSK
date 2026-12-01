@@ -42,6 +42,7 @@ local ParallelCap = 10
 -- call would resolve to a nil GLOBAL instead of the local.
 local UnlockTier
 local UnlockUnit
+local TSKBridgeUnlockTier
 
 local S = {
     started = false,
@@ -204,7 +205,7 @@ local function LoadOptions()
     OPT = {
         tiers     = C.Tiers.Enabled ~= false,
         units     = C.Units.Enabled ~= false,
-        economy   = C.Economy or 'rp',
+        economy   = C.Economy or 'resources',
         costMult  = C.CostMult or 1,
         -- v87.8 (owner order 28.10): RP income from mass DOUBLED
         incomePct = C.Rp.IncomePct or 0.4,
@@ -1066,6 +1067,9 @@ UnlockTier = function(army, tier)
                 .. ' mod units with tier ' .. tostring(tier))
         end
     end
+    -- TSK gate bridge: the tier purchase completes the matching TSK
+    -- researches (units and ACU enhancement unlocks) for this army.
+    TSKBridgeUnlockTier(army, tier, true)
     ReassertUnitLocks(army)
     SyncRestrictions()
     LOG('Research Mode: army ' .. tostring(army)
@@ -1080,6 +1084,226 @@ UnlockUnit = function(army, uid)
         ApplyCatsRemove(army, cats)
     end
     SyncRestrictions()
+end
+
+-- ---------------------------------------------------------------------
+-- TSK gate bridge: Research Mode tiers drive the TSK research gates.
+-- Every RESEARCHLOCKED unit carries a generated '<id>rnd' research
+-- (hook/lua/system/Blueprints.lua) and is build-blocked by its own ID
+-- until that research completes (TSKResearchDone + the per-army
+-- restriction table). The bridge completes those researches IN BATCH
+-- when the matching RM tier opens: tier 1 at game start (RM has no
+-- tier-1 purchase step), tiers 2/3 from the panel purchase - tier 3
+-- opens TECH3 + experimentals + TECH4 together, like RM's own unlock.
+-- Commander enhancement unlock researches (tsk<prefix>9<tech>00) ride
+-- the same lists by their plate number; completing one also drops the
+-- per-army enhancement restriction so the button reappears on already
+-- built ACUs. On a tier purchase the army's RM unit locks (U_<id>)
+-- follow for the freed units, so ONE purchase opens the tier in BOTH
+-- systems. Faction rule is the same as everywhere else in the mod: a
+-- known foreign-faction research never completes for this army.
+-- ---------------------------------------------------------------------
+local TSKBridge = { ready = false, t1 = {}, t2 = {}, t3 = {}, enh2 = {}, enh3 = {} }
+
+local function TSKBridgeBuild()
+    if TSKBridge.ready then return end
+    TSKBridge.ready = true
+    for id, bp in pairs(__blueprints) do
+        local sid = string.lower(tostring(id))
+        local isUnitResearch = string.sub(sid, -3) == 'rnd'
+        local isEnhResearch = string.sub(sid, 1, 3) == 'tsk'
+            and string.sub(sid, 7, 7) == '9' and string.sub(sid, -2) == '00'
+        if (isUnitResearch or isEnhResearch) and type(bp) == 'table'
+           and not (bp.Categories and table.find(bp.Categories, 'TSKBROKENQUARANTINE')) then
+            local fac = string.upper(tostring(
+                (bp.General and bp.General.FactionName) or ''))
+            if isEnhResearch then
+                local tech = tonumber(string.sub(sid, 8, 10)) or 0
+                if tech >= 800 and tech < 900 then
+                    local n = tech - 800
+                    if n >= 31 then
+                        table.insert(TSKBridge.enh3, { rid = sid, fac = fac })
+                    elseif n >= 21 then
+                        table.insert(TSKBridge.enh2, { rid = sid, fac = fac })
+                    end
+                end
+            elseif isUnitResearch and bp.ResearchId ~= nil then
+                local ref = __blueprints[string.lower(tostring(bp.ResearchId))]
+                local cats = (ref and ref.Categories) or bp.Categories or {}
+                if ref ~= nil and ref.General ~= nil and fac == '' then
+                    fac = string.upper(tostring(ref.General.FactionName or ''))
+                end
+                local tier = 1
+                if table.find(cats, 'TECH3') or table.find(cats, 'EXPERIMENTAL')
+                   or table.find(cats, 'TECH4') then
+                    tier = 3
+                elseif table.find(cats, 'TECH2') then
+                    tier = 2
+                end
+                local entry = { rid = sid, uid = string.lower(tostring(bp.ResearchId)), fac = fac }
+                if tier == 2 then
+                    table.insert(TSKBridge.t2, entry)
+                elseif tier == 3 then
+                    table.insert(TSKBridge.t3, entry)
+                else
+                    table.insert(TSKBridge.t1, entry)
+                end
+            end
+        end
+    end
+    LOG('Research Mode: TSK gate bridge ready (T1=' .. table.getn(TSKBridge.t1)
+        .. ' T2=' .. table.getn(TSKBridge.t2) .. ' T3=' .. table.getn(TSKBridge.t3)
+        .. ' enh T2=' .. table.getn(TSKBridge.enh2)
+        .. ' enh T3=' .. table.getn(TSKBridge.enh3) .. ')')
+end
+
+-- The ACU enhancement KEY (the button name) of an enhancement unlock
+-- research id, from the blueprint-built map (inverted lookup).
+local function TSKBridgeEnhKey(rid)
+    local map = rawget(_G, 'TSKEnhancementResearchMap')
+    if map == nil then return nil end
+    for _p, m in pairs(map) do
+        for key, r2 in pairs(m) do
+            if string.lower(tostring(r2)) == rid then return key end
+        end
+    end
+    return nil
+end
+
+-- Complete every TSK research of the tiers the army has reached.
+-- setLevels: also mark the RM unit locks (U_<id>) of the freed units as
+-- done (tier purchases); the start call passes false so the tech-1 mod
+-- units keep their RM per-unit research for humans.
+TSKBridgeUnlockTier = function(army, tier, setLevels)
+    if not RST.ready or CATUTILS == nil then return end
+    local tierN = tonumber(tier) or 0
+    if tierN < 1 then return end
+    TSKBridgeBuild()
+
+    local st = S.army[army]
+    local faction = (st and st.faction) or ''
+    local done = rawget(_G, 'TSKResearchDone') or {}
+    _G.TSKResearchDone = done
+    done[army] = done[army] or {}
+
+    local seen = {}
+    local uids = {}
+    local rids = {}
+    local enhKeys = {}
+    local nNew = 0
+
+    local function FactionOk(fac)
+        return faction == '' or fac == '' or fac == faction
+    end
+
+    local function TakeUnit(list)
+        for i = 1, table.getn(list) do
+            local e = list[i]
+            if not seen[e.rid] then
+                seen[e.rid] = true
+                table.insert(rids, e.rid)
+                if FactionOk(e.fac) then
+                    if done[army][e.rid] ~= true then
+                        done[army][e.rid] = true
+                        nNew = nNew + 1
+                    end
+                    if e.uid ~= nil then
+                        table.insert(uids, e.uid)
+                        if setLevels and st ~= nil and RST.modSet ~= nil
+                           and RST.modSet[e.uid] then
+                            st.levels['U_' .. e.uid] = 1
+                        end
+                    end
+                end
+            end
+        end
+    end
+
+    local function TakeEnh(list)
+        for i = 1, table.getn(list) do
+            local e = list[i]
+            if not seen[e.rid] then
+                seen[e.rid] = true
+                table.insert(rids, e.rid)
+                if FactionOk(e.fac) then
+                    if done[army][e.rid] ~= true then
+                        done[army][e.rid] = true
+                        nNew = nNew + 1
+                    end
+                    local key = TSKBridgeEnhKey(e.rid)
+                    if key ~= nil then table.insert(enhKeys, key) end
+                end
+            end
+        end
+    end
+
+    TakeUnit(TSKBridge.t1)
+    if tierN >= 2 then
+        TakeUnit(TSKBridge.t2)
+        TakeEnh(TSKBridge.enh2)
+    end
+    if tierN >= 3 then
+        TakeUnit(TSKBridge.t3)
+        TakeEnh(TSKBridge.enh3)
+    end
+
+    -- Build restrictions: the per-ID blocks of the completed researches
+    -- go away in combined calls (the same pair the per-item path uses).
+    if table.getn(uids) > 0 then
+        local catsList = ParseIdsToCats(uids)
+        for i = 1, table.getn(catsList) do
+            ApplyCatsRemove(army, catsList[i])
+        end
+    end
+
+    -- Enhancement buttons on ALREADY BUILT commanders: drop the per-army
+    -- restriction of every enhancement whose research just completed.
+    if table.getn(enhKeys) > 0 then
+        pcall(function()
+            local ecom = import('/lua/enhancementcommon.lua')
+            for i = 1, table.getn(enhKeys) do
+                pcall(ecom.RemoveRestriction, enhKeys[i], army)
+            end
+        end)
+    end
+
+    -- The restriction bookkeeping of the TSK panel: unlocked unit ids
+    -- leave the per-army table, the completed research ids enter it
+    -- (done researches cannot be queued again).
+    pcall(function()
+        local get = rawget(_G, 'GetRestrictions')
+        local set = rawget(_G, 'SetRestrictions')
+        if get == nil or set == nil then return end
+        local ok, r = pcall(get)
+        if ok and type(r) == 'table' then
+            r.PerArmy = r.PerArmy or {}
+            r.PerArmy[army] = r.PerArmy[army] or {}
+            for i = 1, table.getn(uids) do
+                r.PerArmy[army][uids[i]] = nil
+            end
+            for i = 1, table.getn(rids) do
+                r.PerArmy[army][rids[i]] = true
+            end
+            pcall(set, r)
+        end
+    end)
+
+    -- Drop pending TSK queue entries of the completed researches.
+    local purge = rawget(_G, 'TSKQueuePurge')
+    if purge ~= nil then
+        for i = 1, table.getn(rids) do
+            pcall(purge, army, rids[i])
+        end
+    end
+    local sweep = rawget(_G, 'TSKResearchBuffSweep')
+    if sweep ~= nil then pcall(sweep) end
+
+    if nNew > 0 then
+        LOG('Research Mode: TSK gate bridge: army ' .. tostring(army)
+            .. ' tier ' .. tostring(tierN) .. ' completed ' .. tostring(nNew)
+            .. ' TSK researches (' .. tostring(table.getn(uids))
+            .. ' units unlocked)')
+    end
 end
 
 local function InitRestrictions()
@@ -3426,6 +3650,23 @@ function Start()
                 .. tostring(t1Freed)
                 .. ' tech-1 mod units at start (they are tier-1 open)')
         end
+    end
+
+    -- TSK gate bridge, tier 1: TSK blocks every RESEARCHLOCKED blueprint
+    -- by its own ID inside CreateInitialArmyGroup, which runs AFTER this
+    -- BeginSession thread - wait out the setup, then open tech 1 for
+    -- every player. U_ levels are NOT set here (setLevels=false): the
+    -- tech-1 mod units keep their RM per-unit research, only the TSK
+    -- gate lifts, so nothing is gated twice.
+    if OPT ~= nil and OPT.tiers then
+        ForkThread(function()
+            WaitSeconds(10)
+            for k = 1, table.getn(S.players) do
+                pcall(TSKBridgeUnlockTier, S.players[k], 1, false)
+            end
+            SyncRestrictions()
+            LOG('Research Mode: TSK gate bridge: tech 1 opened for all players')
+        end)
     end
 
     ForkThread(ResearchThread)
