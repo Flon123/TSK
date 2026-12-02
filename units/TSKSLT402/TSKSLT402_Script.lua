@@ -8,8 +8,7 @@ local SDirectionalWalkingLandUnit = sfile.SDirectionalWalkingLandUnit
 local EffectUtil = import('/lua/EffectUtilities.lua')
 local SDFUltraChromaticBeamGenerator = import('/lua/seraphimweapons.lua').SDFUltraChromaticBeamGenerator
 local tablefind = table.find -- local this to lower the overhead slightly.
-local BrewLANPath = import('/lua/game.lua').BrewLANPath
-local VersionIsFAF = import(BrewLANPath .. "/lua/legacy/versioncheck.lua").VersionIsFAF()
+local VersionIsFAF = import('/mods/tsk/lua/legacy/VersionCheck.lua').VersionIsFAF()
 
 TSKSLT402 = Class(SConstructionUnit) {
     Weapons = {

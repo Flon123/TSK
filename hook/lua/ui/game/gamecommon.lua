@@ -4664,9 +4664,9 @@ do
     local oldGetUnitIconFileNamesTSK = GetUnitIconFileNames
     function GetUnitIconFileNames(blueprint)
         local name = string.lower(blueprint.Display.IconName or '')
-        if TSKIconTable[name] then
-            local f = '/mods/TSK/icons/units/' .. name .. '_icon.dds'
-            if DiskGetFileInfo(f) then return f, f, f, f end
+        local f = '/mods/TSK/icons/units/' .. name .. '_icon.dds'
+        if (TSKIconTable[name] or string.sub(name, 1, 3) == 'tsk') and DiskGetFileInfo(f) then
+            return f, f, f, f
         end
         return oldGetUnitIconFileNamesTSK(blueprint)
     end

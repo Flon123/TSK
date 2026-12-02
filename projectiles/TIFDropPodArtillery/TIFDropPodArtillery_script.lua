@@ -1,6 +1,5 @@
 local TArtilleryAntiMatterProjectile = import('/lua/terranprojectiles.lua').TArtilleryAntiMatterProjectile02
 local utilities = import('/lua/utilities.lua')
-local BrewLANPath = import( '/lua/game.lua' ).BrewLANPath
 local GetTerrainAngles = import('../../lua/terrainutils.lua').GetTerrainSlopeAnglesDegrees
 
 local motionTypes = {
@@ -81,7 +80,7 @@ TIFDropPodArtillery = Class(TArtilleryAntiMatterProjectile) {
                 rotation = math.random(1,360)
             end
             CreatePropHPR(
-                BrewLANPath .. '/env/uef/props/UEF_Ivan_Droppod_Remains_prop.bp',
+                '/env/uef/props/UEF_Ivan_Droppod_Remains_prop.bp',
                 pos[1], GetTerrainHeight(pos[1],pos[3]), pos[3],
                 rotation, Angles[2], -Angles[1]
             )

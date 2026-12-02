@@ -1,5 +1,5 @@
 local ALandUnit = import('/lua/aeonunits.lua').ALandUnit
-local ADFAlchemistPhasonLaser = import(import( '/lua/game.lua' ).BrewLANPath .. '/lua/weapons.lua').ADFAlchemistPhasonLaser
+local ADFAlchemistPhasonLaser = import('/mods/tsk/lua/weapons.lua').ADFAlchemistPhasonLaser
 
 TSKAST329 = Class(ALandUnit) {
     KickupBones = {},

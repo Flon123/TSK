@@ -1,6 +1,8 @@
 local ConstructionUnit = XSL0208
-local RegularAIEngineer = import(import( '/lua/game.lua' ).BrewLANPath .. '/lua/FieldEngineers.lua').RegularAIEngineer
-ConstructionUnit = RegularAIEngineer(ConstructionUnit)
+local ok, FieldEngineers = pcall(import, '/mods/tsk/lua/FieldEngineers.lua')
+if ok and FieldEngineers and FieldEngineers.RegularAIEngineer then
+    ConstructionUnit = FieldEngineers.RegularAIEngineer(ConstructionUnit)
+end
 
 XSL0208 = Class(ConstructionUnit) {
 }

@@ -1,4 +1,4 @@
-local AConstructionUnit = import(import( '/lua/game.lua' ).BrewLANPath .. '/mods/TSK/units/TSKALT321/TSKALT321_script.lua').TSKALT321
+local AConstructionUnit = import('/mods/tsk/mods/TSK/units/TSKALT321/TSKALT321_script.lua').TSKALT321
 
 TSKALT111 = Class(AConstructionUnit) {
     OnCreate = function( self )

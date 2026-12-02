@@ -6,8 +6,7 @@ local VizMarker = import'/lua/sim/VizMarker.lua'.VizMarker
 local AIUtils = import'/lua/ai/aiutilities.lua'
 local AnimationThread = import'/lua/effectutilities.lua'.IntelDishAnimationThread
 --------------------------------------------------------------------------------
-local BrewLANPath = import'/lua/game.lua'.BrewLANPath
-local Buff = import(BrewLANPath .. '/lua/legacy/VersionCheck.lua').Buff
+local Buff = import('/mods/tsk/lua/legacy/VersionCheck.lua').Buff
 --------------------------------------------------------------------------------
 TSKULT405 = Class(TStructureUnit) {
 
@@ -21,7 +20,7 @@ TSKULT405 = Class(TStructureUnit) {
         for i, v in {Panopticon = 'Domes', Large_Dish = 'Dish_Scaffolds'} do
             local entity = import'/lua/sim/Entity.lua'.Entity{Owner = self}
             entity:AttachBoneTo( -1, self, i )
-            entity:SetMesh(BrewLANPath .. '/units/TSKULT405/TSKULT405_' .. v .. '_mesh')
+            entity:SetMesh('/mods/tsk/units/TSKULT405/TSKULT405_' .. v .. '_mesh')
             entity:SetDrawScale(bpD.UniformScale)
             entity:SetVizToFocusPlayer'Always'
             entity:SetVizToAllies'Intel'

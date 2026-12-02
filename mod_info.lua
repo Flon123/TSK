@@ -1,7 +1,7 @@
 name = "TSK"
 uid = "a061aeaa-b769-4afc-b2ec-3cbcf9f05b40"
-version = 7
-description = "TSK Mod v7"
+version = 8
+description = "TSK Mod v8"
 author = "Egorich"
 url = ""
 selectable = true
