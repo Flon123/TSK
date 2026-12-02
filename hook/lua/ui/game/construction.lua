@@ -81,6 +81,22 @@ do
         end
     end
 
+    local function SetUpvalue(fn, name, value)
+        local getter = debug and debug.getupvalue or nil
+        local setter = debug and debug.setupvalue or nil
+        if not getter or not setter or not fn then return false end
+        local i = 1
+        while true do
+            local ok, n, v = pcall(getter, fn, i)
+            if not ok or not n then return false end
+            if n == name then
+                pcall(setter, fn, i, value)
+                return true
+            end
+            i = i + 1
+        end
+    end
+
     local function TSKResearchFinished(id)
         local done = TSKResearchDoneForUI
         if not done then return false end
@@ -387,11 +403,16 @@ do
         -- 12.12 (user): specials (mines/walls) are removed from t1/t2/t3/t4/exp,
         -- so those tabs must be re-rendered too when one of them is open,
         -- otherwise removed units keep showing until the tab is reselected.
-        -- game_508295: при выделении САКУ вкладки строительства заменяются
-        -- вкладками улучшений — устаревший activeTab указывает на уничтоженную
-        -- вкладку, и Refresh рисовал юниты поверх панели САКУ (иконки
-        -- «не убирались»). Обновляем только живую, видимую и отмеченную вкладку.
-        if active and controls and controls.choices and active.ID
+        -- game_508295/508306: обновляем grid ТОЛЬКО если открыта именно
+        -- construction-вкладка (главная вкладка «Строительство» отмечена) и
+        -- activeTab — живая, видимая, отмеченная construction-вкладка. Иначе
+        -- (улучшения САКУ, панель очереди) рисовать construction-контент нельзя.
+        local bConstructionView = false
+        pcall(function()
+            bConstructionView = controls and controls.constructionTab
+                and controls.constructionTab:IsChecked() or false
+        end)
+        if bConstructionView and active and controls and controls.choices and active.ID
            and (active.ID == 't4' or active.ID == 'exp' or active.ID == 'special'
                 or active.ID == 't1' or active.ID == 't2' or active.ID == 't3') then
             local bAlive = false
@@ -458,6 +479,37 @@ do
         if not anyChecked and not controls.constructionGroup:IsHidden() then
             controls.constructionGroup:Hide()
         end
+    end
+
+    -- game_508306: «зависающие» иконки юнитов при выделении САКУ. Причина —
+    -- устаревший upvalue activeTab: при переключении на вкладку улучшений
+    -- ванильный CreateTabs уничтожает лишние вкладки строительства (t4/exp/
+    -- special/templates), но activeTab продолжает указывать на уничтоженную
+    -- или переименованную вкладку, и любой поздний SetCheck/Refresh рисует
+    -- СТАРЫЙ construction-контент поверх панели улучшений. Чиним: если
+    -- активна НЕ вкладка «Строительство», а activeTab — construction-вкладка,
+    -- сбрасываем его на реально отмеченную текущую вкладку (или nil).
+    local TSKConstructionTabIDs = {t1 = true, t2 = true, t3 = true, t4 = true,
+        exp = true, special = true, templates = true}
+    local function TSKRepairActiveTab()
+        local controls = controls
+        if not controls or not controls.constructionTab then return end
+        local bConstructionView = false
+        pcall(function() bConstructionView = controls.constructionTab:IsChecked() end)
+        if bConstructionView then return end
+        local active = GetUpvalue(OldOnNestedTabCheck, 'activeTab')
+        if not active or not active.ID or not TSKConstructionTabIDs[active.ID] then return end
+        local replacement = nil
+        if controls.tabs then
+            for _, tab in controls.tabs do
+                local bChecked = false
+                pcall(function() bChecked = tab:IsChecked() end)
+                if bChecked then replacement = tab break end
+            end
+        end
+        SetUpvalue(OldOnNestedTabCheck, 'activeTab', replacement)
+        LOG('TSK construction: repaired stale activeTab (was ' .. tostring(active.ID)
+            .. ', now ' .. tostring(replacement and replacement.ID or 'nil') .. ')')
     end
 
     local function TSKHideEmptyTabs()
@@ -540,6 +592,7 @@ do
         function CreateTabs(kind)
             TSKInstallTabs()
             local res = OldCreateTabs(kind)
+            pcall(TSKRepairActiveTab)
             pcall(TSKHideEmptyTabs)
             pcall(TSKSyncPanelVisibility)
             return res
@@ -552,6 +605,7 @@ do
     if OldOnTabCheck then
         function OnTabCheck(self, checked)
             local res = OldOnTabCheck(self, checked)
+            pcall(TSKRepairActiveTab)
             pcall(TSKSyncPanelVisibility)
             return res
         end
@@ -564,6 +618,7 @@ do
         function OnSelection(a, b, c)
             TSKInstallTabs()
             local res = OldOnSelection(a, b, c)
+            pcall(TSKRepairActiveTab)
             pcall(TSKPopulateCustomTabs)
             pcall(TSKHideEmptyTabs)
             pcall(TSKSyncPanelVisibility)

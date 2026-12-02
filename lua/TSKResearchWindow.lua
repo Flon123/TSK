@@ -614,8 +614,11 @@ end
 local function UnitMatches(item, prefix)
     if not item or item.faction ~= prefix then return false end
     -- Мины, стены, сапёры и морские инженеры — только во вкладке «Специальное»,
-    -- целиком (без разбивки по тирам).
-    if item.special then return sMode == 'special' end
+    -- и разбитые по своим техам (T1/T2/T3/...), а не все сразу в каждом тире.
+    if item.special then
+        local tier = tonumber(item.tier) or 1
+        return sMode == 'special' and tier == sTier
+    end
     local tier = tonumber(item.tier) or 1
     local cat = item.cat or 'land'
     return cat == sMode and tier == sTier
@@ -1397,7 +1400,9 @@ local function BuildContent()
     -- defaultunits.lua hook). Rebuilt with the content on every resize.
     local cbw = math.max(90, math.floor(175 * kf))
     local cbBase = 'FF3A2626'
-    local cbtn = TSKNewBox(Content, cbBase, cbw, TABH, cw - CX - cbw, TOP)
+    -- 21.12 (user): кнопку сдвинули влево от правого края (~5 см на экране).
+    local cbx = cw - CX - cbw - math.max(60, math.floor(190 * kf))
+    local cbtn = TSKNewBox(Content, cbBase, cbw, TABH, cbx, TOP)
     if cbtn then
         local ctt = TSKNewText(cbtn, 'Отменить очередь', math.max(6, math.floor(9 * kf)), 'FFF0C0C0')
         if ctt then LayoutHelpers.AtCenterIn(ctt, cbtn, 0, 0) end
