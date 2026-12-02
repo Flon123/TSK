@@ -21,6 +21,7 @@ function ModBlueprints(all_blueprints)
     TSKInstallBrewLANBuildings(all_blueprints.Unit)
     TSKInstallBrewLANSpecialUnits(all_blueprints.Unit)
     TSKGateFactoriesByEngineer(all_blueprints.Unit)
+    TSKGiveEngineersFactoryTags(all_blueprints.Unit)
     TSKFixFieldEngineerCats(all_blueprints.Unit)
     GenerateResearchItemBPs(all_blueprints.Unit)
     GenerateTSKUpgradeResearchBPs(all_blueprints.Unit)
@@ -844,12 +845,17 @@ end
 
 --------------------------------------------------------------------------------
 -- 12.12 (user): T2/T3 factories are upgrade-only in vanilla, so no engineer
--- can ever build them directly. Give every T2/T3 factory the engineer-tier
--- build categories ('BUILTBYTIER2ENGINEER <FAC>' etc.) that T2/T3 engineers
--- already match through their own BuildableCategory. The TSK research lock
--- still blocks them until the matching factory research is completed, and the
--- tier gate stays per-builder: a T1 engineer (BUILTBYTIER1ENGINEER) can never
--- build them, a T2 engineer can build T2 factories, a T3 engineer T2+T3.
+-- can ever build them directly. The plain 'BUILTBYTIER2ENGINEER <FAC>' tokens
+-- never matched, because land engineers only carry domain-tagged entries
+-- ('BUILTBYTIER2ENGINEER DEFENSE AEON' / '... INDIRECTFIRE AEON') and naval
+-- engineers carry 'BUILTBYTIER2NAVALENGINEER <FAC>'. Instead both sides get a
+-- dedicated tag token: every T2/T3 factory receives 'TSKENGFAC' (its LAND/AIR/
+-- NAVAL + TECH2/TECH3 + faction tokens are already in Categories) and every
+-- MOBILE+ENGINEER unit receives 'TSKENGFAC <DOMAIN> TECH<t> <FAC>' build
+-- entries for t = 2..its own tier. A T1 engineer gets nothing, a T2 engineer
+-- can build T2 factories, a T3 engineer T2+T3, and a land engineer can never
+-- match an air factory because the DOMAIN token differs. The TSK research lock
+-- still blocks the factory until its research is completed.
 --------------------------------------------------------------------------------
 function TSKGateFactoriesByEngineer(all_bps)
     local n = 0
@@ -860,30 +866,58 @@ function TSKGateFactoriesByEngineer(all_bps)
                     and string.sub(sid, -2) == '00')
            and bp.Categories and bp.Economy then
             local cats = bp.Categories
-            if table.find(cats, 'FACTORY') and table.find(cats, 'STRUCTURE') then
-                local fac = string.upper((bp.General and bp.General.FactionName) or '')
-                if fac == '' then
-                    if table.find(cats, 'UEF') then fac = 'UEF'
-                    elseif table.find(cats, 'AEON') then fac = 'AEON'
-                    elseif table.find(cats, 'CYBRAN') then fac = 'CYBRAN'
-                    elseif table.find(cats, 'SERAPHIM') then fac = 'SERAPHIM' end
-                end
-                if fac ~= '' then
-                    local tier2 = table.find(cats, 'TECH2')
-                    local tier3 = table.find(cats, 'TECH3')
-                    if tier3 and not table.find(cats, 'BUILTBYTIER3ENGINEER ' .. fac) then
-                        table.insert(cats, 'BUILTBYTIER3ENGINEER ' .. fac)
-                        n = n + 1
+            if table.find(cats, 'FACTORY') and table.find(cats, 'STRUCTURE')
+               and (table.find(cats, 'TECH2') or table.find(cats, 'TECH3'))
+               and not table.find(cats, 'TSKENGFAC') then
+                table.insert(cats, 'TSKENGFAC')
+                n = n + 1
+            end
+        end
+    end
+    LOG('TSK research: TSKENGFAC tag added to ' .. tostring(n) .. ' T2/T3 factories')
+end
+
+function TSKGiveEngineersFactoryTags(all_bps)
+    local n = 0
+    for id, bp in pairs(all_bps) do
+        local sid = string.lower(id or '')
+        if string.sub(sid, -3) ~= 'rnd'
+           and not (string.sub(sid, 1, 3) == 'tsk' and string.sub(sid, 7, 7) == '9'
+                    and string.sub(sid, -2) == '00')
+           and bp.Categories and bp.Economy then
+            local cats = bp.Categories
+            if table.find(cats, 'MOBILE') and table.find(cats, 'ENGINEER') then
+                local engTier = 0
+                if table.find(cats, 'TECH3') then engTier = 3
+                elseif table.find(cats, 'TECH2') then engTier = 2
+                elseif table.find(cats, 'TECH1') then engTier = 1 end
+                if engTier >= 2 then
+                    local domain = 'LAND'
+                    if table.find(cats, 'AIR') then domain = 'AIR'
+                    elseif table.find(cats, 'NAVAL') or table.find(cats, 'SEA') then domain = 'NAVAL' end
+                    local fac = string.upper((bp.General and bp.General.FactionName) or '')
+                    if fac == '' then
+                        if table.find(cats, 'UEF') then fac = 'UEF'
+                        elseif table.find(cats, 'AEON') then fac = 'AEON'
+                        elseif table.find(cats, 'CYBRAN') then fac = 'CYBRAN'
+                        elseif table.find(cats, 'SERAPHIM') then fac = 'SERAPHIM' end
                     end
-                    if (tier2 or tier3) and not table.find(cats, 'BUILTBYTIER2ENGINEER ' .. fac) then
-                        table.insert(cats, 'BUILTBYTIER2ENGINEER ' .. fac)
-                        n = n + 1
+                    if fac ~= '' then
+                        local bc = bp.Economy.BuildableCategory or {}
+                        for t = 2, engTier do
+                            local entry = 'TSKENGFAC ' .. domain .. ' TECH' .. tostring(t) .. ' ' .. fac
+                            if not table.find(bc, entry) then
+                                table.insert(bc, entry)
+                                n = n + 1
+                            end
+                        end
+                        bp.Economy.BuildableCategory = bc
                     end
                 end
             end
         end
     end
-    LOG('TSK research: factory engineer-tier gate added to ' .. tostring(n) .. ' T2/T3 factories')
+    LOG('TSK research: TSKENGFAC build entries added to ' .. tostring(n) .. ' engineer blueprints')
 end
 
 -- 12.12: field engineers (sappers) carry BrewLAN-only BUILTBYLANDTIER*FACTORY

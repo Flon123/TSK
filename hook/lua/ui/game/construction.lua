@@ -343,8 +343,12 @@ do
         so.special = special
         local active = GetUpvalue(OldOnNestedTabCheck, 'activeTab')
         local controls = controls
+        -- 12.12 (user): specials (mines/walls) are removed from t1/t2/t3/t4/exp,
+        -- so those tabs must be re-rendered too when one of them is open,
+        -- otherwise removed units keep showing until the tab is reselected.
         if active and controls and controls.choices
-           and (active.ID == 't4' or active.ID == 'exp' or active.ID == 'special') then
+           and (active.ID == 't4' or active.ID == 'exp' or active.ID == 'special'
+                or active.ID == 't1' or active.ID == 't2' or active.ID == 't3') then
             controls.choices:Refresh(FormatData(so[active.ID], 'construction'))
         end
     end
