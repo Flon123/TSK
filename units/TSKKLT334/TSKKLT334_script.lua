@@ -6,7 +6,6 @@ local CUnitsDoc = import('/lua/cybranunits.lua')
 local CLandUnit = CUnitsDoc.CLandUnit
 local CRadarUnit = CUnitsDoc.CRadarUnit
 local CDFElectronBolterWeapon = import('/lua/cybranweapons.lua').CDFElectronBolterWeapon
-local BrewLANPath = import( '/lua/game.lua' ).BrewLANPath
 
 TSKKLT334 = Class(CLandUnit) {
 
@@ -48,7 +47,7 @@ TSKKLT334 = Class(CLandUnit) {
             self.Threads[4][1] = false
             local bp = self:GetBlueprint()
             self.AnimManip:SetRate(-2)
-            CreateSplatOnBone(self, {0, 0, 0}, 0, BrewLANPath .. "/mods/TSK/units/TSKKLT334/TSKKLT334_DeploySplat.dds", 1.75, 1.75, 100, 120, self:GetArmy() )
+            CreateSplatOnBone(self, {0, 0, 0}, 0, '/mods/tsk/units/TSKKLT334/TSKKLT334_DeploySplat.dds', 1.75, 1.75, 100, 120, self:GetArmy() )
             self:SetCollisionShape(
                 'Box',
                 bp.CollisionOffsetX or 0,

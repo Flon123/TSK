@@ -8,8 +8,7 @@ local SeraphimWeapons = import('/lua/seraphimweapons.lua')
 local SAALosaareAutoCannonWeaponAirUnit = SeraphimWeapons.SAALosaareAutoCannonWeaponAirUnit
 local SDFHeavyPhasicAutoGunWeapon = SeraphimWeapons.SDFHeavyPhasicAutoGunWeapon
 
-local BrewLANPath = import('/lua/game.lua').BrewLANPath
-local VersionIsFAF = import(BrewLANPath .. "/lua/legacy/versioncheck.lua").VersionIsFAF()
+local VersionIsFAF = import('/mods/tsk/lua/legacy/VersionCheck.lua').VersionIsFAF()
 if VersionIsFAF then
     SAirUnit = import('/lua/defaultunits.lua').AirTransport
 end

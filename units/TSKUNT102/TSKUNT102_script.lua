@@ -3,8 +3,7 @@
 --------------------------------------------------------------------------------
 local TSeaUnit = import('/lua/terranunits.lua').TSeaUnit
 --------------------------------------------------------------------------------
-local BrewLANPath = import( '/lua/game.lua' ).BrewLANPath
-local AssistThread = import(BrewLANPath .. '/lua/fieldengineers.lua').AssistThread
+local AssistThread = import('/mods/tsk/lua/FieldEngineers.lua').AssistThread
 --------------------------------------------------------------------------------
 TSKUNT102 = Class(TSeaUnit) {
     OnStopBeingBuilt = function(self,builder,layer)

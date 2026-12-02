@@ -4662,11 +4662,9 @@ do
     function UpdateWindow(info)
         oldUpdateWindowTSK(info)
         local name = string.lower(info.blueprintId or '')
-        if TSKIconTable[name] then
-            local f = '/mods/TSK/icons/units/' .. name .. '_icon.dds'
-            if DiskGetFileInfo(f) and controls and controls.icon then
-                controls.icon:SetTexture(f)
-            end
+        local f = '/mods/TSK/icons/units/' .. name .. '_icon.dds'
+        if (TSKIconTable[name] or string.sub(name, 1, 3) == 'tsk') and DiskGetFileInfo(f) and controls and controls.icon then
+            controls.icon:SetTexture(f)
         end
     end
 end

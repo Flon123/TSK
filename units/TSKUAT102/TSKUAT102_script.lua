@@ -5,8 +5,7 @@ local EffectTemplate = import('/lua/EffectTemplates.lua')
 local TAirUnit = import('/lua/terranunits.lua').TAirUnit
 local TDFRiotWeapon = import('/lua/terranweapons.lua').TDFRiotWeapon
 
-local BrewLANPath = import('/lua/game.lua').BrewLANPath
-local VersionIsFAF = import(BrewLANPath .. "/lua/legacy/versioncheck.lua").VersionIsFAF()
+local VersionIsFAF = import('/mods/tsk/lua/legacy/VersionCheck.lua').VersionIsFAF()
 if VersionIsFAF then
     TAirUnit = import('/lua/defaultunits.lua').AirTransport
 end
