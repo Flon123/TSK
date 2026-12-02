@@ -1,3 +1,7 @@
+# TSK — Supreme Commander Mod
+
+![TSK banner](banner.jpg)
+
 TSK Mod for Supreme Commander: Forged Alliance
 TSK is a comprehensive modification for Supreme Commander: Forged Alliance (compatible with FAF and GAP Forever Client). It introduces a custom research system, new units, and seamlessly integrates carefully selected assets to enhance gameplay and strategic depth.
 
