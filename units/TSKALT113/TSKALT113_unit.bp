@@ -83,7 +83,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 9,
     },
-    Description = 'Mobile Repair Shield Generator',
+    Description = '<LOC tskalt113_desc>Mobile Repair Shield Generator',
     Display = {
         Abilities = {
             '<LOC ability_hover>Hover',
@@ -204,14 +204,14 @@ UnitBlueprint {
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = 'Securesation',
+        UnitName = '<LOC tskalt113_name>Securesation',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 20,
     },
     Interface = {
-        HelpText = '<LOC Unit_Description_ual0300>Advanced Mobile Shield Generator',
+        HelpText = '<LOC tskalt113_help>Advanced Mobile Shield Generator',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.3,

@@ -56,7 +56,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 31,
     },
-    Description = 'HydroCarbon Perimeter Monitoring System',
+    Description = '<LOC tskast107_desc>HydroCarbon Perimeter Monitoring System',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -136,7 +136,7 @@ UnitBlueprint {
         Icon = 'amph',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Finther',
+        UnitName = '<LOC tskast107_name>Finther',
         UnitWeight = 1,
         UpgradesTo = 'TSKAST217',
     },
@@ -144,7 +144,7 @@ UnitBlueprint {
         VisionRadius = 105,
     },
     Interface = {
-        HelpText = 'HydroCarbon Perimeter Monitoring System',
+        HelpText = '<LOC tskast107_help>HydroCarbon Perimeter Monitoring System',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.2,

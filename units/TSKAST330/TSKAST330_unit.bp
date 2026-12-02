@@ -13,7 +13,7 @@ UnitBlueprint {
         Health = 10,
         MaxHealth = 10,
     },
-    Description = '<LOC uaa0303_desc>Air Superiority Fighter',
+    Description = '<LOC tskast330_desc>Air Superiority Fighter',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -42,7 +42,7 @@ UnitBlueprint {
     },
     General = {
 		CapCost = 0,
-	    UnitName = '<LOC uaa0303_name>Corona',
+	    UnitName = '<LOC tskast330_name>Corona',
         FactionName = 'Aeon',
         Icon = 'land',
         SelectionPriority = 5,
@@ -76,4 +76,7 @@ UnitBlueprint {
     SizeY = 1,
     SizeZ = 1,
     StrategicIconSortPriority = 175,
+    Interface = {
+        HelpText = '<LOC tskast330_help>Air Superiority Fighter',
+    },
 }

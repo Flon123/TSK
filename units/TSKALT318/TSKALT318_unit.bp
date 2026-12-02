@@ -71,7 +71,7 @@
             ShieldVerticalOffset = -3,
         },
     },
-    Description = '<LOC tskast327_desc>Mobile Shield Generator',
+    Description = '<LOC tskalt318_desc>Mobile Shield Generator',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -183,7 +183,7 @@
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = '<LOC tskast327_name>Flame Lotus',
+        UnitName = '<LOC tskalt318_name>Flame Lotus',
     },
     Intel = {
         VisionRadius = 20,
@@ -261,6 +261,9 @@
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskalt318_help>Mobile Shield Generator',
     },
 }
 

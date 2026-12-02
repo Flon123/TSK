@@ -40,7 +40,7 @@
         Health = 5000,
         MaxHealth = 5000,
     },
-    Description = '<LOC sb1401_desc>Experimental Resource Generator',
+    Description = '<LOC tskust401_desc>Experimental Resource Generator',
     Display = {
         Abilities = {
             '<LOC ability_deathaoe>Volatile',
@@ -184,6 +184,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskust401_help>Experimental Resource Generator',
     },
 }
 

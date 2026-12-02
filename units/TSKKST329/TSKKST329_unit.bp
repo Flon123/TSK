@@ -187,4 +187,7 @@ UnitBlueprint {
             Seabed = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskkst329_help>Armored Wall Segment',
+    },
 }

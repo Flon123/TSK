@@ -85,7 +85,7 @@
         Health = 80000,
         MaxHealth = 80000,
     },
-    Description = '<LOC tskaat401>Experimental Air Factory',
+    Description = '<LOC tskaat401_desc>Experimental Air Factory',
     Display = {
         Abilities = {
             '<LOC ability_aquatic>Aquatic',
@@ -283,6 +283,9 @@
             Land = true,
             Water = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskaat401_help>Experimental Air Factory',
     },
 }
 

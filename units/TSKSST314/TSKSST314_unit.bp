@@ -205,5 +205,8 @@
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tsksst314_help>Optics Tracking Facility',
+    },
 }
 

@@ -55,7 +55,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 31,
     },
-    Description = 'Rocket Grenade launcer',
+    Description = '<LOC tskkst316_desc>Rocket Grenade launcer',
     Display = {
 		Abilities = {
 			'Directfire',
@@ -125,14 +125,14 @@ UnitBlueprint {
         Icon = 'land',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Conculist',
+        UnitName = '<LOC tskkst316_name>Conculist',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 24,
     },
     Interface = {
-        HelpText = 'Rocket Artyllery System',
+        HelpText = '<LOC tskkst316_help>Rocket Artyllery System',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

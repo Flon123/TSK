@@ -81,7 +81,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 9,
     },
-    Description = '<LOC XXLI8383_desc>Siege Assault Bot',
+    Description = '<LOC tskklt311_desc>Siege Assault Bot',
     Display = {
         Abilities = {
             '<LOC ability_tacticalmissledeflect>Tactical Missile Deflection',
@@ -177,14 +177,14 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = '<LOC XXLI8383_name>Loyalist Rev 2.0',
+        UnitName = '<LOC tskklt311_name>Loyalist Rev 2.0',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC XXLI8383_help>Siege Assault Bot',
+        HelpText = '<LOC tskklt311_help>Siege Assault Bot',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.55,

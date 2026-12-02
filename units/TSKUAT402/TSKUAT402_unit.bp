@@ -751,5 +751,8 @@
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskuat402_help>Experimental AA Gunship',
+    },
 }
 

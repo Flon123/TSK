@@ -49,7 +49,7 @@
         MaxHealth = 7000,
         SurfaceThreatLevel = 23,
     },
-    Description = '<LOC sb2306_desc>Heavy Point Defense',
+    Description = '<LOC tskkst309_desc>Heavy Point Defense',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -232,6 +232,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkst309_help>Heavy Point Defense',
     },
 }
 

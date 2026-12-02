@@ -74,7 +74,7 @@
         MaxHealth = 1645,
         SurfaceThreatLevel = 22,
     },
-    Description = '<LOC tskast323_desc>Mobile Missile Launcher',
+    Description = '<LOC tskalt314_desc>Mobile Missile Launcher',
     Display = {
         Abilities = {
             '<LOC ability_hover>Hover',
@@ -167,7 +167,7 @@
         },
         FactionName = 'Aeon',
         Icon = 'amph',
-        UnitName = '<LOC tskast323_name>Cygnus X-1',
+        UnitName = '<LOC tskalt314_name>Cygnus X-1',
     },
     Intel = {
         VisionRadius = 18,
@@ -298,6 +298,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskalt314_help>Mobile Missile Launcher',
     },
 }
 

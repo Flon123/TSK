@@ -113,7 +113,7 @@ UnitBlueprint {
         MaxHealth = 165,
         SubThreatLevel = 5,
     },
-    Description = '<LOC sair0106>Light Torpedo Bomber',
+    Description = '<LOC tskaat105_desc>Light Torpedo Bomber',
     Display = {
         Abilities = {
             '<LOC ability_depthcharge>Depth Charges',
@@ -302,5 +302,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskaat105_help>Light Torpedo Bomber',
     },
 }

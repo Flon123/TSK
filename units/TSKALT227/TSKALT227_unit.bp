@@ -43,7 +43,7 @@ UnitBlueprint {
         MaxHealth = 1400,
         RegenRate = 0,
     },
-    Description = '<LOC HQCommunicationCenter>HQ Communication Center',
+    Description = '<LOC tskalt227_desc>HQ Communication Center',
     Display = {
 	    Abilities = {
             '<LOC HQCommunicationCenterDesc1>If builded it Unlocks the Fire Support and Reinforcement Managers.',
@@ -115,6 +115,7 @@ UnitBlueprint {
         SizeZ = 3,
     },
     General = {
+        UnitName = '<LOC tskalt227_name>HQ Communication Center',
         Category = 'Defense',
         Classification = 'RULEUC_MiscSupport',
         CommandCaps = {
@@ -137,7 +138,7 @@ UnitBlueprint {
         UnitWeight = 1,
     },
     Interface = {
-        HelpText = '<LOC uac1501_help>Aeon Civilian Structure',
+        HelpText = '<LOC tskalt227_help>Aeon Civilian Structure',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.85,

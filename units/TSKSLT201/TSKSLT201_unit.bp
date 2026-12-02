@@ -71,7 +71,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 3,
     },
-    Description = 'Thau Battery',
+    Description = '<LOC tskslt201_desc>Thau Battery',
     Display = {
 		Abilities = {
 			'Indirectfire',
@@ -147,14 +147,14 @@
         FactionName = 'Seraphim',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Heth-Zthuha',
+        UnitName = '<LOC tskslt201_name>Heth-Zthuha',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 28,
     },
     Interface = {
-        HelpText = 'Thau Battery',
+        HelpText = '<LOC tskslt201_help>Thau Battery',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.96,

@@ -61,7 +61,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 28,
     },
-    Description = '<LOC uab2301_desc>Point Defense',
+    Description = '<LOC tskast203_desc>Point Defense',
     Display = {
         Abilities = {
             'Directfire',
@@ -160,7 +160,7 @@
         Icon = 'land',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Ascender',
+        UnitName = '<LOC tskast203_name>Ascender',
         UnitWeight = 1,
 	    UpgradesTo = 'WAB2303',
     },
@@ -168,7 +168,7 @@
         VisionRadius = 28,
     },
     Interface = {
-        HelpText = '<LOC uab2301_help>Point Defense',
+        HelpText = '<LOC tskast203_help>Point Defense',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

@@ -858,4 +858,7 @@ UnitBlueprint {
             WeaponUnpacks = false,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskant402_help>Experimental Battlecruiser',
+    },
 }

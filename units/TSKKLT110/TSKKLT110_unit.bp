@@ -166,6 +166,7 @@ UnitBlueprint{
         TeleportTimeMod = 0.01,
     },
     General = {
+        UnitName = '<LOC tskklt110_name>Pulsar',
         CommandCaps = {
             RULEUCC_Attack = true,
             RULEUCC_CallTransport = true,
@@ -318,5 +319,8 @@ UnitBlueprint{
             Seabed = true,
             Water = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskklt110_help>Mobile EMP torpedo launcher.',
     },
 }

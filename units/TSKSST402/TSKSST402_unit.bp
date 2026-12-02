@@ -61,7 +61,7 @@
         Health = 11525,
         MaxHealth = 11525,
     },
-    Description = '<LOC srb2401_desc>Experimental Rapid-Fire Artillery',
+    Description = '<LOC tsksst402_desc>Experimental Rapid-Fire Artillery',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -252,6 +252,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tsksst402_help>Experimental Rapid-Fire Artillery',
     },
 }
 

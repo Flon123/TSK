@@ -98,7 +98,7 @@ UnitBlueprint {
         MaxHealth = 6050,
         SubThreatLevel = 6,
     },
-    Description = '<LOC ss0319_desc>Field Engineering Ship',
+    Description = '<LOC tskknt308_desc>Field Engineering Ship',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -488,5 +488,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskknt308_help>Field Engineering Ship',
     },
 }

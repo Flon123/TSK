@@ -113,7 +113,7 @@ UnitBlueprint {
         SubThreatLevel = 6,
         SurfaceThreatLevel = 0,
     },
-    Description = '<LOC uaa0204_desc>Torpedo Bomber',
+    Description = '<LOC tskaat209_desc>Torpedo Bomber',
     Display = {
         Abilities = {
             '<LOC ability_depthcharge>Depth Charges',
@@ -206,7 +206,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC uaa0204_name>Skimmer',
+        UnitName = '<LOC tskaat209_name>Skimmer',
         UnitWeight = 1,
     },
     Intel = {
@@ -214,7 +214,7 @@ UnitBlueprint {
         VisionRadius = 32,
     },
     Interface = {
-        HelpText = '<LOC uaa0204_help>Torpedo Bomber',
+        HelpText = '<LOC tskaat209_help>Torpedo Bomber',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.4,

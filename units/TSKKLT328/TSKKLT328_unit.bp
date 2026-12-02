@@ -81,7 +81,7 @@
         MaxHealth = 580,
 
     },
-    Description = '<LOC tskkst330_desc>Mobile Sensor Array',
+    Description = '<LOC tskklt328_desc>Mobile Sensor Array',
     Display = {
         Abilities = {
             '<LOC ability_cloak>Cloaking',
@@ -187,7 +187,7 @@
         ToggleCaps = {
             RULEUTC_IntelToggle = true,
         },
-        UnitName = '<LOC tskkst330_name>Adramelech',
+        UnitName = '<LOC tskklt328_name>Adramelech',
     },
     Intel = {
         OmniRadius = 100,
@@ -238,6 +238,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskklt328_help>Mobile Sensor Array',
     },
 }
 

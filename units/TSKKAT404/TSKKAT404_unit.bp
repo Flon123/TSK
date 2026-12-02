@@ -116,7 +116,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 5,
     },
-    Description = 'Advanced Stealth Bomber',
+    Description = '<LOC tskkat404_desc>Advanced Stealth Bomber',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -217,7 +217,7 @@ UnitBlueprint {
             RULEUTC_IntelToggle = true,
         },
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Eagle-Eye',
+        UnitName = '<LOC tskkat404_name>Eagle-Eye',
         UnitWeight = 1,
     },
     Intel = {
@@ -227,7 +227,7 @@ UnitBlueprint {
         ShowIntelOnSelect = true,
     },
     Interface = {
-        HelpText = 'Advanced Stealth Bomber',
+        HelpText = '<LOC tskkat404_help>Advanced Stealth Bomber',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.8,

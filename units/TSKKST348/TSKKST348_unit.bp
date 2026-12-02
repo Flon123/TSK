@@ -13,7 +13,7 @@ UnitBlueprint {
         Health = 10,
         MaxHealth = 10,
     },
-    Description = '<LOC ura0302_desc>Spy Plane',
+    Description = '<LOC tskkst348_desc>Spy Plane',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -42,7 +42,7 @@ UnitBlueprint {
     },
     General = {
 		CapCost = 0,
-	    UnitName = '<LOC ura0302_name>Spook',
+	    UnitName = '<LOC tskkst348_name>Spook',
         FactionName = 'Cybran',
         Icon = 'land',
         SelectionPriority = 5,
@@ -76,4 +76,7 @@ UnitBlueprint {
     SizeY = 1,
     SizeZ = 1,
     StrategicIconSortPriority = 175,
+    Interface = {
+        HelpText = '<LOC tskkst348_help>Spy Plane',
+    },
 }

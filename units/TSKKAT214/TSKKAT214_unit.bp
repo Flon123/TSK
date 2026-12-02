@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC urs0202_desc>Cruiser',
+    Description = '<LOC tskkat214_desc>Cruiser',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -162,14 +162,14 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC urs0202_name>Siren-Class',
+        UnitName = '<LOC tskkat214_name>Siren-Class',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskkat214_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

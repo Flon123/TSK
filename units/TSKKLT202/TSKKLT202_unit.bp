@@ -68,7 +68,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 9,
     },
-    Description = 'Armored Support Walker',
+    Description = '<LOC tskklt202_desc>Armored Support Walker',
     Display = {
         Abilities = {
             '<LOC ability_deathaoe>Volatile',
@@ -143,14 +143,14 @@
         FactionName = 'Cybran',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'CX:64 Tarantula',
+        UnitName = '<LOC tskklt202_name>CX:64 Tarantula',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC url0303_help>Siege Assault Bot',
+        HelpText = '<LOC tskklt202_help>Siege Assault Bot',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 3.25,

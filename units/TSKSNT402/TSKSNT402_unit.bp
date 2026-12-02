@@ -249,5 +249,8 @@
             Seabed = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tsksnt402_help>Experimental Naval Factory',
+    },
 }
 

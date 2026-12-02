@@ -56,7 +56,7 @@ UnitBlueprint {
         MaxHealth = 650,
 
     },
-    Description = '<LOC ss0119_desc>Field Engineering Boat',
+    Description = '<LOC tskknt106_desc>Field Engineering Boat',
     Display = {
         Abilities = {
             '<LOC ability_engineeringsuite>Engineering Suite',
@@ -177,4 +177,7 @@ UnitBlueprint {
     SizeZ = 2.5,
     StrategicIconName = 'icon_land_generic',
     StrategicIconSortPriority = 125,
+    Interface = {
+        HelpText = '<LOC tskknt106_help>Field Engineering Boat',
+    },
 }

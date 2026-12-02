@@ -42,7 +42,7 @@ UnitBlueprint {
         Health = 500,
         MaxHealth = 500,
     },
-    Description = '<LOC sb3301_desc>Omni Sensor Array',
+    Description = '<LOC tskast326_desc>Omni Sensor Array',
     Display = {
         Abilities = {
             '<LOC ability_omni>Omni Sensor',
@@ -154,5 +154,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskast326_help>Omni Sensor Array',
     },
 }

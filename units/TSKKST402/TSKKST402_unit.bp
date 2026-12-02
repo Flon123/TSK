@@ -63,7 +63,7 @@
             ShieldVerticalOffset = -20,
         },
     },
-    Description = '<LOC tskkst402>Experimental Shield Generator',
+    Description = '<LOC tskkst402_desc>Experimental Shield Generator',
     Display = {
         AINames = {
             'ED6',
@@ -166,6 +166,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkst402_help>Experimental Shield Generator',
     },
 }
 

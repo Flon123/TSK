@@ -300,4 +300,7 @@ UnitBlueprint {
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskalt320_help>Mobile Missile Launcher',
+    },
 }

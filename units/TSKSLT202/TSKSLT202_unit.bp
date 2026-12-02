@@ -63,7 +63,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Mobile Missile Battery Tripod',
+    Description = '<LOC tskslt202_desc>Mobile Missile Battery Tripod',
     Display = {
 	    Abilities = {
 		    '<LOC ability_amphibious>Amphibious',
@@ -158,14 +158,14 @@
         FactionName = 'Seraphim',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Isanthu Xhantha',
+        UnitName = '<LOC tskslt202_name>Isanthu Xhantha',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 45,
     },
     Interface = {
-        HelpText = '<LOC xsl0202_help>Assault Bot',
+        HelpText = '<LOC tskslt202_help>Assault Bot',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.2,

@@ -61,7 +61,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 200,
     },
-    Description = 'Ballistic Missile Launcher',
+    Description = '<LOC tskust304_desc>Ballistic Missile Launcher',
     Display = {
         Abilities = {
             '<LOC ability_manuallaunch>Manual Launch',
@@ -133,7 +133,7 @@
         Icon = 'land',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'SS-X-30 Rocket Installation',
+        UnitName = '<LOC tskust304_name>SS-X-30 Rocket Installation',
         UnitWeight = 1,
         UpgradesFrom = 'UEBTB0301',
     },
@@ -141,7 +141,7 @@
         VisionRadius = 40,
     },
     Interface = {
-        HelpText = 'Heavy Rocket Bunker',
+        HelpText = '<LOC tskust304_help>Heavy Rocket Bunker',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.19,

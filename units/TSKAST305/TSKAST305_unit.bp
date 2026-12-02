@@ -54,7 +54,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 54,
     },
-    Description = 'Rapid Fire Mortar Installation',
+    Description = '<LOC tskast305_desc>Rapid Fire Mortar Installation',
     Display = {
         Abilities = {
             'Mortar',
@@ -118,7 +118,7 @@
         Icon = 'land',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Holy rain',
+        UnitName = '<LOC tskast305_name>Holy rain',
         UnitWeight = 1,
         UpgradesFrom = 'TSKAST202',
     },
@@ -126,7 +126,7 @@
         VisionRadius = 36,
     },
     Interface = {
-        HelpText = 'Mortar Installation',
+        HelpText = '<LOC tskast305_help>Mortar Installation',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.8,

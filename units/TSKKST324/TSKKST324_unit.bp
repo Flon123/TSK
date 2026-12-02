@@ -28,7 +28,7 @@ UnitBlueprint {
         MaxHealth = 250,
         SurfaceThreatLevel = 7000,
     },
-    Description = '<LOC sbui2222>Nuke Mine',
+    Description = '<LOC tskkst324_desc>Nuke Mine',
     Display = {
         Abilities = {
             '<LOC ability_aquatic>Aquatic',
@@ -192,5 +192,8 @@ UnitBlueprint {
             Turreted = false,
             WeaponCategory = 'Death',
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkst324_help>Nuke Mine',
     },
 }

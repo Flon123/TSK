@@ -35,7 +35,7 @@
         Health = 2780,
         MaxHealth = 2780,
     },
-    Description = '<LOC tskkst328_desc>Mobile Anti-Air SAM Launcher',
+    Description = '<LOC tskklt326_desc>Mobile Anti-Air SAM Launcher',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -101,7 +101,7 @@
         ToggleCaps = {
             RULEUTC_CloakToggle = true,
         },
-        UnitName = '<LOC tskkst328_name>Slink',
+        UnitName = '<LOC tskklt326_name>Slink',
     },
     Intel = {
         RadarStealth = true,
@@ -228,6 +228,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskklt326_help>Mobile Anti-Air SAM Launcher',
     },
 }
 

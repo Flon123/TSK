@@ -105,7 +105,7 @@
         MaxHealth = 550,
         SurfaceThreatLevel = 5,
     },
-    Description = '<LOC sair0105>Light Gunship',
+    Description = '<LOC tskuat102_desc>Light Gunship',
     Display = {
         Abilities = {
             '<LOC ability_transport>Transport',
@@ -362,6 +362,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskuat102_help>Light Gunship',
     },
 }
 

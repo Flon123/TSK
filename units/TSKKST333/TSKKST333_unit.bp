@@ -55,7 +55,7 @@ UnitBlueprint {
         SurfaceThreatLevel = 0,
     },
          
-    Description = 'Heavy Point Defense',
+    Description = '<LOC tskkst333_desc>Heavy Point Defense',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -126,7 +126,7 @@ UnitBlueprint {
         Icon = 'land',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Stalagmite',
+        UnitName = '<LOC tskkst333_name>Stalagmite',
         UnitWeight = 1,
 		UpgradesFrom = 'TSKKST208',
     },
@@ -134,7 +134,7 @@ UnitBlueprint {
         VisionRadius = 24,
     },
     Interface = {
-        HelpText = 'Super Heavy Point Defense',
+        HelpText = '<LOC tskkst333_help>Super Heavy Point Defense',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.45,

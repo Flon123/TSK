@@ -13,7 +13,7 @@ UnitBlueprint {
         Health = 10,
         MaxHealth = 10,
     },
-    Description = '<LOC ura0104_desc>Air Transport',
+    Description = '<LOC tskkst215_desc>Air Transport',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -42,7 +42,7 @@ UnitBlueprint {
     },
     General = {
 		CapCost = 0,
-	    UnitName = '<LOC ura0104_name>Dragon Fly',
+	    UnitName = '<LOC tskkst215_name>Dragon Fly',
         FactionName = 'Cybran',
         Icon = 'land',
         SelectionPriority = 5,
@@ -76,4 +76,7 @@ UnitBlueprint {
     SizeY = 1,
     SizeZ = 1,
     StrategicIconSortPriority = 175,
+    Interface = {
+        HelpText = '<LOC tskkst215_help>Air Transport',
+    },
 }

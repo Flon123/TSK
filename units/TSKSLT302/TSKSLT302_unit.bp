@@ -55,6 +55,7 @@
         BuildTime = 60,
     },
     General = {
+        UnitName = '<LOC tskslt302_name>Anti-Teleport Emitter',
         CapCost = 0,
         Category = 'Defense',
         Classification = 'RULEUC_Weapon',

@@ -43,7 +43,7 @@
         Health = 20000,
         MaxHealth = 20000,
     },
-    Description = '<LOC sbui5210>Heavy Wall Segment',
+    Description = '<LOC tskkst206_desc>Heavy Wall Segment',
     Display = {
         AdjacencyConnection = 'WALL',
         AdjacencyBeamConnections = true,
@@ -122,6 +122,9 @@
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkst206_help>Heavy Wall Segment',
     },
 }
 

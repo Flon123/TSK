@@ -74,7 +74,7 @@ UnitBlueprint {
         Health = 1750,
         MaxHealth = 1750,
     },
-    Description = '<LOC xrb0104_desc>Engineering Station',
+    Description = '<LOC tskast212_desc>Engineering Station',
     Display = {
         Abilities = {
             '<LOC ability_aquatic>Aquatic',
@@ -190,5 +190,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskast212_help>Engineering Station',
     },
 }

@@ -1214,5 +1214,8 @@
             Seabed = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskslt404_help>Experimental Heavy Arthrobot',
+    },
 }
 

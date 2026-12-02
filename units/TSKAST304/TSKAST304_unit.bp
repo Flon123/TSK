@@ -71,7 +71,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = '<LOC expshdaeon001_desc>Calibrated Shield Generator',
+    Description = '<LOC tskast304_desc>Calibrated Shield Generator',
     Display = {
         Abilities = {
             '<LOC ability_hugeshielddome>Huge Shield Dome',
@@ -165,7 +165,7 @@
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = '<LOC expshdaeon001_name>Glare',
+        UnitName = '<LOC tskast304_name>Glare',
         UnitWeight = 1,
         UpgradesFrom = 'UAB4301',
     },
@@ -173,7 +173,7 @@
         VisionRadius = 35,
     },
     Interface = {
-        HelpText = '<LOC expshdaeon001_help>Calibrated Shield Generator',
+        HelpText = '<LOC tskast304_help>Calibrated Shield Generator',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.9,

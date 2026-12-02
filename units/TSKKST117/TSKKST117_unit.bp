@@ -43,7 +43,7 @@ UnitBlueprint {
         SurfaceThreatLevel = 0,
         ThreatLevel = 0,
     },
-    Description = '<LOC SmokeScreenDesc>A dense cloud to hide units.',
+    Description = '<LOC tskkst117_desc>A dense cloud to hide units.',
     Defense = {
         AirThreatLevel = 0,
         ArmorType = 'Structure',
@@ -96,7 +96,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         SelectionPriority = 5,
-		UnitName = '<LOC SmokeScreen>Smoke screen',
+		UnitName = '<LOC tskkst117_name>Smoke screen',
         TechLevel = 'RULEUTL_Basic',
         UnitWeight = 1,
     },
@@ -109,7 +109,7 @@ UnitBlueprint {
 		ShowIntelOnSelect = true,
     },
     Interface = {
-        HelpText = '<LOC uab5101_help>Wall Section',
+        HelpText = '<LOC tskkst117_help>Wall Section',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

@@ -74,7 +74,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 45,
     },
-    Description = 'Naval Bobmardment Platform',
+    Description = '<LOC tskknt207_desc>Naval Bobmardment Platform',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -192,7 +192,7 @@
         FactionName = 'Cybran',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Belka Class',
+        UnitName = '<LOC tskknt207_name>Belka Class',
         UnitWeight = 1,
     },
     Intel = {
@@ -202,7 +202,7 @@
         WaterVisionRadius = 60,
     },
     Interface = {
-        HelpText = '<LOC urs0202_help>Cruiser',
+        HelpText = '<LOC tskknt207_help>Cruiser',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 2.5,

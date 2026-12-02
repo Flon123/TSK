@@ -174,7 +174,7 @@ UnitBlueprint {
     },
 	
     Interface = {
-        HelpText = 'Engineering Station',
+        HelpText = '<LOC tskast106_help>Engineering Station',
     },
 	
     LifeBarHeight = 0.075,

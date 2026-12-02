@@ -48,7 +48,7 @@ UnitBlueprint {
         Health = 700,
         MaxHealth = 700,
     },
-    Description = '<LOC url0306_desc>Mobile Stealth Field System',
+    Description = '<LOC tskklt330_desc>Mobile Stealth Field System',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -177,5 +177,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskklt330_help>Mobile Stealth Field System',
     },
 }

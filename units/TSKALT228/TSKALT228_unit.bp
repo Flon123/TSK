@@ -43,7 +43,7 @@ UnitBlueprint {
         MaxHealth = 1400,
         RegenRate = 0,
     },
-    Description = '<LOC ReinforcementPointStorageLVL1>Reinforcement Point Storage Level 1',
+    Description = '<LOC tskalt228_desc>Reinforcement Point Storage Level 1',
     Display = {
 	    Abilities = {
             '<LOC ReinforcementPointStorageDesc1>Increases the maximum storage for reinforcement points by 1000.',
@@ -120,6 +120,7 @@ UnitBlueprint {
         SizeZ = 3,
     },
     General = {
+        UnitName = '<LOC tskalt228_name>Reinforcement Point Storage Level 1',
         Category = 'Defense',
         Classification = 'RULEUC_MiscSupport',
         CommandCaps = {
@@ -143,7 +144,7 @@ UnitBlueprint {
 		UpgradesTo = 'TSKALT229',
     },
     Interface = {
-        HelpText = '<LOC uac1501_help>Aeon Civilian Structure',
+        HelpText = '<LOC tskalt228_help>Aeon Civilian Structure',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.85,

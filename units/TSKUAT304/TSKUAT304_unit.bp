@@ -181,5 +181,8 @@
     SizeZ = 2,
     StrategicIconName = 'icon_satellite3_intel',
     StrategicIconSortPriority = 55,
+    Interface = {
+        HelpText = '<LOC tskuat304_help>Observation Satellite',
+    },
 }
 

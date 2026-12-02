@@ -69,7 +69,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = '<LOC ual0307_desc>Mobile Shield Generator',
+    Description = '<LOC tskalt243_desc>Mobile Shield Generator',
     Display = {
         AnimationOpen = '/mods/TSK/meshes/Reinforcements/Land/Cybran/DropDrillCapsules/Mesh/Mesh_aopen.sca',
         BuildAttachBone = 'AttachPoint',
@@ -122,14 +122,14 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-		UnitName = '<LOC ual0307_name>Asylum',
+		UnitName = '<LOC tskalt243_name>Asylum',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 5,
     },
     Interface = {
-        HelpText = '<LOC xrl0002_help>Crab Egg (Engineer)',
+        HelpText = '<LOC tskalt243_help>Crab Egg (Engineer)',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

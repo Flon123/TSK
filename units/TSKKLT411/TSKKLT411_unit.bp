@@ -92,7 +92,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 330,
     },
-    Description = 'Experimental Mobile Cloakfield Generator',
+    Description = '<LOC tskklt411_desc>Experimental Mobile Cloakfield Generator',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -314,7 +314,7 @@ UnitBlueprint {
             RULEUTC_IntelToggle = true,
         },
         TechLevel = 'RULEUTL_Experimental',
-        UnitName = 'Indigo',
+        UnitName = '<LOC tskklt411_name>Indigo',
         UnitWeight = 1,
     },
     Intel = {
@@ -331,7 +331,7 @@ UnitBlueprint {
         ShowIntelOnSelect = true,
     },
     Interface = {
-        HelpText = 'Experimental Mobile Cloakfield Generator',
+        HelpText = '<LOC tskklt411_help>Experimental Mobile Cloakfield Generator',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 2.16,

@@ -221,5 +221,8 @@
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskust306_help>Engineering Mass Extractor',
+    },
 }
 

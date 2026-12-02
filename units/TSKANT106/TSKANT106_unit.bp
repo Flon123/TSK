@@ -69,7 +69,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = '<LOC uas0103_desc>Frigate',
+    Description = '<LOC tskant106_desc>Frigate',
     Display = {
         AnimationOpen = '/mods/TSK/meshes/Reinforcements/Land/Cybran/DropDrillCapsules/Mesh/Mesh_aopen.sca',
         BuildAttachBone = 'AttachPoint',
@@ -122,14 +122,14 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Secret',
-		UnitName = '<LOC uas0103_name>Beacon Class',
+		UnitName = '<LOC tskant106_name>Beacon Class',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 5,
     },
     Interface = {
-        HelpText = '<LOC xrl0002_help>Crab Egg (Engineer)',
+        HelpText = '<LOC tskant106_help>Crab Egg (Engineer)',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

@@ -114,6 +114,7 @@
         },
     },
     General = {
+        UnitName = '<LOC tsksst302_name>Land Mine Dispenser',
         Category = 'Strategic',
         Classification = 'RULEUC_Weapon',
         CommandCaps = {

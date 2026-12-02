@@ -110,6 +110,7 @@
         },
     },
     General = {
+        UnitName = '<LOC tsksat105_name>Reconstruction Drone',
         BuildBones = {
             AimBone = 'BuildBone',
             BuildEffectBones = { 'BuildBone' },
@@ -176,6 +177,9 @@
             Label = 'DeathImpact',
             WeaponCategory = 'Death',
         },
+    },
+    Interface = {
+        HelpText = '<LOC tsksat105_help>Reconstruction Drone',
     },
 }
 

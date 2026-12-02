@@ -44,7 +44,7 @@ UnitBlueprint {
         Health = 20000,
         MaxHealth = 20000,
     },
-    Description = '<LOC sbui5210>Heavy Wall Segment',
+    Description = '<LOC tskkst212_desc>Heavy Wall Segment',
     Display = {
         AdjacencyConnection = 'WALL',
         AdjacencyBeamConnections = true,
@@ -123,5 +123,8 @@ UnitBlueprint {
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkst212_help>Heavy Wall Segment',
     },
 }

@@ -61,7 +61,7 @@
         Health = 7100,
         MaxHealth = 7100,
     },
-    Description = '<LOC SALK003_desc>Mobile Anti-Air Defense',
+    Description = '<LOC tskalt316_desc>Mobile Anti-Air Defense',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -136,7 +136,7 @@
         },
         FactionName = 'Aeon',
         Icon = 'amph',
-        UnitName = '<LOC TSKAST325_name>Armillary',
+        UnitName = '<LOC tskalt316_name>Armillary',
     },
     Intel = {
         VisionRadius = 20,
@@ -295,6 +295,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskalt316_help>Mobile Anti-Air Defense',
     },
 }
 

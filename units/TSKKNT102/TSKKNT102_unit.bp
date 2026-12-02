@@ -94,6 +94,7 @@ UnitBlueprint {
         MinWaterDepth = 1.5, --1.5		
     },
     General = {
+        UnitName = '<LOC tskknt102_name>Hydroelectric Power Generator',
         Category = 'Economy',
         Classification = 'RULEUC_Resource',
         CommandCaps = {

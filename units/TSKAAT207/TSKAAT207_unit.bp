@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC Unstableenergyprojectiles>Calls in a salvo of unstable energy projectiles.',
+    Description = '<LOC tskaat207_desc>Calls in a salvo of unstable energy projectiles.',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -162,14 +162,14 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC MedArtilleryBarrage>Medium Artillery Barrage',
+        UnitName = '<LOC tskaat207_name>Medium Artillery Barrage',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskaat207_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

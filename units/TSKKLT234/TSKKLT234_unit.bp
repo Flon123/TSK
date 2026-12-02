@@ -64,7 +64,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 3,
     },
-    Description = '<LOC url0202_desc>Heavy Tank',
+    Description = '<LOC tskklt234_desc>Heavy Tank',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -152,14 +152,14 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Ammunition Test Unit: Rhino',
+        UnitName = '<LOC tskklt234_name>Ammunition Test Unit: Rhino',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 20,
     },
     Interface = {
-        HelpText = '<LOC url0202_help>Heavy Tank',
+        HelpText = '<LOC tskklt234_help>Heavy Tank',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.3,

@@ -241,7 +241,7 @@ UnitBlueprint {
         VisionRadius = 32,
     },
     Interface = {
-        HelpText = '<LOC tskkat201_desc>Tactical Bomber', -- ИСПРАВЛЕН ключ
+        HelpText = '<LOC tskkat201_help>Tactical Bomber', -- ИСПРАВЛЕН ключ
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.85,

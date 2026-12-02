@@ -103,7 +103,7 @@ UnitBlueprint {
         Health = 76000,
         MaxHealth = 76000,
     },
-    Description = '<LOC TSKKLT412>Experimental Land Factory',
+    Description = '<LOC tskklt412_desc>Experimental Land Factory',
     Display = {
         BlinkingLights = {
             { BLBone = 'Arm1', BLScale = 6 },
@@ -341,5 +341,8 @@ UnitBlueprint {
             Seabed = true,
             Water = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskklt412_help>Experimental Land Factory',
     },
 }

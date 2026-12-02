@@ -62,7 +62,7 @@
         MaxHealth = 1845,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC sl0319_desc>Field Engineer',
+    Description = '<LOC tskslt310_desc>Field Engineer',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -285,6 +285,9 @@
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskslt310_help>Field Engineer',
     },
 }
 

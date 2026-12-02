@@ -13,7 +13,7 @@ UnitBlueprint {
         Health = 10,
         MaxHealth = 10,
     },
-    Description = '<LOC HeavyGroundAttackAirstrike>Heavy Ground Attack Airstrike',
+    Description = '<LOC tskkst356_desc>Heavy Ground Attack Airstrike',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -42,7 +42,7 @@ UnitBlueprint {
     },
     General = {
 	    CapCost = 0,
-		UnitName = '<LOC AirSuperiorityFighter>Air-Superiority Fighter',
+		UnitName = '<LOC tskkst356_name>Air-Superiority Fighter',
         FactionName = 'Cybran',
         Icon = 'amph',
         SelectionPriority = 5,
@@ -76,4 +76,7 @@ UnitBlueprint {
     SizeY = 1,
     SizeZ = 1,
     StrategicIconSortPriority = 175,
+    Interface = {
+        HelpText = '<LOC tskkst356_help>Heavy Ground Attack Airstrike',
+    },
 }

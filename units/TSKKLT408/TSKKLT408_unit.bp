@@ -104,7 +104,7 @@ UnitBlueprint {
         SubThreatLevel = 40,
         SurfaceThreatLevel = 330,
     },
-    Description = 'Experimental Fortress Megabot',
+    Description = '<LOC tskklt408_desc>Experimental Fortress Megabot',
     Display = {
 	   Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -272,7 +272,7 @@ UnitBlueprint {
             RULEUTC_StealthToggle = true,
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = 'Storm Spider',
+        UnitName = '<LOC tskklt408_name>Storm Spider',
         UnitWeight = 1,
     },
     Intel = {
@@ -285,7 +285,7 @@ UnitBlueprint {
         WaterVisionRadius = 24,
     },
     Interface = {
-        HelpText = 'Experimental Fortress Megabot',
+        HelpText = '<LOC tskklt408_help>Experimental Fortress Megabot',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 3.25,

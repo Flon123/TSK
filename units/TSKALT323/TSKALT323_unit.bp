@@ -259,4 +259,7 @@ UnitBlueprint {
             Seabed = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskalt323_help>Mobile Shield Generator',
+    },
 }

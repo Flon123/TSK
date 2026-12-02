@@ -114,7 +114,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 10,
     },
-    Description = 'Drone Gunship',
+    Description = '<LOC tskkat349_desc>Drone Gunship',
     Display = {
         Icon = 'TSKKAT349',
         Mesh = {
@@ -163,7 +163,7 @@
         },
         FactionName = 'Cybran',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Mosquito',
+        UnitName = '<LOC tskkat349_name>Mosquito',
         UnitWeight = 1,
     },
     Intel = {
@@ -307,5 +307,8 @@
             Sub = false,
             Water = false,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkat349_help>Drone Gunship',
     },
 }

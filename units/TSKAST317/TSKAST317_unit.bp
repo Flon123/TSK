@@ -59,7 +59,7 @@ UnitBlueprint {
         MaxHealth = 7250,
         SurfaceThreatLevel = 29,
     },
-    Description = '<LOC sb2306_desc>Heavy Point Defence',
+    Description = '<LOC tskast317_desc>Heavy Point Defence',
     Display = {
         Abilities = {
             '<LOC ability_omni>Omni Sensor',
@@ -292,5 +292,8 @@ UnitBlueprint {
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskast317_help>Heavy Point Defence',
     },
 }

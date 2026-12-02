@@ -119,7 +119,7 @@ UnitBlueprint {
         MaxHealth = 5000,
         SurfaceThreatLevel = 60,
     },
-    Description = '<LOC sair0306>Heavy Air Transport',
+    Description = '<LOC tskkat309_desc>Heavy Air Transport',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -493,5 +493,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkat309_help>Heavy Air Transport',
     },
 }

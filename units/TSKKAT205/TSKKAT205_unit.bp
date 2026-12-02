@@ -99,7 +99,7 @@
         Health = 360,
         MaxHealth = 360,
     },
-    Description = '<LOC tskknt209_desc>Recon Plane',
+    Description = '<LOC tskkat205_desc>Recon Plane',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -185,7 +185,7 @@
         ToggleCaps = {
             RULEUTC_StealthToggle = true,
         },
-        UnitName = '<LOC tskknt209_name>Blade Raven',
+        UnitName = '<LOC tskkat205_name>Blade Raven',
     },
     Intel = {
         RadarRadius = 64,
@@ -241,6 +241,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkat205_help>Recon Plane',
     },
 }
 

@@ -39,7 +39,7 @@ UnitBlueprint {
         MaxHealth = 1400,
         RegenRate = 0,
     },
-    Description = '<LOC ReinforcementPointStorageLVL4>Reinforcement Point Storage Level 4',
+    Description = '<LOC tskklt224_desc>Reinforcement Point Storage Level 4',
     Display = {
 	    Abilities = {
             '<LOC ReinforcementPointStorageDesc1>Increases the maximum storage for reinforcement points by 1000.',
@@ -119,6 +119,7 @@ UnitBlueprint {
         SizeZ = 3,
     },
     General = {
+        UnitName = '<LOC tskklt224_name>Reinforcement Point Storage Level 4',
         Category = 'Defense',
         Classification = 'RULEUC_MiscSupport',
         CommandCaps = {
@@ -143,7 +144,7 @@ UnitBlueprint {
 		UpgradesTo = 'TSKKLT225',
     },
     Interface = {
-        HelpText = '<LOC urc1501_help>Cybran Civilian Structure',
+        HelpText = '<LOC tskklt224_help>Cybran Civilian Structure',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.85,

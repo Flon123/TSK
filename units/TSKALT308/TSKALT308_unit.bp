@@ -62,7 +62,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = '<LOC tskast319_desc>Mobile Missile Anti-Air',
+    Description = '<LOC tskalt308_desc>Mobile Missile Anti-Air',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -154,14 +154,14 @@
         FactionName = 'Aeon',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = '<LOC tskast319_name>Redeemer',
+        UnitName = '<LOC tskalt308_name>Redeemer',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 26,
     },
     Interface = {
-        HelpText = '<LOC delk003_help>Shinaider!',
+        HelpText = '<LOC tskalt308_help>Shinaider!',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.35,

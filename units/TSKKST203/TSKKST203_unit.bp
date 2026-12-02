@@ -47,7 +47,7 @@
         Health = 4320,
         MaxHealth = 4320,
     },
-    Description = '<LOC urb1105_desc>Energy Storage',
+    Description = '<LOC tskkst203_desc>Energy Storage',
     Display = {
         Abilities = {
             '<LOC ability_deathaoe>Volatile',
@@ -147,6 +147,7 @@
         SizeZ = 3,
     },
     General = {
+        UnitName = '<LOC tskkst203_name>Energy Storage',
         FactionName = 'Cybran',
         Icon = 'land',
         SelectionPriority = 5,
@@ -193,6 +194,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkst203_help>Energy Storage',
     },
 }
 

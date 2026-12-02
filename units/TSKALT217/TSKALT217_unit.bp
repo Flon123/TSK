@@ -71,7 +71,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = '<LOC sb0105_desc>Hovercraft Factory',
+    Description = '<LOC tskalt217_desc>Hovercraft Factory',
     Display = {
         Abilities = {
             '<LOC ability_upgradable>Upgradeable',
@@ -185,6 +185,7 @@ UnitBlueprint {
         SizeZ = 5,
     },
     General = {
+        UnitName = '<LOC tskalt217_name>Hovercraft Factory',
         BuildBones = {
             BuildEffectBones = {
                 'Turret_001',
@@ -222,7 +223,7 @@ UnitBlueprint {
         VisionRadius = 20,
     },
     Interface = {
-        HelpText = '<LOC sb0105_desc>Hovercraft Factory',
+        HelpText = '<LOC tskalt217_help>Hovercraft Factory',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 2,

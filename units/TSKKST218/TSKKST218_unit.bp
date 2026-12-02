@@ -13,7 +13,7 @@ UnitBlueprint {
         Health = 10,
         MaxHealth = 10,
     },
-    Description = '<LOC ura0204_desc>Torpedo Bomber',
+    Description = '<LOC tskkst218_desc>Torpedo Bomber',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -42,7 +42,7 @@ UnitBlueprint {
     },
     General = {
 		CapCost = 0,
-	    UnitName = '<LOC ura0204_name>Cormorant',
+	    UnitName = '<LOC tskkst218_name>Cormorant',
         FactionName = 'Cybran',
         Icon = 'land',
         SelectionPriority = 5,
@@ -76,4 +76,7 @@ UnitBlueprint {
     SizeY = 1,
     SizeZ = 1,
     StrategicIconSortPriority = 175,
+    Interface = {
+        HelpText = '<LOC tskkst218_help>Torpedo Bomber',
+    },
 }

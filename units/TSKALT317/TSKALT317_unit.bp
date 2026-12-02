@@ -82,7 +82,7 @@
         MaxHealth = 2800,
 
     },
-    Description = '<LOC tskult305_desc>Mobile Strategic Missile Defense',
+    Description = '<LOC tskalt317_desc>Mobile Strategic Missile Defense',
     Display = {
         Abilities = {
             '<LOC ability_stratmissiledef>Strategic Missile Defense',
@@ -152,7 +152,7 @@
         },
         FactionName = 'Aeon',
         Icon = 'land',
-        UnitName = '<LOC tskast326_name>Scarab',
+        UnitName = '<LOC tskalt317_name>Scarab',
     },
     Intel = {
         VisionRadius = 18,
@@ -264,6 +264,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskalt317_help>Mobile Strategic Missile Defense',
     },
 }
 

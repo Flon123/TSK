@@ -116,7 +116,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC AnomalyofEnlightenment>Calls in a Anomaly of Enlightenment.',
+    Description = '<LOC tskaat326_desc>Calls in a Anomaly of Enlightenment.',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -164,14 +164,14 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC ExperimentalSpecialWeapon>Experimental Special Weapon',
+        UnitName = '<LOC tskaat326_name>Experimental Special Weapon',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskaat326_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

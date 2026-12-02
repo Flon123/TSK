@@ -75,7 +75,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 45,
     },
-    Description = 'Ekranoplan',
+    Description = '<LOC tskunt301_desc>Ekranoplan',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -242,7 +242,7 @@
         FactionName = 'UEF',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Sea Dragon',
+        UnitName = '<LOC tskunt301_name>Sea Dragon',
         UnitWeight = 1,
     },
     Intel = {
@@ -252,7 +252,7 @@
         WaterVisionRadius = 60,
     },
     Interface = {
-        HelpText = '<LOC ues0202_help>Cruiser',
+        HelpText = '<LOC tskunt301_help>Cruiser',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 3.45,

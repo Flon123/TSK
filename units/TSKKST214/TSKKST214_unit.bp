@@ -53,7 +53,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = '<LOC urb1201_desc>Power Generator',
+    Description = '<LOC tskkst214_desc>Power Generator',
     Display = {
         Abilities = {
             '<LOC ability_deathaoe>Volatile',
@@ -119,6 +119,7 @@ UnitBlueprint {
         SizeZ = 1,
     },
     General = {
+        UnitName = '<LOC tskkst214_name>Power Generator',
         Category = 'Economy',
         Classification = 'RULEUC_Resource',
         CommandCaps = {
@@ -145,7 +146,7 @@ UnitBlueprint {
         VisionRadius = 20,
     },
     Interface = {
-        HelpText = '<LOC urb1201_help>Power Generator',
+        HelpText = '<LOC tskkst214_help>Power Generator',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.6,

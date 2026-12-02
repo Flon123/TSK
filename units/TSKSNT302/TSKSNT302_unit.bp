@@ -168,5 +168,8 @@
     SizeZ = 1,
     StrategicIconName = 'icon_structure3_intel',
     StrategicIconSortPriority = 235,
+    Interface = {
+        HelpText = '<LOC tsksnt302_help>Sonar Platform',
+    },
 }
 

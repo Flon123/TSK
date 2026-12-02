@@ -64,7 +64,7 @@ UnitBlueprint {
         Health = 250,
         MaxHealth = 250,
     },
-    Description = '<LOC TSKKLT334_desc>Mobile Sensor Array',
+    Description = '<LOC tskalt324_desc>Mobile Sensor Array',
     Display = {
         AnimationActive = '/mods/TSK/units/TSKALT324/TSKALT324_aactive.sca',
         Abilities = {
@@ -210,5 +210,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskalt324_help>Mobile Sensor Array',
     },
 }

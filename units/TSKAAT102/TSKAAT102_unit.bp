@@ -121,7 +121,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = 'Missile Air',
+    Description = '<LOC tskaat102_desc>Missile Air',
     Display = {
         Icon = '/textures/ui/common/icons/units/TSKAAT102_icon.dds',
         Icon = '/textures/ui/common/icons/units/TSKAAT102_icon.dds',
@@ -222,14 +222,14 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Guardian',
+        UnitName = '<LOC tskaat102_name>Guardian',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 30,
     },
     Interface = {
-        HelpText = 'Missile Air',
+        HelpText = '<LOC tskaat102_help>Missile Air',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.55,

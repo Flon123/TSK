@@ -81,7 +81,7 @@
 
         SurfaceThreatLevel = 33,
     },
-    Description = '<LOC tskast322_desc>Armored Assault Tank',
+    Description = '<LOC tskalt313_desc>Armored Assault Tank',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -193,7 +193,7 @@
         },
         FactionName = 'Aeon',
         Icon = 'amph',
-        UnitName = '<LOC tskast322_name>Moldavite',
+        UnitName = '<LOC tskalt313_name>Moldavite',
     },
     Intel = {
         VisionRadius = 22,
@@ -330,6 +330,9 @@
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskalt313_help>Armored Assault Tank',
     },
 }
 

@@ -96,7 +96,7 @@ UnitBlueprint {
         SubThreatLevel = 20,
         SurfaceThreatLevel = 425,
     },
-    Description = 'Prototype Experimental Battleship',
+    Description = '<LOC tskant303_desc>Prototype Experimental Battleship',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -207,7 +207,7 @@ UnitBlueprint {
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         }, 
-        UnitName = 'Deramath Class',
+        UnitName = '<LOC tskant303_name>Deramath Class',
         UnitWeight = 1,
     },
     Intel = {
@@ -218,7 +218,7 @@ UnitBlueprint {
         SonarRadius = 75,
     },
     Interface = {
-        HelpText = 'Prototype Experimental Battleship',
+        HelpText = '<LOC tskant303_help>Prototype Experimental Battleship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 5.8,

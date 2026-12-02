@@ -79,7 +79,7 @@ UnitBlueprint {
        SubThreatLevel = 0,
        SurfaceThreatLevel = 0,
    },
-   Description = 'Heavy Mobile Defense Unit',
+   Description = '<LOC tskalt202_desc>Heavy Mobile Defense Unit',
    
    Display = {
         Abilities = {
@@ -175,7 +175,7 @@ UnitBlueprint {
        FactionName = 'Aeon',
        Icon = 'amph',
        TechLevel = 'RULEUTL_Advanced',
-       UnitName = 'Tarantula',
+       UnitName = '<LOC tskalt202_name>Tarantula',
        UnitWeight = 1,
    },
    Intel = {
@@ -183,7 +183,7 @@ UnitBlueprint {
        WaterVisionRadius = 25,
    },
    Interface = {
-       HelpText = '<LOC Unit_Description_4310>Heavy Mobile Defense Unit',
+       HelpText = '<LOC tskalt202_help>Heavy Mobile Defense Unit',
    },
    LifeBarHeight = 0.15,
    LifeBarOffset = 0.7,

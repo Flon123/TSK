@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC ThreeTacticalNukeMissiles>Calls in a salvo of three tactical nuke missiles.',
+    Description = '<LOC tskkat339_desc>Calls in a salvo of three tactical nuke missiles.',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -162,14 +162,14 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC TacticalNukeMissileBarrage>Tactical Nuke Missile Barrage',
+        UnitName = '<LOC tskkat339_name>Tactical Nuke Missile Barrage',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskkat339_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

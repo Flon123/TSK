@@ -208,5 +208,8 @@
         ReclaimTimeMultiplier = 1,
         WreckageLayers = { Land = true },
     },
+    Interface = {
+        HelpText = '<LOC tskust305_help>Engineering Power Generator',
+    },
 }
 

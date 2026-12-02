@@ -46,7 +46,7 @@
         Health = 6000,
         MaxHealth = 6000,
     },
-    Description = '<LOC urb1106_desc>Mass Storage',
+    Description = '<LOC tskkst204_desc>Mass Storage',
     Display = {
         BlinkingLights = {
             {
@@ -144,6 +144,7 @@
         SizeZ = 3,
     },
     General = {
+        UnitName = '<LOC tskkst204_name>Mass Storage',
         FactionName = 'Cybran',
         Icon = 'land',
         SelectionPriority = 5,
@@ -176,6 +177,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkst204_help>Mass Storage',
     },
 }
 

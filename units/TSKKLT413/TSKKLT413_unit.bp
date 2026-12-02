@@ -324,7 +324,7 @@ UnitBlueprint {
         VisionRadius = 45,
     },
     Interface = {
-        HelpText = '<LOC TSKKLT413_desc>Experimental Mobile Artillery',
+        HelpText = '<LOC tskklt413_help>Experimental Mobile Artillery',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 6,

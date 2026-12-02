@@ -161,7 +161,7 @@
         VisionRadius = 35,
     },
     Interface = {
-        HelpText = '<LOC EXPSHDUEF001_help>Calibrated Shield Generator',
+        HelpText = '<LOC tskust303_help>Calibrated Shield Generator',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.25,

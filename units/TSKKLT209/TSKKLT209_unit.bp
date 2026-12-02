@@ -53,7 +53,7 @@ UnitBlueprint {
         MaxHealth = 1010,
         SurfaceThreatLevel = 3,
     },
-    Description = '<LOC sl0209_desc>Field Engineer',
+    Description = '<LOC tskklt209_desc>Field Engineer',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -310,5 +310,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskklt209_help>Field Engineer',
     },
 }

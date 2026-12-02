@@ -50,7 +50,7 @@
         Health = 2750,
         MaxHealth = 2750,
     },
-    Description = '<LOC sl0323_desc>Mobile Tactical Missile Defense',
+    Description = '<LOC tskult307_desc>Mobile Tactical Missile Defense',
     Display = {
         Abilities = {
             '<LOC ability_aquatic>Aquatic',
@@ -208,6 +208,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskult307_help>Mobile Tactical Missile Defense',
     },
 }
 

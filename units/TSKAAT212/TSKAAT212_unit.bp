@@ -108,7 +108,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC MediumXenonBeam>Calls in a single Medium Xenon Beam.',
+    Description = '<LOC tskaat212_desc>Calls in a single Medium Xenon Beam.',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -155,14 +155,14 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC MediumBeamBarrage>Medium Beam Barrage',
+        UnitName = '<LOC tskaat212_name>Medium Beam Barrage',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskaat212_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

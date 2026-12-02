@@ -294,4 +294,7 @@ UnitBlueprint {
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskaat203_help>Tactical Bomber',
+    },
 }

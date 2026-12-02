@@ -55,7 +55,7 @@ UnitBlueprint {
         RegenRate = 0,
         SurfaceThreatLevel = 27,
     },
-    Description = 'Ultra Heavy Tank',
+    Description = '<LOC tskalt302_desc>Ultra Heavy Tank',
     Display = {
        IconName = 'tskalt302',	
        Mesh = {
@@ -136,14 +136,14 @@ UnitBlueprint {
         },
         FactionName = 'Aeon',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Meson Tank',
+        UnitName = '<LOC tskalt302_name>Meson Tank',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 25,
     },
     Interface = {
-        HelpText = '<LOC Unit_Description_4101>Ultra Heavy Tank',
+        HelpText = '<LOC tskalt302_help>Ultra Heavy Tank',
     },
     LifeBarHeight = 0.15,
     LifeBarOffset = 0.55,

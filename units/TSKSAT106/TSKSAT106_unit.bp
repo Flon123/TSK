@@ -37,7 +37,7 @@
         Health = 42,
         MaxHealth = 42,
     },
-    Description = '<LOC ssa00002_desc>Hologram',
+    Description = '<LOC tsksat106_desc>Hologram',
     Display = {
         Mesh = {
             IconFadeInZoom = 99999999,
@@ -69,6 +69,7 @@
         BuildTime = 696,
     },
     General = {
+        UnitName = '<LOC tsksat106_name>Hologram',
         CapCost = 0,
         CommandCaps = {
             RULEUCC_Guard = true,
@@ -114,5 +115,8 @@
     StrategicIconName = 'icon_fighter_generic',
     StrategicIconSize = 1,
     StrategicIconSortPriority = 105,
+    Interface = {
+        HelpText = '<LOC tsksat106_help>Hologram',
+    },
 }
 

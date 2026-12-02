@@ -132,7 +132,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 8,
     },
-    Description = 'Air Transport',
+    Description = '<LOC tskaat206_desc>Air Transport',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -212,14 +212,14 @@ UnitBlueprint {
         Icon = 'air',
         SelectionPriority = 2,
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Aluminar',
+        UnitName = '<LOC tskaat206_name>Aluminar',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 32,
     },
     Interface = {
-        HelpText = '<LOC uaa0104_help>Air Transport',
+        HelpText = '<LOC tskaat206_help>Air Transport',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.5,

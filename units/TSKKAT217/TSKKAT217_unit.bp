@@ -124,7 +124,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 8,
     },
-    Description = 'Air Transport',
+    Description = '<LOC tskkat217_desc>Air Transport',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -231,14 +231,14 @@ UnitBlueprint {
         Icon = 'air',
         SelectionPriority = 2,
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Dragon Fly',
+        UnitName = '<LOC tskkat217_name>Dragon Fly',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 32,
     },
     Interface = {
-        HelpText = '<LOC ura0104_help>Air Transport',
+        HelpText = '<LOC tskkat217_help>Air Transport',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 3.25,

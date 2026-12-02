@@ -213,7 +213,7 @@ UnitBlueprint {
         VisionRadius = 32,
     },
     Interface = {
-        HelpText = '<LOC tskkat301_desc>Penetration Fighter', -- ИСПРАВЛЕН ключ
+        HelpText = '<LOC tskkat301_help>Penetration Fighter', -- ИСПРАВЛЕН ключ
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.85,

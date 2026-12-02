@@ -65,7 +65,7 @@
         RegenRate = 20,
         SurfaceThreatLevel = 24,
     },
-    Description = '<LOC tskalt404>Experimental Assault Tank',
+    Description = '<LOC tskalt404_desc>Experimental Assault Tank',
     Display = {
         AnimationPermOpen = '/mods/TSK/units/tskalt404/tskalt404_aopen.sca',
         Abilities = {
@@ -449,6 +449,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskalt404_help>Experimental Assault Tank',
     },
 }
 

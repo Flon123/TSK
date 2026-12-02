@@ -106,7 +106,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 500,
     },
-    Description = 'Experimental Assault Walker',
+    Description = '<LOC tskalt410_desc>Experimental Assault Walker',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -309,7 +309,7 @@ UnitBlueprint {
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = 'Apastron Experemental Walker',
+        UnitName = '<LOC tskalt410_name>Apastron Experemental Walker',
         UnitWeight = 1,
     },
     Intel = {
@@ -318,7 +318,7 @@ UnitBlueprint {
         WaterVisionRadius = 50,
     },
     Interface = {
-        HelpText = 'Experimental Assault Walker',
+        HelpText = '<LOC tskalt410_help>Experimental Assault Walker',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 3, --1.55,

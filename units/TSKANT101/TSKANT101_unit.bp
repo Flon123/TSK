@@ -116,6 +116,7 @@
         MinWaterDepth = 1.5, --1.5		
     },
     General = {
+        UnitName = '<LOC tskant101_name>Hydroelectric Power Generator',
         Category = 'Economy',
         Classification = 'RULEUC_Resource',
         CommandCaps = {

@@ -82,7 +82,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = '<LOC url0401_desc>Experimental Mobile Rapid-Fire Artillery',
+    Description = '<LOC tskklt414_desc>Experimental Mobile Rapid-Fire Artillery',
     Display = {
         Abilities = {
             '<LOC ability_deploys>Deploys',
@@ -193,14 +193,14 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = '<LOC url0401_name>Scathis',
+        UnitName = '<LOC tskklt414_name>Scathis',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 26,
     },
     Interface = {
-        HelpText = '<LOC url0401_help>Experimental Mobile Rapid-Fire Artillery',
+        HelpText = '<LOC tskklt414_help>Experimental Mobile Rapid-Fire Artillery',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 3.7,

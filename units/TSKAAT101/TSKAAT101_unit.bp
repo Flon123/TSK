@@ -118,7 +118,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = 'Combat Air',
+    Description = '<LOC tskaat101_desc>Combat Air',
     Display = {
         Icon = '/textures/ui/common/icons/units/TSKAAT101_icon.dds',
         Icon = '/textures/ui/common/icons/units/TSKAAT101_icon.dds',
@@ -224,14 +224,14 @@ UnitBlueprint {
         Icon = 'air',
         TarmacGlowDecal = 0.5,
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Combat Air',
+        UnitName = '<LOC tskaat101_name>Combat Air',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 28,
     },
     Interface = {
-        HelpText = 'Combat Air',
+        HelpText = '<LOC tskaat101_help>Combat Air',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.35,

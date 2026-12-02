@@ -36,7 +36,7 @@ UnitBlueprint {
         Health = 2780,
         MaxHealth = 2780,
     },
-    Description = '<LOC TSKKST332_desc>Mobile Anti-Air SAM Launcher',
+    Description = '<LOC tskklt336_desc>Mobile Anti-Air SAM Launcher',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -102,7 +102,7 @@ UnitBlueprint {
         ToggleCaps = {
             RULEUTC_CloakToggle = true,
         },
-        UnitName = '<LOC TSKKST332_name>Slink',
+        UnitName = '<LOC tskklt336_name>Slink',
     },
     Intel = {
         RadarStealth = true,
@@ -229,5 +229,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskklt336_help>Mobile Anti-Air SAM Launcher',
     },
 }

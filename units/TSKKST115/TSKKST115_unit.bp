@@ -13,7 +13,7 @@ UnitBlueprint {
         Health = 10,
         MaxHealth = 10,
     },
-    Description = '<LOC Airstrike>Airstrike',
+    Description = '<LOC tskkst115_desc>Airstrike',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -42,7 +42,7 @@ UnitBlueprint {
     },
     General = {
 	    CapCost = 0,
-		UnitName = '<LOC AttackBomber>Attack Bomber',
+		UnitName = '<LOC tskkst115_name>Attack Bomber',
         FactionName = 'Cybran',
         Icon = 'amph',
         SelectionPriority = 5,
@@ -76,4 +76,7 @@ UnitBlueprint {
     SizeY = 1,
     SizeZ = 1,
     StrategicIconSortPriority = 175,
+    Interface = {
+        HelpText = '<LOC tskkst115_help>Airstrike',
+    },
 }

@@ -66,7 +66,7 @@ UnitBlueprint {
         RegenRate = 20,
         SurfaceThreatLevel = 24,
     },
-    Description = '<LOC TSKALT409>Experimental Assault Tank',
+    Description = '<LOC tskalt409_desc>Experimental Assault Tank',
     Display = {
         AnimationPermOpen = '/mods/TSK/units/TSKALT409/TSKALT409_aopen.sca',
         Abilities = {
@@ -450,5 +450,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskalt409_help>Experimental Assault Tank',
     },
 }

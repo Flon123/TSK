@@ -123,7 +123,7 @@
 
         SurfaceThreatLevel = 60,
     },
-    Description = '<LOC sair0306>Heavy Air Transport',
+    Description = '<LOC tskkat312_desc>Heavy Air Transport',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -223,7 +223,7 @@
         ToggleCaps = {
             RULEUTC_StealthToggle = true,
         },
-        UnitName = '<LOC tskkst331_name>Night Skimmer',
+        UnitName = '<LOC tskkat312_name>Night Skimmer',
     },
     Intel = {
         RadarStealthFieldRadius = 5,
@@ -497,6 +497,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkat312_help>Heavy Air Transport',
     },
 }
 

@@ -159,5 +159,8 @@
     SizeZ = 2,
     StrategicIconName = 'icon_satellite3_counterintel',
     StrategicIconSortPriority = 55,
+    Interface = {
+        HelpText = '<LOC tskuat305_help>Counterintelligence Satellite',
+    },
 }
 

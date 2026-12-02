@@ -39,7 +39,7 @@ UnitBlueprint {
         MaxHealth = 1400,
         RegenRate = 0,
     },
-    Description = '<LOC TacticalPointStorageLVL3>Tactical Point Storage Level 3',
+    Description = '<LOC tskklt228_desc>Tactical Point Storage Level 3',
     Display = {
 	    Abilities = {
             '<LOC TacticalPointStorageDesc1>Increases the maximum storage for tactical points by 1000.',
@@ -119,6 +119,7 @@ UnitBlueprint {
         SizeZ = 3,
     },
     General = {
+        UnitName = '<LOC tskklt228_name>Tactical Point Storage Level 3',
         Category = 'Defense',
         Classification = 'RULEUC_MiscSupport',
         CommandCaps = {
@@ -143,7 +144,7 @@ UnitBlueprint {
 		UpgradesTo = 'TSKKLT229',
     },
     Interface = {
-        HelpText = '<LOC urc1501_help>Cybran Civilian Structure',
+        HelpText = '<LOC tskklt228_help>Cybran Civilian Structure',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.85,

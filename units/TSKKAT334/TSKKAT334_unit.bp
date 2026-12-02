@@ -113,7 +113,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = '<LOC PatrolGunship>Patrol Gunship',
+    Description = '<LOC tskkat334_desc>Patrol Gunship',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -164,14 +164,14 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Valkyrie',
+        UnitName = '<LOC tskkat334_name>Valkyrie',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 95,
     },
     Interface = {
-        HelpText = '<LOC xra0305_help>Heavy Gunship',
+        HelpText = '<LOC tskkat334_help>Heavy Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.8,

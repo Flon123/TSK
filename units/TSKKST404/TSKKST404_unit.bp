@@ -29,7 +29,7 @@ UnitBlueprint {
         Health = 5000,
         MaxHealth = 5000,
     },
-    Description = '<LOC sb1401_desc>Experimental Resource Generator',
+    Description = '<LOC tskkst404_desc>Experimental Resource Generator',
     Display = {
         Abilities = {
             '<LOC ability_deathaoe>Volatile',
@@ -163,5 +163,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkst404_help>Experimental Resource Generator',
     },
 }

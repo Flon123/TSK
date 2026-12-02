@@ -32,7 +32,7 @@
         MaxHealth = 100,
         SurfaceThreatLevel = 450,
     },
-    Description = '<LOC sbui2221>Proximity Mine',
+    Description = '<LOC tskast207_desc>Proximity Mine',
     Display = {
         Abilities = {
             '<LOC ability_aquatic>Aquatic',
@@ -139,6 +139,9 @@
             Turreted = false,
             WeaponCategory = 'Kamikaze',
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskast207_help>Proximity Mine',
     },
 }
 

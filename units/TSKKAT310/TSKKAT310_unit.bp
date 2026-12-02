@@ -112,7 +112,7 @@ UnitBlueprint {
         MaxHealth = 3500,
         SubThreatLevel = 38,
     },
-    Description = '<LOC sair0307>Heavy Torpedo Bomber',
+    Description = '<LOC tskkat310_desc>Heavy Torpedo Bomber',
     Display = {
         Abilities = {
             '<LOC ability_personalstealth>Personal Stealth',
@@ -312,5 +312,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkat310_help>Heavy Torpedo Bomber',
     },
 }

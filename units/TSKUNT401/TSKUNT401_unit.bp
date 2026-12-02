@@ -97,7 +97,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 325,
     },
-    Description = 'Support Dreadnought',
+    Description = '<LOC tskunt401_desc>Support Dreadnought',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -207,7 +207,7 @@
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = 'Poseidon Class',
+        UnitName = '<LOC tskunt401_name>Poseidon Class',
         UnitWeight = 1,
     },
     Intel = {
@@ -217,7 +217,7 @@
         WaterVisionRadius = 92,
     },
     Interface = {
-        HelpText = 'Support Dreadnought',
+        HelpText = '<LOC tskunt401_help>Support Dreadnought',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 6.5,

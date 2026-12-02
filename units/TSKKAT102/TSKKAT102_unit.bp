@@ -105,7 +105,7 @@ UnitBlueprint {
         MaxHealth = 160,
         SubThreatLevel = 5,
     },
-    Description = '<LOC sair0106>Light Torpedo Bomber',
+    Description = '<LOC tskkat102_desc>Light Torpedo Bomber',
     Display = {
         Abilities = {
             '<LOC ability_sonar>Sonar',
@@ -287,5 +287,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkat102_help>Light Torpedo Bomber',
     },
 }

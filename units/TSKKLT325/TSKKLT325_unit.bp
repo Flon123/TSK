@@ -51,7 +51,7 @@
         MaxHealth = 2140,
         SurfaceThreatLevel = 5,
     },
-    Description = '<LOC sl0319_desc>Field Engineer',
+    Description = '<LOC tskklt325_desc>Field Engineer',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -192,7 +192,7 @@
         ToggleCaps = {
             RULEUTC_StealthToggle = true,
         },
-        UnitName = '<LOC tskkst327_name>House',
+        UnitName = '<LOC tskklt325_name>House',
     },
     Intel = {
         RadarStealth = true,
@@ -313,6 +313,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskklt325_help>Field Engineer',
     },
 }
 

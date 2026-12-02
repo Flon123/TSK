@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC SalvoConcentratedQuantumProjectiles>Calls in a salvo of concentrated quantum projectiles.',
+    Description = '<LOC tskaat321_desc>Calls in a salvo of concentrated quantum projectiles.',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -162,14 +162,14 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<RapidFireBarrage>Rapid Fire Artillery Barrage',
+        UnitName = '<LOC tskaat321_name><RapidFireBarrage>Rapid Fire Artillery Barrage',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskaat321_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

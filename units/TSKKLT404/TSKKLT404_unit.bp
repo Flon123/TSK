@@ -102,7 +102,7 @@
         Health = 76000,
         MaxHealth = 76000,
     },
-    Description = '<LOC tskklt404>Experimental Land Factory',
+    Description = '<LOC tskklt404_desc>Experimental Land Factory',
     Display = {
         BlinkingLights = {
             { BLBone = 'Arm1', BLScale = 6 },
@@ -340,6 +340,9 @@
             Seabed = true,
             Water = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskklt404_help>Experimental Land Factory',
     },
 }
 

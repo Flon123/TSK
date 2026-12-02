@@ -38,7 +38,7 @@ UnitBlueprint {
         MaxHealth = 20,
         SurfaceThreatLevel = 90,
     },
-    Description = '<LOC sbui2220>Pressure Mine',
+    Description = '<LOC tskkst107_desc>Pressure Mine',
     Display = {
         Abilities = {
             '<LOC ability_aquatic>Aquatic',
@@ -161,5 +161,8 @@ UnitBlueprint {
             Turreted = false,
             WeaponCategory = 'Kamikaze',
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkst107_help>Pressure Mine',
     },
 }

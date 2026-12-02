@@ -108,7 +108,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC MixLightOrbitaLaserBeams>Calls in a Mix of Light Orbital Laser Beams.',
+    Description = '<LOC tskkat115_desc>Calls in a Mix of Light Orbital Laser Beams.',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -155,14 +155,14 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC LightBeamBarrage>Light Beam Barrage',
+        UnitName = '<LOC tskkat115_name>Light Beam Barrage',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskkat115_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

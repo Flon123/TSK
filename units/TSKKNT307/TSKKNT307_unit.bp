@@ -97,7 +97,7 @@
         MaxHealth = 6050,
         SubThreatLevel = 6,
     },
-    Description = '<LOC ss0319_desc>Field Engineering Ship',
+    Description = '<LOC tskknt307_desc>Field Engineering Ship',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -487,6 +487,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskknt307_help>Field Engineering Ship',
     },
 }
 

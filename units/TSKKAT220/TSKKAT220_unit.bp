@@ -120,7 +120,7 @@ UnitBlueprint {
         SubThreatLevel = 6,
         SurfaceThreatLevel = 0,
     },
-    Description = '<LOC ura0204_desc>Torpedo Bomber',
+    Description = '<LOC tskkat220_desc>Torpedo Bomber',
     Display = {
         Abilities = {
             '<LOC ability_sonar>Sonar',
@@ -221,7 +221,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC ura0204_name>Cormorant',
+        UnitName = '<LOC tskkat220_name>Cormorant',
         UnitWeight = 1,
     },
     Intel = {
@@ -229,7 +229,7 @@ UnitBlueprint {
         VisionRadius = 32,
     },
     Interface = {
-        HelpText = '<LOC ura0204_help>Torpedo Bomber',
+        HelpText = '<LOC tskkat220_help>Torpedo Bomber',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

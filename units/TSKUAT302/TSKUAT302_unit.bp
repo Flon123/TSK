@@ -114,7 +114,7 @@
         MaxHealth = 3950,
         SubThreatLevel = 38,
     },
-    Description = '<LOC sair0307>Torpedo Bomber',
+    Description = '<LOC tskuat302_desc>Torpedo Bomber',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -466,6 +466,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskuat302_help>Torpedo Bomber',
     },
 }
 

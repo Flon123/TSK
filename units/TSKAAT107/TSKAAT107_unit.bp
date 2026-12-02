@@ -98,7 +98,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 500,
     },
-    Description = '<LOC tskant109_desc>Experimental Satellite',
+    Description = '<LOC tskaat107_desc>Experimental Satellite',
     Display = {
         Abilities = {
             '<LOC ability_orbital>Orbital',
@@ -149,14 +149,14 @@
         Icon = 'air',
         SelectionPriority = 1,
         TechLevel = 'RULEUTL_Secret',
-        UnitName = '<LOC TSKANT109_name>Artemis',
+        UnitName = '<LOC tskaat107_name>Artemis',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 10,
     },
     Interface = {
-        HelpText = '<LOC TSKANT109_help>Experimental Satellite',
+        HelpText = '<LOC tskaat107_help>Experimental Satellite',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 2.35,

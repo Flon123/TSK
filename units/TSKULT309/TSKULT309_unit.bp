@@ -162,5 +162,8 @@
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskult309_help>Mobile Air Staging Platform',
+    },
 }
 

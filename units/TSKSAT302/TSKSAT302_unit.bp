@@ -132,7 +132,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Patrol Gunship',
+    Description = '<LOC tsksat302_desc>Patrol Gunship',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -227,14 +227,14 @@
         Icon = 'air',
         SelectionPriority = 2,
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Itha Vulthuu',
+        UnitName = '<LOC tsksat302_name>Itha Vulthuu',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 95,
     },
     Interface = {
-        HelpText = '<LOC xsa0104_help>Air Transport',
+        HelpText = '<LOC tsksat302_help>Air Transport',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 4.5,

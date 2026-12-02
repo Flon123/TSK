@@ -111,7 +111,7 @@
         MaxHealth = 3500,
         SubThreatLevel = 38,
     },
-    Description = '<LOC sair0307>Heavy Torpedo Bomber',
+    Description = '<LOC tskkat313_desc>Heavy Torpedo Bomber',
     Display = {
         Abilities = {
             '<LOC ability_personalstealth>Personal Stealth',
@@ -194,7 +194,7 @@
         ToggleCaps = {
             RULEUTC_StealthToggle = true,
         },
-        UnitName = '<LOC tskkst332_name>Zenith',
+        UnitName = '<LOC tskkat313_name>Zenith',
     },
     Intel = {
         RadarStealth = true,
@@ -311,6 +311,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkat313_help>Heavy Torpedo Bomber',
     },
 }
 

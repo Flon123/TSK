@@ -134,7 +134,7 @@
         },
         SurfaceThreatLevel = 380,
     },
-    Description = 'Experimental Gunship',
+    Description = '<LOC tsksat401_desc>Experimental Gunship',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -278,14 +278,14 @@
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = 'Valijyk',
+        UnitName = '<LOC tsksat401_name>Valijyk',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 42,
     },
     Interface = {
-        HelpText = 'Experimental Siege Gunship',
+        HelpText = '<LOC tsksat401_help>Experimental Siege Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 4.35,

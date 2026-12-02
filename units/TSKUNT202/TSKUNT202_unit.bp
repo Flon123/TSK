@@ -351,5 +351,8 @@
             WeaponUnpacks = false,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskunt202_help>Attack Submarine',
+    },
 }
 

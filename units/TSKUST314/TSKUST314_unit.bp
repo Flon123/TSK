@@ -32,7 +32,7 @@
         MaxHealth = 40000,
 
     },
-    Description = '<LOC tskkst314_desc>Armored Gate Segment',
+    Description = '<LOC tskust314_desc>Armored Gate Segment',
     Display = {
         AdjacencyConnection = 'WALL',
         AdjacencyConnectionInfo = {
@@ -152,6 +152,9 @@
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskust314_help>Armored Gate Segment',
     },
 }
 

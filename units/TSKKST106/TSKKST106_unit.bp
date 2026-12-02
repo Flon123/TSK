@@ -61,7 +61,7 @@ UnitBlueprint {
         MaxHealth = 1500,
         SurfaceThreatLevel = 5,
     },
-    Description = '<LOC sbui2103>Light Artillery Installation',
+    Description = '<LOC tskkst106_desc>Light Artillery Installation',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -201,5 +201,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkst106_help>Light Artillery Installation',
     },
 }

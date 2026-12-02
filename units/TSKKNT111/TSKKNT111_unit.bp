@@ -55,7 +55,7 @@
         MaxHealth = 650,
 
     },
-    Description = '<LOC ss0119_desc>Field Engineering Boat',
+    Description = '<LOC tskknt111_desc>Field Engineering Boat',
     Display = {
         Abilities = {
             '<LOC ability_engineeringsuite>Engineering Suite',
@@ -176,5 +176,8 @@
     SizeZ = 2.5,
     StrategicIconName = 'icon_land_generic',
     StrategicIconSortPriority = 125,
+    Interface = {
+        HelpText = '<LOC tskknt111_help>Field Engineering Boat',
+    },
 }
 

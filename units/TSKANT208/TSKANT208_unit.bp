@@ -69,7 +69,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = '<LOC uas0202_desc>Cruiser',
+    Description = '<LOC tskant208_desc>Cruiser',
     Display = {
         AnimationOpen = '/mods/TSK/meshes/Reinforcements/Land/Cybran/DropDrillCapsules/Mesh/Mesh_aopen.sca',
         BuildAttachBone = 'AttachPoint',
@@ -122,14 +122,14 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Secret',
-		UnitName = '<LOC uas0202_name>Infinity Class',
+		UnitName = '<LOC tskant208_name>Infinity Class',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 5,
     },
     Interface = {
-        HelpText = '<LOC xrl0002_help>Crab Egg (Engineer)',
+        HelpText = '<LOC tskant208_help>Crab Egg (Engineer)',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

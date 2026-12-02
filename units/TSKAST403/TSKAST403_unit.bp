@@ -129,4 +129,7 @@ UnitBlueprint {
             Water = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskast403_help>Experimental Quantum Teleporter',
+    },
 }

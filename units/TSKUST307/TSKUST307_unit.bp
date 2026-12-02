@@ -192,6 +192,7 @@
         SizeZ = 3,
     },
     General = {
+        UnitName = '<LOC tskust307_name>Engineering Mass Fabricator',
         BuildBones = {
             --AimBone = 'Arm_Muzzle001',
             BuildEffectBones = {0},
@@ -258,6 +259,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskust307_help>Engineering Mass Fabricator',
     },
 }
 

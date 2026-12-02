@@ -55,7 +55,7 @@
         Health = 2800,
         MaxHealth = 2800,
     },
-    Description = '<LOC tskult305_desc>Mobile Strategic Missile Defense',
+    Description = '<LOC tskslt312_desc>Mobile Strategic Missile Defense',
     Display = {
         Abilities = {
             '<LOC ability_stratmissiledef>Strategic Missile Defense',
@@ -259,6 +259,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskslt312_help>Mobile Strategic Missile Defense',
     },
 }
 

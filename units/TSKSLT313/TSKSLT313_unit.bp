@@ -60,7 +60,7 @@
         Health = 260,
         MaxHealth = 260,
     },
-    Description = '<LOC tskkst330_desc>Mobile Sensor Array',
+    Description = '<LOC tskslt313_desc>Mobile Sensor Array',
     Display = {
         Abilities = {
             '<LOC ability_hover>Hover',
@@ -245,6 +245,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskslt313_help>Mobile Sensor Array',
     },
 }
 

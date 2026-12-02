@@ -116,7 +116,7 @@
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Advanced',
         UnitWeight = 1,
-        UnitName = 'Estelar',
+        UnitName = '<LOC tskant202_name>Estelar',
     },
     Interface = {
         HelpText = '<LOC tskant202_help>Medium Hydroelectric Power Generator',

@@ -68,7 +68,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = '<LOC uab2301_desc>Point Defense',
+    Description = '<LOC tskaat201_desc>Point Defense',
     Display = {
          Abilities = {
              'Point Defense',
@@ -124,14 +124,14 @@ UnitBlueprint {
         Icon = 'air',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC uab2301_name>Oblivion',
+        UnitName = '<LOC tskaat201_name>Oblivion',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 28,
     },
     Interface = {
-        HelpText = '<LOC uab2301_help>Point Defense',
+        HelpText = '<LOC tskaat201_help>Point Defense',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.6,

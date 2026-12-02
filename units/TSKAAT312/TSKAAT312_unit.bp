@@ -119,7 +119,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = '<LOC HeavyBomber>Heavy Bomber',
+    Description = '<LOC tskaat312_desc>Heavy Bomber',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -204,7 +204,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Oberon',
+        UnitName = '<LOC tskaat312_name>Oberon',
         UnitWeight = 1,
     },
     Intel = {
@@ -212,7 +212,7 @@ UnitBlueprint {
         VisionRadius = 32,
     },
     Interface = {
-        HelpText = '<LOC uaa0304_help>Strategic Bomber',
+        HelpText = '<LOC tskaat312_help>Strategic Bomber',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 4.5,

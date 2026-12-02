@@ -97,6 +97,7 @@
         ResearchMult = 1.25,
     },
     General = {
+        UnitName = '<LOC tskast307_name>Shielded Mass Extractor',
         FactionName = 'Aeon',
         Icon = 'amph',
         SelectionPriority = 5,
@@ -150,6 +151,9 @@
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskast307_help>Shielded Mass Extractor',
     },
 }
 

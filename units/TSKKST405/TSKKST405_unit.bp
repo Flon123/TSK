@@ -68,7 +68,7 @@ UnitBlueprint {
 
 
     },
-    Description = '<LOC TSKKST405>Experimental Shield Generator',
+    Description = '<LOC tskkst405_desc>Experimental Shield Generator',
     Display = {
         AINames = {
             'ED6',
@@ -176,5 +176,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkst405_help>Experimental Shield Generator',
     },
 }

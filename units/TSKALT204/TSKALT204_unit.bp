@@ -60,7 +60,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = '<LOC tskast209_desc>Medium Assault Tank',
+    Description = '<LOC tskalt204_desc>Medium Assault Tank',
     Display = {
         Abilities = {
             '<LOC ability_directfire>Directfire',
@@ -135,14 +135,14 @@
         FactionName = 'Aeon',
         Icon = 'land',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC tskast209_name>Zealot',
+        UnitName = '<LOC tskalt204_name>Zealot',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 18,
     },
     Interface = {
-        HelpText = '<LOC tskast209_help>Medium Assault Tank',
+        HelpText = '<LOC tskalt204_help>Medium Assault Tank',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.3,

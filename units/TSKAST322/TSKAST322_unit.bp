@@ -254,4 +254,7 @@ UnitBlueprint {
             Seabed = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskast322_help>Shielded Power Generator',
+    },
 }

@@ -69,7 +69,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 225,
     },
-    Description = 'Assault Warship',
+    Description = '<LOC tskknt301_desc>Assault Warship',
     Display = {
         Icon = '/textures/ui/common/icons/units/TSKKNT301_icon.dds',
         Icon = '/textures/ui/common/icons/units/TSKKNT301_icon.dds',
@@ -182,7 +182,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Deviater Class',
+        UnitName = '<LOC tskknt301_name>Deviater Class',
         UnitWeight = 1,
     },
     Intel = {
@@ -192,7 +192,7 @@ UnitBlueprint {
         WaterVisionRadius = 50,
     },
     Interface = {
-        HelpText = 'Support Battleship',
+        HelpText = '<LOC tskknt301_help>Support Battleship',
     },
     LifeBarHeight = 0.15,
     LifeBarOffset = 5.75,

@@ -73,7 +73,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 225,
     },
-    Description = 'Assault Warship',
+    Description = '<LOC tskknt206_desc>Assault Warship',
     Display = {
         AnimationDeath = {
             {
@@ -181,7 +181,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Deviater Class',
+        UnitName = '<LOC tskknt206_name>Deviater Class',
         UnitWeight = 1,
     },
     Intel = {
@@ -191,7 +191,7 @@ UnitBlueprint {
         WaterVisionRadius = 50,
     },
     Interface = {
-        HelpText = 'Сorvette Ship',
+        HelpText = '<LOC tskknt206_help>Сorvette Ship',
     },
     LifeBarHeight = 0.15,
     LifeBarOffset = 5.75,

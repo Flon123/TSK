@@ -52,7 +52,7 @@ UnitBlueprint {
         MaxHealth = 450,
         SurfaceThreatLevel = 4,
     },
-    Description = '<LOC xal0305_desc>Sniper Bot',
+    Description = '<LOC tskklt331_desc>Sniper Bot',
     Display = {
         Abilities = {
             '<LOC ability_stun>EMP Weapon',
@@ -152,5 +152,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskklt331_help>Sniper Bot',
     },
 }

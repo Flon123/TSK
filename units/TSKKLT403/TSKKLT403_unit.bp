@@ -91,7 +91,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 330,
     },
-    Description = 'Experimental Mobile Cloakfield Generator',
+    Description = '<LOC tskklt403_desc>Experimental Mobile Cloakfield Generator',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -313,7 +313,7 @@
             RULEUTC_IntelToggle = true,
         },
         TechLevel = 'RULEUTL_Experimental',
-        UnitName = 'Indigo',
+        UnitName = '<LOC tskklt403_name>Indigo',
         UnitWeight = 1,
     },
     Intel = {
@@ -330,7 +330,7 @@
         ShowIntelOnSelect = true,
     },
     Interface = {
-        HelpText = 'Experimental Mobile Cloakfield Generator',
+        HelpText = '<LOC tskklt403_help>Experimental Mobile Cloakfield Generator',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 2.16,

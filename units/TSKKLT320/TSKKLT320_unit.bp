@@ -59,7 +59,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 4.5,
     },
-    Description = '<LOC TSKKST322_desc>Cloaked Bot',
+    Description = '<LOC tskklt320_desc>Cloaked Bot',
     Display = {
         Abilities = {
             '<LOC ability_cloak>Cloaking',
@@ -151,7 +151,7 @@
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = '<LOC TSKKST322_name>Shadow Splitter',
+        UnitName = '<LOC tskklt320_name>Shadow Splitter',
         UnitWeight = 1,
     },
     Intel = {
@@ -161,7 +161,7 @@
         RecloakAfterFiringDelay = 2,
     },
     Interface = {
-        HelpText = '<LOC TSKKST322_help>Cloaked Bot',
+        HelpText = '<LOC tskklt320_help>Cloaked Bot',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.6,

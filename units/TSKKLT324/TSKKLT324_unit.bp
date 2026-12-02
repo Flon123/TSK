@@ -51,7 +51,7 @@
         MaxHealth = 450,
         SurfaceThreatLevel = 4,
     },
-    Description = '<LOC xal0305_desc>Sniper Bot',
+    Description = '<LOC tskklt324_desc>Sniper Bot',
     Display = {
         Abilities = {
             '<LOC ability_stun>EMP Weapon',
@@ -108,7 +108,7 @@
         },
         FactionName = 'Cybran',
         Icon = 'land',
-        UnitName = '<LOC tskkst326_name>Aracme',
+        UnitName = '<LOC tskklt324_name>Aracme',
     },
     Intel = {
         VisionRadius = 24,
@@ -151,6 +151,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskklt324_help>Sniper Bot',
     },
 }
 

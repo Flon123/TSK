@@ -78,7 +78,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 45,
     },
-    Description = 'Light Arty-Ship',
+    Description = '<LOC tskant103_desc>Light Arty-Ship',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -161,7 +161,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Chronos Class',
+        UnitName = '<LOC tskant103_name>Chronos Class',
         UnitWeight = 1,
     },
     Intel = {
@@ -171,7 +171,7 @@ UnitBlueprint {
         WaterVisionRadius = 45,
     },
     Interface = {
-        HelpText = 'Arty-Ship',
+        HelpText = '<LOC tskant103_help>Arty-Ship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 3.5,

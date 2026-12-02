@@ -463,5 +463,8 @@
             Seabed = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskslt403_help>Experimental Sniper Bot',
+    },
 }
 

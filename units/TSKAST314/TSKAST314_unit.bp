@@ -42,7 +42,7 @@
         },
         ThreatLevel = 0,
     },
-    Description = '<LOC tsksst317_desc>Shield Wall Section',
+    Description = '<LOC tskast314_desc>Shield Wall Section',
     Display = {
         AdjacencyConnection = 'tskast314',
         AdjacencyConnectionInfo = {
@@ -153,6 +153,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskast314_help>Shield Wall Section',
     },
 }
 

@@ -293,5 +293,8 @@
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskaat218_help>Tactical Bomber',
+    },
 }
 

@@ -67,7 +67,7 @@ UnitBlueprint {
             ShieldVerticalOffset = -2.5,
         },
     },
-    Description = '<LOC sbui4102>Light Shield Generator',
+    Description = '<LOC tskast110_desc>Light Shield Generator',
     Display = {
         Abilities = {
             '<LOC ability_shielddome>Shield Dome',
@@ -196,5 +196,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskast110_help>Light Shield Generator',
     },
 }

@@ -49,7 +49,7 @@
         MaxHealth = 40000,
 
     },
-    Description = '<LOC tskkst313_desc>Armored Wall Segment',
+    Description = '<LOC tskust313_desc>Armored Wall Segment',
     Display = {
         AdjacencyConnection = 'WALL',
         AdjacencyConnectionInfo = {
@@ -179,6 +179,9 @@
             Land = true,
             Water = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskust313_help>Armored Wall Segment',
     },
 }
 

@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC TSKULT124_desc>Experimental Megabot',
+    Description = '<LOC tskkat324_desc>Experimental Megabot',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -162,14 +162,14 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC TSKULT124_name>Megalith',
+        UnitName = '<LOC tskkat324_name>Megalith',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskkat324_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

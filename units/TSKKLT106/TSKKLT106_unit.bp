@@ -53,7 +53,7 @@
         MaxHealth = 220,
         SurfaceThreatLevel = 2,
     },
-    Description = '<LOC sl0119_desc>Field Engineer',
+    Description = '<LOC tskklt106_desc>Field Engineer',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -189,7 +189,7 @@
         ToggleCaps = {
             RULEUTC_StealthToggle = true,
         },
-        UnitName = '<LOC tskkst106_name>Outy',
+        UnitName = '<LOC tskklt106_name>Outy',
     },
     Intel = {
         RadarStealth = true,
@@ -306,6 +306,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskklt106_help>Field Engineer',
     },
 }
 

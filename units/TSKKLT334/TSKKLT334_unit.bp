@@ -235,4 +235,7 @@ UnitBlueprint {
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskklt334_help>Mobile Sensor Array',
+    },
 }

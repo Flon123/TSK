@@ -85,6 +85,7 @@ UnitBlueprint {
         ResearchMult = 1.25,
     },
     General = {
+        UnitName = '<LOC tskkst322_name>Cloakable Mass Extractor',
         FactionName = 'Cybran',
         Icon = 'amph',
         SelectionPriority = 5,
@@ -132,5 +133,8 @@ UnitBlueprint {
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkst322_help>Cloakable Mass Extractor',
     },
 }

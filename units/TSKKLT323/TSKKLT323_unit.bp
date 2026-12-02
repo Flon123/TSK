@@ -47,7 +47,7 @@
         Health = 700,
         MaxHealth = 700,
     },
-    Description = '<LOC url0306_desc>Mobile Stealth Field System',
+    Description = '<LOC tskklt323_desc>Mobile Stealth Field System',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -128,7 +128,7 @@
         ToggleCaps = {
             RULEUTC_StealthToggle = true,
         },
-        UnitName = '<LOC tskkst325_name>Operative',
+        UnitName = '<LOC tskklt323_name>Operative',
     },
     Intel = {
         Cloak = true,
@@ -176,6 +176,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskklt323_help>Mobile Stealth Field System',
     },
 }
 

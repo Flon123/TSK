@@ -144,7 +144,7 @@ UnitBlueprint {
         UnitWeight = 1,
     },
     Interface = {
-        HelpText = '<LOC TSKKST335_desc>Accuracy Boost Node',
+        HelpText = '<LOC tskkst335_help>Accuracy Boost Node',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.45,

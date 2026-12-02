@@ -48,7 +48,7 @@
         Health = 500,
         MaxHealth = 500,
     },
-    Description = '<LOC sl0323_desc>Mobile Tactical Missile Defense',
+    Description = '<LOC tskalt209_desc>Mobile Tactical Missile Defense',
     Display = {
         Abilities = {
             '<LOC ability_hover>Hover',
@@ -120,7 +120,7 @@
         },
         FactionName = 'Aeon',
         Icon = 'amph',
-        UnitName = '<LOC tskast212_name>Rupture',
+        UnitName = '<LOC tskalt209_name>Rupture',
     },
     Intel = {
         VisionRadius = 20,
@@ -218,6 +218,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskalt209_help>Mobile Tactical Missile Defense',
     },
 }
 

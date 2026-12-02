@@ -119,7 +119,7 @@ UnitBlueprint {
         SubThreatLevel = 54,
         SurfaceThreatLevel = 0,
     },
-    Description = '<LOC TSKULEX14_desc>Experimental Aircraft Carrier',
+    Description = '<LOC tskknt405_desc>Experimental Aircraft Carrier',
     Display = {
         AINames = {
             'Shepard',
@@ -314,7 +314,7 @@ UnitBlueprint {
             },
         },
         TechLevel = 'RULEUTL_Secret',
-        UnitName = '<LOC TSKULEX14_name>Atlantis',
+        UnitName = '<LOC tskknt405_name>Atlantis',
         UnitWeight = 1,
     },
     Intel = {
@@ -324,7 +324,7 @@ UnitBlueprint {
         WaterVisionRadius = 100,
     },
     Interface = {
-        HelpText = '<LOC TSKULEX14_help>Experimental Aircraft Carrier',
+        HelpText = '<LOC tskknt405_help>Experimental Aircraft Carrier',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 10.5,

@@ -250,7 +250,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Ennui',
+        UnitName = '<LOC tskknt303_name>Ennui',
         UnitWeight = 1,
     },
     Intel = {
@@ -259,7 +259,7 @@ UnitBlueprint {
         WaterVisionRadius = 56,
     },
     Interface = {
-        HelpText = 'Prototype Multi Missile Submarine',
+        HelpText = '<LOC tskknt303_help>Prototype Multi Missile Submarine',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.8,

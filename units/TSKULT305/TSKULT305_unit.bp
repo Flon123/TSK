@@ -252,5 +252,8 @@
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskult305_help>Mobile Strategic Missile Defense',
+    },
 }
 

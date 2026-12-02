@@ -230,5 +230,8 @@
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskuat202_help>Recon Craft',
+    },
 }
 

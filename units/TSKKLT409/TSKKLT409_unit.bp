@@ -100,7 +100,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 1000,
     },
-    Description = '<LOC TSKKLT315_desc>Ultra Heavy Assault Mech',
+    Description = '<LOC tskklt409_desc>Ultra Heavy Assault Mech',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -239,14 +239,14 @@ UnitBlueprint {
                 helpText = 'BO_transform',
             },
         },
-        UnitName = '<LOC brl0308_name>Basilisk',
+        UnitName = '<LOC tskklt409_name>Basilisk',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 35,
     },
     Interface = {
-        HelpText = '<LOC brl0308_help>Ultra Heavy Assault Mech',
+        HelpText = '<LOC tskklt409_help>Ultra Heavy Assault Mech',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.65,

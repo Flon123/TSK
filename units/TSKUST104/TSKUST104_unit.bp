@@ -61,7 +61,7 @@
             ShieldVerticalOffset = -2.2,
         },
     },
-    Description = '<LOC sbui4102>Light Shield Generator',
+    Description = '<LOC tskust104_desc>Light Shield Generator',
     Display = {
         Abilities = {
             '<LOC ability_shielddome>Shield Dome',
@@ -157,6 +157,9 @@
             Land = true,
             Water = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskust104_help>Light Shield Generator',
     },
 }
 

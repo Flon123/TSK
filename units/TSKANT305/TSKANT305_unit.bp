@@ -77,7 +77,7 @@
         SubThreatLevel = 20,
         SurfaceThreatLevel = 30,
     },
-    Description = '<LOC TSKAST340_desc>Escort Frigate',
+    Description = '<LOC tskant305_desc>Escort Frigate',
     Display = {
         Abilities = {
             '<LOC ability_omni>Omni Sensor',
@@ -183,7 +183,7 @@
         FactionName = 'Aeon',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = '<LOC TSKAST340_name>Messiah Class',
+        UnitName = '<LOC tskant305_name>Messiah Class',
         UnitWeight = 1,
     },
     Intel = {
@@ -194,7 +194,7 @@
         WaterVisionRadius = 32,
     },
     Interface = {
-        HelpText = '<LOC TSKAST340_help>Torpedo Frigate',
+        HelpText = '<LOC tskant305_help>Torpedo Frigate',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.5,

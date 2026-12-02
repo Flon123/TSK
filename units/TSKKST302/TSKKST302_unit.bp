@@ -53,7 +53,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 31,
     },
-    Description = 'Rocket Grenade launcer',
+    Description = '<LOC tskkst302_desc>Rocket Grenade launcer',
     Display = {
 		Abilities = {
 			'Directfire',
@@ -123,14 +123,14 @@
         Icon = 'land',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Conculist',
+        UnitName = '<LOC tskkst302_name>Conculist',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 24,
     },
     Interface = {
-        HelpText = 'Rocket Artyllery System',
+        HelpText = '<LOC tskkst302_help>Rocket Artyllery System',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

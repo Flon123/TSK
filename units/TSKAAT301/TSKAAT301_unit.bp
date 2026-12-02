@@ -239,7 +239,7 @@ UnitBlueprint {
         VisionRadius = 32,
     },
     Interface = {
-        HelpText = '<LOC tskaat301_desc>Penetrator Bomber', -- ИСПРАВЛЕН ключ
+        HelpText = '<LOC tskaat301_help>Penetrator Bomber', -- ИСПРАВЛЕН ключ
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.45,

@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC url0205_desc>Mobile AA Flak Artillery',
+    Description = '<LOC tskkat210_desc>Mobile AA Flak Artillery',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -162,14 +162,14 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC url0205_name>Banger',
+        UnitName = '<LOC tskkat210_name>Banger',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskkat210_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

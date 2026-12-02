@@ -79,7 +79,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 4,
     },
-    Description = 'Prototype Medium Attack Bot',
+    Description = '<LOC tskklt102_desc>Prototype Medium Attack Bot',
     Display = {
         Abilities = {
             '<LOC ability_personalshield>Personal Shield',
@@ -164,7 +164,7 @@ UnitBlueprint {
             },
         },
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'A.K.',
+        UnitName = '<LOC tskklt102_name>A.K.',
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
@@ -174,7 +174,7 @@ UnitBlueprint {
         VisionRadius = 24,
     },
     Interface = {
-        HelpText = 'Prototype Medium Attack Bot',
+        HelpText = '<LOC tskklt102_help>Prototype Medium Attack Bot',
     },
     LifeBarHeight = 0.1,
     LifeBarOffset = 0.3,

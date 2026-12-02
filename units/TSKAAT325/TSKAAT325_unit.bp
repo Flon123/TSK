@@ -118,7 +118,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC AnomalyofRetaliation>Calls in a Anomaly of Retaliation.',
+    Description = '<LOC tskaat325_desc>Calls in a Anomaly of Retaliation.',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -178,14 +178,14 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC HeavySpecialWeapon>Heavy Special Weapon',
+        UnitName = '<LOC tskaat325_name>Heavy Special Weapon',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 15,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskaat325_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

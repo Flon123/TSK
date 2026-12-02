@@ -60,7 +60,7 @@
         Health = 4160,
         MaxHealth = 4160,
     },
-    Description = '<LOC tskast325_desc>Mobile Anti-Air Defense',
+    Description = '<LOC tskslt311_desc>Mobile Anti-Air Defense',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -352,6 +352,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskslt311_help>Mobile Anti-Air Defense',
     },
 }
 

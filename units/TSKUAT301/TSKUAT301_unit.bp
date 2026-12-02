@@ -106,7 +106,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 200,
     },
-    Description = 'Heavy Bomber',
+    Description = '<LOC tskuat301_desc>Heavy Bomber',
     Display = {
         Abilities = {
             'Heavy Missile',
@@ -218,14 +218,14 @@
         FactionName = 'UEF',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = ' Tu234  Demon ',
+        UnitName = '<LOC tskuat301_name> Tu234  Demon ',
         UnitWeight = 3,
     },
     Intel = {
         VisionRadius = 46,
     },
     Interface = {
-        HelpText = 'Heavy Bomber',
+        HelpText = '<LOC tskuat301_help>Heavy Bomber',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.6,

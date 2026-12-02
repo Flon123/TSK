@@ -68,7 +68,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = 'Drop Drill Capsule',
+    Description = '<LOC tskklt349_desc>Drop Drill Capsule',
     Display = {
         AnimationOpen = '/mods/TSK/meshes/Reinforcements/Land/Cybran/DropDrillCapsules/Mesh/Mesh_aopen.sca',
         BuildAttachBone = 'AttachPoint',
@@ -100,6 +100,7 @@ UnitBlueprint {
         SizeZ = 1,
     },
     General = {
+        UnitName = '<LOC tskklt349_name>Drop Drill Capsule',
 		CapCost = 0,
         Category = 'Factory',
         Classification = 'RULEUC_Factory',
@@ -127,7 +128,7 @@ UnitBlueprint {
         VisionRadius = 5,
     },
     Interface = {
-        HelpText = '<LOC xrl0002_help>Crab Egg (Engineer)',
+        HelpText = '<LOC tskklt349_help>Crab Egg (Engineer)',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

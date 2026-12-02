@@ -49,7 +49,7 @@
         Health = 4320,
         MaxHealth = 4320,
     },
-    Description = '<LOC uab1105_desc>Energy Storage',
+    Description = '<LOC tskast205_desc>Energy Storage',
     Display = {
         Abilities = {
             '<LOC ability_deathaoe>Volatile',
@@ -101,6 +101,7 @@
         SizeZ = 3,
     },
     General = {
+        UnitName = '<LOC tskast205_name>Energy Storage',
         FactionName = 'Aeon',
         Icon = 'land',
         SelectionPriority = 5,
@@ -152,6 +153,9 @@
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskast205_help>Energy Storage',
     },
 }
 

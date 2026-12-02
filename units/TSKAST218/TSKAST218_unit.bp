@@ -53,7 +53,7 @@ UnitBlueprint {
         Health = 1380,
         MaxHealth = 1380,
     },
-    Description = '<LOC uab1201_desc>Power Generator',
+    Description = '<LOC tskast218_desc>Power Generator',
     Display = {
         Abilities = {
             '<LOC ability_deathaoe>Volatile',
@@ -159,6 +159,7 @@ UnitBlueprint {
         SizeZ = 3,
     },
     General = {
+        UnitName = '<LOC tskast218_name>Power Generator',
         Category = 'Economy',
         Classification = 'RULEUC_Resource',
         CommandCaps = {
@@ -185,7 +186,7 @@ UnitBlueprint {
         VisionRadius = 20,
     },
     Interface = {
-        HelpText = '<LOC uab1201_help>Power Generator',
+        HelpText = '<LOC tskast218_help>Power Generator',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.8,

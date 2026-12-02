@@ -111,6 +111,7 @@
         SizeZ = 3,
     },
     General = {
+        UnitName = '<LOC tskkst307_name>Cloakable Mass Fabricator',
         FactionName = 'Cybran',
         Icon = 'land',
         SelectionPriority = 5,
@@ -164,6 +165,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkst307_help>Cloakable Mass Fabricator',
     },
 }
 

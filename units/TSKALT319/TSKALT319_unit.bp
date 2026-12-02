@@ -323,4 +323,7 @@ UnitBlueprint {
             Seabed = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskalt319_help>Armored Assault Tank',
+    },
 }

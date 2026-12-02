@@ -112,7 +112,7 @@
         MaxHealth = 165,
         SubThreatLevel = 5,
     },
-    Description = '<LOC sair0106>Light Torpedo Bomber',
+    Description = '<LOC tskaat118_desc>Light Torpedo Bomber',
     Display = {
         Abilities = {
             '<LOC ability_depthcharge>Depth Charges',
@@ -301,6 +301,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskaat118_help>Light Torpedo Bomber',
     },
 }
 

@@ -73,7 +73,7 @@
         Health = 1750,
         MaxHealth = 1750,
     },
-    Description = '<LOC xrb0104_desc>Engineering Station',
+    Description = '<LOC tskast204_desc>Engineering Station',
     Display = {
         Abilities = {
             '<LOC ability_aquatic>Aquatic',
@@ -189,6 +189,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskast204_help>Engineering Station',
     },
 }
 

@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC url0111_desc>Mobile Missile Launcher',
+    Description = '<LOC tskkat206_desc>Mobile Missile Launcher',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -162,14 +162,14 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC url0111_name>Viper',
+        UnitName = '<LOC tskkat206_name>Viper',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskkat206_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

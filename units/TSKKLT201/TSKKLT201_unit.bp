@@ -67,7 +67,7 @@ UnitBlueprint {
         RegenRate = 0,
         SurfaceThreatLevel = 27,
     },
-    Description = 'Stealthed Insectoid Class',
+    Description = '<LOC tskklt201_desc>Stealthed Insectoid Class',
     Display = {
         Abilities = {
             '<LOC ability_stealth>Stealth: Cant be seen on Radar',
@@ -141,7 +141,7 @@ UnitBlueprint {
         },
         FactionName = 'Cybran',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Termite',
+        UnitName = '<LOC tskklt201_name>Termite',
         UnitWeight = 1,
     },
     Intel = {
@@ -149,7 +149,7 @@ UnitBlueprint {
         RadarStealth = true,
     },
     Interface = {
-        HelpText = '<LOC Unit_Description_4303>Stealthed Insectoid',
+        HelpText = '<LOC tskklt201_help>Stealthed Insectoid',
     },
     LifeBarHeight = 0.09,
     LifeBarOffset = 0.3,

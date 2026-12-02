@@ -64,7 +64,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = 'Mortar Station',
+    Description = '<LOC tskast112_desc>Mortar Station',
     Display = {
         DamageEffects = {
             {
@@ -123,7 +123,7 @@ UnitBlueprint {
         Icon = 'land',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Hammer',
+        UnitName = '<LOC tskast112_name>Hammer',
         UnitWeight = 1,
 		UpgradesTo = 'TSKAST210',
     },
@@ -131,7 +131,7 @@ UnitBlueprint {
         VisionRadius = 24,
     },
     Interface = {
-        HelpText = '<LOC Unit_Description_uab2100>Mortar Station',
+        HelpText = '<LOC tskast112_help>Mortar Station',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.35,

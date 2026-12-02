@@ -86,7 +86,7 @@ UnitBlueprint {
         Health = 80000,
         MaxHealth = 80000,
     },
-    Description = '<LOC TSKAAT402>Experimental Air Factory',
+    Description = '<LOC tskaat402_desc>Experimental Air Factory',
     Display = {
         Abilities = {
             '<LOC ability_aquatic>Aquatic',
@@ -284,5 +284,8 @@ UnitBlueprint {
             Land = true,
             Water = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskaat402_help>Experimental Air Factory',
     },
 }

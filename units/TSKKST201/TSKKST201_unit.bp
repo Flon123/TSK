@@ -131,7 +131,7 @@
         Icon = 'amph',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC tskast201_name>HC-3',
+        UnitName = '<LOC tskkst201_name>HC-3',
         UnitWeight = 1,
         UpgradesFrom = 'urb1102',
         UpgradesTo = 'tskkst301',

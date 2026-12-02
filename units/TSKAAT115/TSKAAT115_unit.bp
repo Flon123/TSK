@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC RegenerationCloudCapsule>Calls in a Regeneration Cloud Capsule.',
+    Description = '<LOC tskaat115_desc>Calls in a Regeneration Cloud Capsule.',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -162,14 +162,14 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC SpecialSupportArtilleryBarrage>Special Support Artillery Barrage',
+        UnitName = '<LOC tskaat115_name>Special Support Artillery Barrage',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskaat115_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

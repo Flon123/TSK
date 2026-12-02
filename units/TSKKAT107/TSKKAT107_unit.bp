@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC url0105_desc>Engineer',
+    Description = '<LOC tskkat107_desc>Engineer',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -140,6 +140,7 @@ UnitBlueprint {
         SizeZ = 0,
     },
     General = {
+        UnitName = '<LOC tskkat107_name>Engineer',
 		CapCost = 0,
         Category = 'Gunship',
         Classification = 'RULEUC_MilitaryAircraft',
@@ -168,7 +169,7 @@ UnitBlueprint {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskkat107_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

@@ -74,7 +74,7 @@
         },
         SurfaceThreatLevel = 60,
     },
-    Description = 'Main Battle Tank',
+    Description = '<LOC tskult302_desc>Main Battle Tank',
     Display = {
         Abilities = {
             'Shield Dome',
@@ -151,14 +151,14 @@
         FactionName = 'UEF',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Jerus',
+        UnitName = '<LOC tskult302_name>Jerus',
         UnitWeight = 3,
     },
     Intel = {
         VisionRadius = 20,
     },
     Interface = {
-        HelpText = 'Heavy Tank',
+        HelpText = '<LOC tskult302_help>Heavy Tank',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

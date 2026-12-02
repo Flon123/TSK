@@ -154,6 +154,7 @@ UnitBlueprint {
         SizeZ = 1,
     },
     General = {
+        UnitName = '<LOC tskant109_name>Drone Sub',
         Category = 'Submarine',
         Classification = 'RULEUC_MilitaryShip',
         CommandCaps = {

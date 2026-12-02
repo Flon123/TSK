@@ -97,7 +97,7 @@
         Health = 550,
         MaxHealth = 550,
     },
-    Description = '<LOC tskuat202_desc>Recon Plane',
+    Description = '<LOC tsksat202_desc>Recon Plane',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -233,6 +233,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tsksat202_help>Recon Plane',
     },
 }
 

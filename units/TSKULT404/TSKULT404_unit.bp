@@ -87,7 +87,7 @@
         MaxHealth = 112000,
 
     },
-    Description = '<LOC tskult404>Experimental Factory',
+    Description = '<LOC tskult404_desc>Experimental Factory',
     Display = {
         Abilities = {
             '<LOC ability_aquatic>Aquatic',
@@ -261,6 +261,9 @@
             Land = true,
             Water = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskult404_help>Experimental Factory',
     },
 }
 

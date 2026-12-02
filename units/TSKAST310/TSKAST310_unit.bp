@@ -57,7 +57,7 @@
         MaxHealth = 7250,
         SurfaceThreatLevel = 29,
     },
-    Description = '<LOC sb2306_desc>Heavy Point Defence',
+    Description = '<LOC tskast310_desc>Heavy Point Defence',
     Display = {
         Abilities = {
             '<LOC ability_omni>Omni Sensor',
@@ -290,6 +290,9 @@
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskast310_help>Heavy Point Defence',
     },
 }
 

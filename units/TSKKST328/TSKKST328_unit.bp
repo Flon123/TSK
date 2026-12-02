@@ -139,4 +139,7 @@ UnitBlueprint {
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskkst328_help>Cloakable Stealth Field Generator',
+    },
 }

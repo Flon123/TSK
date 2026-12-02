@@ -39,7 +39,7 @@
         MaxHealth = 6050,
         SurfaceThreatLevel = 21,
     },
-    Description = '<LOC tskkst324_desc>Mulit-purpose missile Tank',
+    Description = '<LOC tskklt322_desc>Mulit-purpose missile Tank',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -115,7 +115,7 @@
         ToggleCaps = {
             RULEUTC_WeaponToggle = true,
         },
-        UnitName = '<LOC tskkst324_name>Toxotai',
+        UnitName = '<LOC tskklt322_name>Toxotai',
     },
     Intel = {
         VisionRadius = 18,
@@ -399,6 +399,9 @@
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskklt322_help>Mulit-purpose missile Tank',
     },
 }
 

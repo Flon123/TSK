@@ -89,7 +89,7 @@ UnitBlueprint {
         },
         SurfaceThreatLevel = 1,
     },
-    Description = 'Mobile Shield, Anti-Air and Anti-Missile',
+    Description = '<LOC tskklt335_desc>Mobile Shield, Anti-Air and Anti-Missile',
     Display = {
         Abilities = {
             '<LOC ability_shielddome>Shield Dome',
@@ -176,7 +176,7 @@ UnitBlueprint {
                 helpText = 'toggle_shield_dome',
             },
         },
-        UnitName = 'Adaptor',
+        UnitName = '<LOC tskklt335_name>Adaptor',
         TechLevel = 'RULEUTL_Secret',
 		ToggleCaps = {
             RULEUTC_ShieldToggle = true,
@@ -446,5 +446,8 @@ UnitBlueprint {
             Sub = false,
             Water = false,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskklt335_help>Mobile Shield, Anti-Air and Anti-Missile',
     },
 }

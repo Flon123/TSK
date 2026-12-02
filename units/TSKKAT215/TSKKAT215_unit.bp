@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC xrs0204_desc>Submarine Killer',
+    Description = '<LOC tskkat215_desc>Submarine Killer',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -162,14 +162,14 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC xrs0204_name>Baracuda',
+        UnitName = '<LOC tskkat215_name>Baracuda',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskkat215_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

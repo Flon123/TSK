@@ -90,7 +90,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 200,
     },
-    Description = '<LOC ual0401_desc>Experimental Assault Bot',
+    Description = '<LOC tskult403_desc>Experimental Assault Bot',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -184,7 +184,7 @@
         FactionName = 'UEF',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Experimental',
-        UnitName = 'King Kriptor',
+        UnitName = '<LOC tskult403_name>King Kriptor',
         UnitWeight = 1,
     },
     Intel = {
@@ -193,7 +193,7 @@
         WaterVisionRadius = 40,
     },
     Interface = {
-        HelpText = '<LOC ual0401_help>Experimental Assault Bot',
+        HelpText = '<LOC tskult403_help>Experimental Assault Bot',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.55,

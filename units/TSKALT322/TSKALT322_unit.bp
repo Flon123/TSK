@@ -82,7 +82,7 @@ UnitBlueprint {
         Health = 2800,
         MaxHealth = 2800,
     },
-    Description = '<LOC TSKULT332_desc>Mobile Strategic Missile Defense',
+    Description = '<LOC tskalt322_desc>Mobile Strategic Missile Defense',
     Display = {
         Abilities = {
             '<LOC ability_stratmissiledef>Strategic Missile Defense',
@@ -260,5 +260,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskalt322_help>Mobile Strategic Missile Defense',
     },
 }

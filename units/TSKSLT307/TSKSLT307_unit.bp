@@ -76,7 +76,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 9,
     },
-    Description = 'Heavy Assault Bot',
+    Description = '<LOC tskslt307_desc>Heavy Assault Bot',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -201,14 +201,14 @@
         ToggleCaps = {
             RULEUTC_ShieldToggle = false,
         },
-        UnitName = 'Trapnichum',
+        UnitName = '<LOC tskslt307_name>Trapnichum',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 25,
     },
     Interface = {
-        HelpText = 'Heavy Assault Bot',
+        HelpText = '<LOC tskslt307_help>Heavy Assault Bot',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.2,

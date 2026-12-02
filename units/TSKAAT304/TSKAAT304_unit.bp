@@ -159,7 +159,7 @@
             ShieldVerticalOffset = 0,
         },
     },
-    Description = 'Flying defender Gunship',
+    Description = '<LOC tskaat304_desc>Flying defender Gunship',
     Display = {
         Abilities = {
             '<LOC ability_massive>Massive',
@@ -287,7 +287,7 @@
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = 'Valkyrie',
+        UnitName = '<LOC tskaat304_name>Valkyrie',
         UnitWeight = 1,
     },
     Intel = {
@@ -295,7 +295,7 @@
         VisionRadius = 40,
     },
     Interface = {
-        HelpText = 'Combat and Support Gunship',
+        HelpText = '<LOC tskaat304_help>Combat and Support Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.55,

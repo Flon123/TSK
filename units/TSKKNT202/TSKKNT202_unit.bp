@@ -79,7 +79,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 9,
     },
-    Description = 'Heavy Frigate',
+    Description = '<LOC tskknt202_desc>Heavy Frigate',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -191,7 +191,7 @@
         FactionName = 'Cybran',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Charcaradon Class',
+        UnitName = '<LOC tskknt202_name>Charcaradon Class',
         UnitWeight = 1,
     },
     Intel = {
@@ -201,7 +201,7 @@
         WaterVisionRadius = 45,
     },
     Interface = {
-        HelpText = 'Battlecruiser',
+        HelpText = '<LOC tskknt202_help>Battlecruiser',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.9,

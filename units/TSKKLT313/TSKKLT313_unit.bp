@@ -67,7 +67,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = '<LOC tskkst319_desc>Crab Egg (Hailfire)',
+    Description = '<LOC tskklt313_desc>Crab Egg (Hailfire)',
     Display = {
         Abilities = {
             '<LOC ability_factory>Factory',
@@ -118,14 +118,14 @@
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = '<LOC TSKKST319_name>Ori',
+        UnitName = '<LOC tskklt313_name>Ori',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 5,
     },
     Interface = {
-        HelpText = '<LOC TSKKST319_help>Crab Egg (Hailfire)',
+        HelpText = '<LOC tskklt313_help>Crab Egg (Hailfire)',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

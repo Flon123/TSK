@@ -67,7 +67,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 3,
     },
-    Description = 'Plasma Battery',
+    Description = '<LOC tskalt207_desc>Plasma Battery',
     Display = {
         Abilities = {
             '<LOC ability_hover>Hover',
@@ -158,14 +158,14 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Eruption',
+        UnitName = '<LOC tskalt207_name>Eruption',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 28,
     },
     Interface = {
-        HelpText = 'Plasma Battery',
+        HelpText = '<LOC tskalt207_help>Plasma Battery',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.35,

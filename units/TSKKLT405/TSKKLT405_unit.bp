@@ -308,7 +308,7 @@ UnitBlueprint {
 		},
 	},
     Interface = {
-        HelpText = '<LOC url0402_help>Experimental Spiderbot',
+        HelpText = '<LOC tskklt405_help>Experimental Spiderbot',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 3.25,

@@ -76,7 +76,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 85,
     },
-    Description = 'Flamethrower ship',
+    Description = '<LOC tskunt303_desc>Flamethrower ship',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -173,7 +173,7 @@
         FactionName = 'UEF',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Iwojima Class',
+        UnitName = '<LOC tskunt303_name>Iwojima Class',
         UnitWeight = 1,
     },
     Intel = {
@@ -183,7 +183,7 @@
         WaterVisionRadius = 60,
     },
     Interface = {
-        HelpText = 'Heavy Destroyer',
+        HelpText = '<LOC tskunt303_help>Heavy Destroyer',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 3.45,

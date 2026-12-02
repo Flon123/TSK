@@ -142,5 +142,8 @@
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tsksst316_help>Radar Jammer',
+    },
 }
 

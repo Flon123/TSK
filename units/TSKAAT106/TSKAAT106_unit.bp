@@ -74,7 +74,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = 'Sky Point Defense',
+    Description = '<LOC tskaat106_desc>Sky Point Defense',
     Display = {
         DamageEffects = {
             {
@@ -130,14 +130,14 @@ UnitBlueprint {
         Icon = 'air',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Air Point Defense Erupter',
+        UnitName = '<LOC tskaat106_name>Air Point Defense Erupter',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 24,
     },
     Interface = {
-        HelpText = 'Air Point Defense',
+        HelpText = '<LOC tskaat106_help>Air Point Defense',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.35,

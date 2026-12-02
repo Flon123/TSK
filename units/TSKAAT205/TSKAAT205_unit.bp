@@ -171,6 +171,7 @@ UnitBlueprint {
         SizeZ = 1,
     },
     General = {
+        UnitName = '<LOC tskaat205_name>Air-Drone',
     	CapCost = 0,
         Category = 'Fighter',
         Classification = 'RULEUC_MilitaryAircraft',

@@ -119,7 +119,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Groundattack Aircraft',
+    Description = '<LOC tskuat201_desc>Groundattack Aircraft',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -218,7 +218,7 @@
         FactionName = 'UEF',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'SA-50 Grach',
+        UnitName = '<LOC tskuat201_name>SA-50 Grach',
         UnitWeight = 1,
     },
     Intel = {
@@ -226,7 +226,7 @@
         VisionRadius = 32,
     },
     Interface = {
-        HelpText = '<LOC uea0304_help>Strategic Bomber',
+        HelpText = '<LOC tskuat201_help>Strategic Bomber',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.75,

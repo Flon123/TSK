@@ -111,7 +111,7 @@ UnitBlueprint {
         SubThreatLevel = 6,
         SurfaceThreatLevel = 0,
     },
-    Description = '<LOC Bomber>Bomber',
+    Description = '<LOC tskaat208_desc>Bomber',
     Display = {
         LayerChangeEffects = {
             AirLand = {
@@ -199,14 +199,14 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Fugion',
+        UnitName = '<LOC tskaat208_name>Fugion',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 32,
     },
     Interface = {
-        HelpText = '<LOC uaa0204_help>Torpedo Bomber',
+        HelpText = '<LOC tskaat208_help>Torpedo Bomber',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.4,

@@ -38,7 +38,7 @@
         MaxHealth = 20,
         SurfaceThreatLevel = 90,
     },
-    Description = '<LOC sbui2220>Pressure Mine',
+    Description = '<LOC tskkst103_desc>Pressure Mine',
     Display = {
         Abilities = {
             '<LOC ability_aquatic>Aquatic',
@@ -161,6 +161,9 @@
             Turreted = false,
             WeaponCategory = 'Kamikaze',
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkst103_help>Pressure Mine',
     },
 }
 

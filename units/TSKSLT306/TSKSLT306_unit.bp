@@ -67,7 +67,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Support Tripod',
+    Description = '<LOC tskslt306_desc>Support Tripod',
     Display = {
 	    Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -177,7 +177,7 @@
         FactionName = 'Seraphim',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Isanthu Asthum',
+        UnitName = '<LOC tskslt306_name>Isanthu Asthum',
         UnitWeight = 1,
 		UpgradesFrom = 'wsb0104',
     },
@@ -185,7 +185,7 @@
         VisionRadius = 35,
     },
     Interface = {
-        HelpText = '<LOC xsl0202_help>Engineering Bot',
+        HelpText = '<LOC tskslt306_help>Engineering Bot',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.2,

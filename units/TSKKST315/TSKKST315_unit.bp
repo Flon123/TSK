@@ -29,7 +29,7 @@
         Health = 40000,
         MaxHealth = 40000,
     },
-    Description = '<LOC tskkst313_desc>Armored Wall Segment',
+    Description = '<LOC tskkst315_desc>Armored Wall Segment',
     Display = {
         AdjacencyConnection = 'tskkst315',
         AdjacencyConnectionInfo = {
@@ -84,7 +84,7 @@
         CapCost = 0.075,
         FactionName = 'Cybran',
         SelectionPriority = 5,
-        UnitName = '<LOC tskkst313_name>Procyon Defiance',
+        UnitName = '<LOC tskkst315_name>Procyon Defiance',
     },
     Intel = {
         VisionRadius = 0,
@@ -129,6 +129,9 @@
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkst315_help>Armored Wall Segment',
     },
 }
 

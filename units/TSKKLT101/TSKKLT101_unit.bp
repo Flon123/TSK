@@ -56,7 +56,7 @@ UnitBlueprint {
         MaxHealth = 660,
         RegenRate = 0,
     },
-    Description = 'Laser gattling vehicle',
+    Description = '<LOC tskklt101_desc>Laser gattling vehicle',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -115,14 +115,14 @@ UnitBlueprint {
         },
         FactionName = 'Cybran',
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Cutter',
+        UnitName = '<LOC tskklt101_name>Cutter',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 20,
     },
     Interface = {
-        HelpText = 'Gattling laser vehicle',
+        HelpText = '<LOC tskklt101_help>Gattling laser vehicle',
     },
     LifeBarHeight = 0.09,
     LifeBarOffset = 0.45,

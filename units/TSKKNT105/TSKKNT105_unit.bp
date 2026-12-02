@@ -97,7 +97,7 @@ UnitBlueprint {
         SubThreatLevel = 9,
         SurfaceThreatLevel = 0,
     },
-    Description = 'Siege Submarine',
+    Description = '<LOC tskknt105_desc>Siege Submarine',
     Display = {
         Abilities = {
             '<LOC ability_sonar>Sonar',
@@ -248,7 +248,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Sunfish',
+        UnitName = '<LOC tskknt105_name>Sunfish',
         UnitWeight = 1,
     },
     Intel = {
@@ -258,7 +258,7 @@ UnitBlueprint {
         WaterVisionRadius = 24,
     },
     Interface = {
-        HelpText = 'Shootin DUUUDES',
+        HelpText = '<LOC tskknt105_help>Shootin DUUUDES',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.8,

@@ -260,7 +260,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC XRS0304_name>Aries Class',
+        UnitName = '<LOC tskknt201_name>Aries Class',
         UnitWeight = 1,
     },
     Intel = {

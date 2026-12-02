@@ -223,7 +223,7 @@
         VisionRadius = 10,
     },
     Interface = {
-        HelpText = '<LOC bsa0203_help>Repair Drone',
+        HelpText = '<LOC tsksat102_help>Repair Drone',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.3,

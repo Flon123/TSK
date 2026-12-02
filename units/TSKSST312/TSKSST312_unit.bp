@@ -55,7 +55,7 @@
         MaxHealth = 7200,
         SurfaceThreatLevel = 24,
     },
-    Description = '<LOC sb2306_desc>Heavy Point Defense',
+    Description = '<LOC tsksst312_desc>Heavy Point Defense',
     Display = {
         AnimationDeath = {
             {
@@ -235,6 +235,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tsksst312_help>Heavy Point Defense',
     },
 }
 

@@ -99,7 +99,7 @@ UnitBlueprint {
         SubThreatLevel = 40,
         SurfaceThreatLevel = 330,
     },
-    Description = 'Experimental Prototype Spiderbot',
+    Description = '<LOC tskklt407_desc>Experimental Prototype Spiderbot',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -264,7 +264,7 @@ UnitBlueprint {
             RULEUTC_StealthToggle = true,
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = 'Megalith MK II',
+        UnitName = '<LOC tskklt407_name>Megalith MK II',
         UnitWeight = 1,
     },
     Intel = {
@@ -277,7 +277,7 @@ UnitBlueprint {
         WaterVisionRadius = 24,
     },
     Interface = {
-        HelpText = 'Experimental Prototype Spiderbot',
+        HelpText = '<LOC tskklt407_help>Experimental Prototype Spiderbot',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 3.25,

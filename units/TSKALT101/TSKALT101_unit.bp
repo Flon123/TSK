@@ -66,7 +66,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 5,
     },
-    Description = 'Medium Assault Walker',
+    Description = '<LOC tskalt101_desc>Medium Assault Walker',
    
         Display = {
 
@@ -160,7 +160,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'land',
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Artemis',
+        UnitName = '<LOC tskalt101_name>Artemis',
         UnitWeight = 1,
     },
     Intel = {

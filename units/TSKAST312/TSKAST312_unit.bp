@@ -54,7 +54,7 @@
         MaxHealth = 15000,
         SurfaceThreatLevel = 4,
     },
-    Description = '<LOC sbui2311_desc>Anti-Armor Point Defence',
+    Description = '<LOC tskast312_desc>Anti-Armor Point Defence',
     Display = {
         AnimationPermOpen = '/mods/TSK/units/TSKAST312/TSKAST312_aopen01.sca',
         Mesh = {
@@ -249,6 +249,9 @@
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskast312_help>Anti-Armor Point Defence',
     },
 }
 

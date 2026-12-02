@@ -52,7 +52,7 @@
         MaxHealth = 1010,
         SurfaceThreatLevel = 3,
     },
-    Description = '<LOC sl0209_desc>Field Engineer',
+    Description = '<LOC tskklt204_desc>Field Engineer',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -188,7 +188,7 @@
         ToggleCaps = {
             RULEUTC_StealthToggle = true,
         },
-        UnitName = '<LOC tskkst208_name>Wilson',
+        UnitName = '<LOC tskklt204_name>Wilson',
     },
     Intel = {
         RadarStealth = true,
@@ -309,6 +309,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskklt204_help>Field Engineer',
     },
 }
 

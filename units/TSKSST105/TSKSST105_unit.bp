@@ -58,7 +58,7 @@
         Health = 200,
         MaxHealth = 200,
     },
-    Description = '<LOC sbuisera5104>Light Air Staging Beacon',
+    Description = '<LOC tsksst105_desc>Light Air Staging Beacon',
     Display = {
         Abilities = {
             '<LOC ability_airstaging>Air Staging',
@@ -163,6 +163,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tsksst105_help>Light Air Staging Beacon',
     },
 }
 

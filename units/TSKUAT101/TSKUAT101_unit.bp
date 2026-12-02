@@ -179,6 +179,7 @@
     },
     SizeSphere = 0.6,
     General = {
+        UnitName = '<LOC tskuat101_name>Heavy Defense Drone',
         CapCost = 0,
         Category = 'Utility',
         Classification = 'RULEUC_MilitaryAircraft',

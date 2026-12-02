@@ -13,7 +13,7 @@ UnitBlueprint {
         Health = 10,
         MaxHealth = 10,
     },
-    Description = '<LOC uaa0204_desc>Torpedo Bomber',
+    Description = '<LOC tskast222_desc>Torpedo Bomber',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -42,7 +42,7 @@ UnitBlueprint {
     },
     General = {
 		CapCost = 0,
-	    UnitName = '<LOC uaa0204_name>Skimmer',
+	    UnitName = '<LOC tskast222_name>Skimmer',
         FactionName = 'Aeon',
         Icon = 'land',
         SelectionPriority = 5,
@@ -76,4 +76,7 @@ UnitBlueprint {
     SizeY = 1,
     SizeZ = 1,
     StrategicIconSortPriority = 175,
+    Interface = {
+        HelpText = '<LOC tskast222_help>Torpedo Bomber',
+    },
 }

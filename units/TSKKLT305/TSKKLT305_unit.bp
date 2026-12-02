@@ -139,14 +139,14 @@ UnitBlueprint {
         },
         FactionName = 'Cybran',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Hellhound',
+        UnitName = '<LOC tskklt305_name>Hellhound',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 25,
     },
     Interface = {
-        HelpText = '<LOC Unit_Description_4312>Insectoid-Hunter',
+        HelpText = '<LOC tskklt305_help>Insectoid-Hunter',
     },
     LifeBarHeight = 0.09,
     LifeBarOffset = 0.3,

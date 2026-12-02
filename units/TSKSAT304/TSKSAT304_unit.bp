@@ -143,7 +143,7 @@
         },
         SurfaceThreatLevel = 7,
     },
-    Description = '<LOC sair0306>Heavy Air Transport',
+    Description = '<LOC tsksat304_desc>Heavy Air Transport',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -525,6 +525,9 @@
         MassMult = 0.9,
         ReclaimTimeMultiplier = 1,
         WreckageLayers = { Land = true },
+    },
+    Interface = {
+        HelpText = '<LOC tsksat304_help>Heavy Air Transport',
     },
 }
 

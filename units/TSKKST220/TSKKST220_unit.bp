@@ -44,7 +44,7 @@ UnitBlueprint {
         SurfaceThreatLevel = 0,
         ThreatLevel = 0,
     },
-    Description = '<LOC Ionparticleclouddesc>A dense cloud of concentrated ion particles.',
+    Description = '<LOC tskkst220_desc>A dense cloud of concentrated ion particles.',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -85,7 +85,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         SelectionPriority = 5,
-		UnitName = '<LOC Ionparticlecloud>Ion particle cloud',
+		UnitName = '<LOC tskkst220_name>Ion particle cloud',
         TechLevel = 'RULEUTL_Basic',
         UnitWeight = 1,
     },
@@ -93,7 +93,7 @@ UnitBlueprint {
         VisionRadius = 10,
     },
     Interface = {
-        HelpText = '<LOC uab5101_help>Wall Section',
+        HelpText = '<LOC tskkst220_help>Wall Section',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

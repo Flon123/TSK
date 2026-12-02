@@ -44,7 +44,7 @@ UnitBlueprint {
         Health = 20000,
         MaxHealth = 20000,
     },
-    Description = '<LOC sbui5210>Heavy Wall Segment',
+    Description = '<LOC tskast216_desc>Heavy Wall Segment',
     Display = {
         AdjacencyConnection = 'WALL',
         AdjacencyConnectionInfo = {
@@ -107,6 +107,7 @@ UnitBlueprint {
         SizeZ = 2,
     },
     General = {
+        UnitName = '<LOC tskast216_name>Heavy Wall Segment',
         CapCost = 0.1,
         FactionName = 'Aeon',
         SelectionPriority = 5,
@@ -146,5 +147,8 @@ UnitBlueprint {
             Land = true,
             Water = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskast216_help>Heavy Wall Segment',
     },
 }

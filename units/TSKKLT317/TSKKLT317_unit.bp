@@ -66,7 +66,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = '<LOC tskkst320_desc>Mobile Rocket Artillery',
+    Description = '<LOC tskklt317_desc>Mobile Rocket Artillery',
     Display = {
         Abilities = {
             '<LOC ability_stun>EMP Weapon',
@@ -194,14 +194,14 @@
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = '<LOC TSKKST320_name>Hailfire',
+        UnitName = '<LOC tskklt317_name>Hailfire',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 18,
     },
     Interface = {
-        HelpText = '<LOC TSKKST320_help>Mobile Rocket Artillery',
+        HelpText = '<LOC tskklt317_help>Mobile Rocket Artillery',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.35,

@@ -47,7 +47,7 @@ UnitBlueprint {
         MaxHealth = 10000,
         RegenRate = 0,
     },
-    Description = 'Naval Generator',
+    Description = '<LOC tskant306_desc>Naval Generator',
     Display = {
         Abilities = {
             '<LOC ability_aquatic>Aquatic',
@@ -101,6 +101,7 @@ UnitBlueprint {
         },
     },
     General = {
+        UnitName = '<LOC tskant306_name>Naval Generator',
         Category = 'Economy',
         Classification = 'RULEUC_Resource',
         CommandCaps = {
@@ -128,7 +129,7 @@ UnitBlueprint {
         UnitWeight = 1,
     },
     Interface = {
-        HelpText = '<LOC Unit_Description_uab1103b>Naval Generator',
+        HelpText = '<LOC tskant306_help>Naval Generator',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.35,

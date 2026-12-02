@@ -74,7 +74,7 @@ UnitBlueprint {
         },
         SurfaceThreatLevel = 60,
     },
-    Description = 'Main Battle Tank',
+    Description = '<LOC tskalt312_desc>Main Battle Tank',
     Display = {
         Abilities = {
             '<LOC ability_hover>Hover',
@@ -191,14 +191,14 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Jarvis',
+        UnitName = '<LOC tskalt312_name>Jarvis',
         UnitWeight = 3,
     },
     Intel = {
         VisionRadius = 20,
     },
     Interface = {
-        HelpText = 'Heavy Hover Tank',
+        HelpText = '<LOC tskalt312_help>Heavy Hover Tank',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

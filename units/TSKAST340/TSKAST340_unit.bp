@@ -266,4 +266,7 @@ UnitBlueprint {
             Water = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskast340_help>Heavy Torpedo Launcher',
+    },
 }

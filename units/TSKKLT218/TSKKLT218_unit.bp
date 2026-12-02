@@ -43,7 +43,7 @@ UnitBlueprint {
         MaxHealth = 1000,
         RegenRate = 0,
     },
-    Description = '<LOC ReinforcementCenter>Reinforcement Center',
+    Description = '<LOC tskklt218_desc>Reinforcement Center',
     Display = {
 		Abilities = {
             '<LOC ReinforcementCenterDesc1>Generates 1 additional reinforcement point.',
@@ -109,6 +109,7 @@ UnitBlueprint {
         SizeZ = 3,
     },
     General = {
+        UnitName = '<LOC tskklt218_name>Reinforcement Center',
         Category = 'Economy',
         Classification = 'RULEUC_Resource',
         CommandCaps = {
@@ -132,7 +133,7 @@ UnitBlueprint {
         UnitWeight = 1,
     },
     Interface = {
-        HelpText = '<LOC urc1301_help>Cybran Civilian Structure',
+        HelpText = '<LOC tskklt218_help>Cybran Civilian Structure',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.2,

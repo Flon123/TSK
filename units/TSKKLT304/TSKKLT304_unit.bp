@@ -56,7 +56,7 @@ UnitBlueprint {
         RegenRate = 0,
         SurfaceThreatLevel = 27,
     },
-    Description = 'Heavy Tank-Bot',
+    Description = '<LOC tskklt304_desc>Heavy Tank-Bot',
     Display = {
        IconName = 'tskklt304',	
        Mesh = {
@@ -134,14 +134,14 @@ UnitBlueprint {
         },
         FactionName = 'Cybran',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Chimera',
+        UnitName = '<LOC tskklt304_name>Chimera',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 25,
     },
     Interface = {
-        HelpText = '<LOC Unit_Description_4301>Assault Machine',
+        HelpText = '<LOC tskklt304_help>Assault Machine',
     },
     LifeBarHeight = 0.15,
     LifeBarOffset = 0.55,

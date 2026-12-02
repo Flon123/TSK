@@ -67,7 +67,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = '<LOC expshdcyb001_desc>Calibrated Shield Generator',
+    Description = '<LOC tskkst303_desc>Calibrated Shield Generator',
     Display = {
         Abilities = {
             '<LOC ability_hugeshielddome>Huge Shield Dome',
@@ -157,7 +157,7 @@
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = '<LOC expshdcyb001_name>ED6',
+        UnitName = '<LOC tskkst303_name>ED6',
         UnitWeight = 1,
         UpgradesFrom = 'urb4207',
         UpgradesFromBase = 'urb4202',
@@ -170,7 +170,7 @@
         SonarStealthFieldRadius = 30,
     },
     Interface = {
-        HelpText = '<LOC expshdcyb001_help>Calibrated Shield Generator',
+        HelpText = '<LOC tskkst303_help>Calibrated Shield Generator',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.25,

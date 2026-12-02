@@ -63,7 +63,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 3,
     },
-    Description = 'Ammunition Truck',
+    Description = '<LOC tskklt122_desc>Ammunition Truck',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -123,6 +123,7 @@ UnitBlueprint {
         }
     },
     General = {
+        UnitName = '<LOC tskklt122_name>Ammunition Truck',
         Category = 'Direct Fire',
         Classification = 'RULEUC_MilitaryVehicle',
         CommandCaps = {
@@ -162,7 +163,7 @@ UnitBlueprint {
         VisionRadius = 20,
     },
     Interface = {
-        HelpText = '<LOC url0202_help>Heavy Tank',
+        HelpText = '<LOC tskklt122_help>Heavy Tank',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.3,

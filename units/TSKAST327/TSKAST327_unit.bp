@@ -43,7 +43,7 @@ UnitBlueprint {
         },
         ThreatLevel = 0,
     },
-    Description = '<LOC TSKSLT332_desc>Shield Wall Section',
+    Description = '<LOC tskast327_desc>Shield Wall Section',
     Display = {
         AdjacencyConnection = 'TSKAST327',
         AdjacencyConnectionInfo = {
@@ -154,5 +154,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskast327_help>Shield Wall Section',
     },
 }

@@ -55,7 +55,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 31,
     },
-    Description = 'HydroCarbon Perimeter Monitoring System',
+    Description = '<LOC tsksst101_desc>HydroCarbon Perimeter Monitoring System',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -127,7 +127,7 @@
         Icon = 'amph',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Uyal Ha-Esel',
+        UnitName = '<LOC tsksst101_name>Uyal Ha-Esel',
         UnitWeight = 1,
         UpgradesTo = 'WSB1303',
     },
@@ -135,7 +135,7 @@
         VisionRadius = 130,
     },
     Interface = {
-        HelpText = 'HydroCarbon Perimeter Monitoring System',
+        HelpText = '<LOC tsksst101_help>HydroCarbon Perimeter Monitoring System',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.2,

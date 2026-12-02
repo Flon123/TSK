@@ -158,5 +158,8 @@
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskkst403_help>Experimental Omni Disrupting Facility',
+    },
 }
 

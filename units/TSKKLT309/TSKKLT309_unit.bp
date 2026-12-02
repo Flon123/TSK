@@ -80,7 +80,7 @@ UnitBlueprint {
         RegenRate = 0,
         SurfaceThreatLevel = 27,
     },
-    Description = '<LOC url0401_desc>Experimental Mobile Rapid Fire Artillery',
+    Description = '<LOC tskklt309_desc>Experimental Mobile Rapid Fire Artillery',
     Display = {
         Abilities = {
             'Massive: Crushes Enemy Units',
@@ -172,14 +172,14 @@ UnitBlueprint {
             RULEUTC_WeaponToggle = true,
         },
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Vulcanizer',
+        UnitName = '<LOC tskklt309_name>Vulcanizer',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 26,
     },
     Interface = {
-        HelpText = '<LOC url0401_help>Experimental Mobile Rapid Fire Artillery',
+        HelpText = '<LOC tskklt309_help>Experimental Mobile Rapid Fire Artillery',
     },
     LifeBarHeight = 0.15,
     LifeBarOffset = 3.5,

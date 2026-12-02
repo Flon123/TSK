@@ -89,7 +89,7 @@
             TransportShield = true,
         },
     },
-    Description = '<LOC sair0306>Heavy Air Transport',
+    Description = '<LOC tskaat330_desc>Heavy Air Transport',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -620,6 +620,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskaat330_help>Heavy Air Transport',
     },
 }
 

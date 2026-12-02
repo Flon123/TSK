@@ -86,7 +86,7 @@ UnitBlueprint {
 		SubThreatLevel = 0,
 		SurfaceThreatLevel = 4.5,
 	},
-	Description = 'Anti-radar Bot',
+	Description = '<LOC tskklt111_desc>Anti-radar Bot',
 	Display = {
         Abilities = {   
 			'<LOC ability_stealthfield>Stealth Field',          
@@ -190,7 +190,7 @@ UnitBlueprint {
         ToggleCaps = {
             RULEUTC_StealthToggle = true,
         },		
-		UnitName = 'Insurgent',
+		UnitName = '<LOC tskklt111_name>Insurgent',
 		UnitWeight = 1,
 	},
 	Intel = {	
@@ -204,7 +204,7 @@ UnitBlueprint {
         WaterVisionRadius = 28,	        		
 	},
 	Interface = {
-		HelpText = 'Stealth Bot',
+		HelpText = '<LOC tskklt111_help>Stealth Bot',
 	},
 	LifeBarHeight = 0.075,
 	LifeBarOffset = 0.55,

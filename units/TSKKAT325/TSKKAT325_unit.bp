@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC urs0302_desc>Battleship',
+    Description = '<LOC tskkat325_desc>Battleship',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -162,14 +162,14 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC urs0302_name>Galaxy-Class',
+        UnitName = '<LOC tskkat325_name>Galaxy-Class',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskkat325_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

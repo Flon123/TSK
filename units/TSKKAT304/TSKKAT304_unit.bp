@@ -136,7 +136,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Land Hunter',
+    Description = '<LOC tskkat304_desc>Land Hunter',
     Display = {
 		AnimationsFly = {
             Idle = '/mods/TSK/units/TSKKAT304/TSKKAT304_Aidle.sca',
@@ -205,14 +205,14 @@
         FactionName = 'Cybran',
 		Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Meganula MkII',
+        UnitName = '<LOC tskkat304_name>Meganula MkII',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 32,
     },
     Interface = {
-        HelpText = '<LOC ura0203_help>Gunship',
+        HelpText = '<LOC tskkat304_help>Gunship',
     },
     LifeBarHeight = 0.09,
     LifeBarOffset = 0.45,

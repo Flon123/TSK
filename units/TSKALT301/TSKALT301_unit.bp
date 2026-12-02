@@ -74,7 +74,7 @@ UnitBlueprint {
         SurfaceThreatLevel = 18,
         MaxTeleRange = 200,
     },
-    Description = 'Teleport Harassment Bot',
+    Description = '<LOC tskalt301_desc>Teleport Harassment Bot',
     Display = {
         Abilities = {
             '<LOC ability_stealthfield>Stealth Field',
@@ -169,7 +169,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Faithbreaker',
+        UnitName = '<LOC tskalt301_name>Faithbreaker',
         UnitWeight = 1,
         TeleportDelay = 10,
     },
@@ -180,7 +180,7 @@ UnitBlueprint {
         VisionRadius = 27,
     },
     Interface = {
-        HelpText = 'Teleport Harassment Bot',
+        HelpText = '<LOC tskalt301_help>Teleport Harassment Bot',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.35,

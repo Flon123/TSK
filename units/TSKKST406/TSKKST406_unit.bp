@@ -158,4 +158,7 @@ UnitBlueprint {
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskkst406_help>Experimental Omni Disrupting Facility',
+    },
 }

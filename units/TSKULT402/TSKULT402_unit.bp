@@ -102,7 +102,7 @@
         SubThreatLevel = 40,
         SurfaceThreatLevel = 380,
     },
-    Description = 'Experimental Harmonic Wave Generator',
+    Description = '<LOC tskult402_desc>Experimental Harmonic Wave Generator',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -341,7 +341,7 @@
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = 'Disruptor',
+        UnitName = '<LOC tskult402_name>Disruptor',
         UnitWeight = 1,
     },
     Intel = {
@@ -349,7 +349,7 @@
         WaterVisionRadius = 32,
     },
     Interface = {
-        HelpText = 'Experimental Harmonic Wave Generator',
+        HelpText = '<LOC tskult402_help>Experimental Harmonic Wave Generator',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 2.175,

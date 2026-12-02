@@ -70,7 +70,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 85,
     },
-    Description = 'Heavy Suppression Ship',
+    Description = '<LOC tskant203_desc>Heavy Suppression Ship',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -161,7 +161,7 @@
         FactionName = 'Aeon',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Infiltrator Class',
+        UnitName = '<LOC tskant203_name>Infiltrator Class',
         UnitWeight = 1,
     },
     Intel = {
@@ -171,7 +171,7 @@
         WaterVisionRadius = 60,
     },
     Interface = {
-        HelpText = 'Bobmardment capital Ship',
+        HelpText = '<LOC tskant203_help>Bobmardment capital Ship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 3.45,

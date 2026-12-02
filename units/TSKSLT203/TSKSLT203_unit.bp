@@ -62,7 +62,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Deployable Rapid Fire Turret',
+    Description = '<LOC tskslt203_desc>Deployable Rapid Fire Turret',
     Display = {
 	    Abilities = {
 		    '<LOC ability_amphibious>Amphibious',
@@ -166,14 +166,14 @@
         FactionName = 'Seraphim',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Isanthu Defanthum',
+        UnitName = '<LOC tskslt203_name>Isanthu Defanthum',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 45,
     },
     Interface = {
-        HelpText = '<LOC xsl0202_help>Assault Bot',
+        HelpText = '<LOC tskslt203_help>Assault Bot',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.2,

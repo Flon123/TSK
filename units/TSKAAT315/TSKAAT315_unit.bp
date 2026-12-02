@@ -108,7 +108,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC AdvancedTendiumHybridBeam>Calls in an advanced Tendium Hybrid Beam.',
+    Description = '<LOC tskaat315_desc>Calls in an advanced Tendium Hybrid Beam.',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -155,14 +155,14 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC ExperimentalStationaryBeamBarrage>Experimental Stationary Beam Barrage',
+        UnitName = '<LOC tskaat315_name>Experimental Stationary Beam Barrage',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 45,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskaat315_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

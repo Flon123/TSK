@@ -170,6 +170,7 @@
         SizeZ = 3,
     },
     General = {
+        UnitName = '<LOC tskast308_name>Shielded Mass Fabricator',
         FactionName = 'Aeon',
         Icon = 'land',
         OrderOverrides = {
@@ -232,6 +233,9 @@
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskast308_help>Shielded Mass Fabricator',
     },
 }
 

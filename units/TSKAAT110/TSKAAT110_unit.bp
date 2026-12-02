@@ -118,7 +118,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 2,
     },
-    Description = '<LOC uaa0103_desc>Attack Bomber',
+    Description = '<LOC tskaat110_desc>Attack Bomber',
     Display = {
         Abilities = {
             '<LOC ability_stun>EMP Weapon',
@@ -204,7 +204,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Basic',
-        UnitName = '<LOC uaa0103_name>Shimmer',
+        UnitName = '<LOC tskaat110_name>Shimmer',
         UnitWeight = 1,
     },
     Intel = {
@@ -212,7 +212,7 @@ UnitBlueprint {
         VisionRadius = 32,
     },
     Interface = {
-        HelpText = '<LOC uaa0103_help>Attack Bomber',
+        HelpText = '<LOC tskaat110_help>Attack Bomber',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.2,

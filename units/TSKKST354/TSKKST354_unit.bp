@@ -13,7 +13,7 @@ UnitBlueprint {
         Health = 10,
         MaxHealth = 10,
     },
-    Description = '<LOC HeavyAirstrike>Heavy Airstrike',
+    Description = '<LOC tskkst354_desc>Heavy Airstrike',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -42,7 +42,7 @@ UnitBlueprint {
     },
     General = {
 	    CapCost = 0,
-		UnitName = '<LOC HeavyBomber>Heavy Bomber',
+		UnitName = '<LOC tskkst354_name>Heavy Bomber',
         FactionName = 'Cybran',
         Icon = 'amph',
         SelectionPriority = 5,
@@ -76,4 +76,7 @@ UnitBlueprint {
     SizeY = 1,
     SizeZ = 1,
     StrategicIconSortPriority = 175,
+    Interface = {
+        HelpText = '<LOC tskkst354_help>Heavy Airstrike',
+    },
 }

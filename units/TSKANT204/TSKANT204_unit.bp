@@ -87,7 +87,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 225,
     },
-    Description = 'Prototype Battlecruiser',
+    Description = '<LOC tskant204_desc>Prototype Battlecruiser',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -185,7 +185,7 @@ UnitBlueprint {
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = 'Shadow of Intent',
+        UnitName = '<LOC tskant204_name>Shadow of Intent',
         UnitWeight = 1,
     },
     Intel = {
@@ -195,7 +195,7 @@ UnitBlueprint {
         WaterVisionRadius = 50,
     },
     Interface = {
-        HelpText = 'Armored Assault Ship',
+        HelpText = '<LOC tskant204_help>Armored Assault Ship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 2.6,

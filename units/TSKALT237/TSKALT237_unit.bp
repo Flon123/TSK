@@ -39,7 +39,7 @@ UnitBlueprint {
         MaxHealth = 1400,
         RegenRate = 0,
     },
-    Description = '<LOC TacticalPointStorageLVL5>Tactical Point Storage Level 5',
+    Description = '<LOC tskalt237_desc>Tactical Point Storage Level 5',
     Display = {
 	    Abilities = {
             '<LOC TacticalPointStorageDesc1>Increases the maximum storage for tactical points by 1000.',
@@ -114,6 +114,7 @@ UnitBlueprint {
         SizeZ = 3,
     },
     General = {
+        UnitName = '<LOC tskalt237_name>Tactical Point Storage Level 5',
         Category = 'Defense',
         Classification = 'RULEUC_MiscSupport',
         CommandCaps = {
@@ -137,7 +138,7 @@ UnitBlueprint {
 		UpgradesFrom = 'TSKALT236',
     },
     Interface = {
-        HelpText = '<LOC uac1501_help>Aeon Civilian Structure',
+        HelpText = '<LOC tskalt237_help>Aeon Civilian Structure',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.85,

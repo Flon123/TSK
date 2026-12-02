@@ -123,7 +123,7 @@
             ShieldVerticalOffset = -.1,
         },
     },
-    Description = '<LOC tskast107_desc>Defence Engineer',
+    Description = '<LOC tskalt106_desc>Defence Engineer',
     Display = {
         Abilities = {
             '<LOC ability_engineeringsuite>Engineering Suite',
@@ -246,7 +246,7 @@
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = '<LOC tskast107_name>Vivifier',
+        UnitName = '<LOC tskalt106_name>Vivifier',
     },
     Intel = {
         VisionRadius = 20,
@@ -294,6 +294,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskalt106_help>Defence Engineer',
     },
 }
 

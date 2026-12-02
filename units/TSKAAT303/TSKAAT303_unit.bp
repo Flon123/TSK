@@ -160,7 +160,7 @@ UnitBlueprint { -- Aeon T4 Experemental hunter killer gunship
             ShieldVerticalOffset = 0,
         },
     },
-    Description = 'Flying defender Gunship',
+    Description = '<LOC tskaat303_desc>Flying defender Gunship',
     Display = {
         Abilities = {
             '<LOC ability_massive>Massive',
@@ -288,7 +288,7 @@ UnitBlueprint { -- Aeon T4 Experemental hunter killer gunship
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = 'Valkyrie',
+        UnitName = '<LOC tskaat303_name>Valkyrie',
         UnitWeight = 1,
     },
     Intel = {
@@ -296,7 +296,7 @@ UnitBlueprint { -- Aeon T4 Experemental hunter killer gunship
         VisionRadius = 40,
     },
     Interface = {
-        HelpText = 'Combat and Support Gunship',
+        HelpText = '<LOC tskaat303_help>Combat and Support Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.55,

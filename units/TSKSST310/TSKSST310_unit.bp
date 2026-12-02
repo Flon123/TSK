@@ -101,7 +101,7 @@
         ToggleCaps = {
             RULEUTC_ProductionToggle = true,
         },
-        UnitName = '<LOC xsb1303_name>Hyaliya',
+        UnitName = '<LOC tsksst310_name>Hyaliya',
         UpgradesFrom = 'xsb1303',
     },
     Intel = {
@@ -151,6 +151,9 @@
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tsksst310_help>Armored Mass Fabricator',
     },
 }
 

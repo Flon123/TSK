@@ -277,5 +277,8 @@
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskult308_help>Mobile Anti-Air SAM Launcher',
+    },
 }
 

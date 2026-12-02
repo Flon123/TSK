@@ -81,7 +81,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 45,
     },
-    Description = 'Artilleryship',
+    Description = '<LOC tskunt101_desc>Artilleryship',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -192,7 +192,7 @@
         FactionName = 'UEF',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Polestar Class',
+        UnitName = '<LOC tskunt101_name>Polestar Class',
         UnitWeight = 1,
     },
     Intel = {
@@ -202,7 +202,7 @@
         WaterVisionRadius = 36,
     },
     Interface = {
-        HelpText = 'Artilleryship',
+        HelpText = '<LOC tskunt101_help>Artilleryship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 3.45,

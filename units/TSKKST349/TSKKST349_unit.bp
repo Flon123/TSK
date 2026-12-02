@@ -13,7 +13,7 @@ UnitBlueprint {
         Health = 10,
         MaxHealth = 10,
     },
-    Description = '<LOC ura0303_desc>Air Superiority Fighter',
+    Description = '<LOC tskkst349_desc>Air Superiority Fighter',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -42,7 +42,7 @@ UnitBlueprint {
     },
     General = {
 		CapCost = 0,
-	    UnitName = '<LOC ura0303_name>Gemini',
+	    UnitName = '<LOC tskkst349_name>Gemini',
         FactionName = 'Cybran',
         Icon = 'land',
         SelectionPriority = 5,
@@ -76,4 +76,7 @@ UnitBlueprint {
     SizeY = 1,
     SizeZ = 1,
     StrategicIconSortPriority = 175,
+    Interface = {
+        HelpText = '<LOC tskkst349_help>Air Superiority Fighter',
+    },
 }

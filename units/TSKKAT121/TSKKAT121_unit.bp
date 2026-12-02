@@ -67,7 +67,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = 'Ammunition Depot',
+    Description = '<LOC tskkat121_desc>Ammunition Depot',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -112,6 +112,7 @@ UnitBlueprint {
         SizeZ = 5,
     },
     General = {
+        UnitName = '<LOC tskkat121_name>Ammunition Depot',
         Category = 'Factory',
         Classification = 'RULEUC_Factory',
         CommandCaps = {
@@ -139,7 +140,7 @@ UnitBlueprint {
         VisionRadius = 20,
     },
     Interface = {
-        HelpText = '<LOC urb0102_help>Air Factory',
+        HelpText = '<LOC tskkat121_help>Air Factory',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 2,

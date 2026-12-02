@@ -71,7 +71,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = '<LOC sb0105_desc>Hovercraft Factory',
+    Description = '<LOC tskalt328_desc>Hovercraft Factory',
     Display = {
         BlinkingLights = {
             {
@@ -172,6 +172,7 @@ UnitBlueprint {
         SizeZ = 5,
     },
     General = {
+        UnitName = '<LOC tskalt328_name>Hovercraft Factory',
         BuildBones = {
             BuildEffectBones = {
                 'Turret_001',
@@ -208,7 +209,7 @@ UnitBlueprint {
         VisionRadius = 20,
     },
     Interface = {
-        HelpText = '<LOC sb0105_desc>Hovercraft Factory',
+        HelpText = '<LOC tskalt328_help>Hovercraft Factory',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 2,

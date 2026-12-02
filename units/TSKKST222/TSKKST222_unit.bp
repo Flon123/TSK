@@ -13,7 +13,7 @@ UnitBlueprint {
         Health = 10,
         MaxHealth = 10,
     },
-    Description = '<LOC MedAirstrike>Medium Airstrike',
+    Description = '<LOC tskkst222_desc>Medium Airstrike',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -42,7 +42,7 @@ UnitBlueprint {
     },
     General = {
 	    CapCost = 0,
-		UnitName = '<LOC TorpedoBomber>Torpedo Bomber',
+		UnitName = '<LOC tskkst222_name>Torpedo Bomber',
         FactionName = 'Cybran',
         Icon = 'sea',
         SelectionPriority = 5,
@@ -76,4 +76,7 @@ UnitBlueprint {
     SizeY = 1,
     SizeZ = 1,
     StrategicIconSortPriority = 175,
+    Interface = {
+        HelpText = '<LOC tskkst222_help>Medium Airstrike',
+    },
 }

@@ -46,7 +46,7 @@
         Health = 6000,
         MaxHealth = 6000,
     },
-    Description = '<LOC ueb1106_desc>Mass Storage',
+    Description = '<LOC tskust204_desc>Mass Storage',
     Display = {
         BlinkingLights = {
             {
@@ -178,6 +178,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskust204_help>Mass Storage',
     },
 }
 

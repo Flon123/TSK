@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC TSKKLT378_desc>Drop Supply Station',
+    Description = '<LOC tskkat318_desc>Drop Supply Station',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -162,14 +162,14 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC TSKKLT378_name>NS-1: Hexagon',
+        UnitName = '<LOC tskkat318_name>NS-1: Hexagon',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskkat318_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

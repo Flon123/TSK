@@ -111,7 +111,7 @@
             ShieldVerticalOffset = -.1,
         },
     },
-    Description = '<LOC tskast211_desc>Defence Engineer',
+    Description = '<LOC tskalt208_desc>Defence Engineer',
     Display = {
         Abilities = {
             '<LOC ability_engineeringsuite>Engineering Suite',
@@ -233,7 +233,7 @@
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = '<LOC tskast211_name>Butler',
+        UnitName = '<LOC tskalt208_name>Butler',
     },
     Intel = {
         VisionRadius = 20,
@@ -282,6 +282,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskalt208_help>Defence Engineer',
     },
 }
 

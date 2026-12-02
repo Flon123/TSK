@@ -119,7 +119,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 4,
     },
-    Description = '<LOC dra0202_desc>Fighter/Bomber',
+    Description = '<LOC tskkat221_desc>Fighter/Bomber',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -207,7 +207,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = '<LOC dra0202_name>Corsair',
+        UnitName = '<LOC tskkat221_name>Corsair',
         UnitWeight = 1,
     },
     Intel = {
@@ -215,7 +215,7 @@ UnitBlueprint {
         VisionRadius = 32,
     },
     Interface = {
-        HelpText = '<LOC dra0202_help>Fighter/Bomber',
+        HelpText = '<LOC tskkat221_help>Fighter/Bomber',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1,

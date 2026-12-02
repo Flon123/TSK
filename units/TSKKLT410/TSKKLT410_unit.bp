@@ -93,7 +93,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 330,
     },
-    Description = 'Experemental Sniper',
+    Description = '<LOC tskklt410_desc>Experemental Sniper',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -308,7 +308,7 @@ UnitBlueprint {
             RULEUTC_IntelToggle = true,
         },
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Dualist',
+        UnitName = '<LOC tskklt410_name>Dualist',
         UnitWeight = 1,
     },
     Intel = {
@@ -318,7 +318,7 @@ UnitBlueprint {
         ShowIntelOnSelect = true,
     },
     Interface = {
-        HelpText = 'Experemental sniper bot',
+        HelpText = '<LOC tskklt410_help>Experemental sniper bot',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 2.16,

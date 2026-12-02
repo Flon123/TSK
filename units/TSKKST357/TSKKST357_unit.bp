@@ -44,7 +44,7 @@ UnitBlueprint {
         SurfaceThreatLevel = 0,
         ThreatLevel = 0,
     },
-    Description = '<LOC NaniteCloud>Nanite Cloud',
+    Description = '<LOC tskkst357_desc>Nanite Cloud',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -85,7 +85,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         SelectionPriority = 5,
-		UnitName = '<LOC TSKULPJ130>TSKULPJ130',
+		UnitName = '<LOC tskkst357_name>TSKULPJ130',
         TechLevel = 'RULEUTL_Basic',
         UnitWeight = 1,
     },
@@ -93,7 +93,7 @@ UnitBlueprint {
         VisionRadius = 10,
     },
     Interface = {
-        HelpText = '<LOC uab5101_help>Wall Section',
+        HelpText = '<LOC tskkst357_help>Wall Section',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

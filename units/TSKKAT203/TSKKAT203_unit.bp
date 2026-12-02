@@ -243,4 +243,7 @@ UnitBlueprint {
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskkat203_help>Recon Plane',
+    },
 }

@@ -68,7 +68,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Heavy Flamethrower Tank',
+    Description = '<LOC tskult203_desc>Heavy Flamethrower Tank',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -142,14 +142,14 @@
         FactionName = 'UEF',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'M25F Scorcher',
+        UnitName = '<LOC tskult203_name>M25F Scorcher',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 26,
     },
     Interface = {
-        HelpText = '<LOC uel0304_help> Heavy FlameThrower Vehicle',
+        HelpText = '<LOC tskult203_help> Heavy FlameThrower Vehicle',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.7,

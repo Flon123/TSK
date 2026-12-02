@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC SalvofromHubship>Calls in a salvo of an turret from an Hubship.',
+    Description = '<LOC tskaat327_desc>Calls in a salvo of an turret from an Hubship.',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -162,14 +162,14 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC OrbitalBombardment>Orbital Bombardment',
+        UnitName = '<LOC tskaat327_name>Orbital Bombardment',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskaat327_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

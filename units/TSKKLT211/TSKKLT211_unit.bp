@@ -94,7 +94,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 9,
     },
-    Description = 'Mobile Shield Generator',
+    Description = '<LOC tskklt211_desc>Mobile Shield Generator',
     Display = {
         Abilities = {
             '<LOC ability_shielddome>Shield Dome',
@@ -208,14 +208,14 @@ UnitBlueprint {
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = 'MSG Spiderbot',
+        UnitName = '<LOC tskklt211_name>MSG Spiderbot',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 20,
     },
     Interface = {
-        HelpText = 'Mobile Shield Generator',
+        HelpText = '<LOC tskklt211_help>Mobile Shield Generator',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.6,

@@ -66,7 +66,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0.33,
     },
-    Description = '<LOC tskast106_desc>Light Sniper Bot',
+    Description = '<LOC tskalt102_desc>Light Sniper Bot',
     Display = {
         Abilities = {
             '<LOC ability_deploys>Deploys',
@@ -134,14 +134,14 @@
         FactionName = 'Aeon',
         Icon = 'land',
         TechLevel = 'RULEUTL_Basic',
-        UnitName = '<LOC TSKAST106_name>Requiem',
+        UnitName = '<LOC tskalt102_name>Requiem',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 18,
     },
     Interface = {
-        HelpText = '<LOC TSKAST106_help>Light Sniper Bot',
+        HelpText = '<LOC tskalt102_help>Light Sniper Bot',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.1,

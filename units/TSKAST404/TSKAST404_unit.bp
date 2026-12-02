@@ -92,7 +92,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = '<LOC TSKKST405>Experimental Shield Generator',
+    Description = '<LOC tskast404_desc>Experimental Shield Generator',
     Display = {
         AINames = {
             'Bubblegum Palace',
@@ -237,7 +237,7 @@ UnitBlueprint {
         VisionRadius = 35,
     },
     Interface = {
-        HelpText = '<LOC TSKKST405>Experimental Shield Generator',
+        HelpText = '<LOC tskast404_help>Experimental Shield Generator',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 2.7,

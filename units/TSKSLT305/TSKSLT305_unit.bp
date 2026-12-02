@@ -75,7 +75,7 @@
             ShieldVerticalOffset = -1,
         },
     },
-    Description = 'Missile Walker',
+    Description = '<LOC tskslt305_desc>Missile Walker',
     Display = {
 	    Abilities = {
 		    #'<LOC ability_aa>Anti-Air',
@@ -189,14 +189,14 @@
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = 'Isthu Asama',
+        UnitName = '<LOC tskslt305_name>Isthu Asama',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 20,
     },
     Interface = {
-        HelpText = '<LOC xsl0202_help>Assault Bot',
+        HelpText = '<LOC tskslt305_help>Assault Bot',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.2,

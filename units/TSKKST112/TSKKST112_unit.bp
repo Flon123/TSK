@@ -13,7 +13,7 @@ UnitBlueprint {
         Health = 10,
         MaxHealth = 10,
     },
-    Description = '<LOC ura0103_desc>Attack Bomber',
+    Description = '<LOC tskkst112_desc>Attack Bomber',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -42,7 +42,7 @@ UnitBlueprint {
     },
     General = {
 		CapCost = 0,
-	    UnitName = '<LOC ura0103_name>Zeus',
+	    UnitName = '<LOC tskkst112_name>Zeus',
         FactionName = 'Cybran',
         Icon = 'land',
         SelectionPriority = 5,
@@ -76,4 +76,7 @@ UnitBlueprint {
     SizeY = 1,
     SizeZ = 1,
     StrategicIconSortPriority = 175,
+    Interface = {
+        HelpText = '<LOC tskkst112_help>Attack Bomber',
+    },
 }

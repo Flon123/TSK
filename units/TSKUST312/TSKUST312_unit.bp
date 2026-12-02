@@ -156,5 +156,8 @@
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskust312_help>Artillery Defense Grid',
+    },
 }
 

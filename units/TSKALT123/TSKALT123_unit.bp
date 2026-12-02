@@ -69,7 +69,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = '<LOC ual0103_desc>Mobile Light Artillery',
+    Description = '<LOC tskalt123_desc>Mobile Light Artillery',
     Display = {
         AnimationOpen = '/mods/TSK/meshes/Reinforcements/Land/Cybran/DropDrillCapsules/Mesh/Mesh_aopen.sca',
         BuildAttachBone = 'AttachPoint',
@@ -122,14 +122,14 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-		UnitName = '<LOC ual0103_name>Fervor',
+		UnitName = '<LOC tskalt123_name>Fervor',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 5,
     },
     Interface = {
-        HelpText = '<LOC xrl0002_help>Crab Egg (Engineer)',
+        HelpText = '<LOC tskalt123_help>Crab Egg (Engineer)',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

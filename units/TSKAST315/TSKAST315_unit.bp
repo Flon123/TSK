@@ -31,7 +31,7 @@ UnitBlueprint {
         SurfaceThreatLevel = 0,
         ThreatLevel = 0,
     },
-    Description = 'Lambda Emitter',
+    Description = '<LOC tskast315_desc>Lambda Emitter',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -58,6 +58,7 @@ UnitBlueprint {
         BuildTime = 60,
     },
     General = {
+        UnitName = '<LOC tskast315_name>Lambda Emitter',
     	CapCost = 0,
         Category = 'Defense',
         Classification = 'RULEUC_Weapon',
@@ -82,7 +83,7 @@ UnitBlueprint {
         UnitWeight = 1,
     },
     Interface = {
-        HelpText = 'Lamdba Emitter',
+        HelpText = '<LOC tskast315_help>Lamdba Emitter',
     },
     LifeBarRender = false,
     Physics = {

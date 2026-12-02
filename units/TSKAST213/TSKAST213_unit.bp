@@ -50,7 +50,7 @@ UnitBlueprint {
         Health = 4320,
         MaxHealth = 4320,
     },
-    Description = '<LOC uab1105_desc>Energy Storage',
+    Description = '<LOC tskast213_desc>Energy Storage',
     Display = {
         Abilities = {
             '<LOC ability_deathaoe>Volatile',
@@ -102,6 +102,7 @@ UnitBlueprint {
         SizeZ = 3,
     },
     General = {
+        UnitName = '<LOC tskast213_name>Energy Storage',
         FactionName = 'Aeon',
         Icon = 'land',
         SelectionPriority = 5,
@@ -153,5 +154,8 @@ UnitBlueprint {
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskast213_help>Energy Storage',
     },
 }

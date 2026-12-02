@@ -159,5 +159,8 @@
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskkst305_help>Cloakable Power Generator',
+    },
 }
 

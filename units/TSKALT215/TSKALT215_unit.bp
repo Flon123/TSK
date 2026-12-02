@@ -49,7 +49,7 @@ UnitBlueprint {
         Health = 500,
         MaxHealth = 500,
     },
-    Description = '<LOC sl0323_desc>Mobile Tactical Missile Defense',
+    Description = '<LOC tskalt215_desc>Mobile Tactical Missile Defense',
     Display = {
         Abilities = {
             '<LOC ability_hover>Hover',
@@ -219,5 +219,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskalt215_help>Mobile Tactical Missile Defense',
     },
 }

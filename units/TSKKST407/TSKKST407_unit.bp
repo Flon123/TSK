@@ -51,7 +51,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 88,
     },
-    Description = '<LOC TSKULEX11_desc>Experimental Point Defence',
+    Description = '<LOC tskkst407_desc>Experimental Point Defence',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -126,7 +126,7 @@ UnitBlueprint {
         VisionRadius = 28,
     },
     Interface = {
-        HelpText = '<LOC TSKULEX11_desc>Experimental Point Defense',
+        HelpText = '<LOC tskkst407_help>Experimental Point Defense',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.95,

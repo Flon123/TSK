@@ -133,7 +133,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 27,
     },
-    Description = 'Drone Carrier',
+    Description = '<LOC tskkat305_desc>Drone Carrier',
     Display = {
         Icon = '/textures/ui/common/icons/units/TSKKAT305_icon.dds',
         Abilities = {
@@ -263,7 +263,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Retribution',
+        UnitName = '<LOC tskkat305_name>Retribution',
         UnitWeight = 1,
     },
     Intel = {
@@ -898,5 +898,8 @@ UnitBlueprint {
             Sub = false,
             Water = false,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkat305_help>Drone Carrier',
     },
 } 

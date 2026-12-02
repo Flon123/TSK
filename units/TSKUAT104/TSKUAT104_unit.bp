@@ -95,5 +95,8 @@
     StrategicIconName = 'icon_fighter_generic',
     StrategicIconSize = 1,
     StrategicIconSortPriority = 105,
+    Interface = {
+        HelpText = '<LOC tskuat104_help>False Radar Signal',
+    },
 }
 

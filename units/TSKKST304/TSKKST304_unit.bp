@@ -55,7 +55,7 @@
         MaxHealth = 1000,
         RegenRate = 4,
     },
-    Description = 'Mass Reclaiming Facility',
+    Description = '<LOC tskkst304_desc>Mass Reclaiming Facility',
     Display = {
         Abilities = {
             '<LOC ability_reclaim>Reclaims',
@@ -111,7 +111,7 @@
         ToggleCaps = {
             RULEUTC_ProductionToggle = true,
         },
-        UnitName = 'Recycler',
+        UnitName = '<LOC tskkst304_name>Recycler',
     },
     Intel = {
         VisionRadius = 4,
@@ -175,6 +175,9 @@
         MassMult = 0.9,
         ReclaimTimeMultiplier = 1,
         WreckageLayers = { Land = true },
+    },
+    Interface = {
+        HelpText = '<LOC tskkst304_help>Mass Reclaiming Facility',
     },
 }
 

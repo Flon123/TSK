@@ -75,7 +75,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = 'Resource Manufacturing Facility',
+    Description = '<LOC tskast217_desc>Resource Manufacturing Facility',
     Display = {
         Abilities = {
             '<LOC ability_deathaoe>Volatile',
@@ -149,7 +149,7 @@ UnitBlueprint {
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
         SelectionPriority = 5,
-        UnitName = 'Resource Plant',
+        UnitName = '<LOC tskast217_name>Resource Plant',
         UnitWeight = 1,
         UpgradesFrom = 'TSKAST107',
         UpgradesTo = 'TSKAST318',
@@ -158,7 +158,7 @@ UnitBlueprint {
         VisionRadius = 110,
     },
     Interface = {
-        HelpText = 'Resource Manufacturing HQ',
+        HelpText = '<LOC tskast217_help>Resource Manufacturing HQ',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.1,

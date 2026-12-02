@@ -49,7 +49,7 @@ UnitBlueprint {
         Health = 200,
         MaxHealth = 200,
     },
-    Description = '<LOC sbui5104>Light Air Staging Facility',
+    Description = '<LOC tskast111_desc>Light Air Staging Facility',
     Display = {
         Abilities = {
             '<LOC ability_airstaging>Air Staging',
@@ -158,5 +158,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskast111_help>Light Air Staging Facility',
     },
 }

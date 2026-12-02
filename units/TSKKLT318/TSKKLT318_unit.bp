@@ -86,7 +86,7 @@ UnitBlueprint {
         },
         SurfaceThreatLevel = 60,
     },
-    Description = 'Main Battle Tank',
+    Description = '<LOC tskklt318_desc>Main Battle Tank',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -228,14 +228,14 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Jody',
+        UnitName = '<LOC tskklt318_name>Jody',
         UnitWeight = 3,
     },
     Intel = {
         VisionRadius = 20,
     },
     Interface = {
-        HelpText = 'Heavy Tank',
+        HelpText = '<LOC tskklt318_help>Heavy Tank',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

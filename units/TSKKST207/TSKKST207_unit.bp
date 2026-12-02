@@ -132,7 +132,7 @@ UnitBlueprint {
         Icon = 'amph',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC TSKAST209_name>HC-3',
+        UnitName = '<LOC tskkst207_name>HC-3',
         UnitWeight = 1,
         UpgradesFrom = 'TSKULT119',
         UpgradesTo = 'TSKKST319',

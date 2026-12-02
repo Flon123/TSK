@@ -109,7 +109,7 @@
         SubThreatLevel = 2,
 
     },
-    Description = '<LOC ss0319_desc>Field Engineering Ship',
+    Description = '<LOC tskunt304_desc>Field Engineering Ship',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -520,6 +520,9 @@
             Turreted = false,
             WeaponCategory = 'Defense',
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskunt304_help>Field Engineering Ship',
     },
 }
 

@@ -110,7 +110,7 @@
         MaxHealth = 170,
         SubThreatLevel = 5,
     },
-    Description = '<LOC sair0106>Light Torpedo Bomber',
+    Description = '<LOC tsksat108_desc>Light Torpedo Bomber',
     Display = {
         Abilities = {
             '<LOC ability_sonar>Sonar',
@@ -326,6 +326,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tsksat108_help>Light Torpedo Bomber',
     },
 }
 

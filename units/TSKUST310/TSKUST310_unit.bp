@@ -55,7 +55,7 @@
 
         SurfaceThreatLevel = 5,
     },
-    Description = '<LOC sbui2311_desc>Anti-Armor Point Defense',
+    Description = '<LOC tskust310_desc>Anti-Armor Point Defense',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -271,6 +271,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskust310_help>Anti-Armor Point Defense',
     },
 }
 

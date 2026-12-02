@@ -265,5 +265,8 @@
             Water = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskast311_help>Heavy Torpedo Launcher',
+    },
 }
 

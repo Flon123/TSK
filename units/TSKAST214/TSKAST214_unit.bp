@@ -47,7 +47,7 @@ UnitBlueprint {
         Health = 6000,
         MaxHealth = 6000,
     },
-    Description = '<LOC uab1106_desc>Mass Storage',
+    Description = '<LOC tskast214_desc>Mass Storage',
     Display = {
         BlinkingLights = {
             {
@@ -96,6 +96,7 @@ UnitBlueprint {
         SizeZ = 3,
     },
     General = {
+        UnitName = '<LOC tskast214_name>Mass Storage',
         FactionName = 'Aeon',
         Icon = 'land',
         SelectionPriority = 5,
@@ -133,5 +134,8 @@ UnitBlueprint {
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskast214_help>Mass Storage',
     },
 }

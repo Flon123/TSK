@@ -42,7 +42,7 @@
         Health = 500,
         MaxHealth = 500,
     },
-    Description = '<LOC sb3301_desc>Omni Sensor Array',
+    Description = '<LOC tskust311_desc>Omni Sensor Array',
     Display = {
         Abilities = {
             '<LOC ability_omni>Omni Sensor',
@@ -157,6 +157,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskust311_help>Omni Sensor Array',
     },
 }
 

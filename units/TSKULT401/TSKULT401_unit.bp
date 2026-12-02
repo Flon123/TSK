@@ -253,7 +253,7 @@
         FactionName = 'UEF',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Experimental',
-        UnitName = '<LOC tskult401_desc>Goliath MKII',
+        UnitName = '<LOC tskult401_name>Goliath MKII',
         UnitWeight = 0,
         ToggleCaps = {
             RULEUTC_SpecialToggle = true,
@@ -281,7 +281,7 @@
         VisionRadius = 35,
     },
     Interface = {
-        HelpText = 'Experimental Assault Bot',
+        HelpText = '<LOC tskult401_help>Experimental Assault Bot',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.5,

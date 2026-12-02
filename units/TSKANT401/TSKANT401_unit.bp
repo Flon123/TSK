@@ -857,5 +857,8 @@
             WeaponUnpacks = false,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskant401_help>Experimental Battlecruiser',
+    },
 }
 

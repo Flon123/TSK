@@ -120,7 +120,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = '<LOC HeavyBomber>Heavy Bomber',
+    Description = '<LOC tskkat333_desc>Heavy Bomber',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -221,7 +221,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Eurypterit',
+        UnitName = '<LOC tskkat333_name>Eurypterit',
         UnitWeight = 1,
     },
     Intel = {
@@ -229,7 +229,7 @@ UnitBlueprint {
         VisionRadius = 32,
     },
     Interface = {
-        HelpText = '<LOC uea0304_help>Strategic Bomber',
+        HelpText = '<LOC tskkat333_help>Strategic Bomber',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 4.5,

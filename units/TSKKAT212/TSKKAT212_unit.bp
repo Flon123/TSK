@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC url0306_desc>Mobile Stealth Field System',
+    Description = '<LOC tskkat212_desc>Mobile Stealth Field System',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -162,14 +162,14 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC url0306_name>Deceiver',
+        UnitName = '<LOC tskkat212_name>Deceiver',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskkat212_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

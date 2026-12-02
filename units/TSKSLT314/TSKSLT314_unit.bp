@@ -335,5 +335,8 @@
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskslt314_help>Heavy Torpedo Platform',
+    },
 }
 

@@ -68,7 +68,7 @@ UnitBlueprint {
         SubThreatLevel = 9,
         SurfaceThreatLevel = 27,
     },
-    Description = 'Scorpion',
+    Description = '<LOC tskklt308_desc>Scorpion',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -122,7 +122,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Scorpion',
+        UnitName = '<LOC tskklt308_name>Scorpion',
         UnitWeight = 1,
     },
     Intel = {
@@ -130,7 +130,7 @@ UnitBlueprint {
         WaterVisionRadius = 26,
     },
     Interface = {
-        HelpText = 'Scorpion',
+        HelpText = '<LOC tskklt308_help>Scorpion',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.55,

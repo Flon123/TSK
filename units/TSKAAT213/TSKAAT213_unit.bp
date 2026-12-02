@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC SixTacticalMissiles>Calls in a salvo of six tactical missiles.',
+    Description = '<LOC tskaat213_desc>Calls in a salvo of six tactical missiles.',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -162,14 +162,14 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC MediumMissileBarrage>Medium Missile Barrage',
+        UnitName = '<LOC tskaat213_name>Medium Missile Barrage',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskaat213_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

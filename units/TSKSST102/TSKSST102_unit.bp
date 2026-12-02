@@ -59,7 +59,7 @@
         MaxHealth = 1500,
         SurfaceThreatLevel = 4,
     },
-    Description = '<LOC sbui2103>Light Artillery Installation',
+    Description = '<LOC tsksst102_desc>Light Artillery Installation',
     Display = {
         AnimationDeath = {
             {
@@ -250,6 +250,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tsksst102_help>Light Artillery Installation',
     },
 }
 

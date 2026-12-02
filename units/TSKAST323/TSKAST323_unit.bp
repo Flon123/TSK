@@ -97,6 +97,7 @@ UnitBlueprint {
         ResearchMult = 1.25,
     },
     General = {
+        UnitName = '<LOC tskast323_name>Shielded Mass Extractor',
         FactionName = 'Aeon',
         Icon = 'amph',
         SelectionPriority = 5,
@@ -150,5 +151,8 @@ UnitBlueprint {
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskast323_help>Shielded Mass Extractor',
     },
 }

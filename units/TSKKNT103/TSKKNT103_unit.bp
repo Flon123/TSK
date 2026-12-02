@@ -108,6 +108,7 @@ UnitBlueprint {
         MinWaterDepth = 1.5, --1.5		
     },	
     General = {
+        UnitName = '<LOC tskknt103_name>Naval Mass Rig',
         Category = 'Economy',
         Classification = 'RULEUC_Resource',
         CommandCaps = {

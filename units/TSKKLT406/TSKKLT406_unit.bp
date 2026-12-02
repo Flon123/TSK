@@ -247,7 +247,7 @@ UnitBlueprint {
     },
 	
     Interface = {
-        HelpText = 'Experimental Roachbot',
+        HelpText = '<LOC tskklt406_help>Experimental Roachbot',
     },
     
     LifeBarHeight = 0.075,

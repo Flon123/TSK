@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC urs0203_desc>Attack Sub',
+    Description = '<LOC tskkat111_desc>Attack Sub',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -162,14 +162,14 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC urs0203_name>Silver',
+        UnitName = '<LOC tskkat111_name>Silver',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskkat111_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

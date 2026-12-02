@@ -115,7 +115,7 @@ UnitBlueprint {
         ToggleCaps = {
             RULEUTC_ProductionToggle = true,
         },
-        UnitName = 'Valberos',
+        UnitName = '<LOC tskknt203_name>Valberos',
         UnitWeight = 1,
     },
     Interface = {

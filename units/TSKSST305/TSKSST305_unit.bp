@@ -30,7 +30,7 @@
         SurfaceThreatLevel = 0,
         ThreatLevel = 0,
     },
-    Description = 'Lambda Emitter',
+    Description = '<LOC tsksst305_desc>Lambda Emitter',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -53,6 +53,7 @@
         BuildTime = 60,
     },
     General = {
+        UnitName = '<LOC tsksst305_name>Lambda Emitter',
         CapCost = 0,
         Category = 'Defense',
         Classification = 'RULEUC_Weapon',
@@ -77,7 +78,7 @@
         UnitWeight = 1,
     },
     Interface = {
-        HelpText = 'Lamdba Emitter',
+        HelpText = '<LOC tsksst305_help>Lamdba Emitter',
     },
     LifeBarRender = false,
     Physics = {

@@ -30,7 +30,7 @@
         Health = 500,
         MaxHealth = 500,
     },
-    Description = '<LOC sb3301_desc>Omni Sensor Array',
+    Description = '<LOC tsksst315_desc>Omni Sensor Array',
     Display = {
         Abilities = {
             '<LOC ability_omni>Omni Sensor',
@@ -111,7 +111,7 @@
         ToggleCaps = {
             RULEUTC_IntelToggle = true,
         },
-        UnitName = '<LOC ssb3303_name>Selaez',
+        UnitName = '<LOC tsksst315_name>Selaez',
     },
     Intel = {
         OmniRadius = 400,
@@ -150,6 +150,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tsksst315_help>Omni Sensor Array',
     },
 }
 

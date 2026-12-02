@@ -54,7 +54,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 28,
     },
-    Description = 'Point Defense',
+    Description = '<LOC tsksst203_desc>Point Defense',
     Display = {
         Abilities = {
             'Directfire',
@@ -123,14 +123,14 @@
         Icon = 'land',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Umuushal',
+        UnitName = '<LOC tsksst203_name>Umuushal',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 28,
     },
     Interface = {
-        HelpText = 'Point Defense',
+        HelpText = '<LOC tsksst203_help>Point Defense',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

@@ -13,7 +13,7 @@ UnitBlueprint {
         Health = 10,
         MaxHealth = 10,
     },
-    Description = '<LOC xaa0202_desc>Combat Fighter',
+    Description = '<LOC tskast220_desc>Combat Fighter',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -42,7 +42,7 @@ UnitBlueprint {
     },
     General = {
 		CapCost = 0,
-	    UnitName = '<LOC xaa0202_name>Swift Wind',
+	    UnitName = '<LOC tskast220_name>Swift Wind',
         FactionName = 'Aeon',
         Icon = 'land',
         SelectionPriority = 5,
@@ -76,4 +76,7 @@ UnitBlueprint {
     SizeY = 1,
     SizeZ = 1,
     StrategicIconSortPriority = 175,
+    Interface = {
+        HelpText = '<LOC tskast220_help>Combat Fighter',
+    },
 }

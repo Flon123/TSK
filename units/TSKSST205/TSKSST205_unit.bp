@@ -74,7 +74,7 @@
         Health = 1250,
         MaxHealth = 1250,
     },
-    Description = '<LOC ssb0x04_desc>Engineering Station',
+    Description = '<LOC tsksst205_desc>Engineering Station',
     Display = {
         Abilities = {
             '<LOC ability_engineeringsuite>Engineering Suite',
@@ -158,7 +158,7 @@
         ToggleCaps = {
             RULEUTC_ProductionToggle = true,
         },
-        UnitName = '<LOC ssb0x04_name>Iya',
+        UnitName = '<LOC tsksst205_name>Iya',
         UpgradesTo = 'tsksst307',
         UpgradesFrom = 'tsksst204',
         UpgradesFromBase = 'tsksst204',
@@ -199,6 +199,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tsksst205_help>Engineering Station',
     },
 }
 

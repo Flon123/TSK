@@ -148,4 +148,7 @@ UnitBlueprint {
             Seabed = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskkst330_help>Armored Gate Segment',
+    },
 }

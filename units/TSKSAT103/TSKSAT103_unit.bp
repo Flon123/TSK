@@ -130,6 +130,7 @@
         BuildTime = 180,
     },
     General = {
+        UnitName = '<LOC tsksat103_name>Heavy Defense Drone',
         CapCost = 0,
         Category = 'Utility',
         Classification = 'RULEUC_MilitaryAircraft',

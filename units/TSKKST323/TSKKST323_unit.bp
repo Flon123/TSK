@@ -111,6 +111,7 @@ UnitBlueprint {
         SizeZ = 3,
     },
     General = {
+        UnitName = '<LOC tskkst323_name>Cloakable Mass Fabricator',
         FactionName = 'Cybran',
         Icon = 'land',
         SelectionPriority = 5,
@@ -164,5 +165,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkst323_help>Cloakable Mass Fabricator',
     },
 }

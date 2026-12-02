@@ -105,7 +105,7 @@ UnitBlueprint {
         MaxHealth = 530,
         SurfaceThreatLevel = 1,
     },
-    Description = '<LOC sair0105>Light Gunship',
+    Description = '<LOC tskaat104_desc>Light Gunship',
     Display = {
         LayerChangeEffects = {
             AirLand = {
@@ -293,5 +293,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskaat104_help>Light Gunship',
     },
 }

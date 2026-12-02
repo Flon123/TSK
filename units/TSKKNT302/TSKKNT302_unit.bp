@@ -84,7 +84,7 @@ UnitBlueprint {
         SubThreatLevel = 20,
         SurfaceThreatLevel = 425,
     },
-    Description = 'Experimental Battleship',
+    Description = '<LOC tskknt302_desc>Experimental Battleship',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -203,7 +203,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Harbinger Class',
+        UnitName = '<LOC tskknt302_name>Harbinger Class',
         UnitWeight = 1,
     },
     Intel = {
@@ -214,7 +214,7 @@ UnitBlueprint {
         SonarRadius = 65,
     },
     Interface = {
-        HelpText = 'Experimental Battleship',
+        HelpText = '<LOC tskknt302_help>Experimental Battleship',
     },
     LifeBarHeight = 0.15,
     LifeBarOffset = 5.75,

@@ -284,4 +284,7 @@ UnitBlueprint {
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskalt214_help>Defence Engineer',
+    },
 }

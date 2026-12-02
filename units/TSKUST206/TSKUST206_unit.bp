@@ -43,7 +43,7 @@
         Health = 20000,
         MaxHealth = 20000,
     },
-    Description = '<LOC sbui5210>Heavy Wall Segment',
+    Description = '<LOC tskust206_desc>Heavy Wall Segment',
     Display = {
         AdjacencyConnection = 'WALL',
         AdjacencyConnectionInfo = {
@@ -132,6 +132,9 @@
             Land = true,
             Water = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskust206_help>Heavy Wall Segment',
     },
 }
 

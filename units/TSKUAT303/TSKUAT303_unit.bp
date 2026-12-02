@@ -97,7 +97,7 @@
         Health = 1150,
         MaxHealth = 1150,
     },
-    Description = '<LOC sair0201>Decoy Plane',
+    Description = '<LOC tskuat303_desc>Decoy Plane',
     Display = {
         Abilities = {
             '<LOC ability_jamming>Jamming',
@@ -246,6 +246,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskuat303_help>Decoy Plane',
     },
 }
 

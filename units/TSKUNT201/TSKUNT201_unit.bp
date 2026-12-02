@@ -73,7 +73,7 @@
         SubThreatLevel = 21,
         SurfaceThreatLevel = 45,
     },
-    Description = 'Artillery Battleship',
+    Description = '<LOC tskunt201_desc>Artillery Battleship',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -181,7 +181,7 @@
         FactionName = 'UEF',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Fuso Class',
+        UnitName = '<LOC tskunt201_name>Fuso Class',
         UnitWeight = 1,
     },
     Intel = {
@@ -190,7 +190,7 @@
         WaterVisionRadius = 45,
     },
     Interface = {
-        HelpText = '<LOC ues0201_help>Destroyer',
+        HelpText = '<LOC tskunt201_help>Destroyer',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 2.45,

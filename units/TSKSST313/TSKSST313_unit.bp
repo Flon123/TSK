@@ -43,7 +43,7 @@
         MaxHealth = 15750,
         SurfaceThreatLevel = 4,
     },
-    Description = '<LOC sbui2311_desc>Anti-Armor Point Defense',
+    Description = '<LOC tsksst313_desc>Anti-Armor Point Defense',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -215,6 +215,9 @@
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tsksst313_help>Anti-Armor Point Defense',
     },
 }
 

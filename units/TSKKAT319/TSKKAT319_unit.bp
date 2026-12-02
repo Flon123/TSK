@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC url0303_desc>Siege Assault Bot',
+    Description = '<LOC tskkat319_desc>Siege Assault Bot',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -162,14 +162,14 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC url0303_name>Loyalist',
+        UnitName = '<LOC tskkat319_name>Loyalist',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskkat319_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

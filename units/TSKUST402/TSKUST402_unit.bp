@@ -232,5 +232,8 @@
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskust402_help>Experimental Point Defence',
+    },
 }
 

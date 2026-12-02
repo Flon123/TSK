@@ -13,7 +13,7 @@ UnitBlueprint {
         Health = 10,
         MaxHealth = 10,
     },
-    Description = '<LOC GroundAttackAirstrike>Ground Attack Airstrike',
+    Description = '<LOC tskkst355_desc>Ground Attack Airstrike',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -42,7 +42,7 @@ UnitBlueprint {
     },
     General = {
 	    CapCost = 0,
-		UnitName = '<LOC FighterBomber>Fighter/Bomber',
+		UnitName = '<LOC tskkst355_name>Fighter/Bomber',
         FactionName = 'Cybran',
         Icon = 'amph',
         SelectionPriority = 5,
@@ -76,4 +76,7 @@ UnitBlueprint {
     SizeY = 1,
     SizeZ = 1,
     StrategicIconSortPriority = 175,
+    Interface = {
+        HelpText = '<LOC tskkst355_help>Ground Attack Airstrike',
+    },
 }

@@ -123,7 +123,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Attack Bomber',
+    Description = '<LOC tskaat404_desc>Attack Bomber',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -219,7 +219,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Star',
+        UnitName = '<LOC tskaat404_name>Star',
         UnitWeight = 1,
     },
     Intel = {
@@ -227,7 +227,7 @@ UnitBlueprint {
         VisionRadius = 32,
     },
     Interface = {
-        HelpText = '<LOC uaa0103_help>Attack Bomber',
+        HelpText = '<LOC tskaat404_help>Attack Bomber',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.5,

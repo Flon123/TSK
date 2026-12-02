@@ -68,7 +68,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Sniper Tripod',
+    Description = '<LOC tskklt319_desc>Sniper Tripod',
     Display = {
         Abilities = {
             '<LOC ability_deathaoe>Volatile',
@@ -138,14 +138,14 @@
         FactionName = 'Cybran',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'C6: Lockdown Mark I',
+        UnitName = '<LOC tskklt319_name>C6: Lockdown Mark I',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC url0303_help>Siege Assault Bot',
+        HelpText = '<LOC tskklt319_help>Siege Assault Bot',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.35,

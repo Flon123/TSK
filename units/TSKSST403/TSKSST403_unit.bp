@@ -127,6 +127,7 @@
         SizeZ = 9,
     },
     General = {
+        UnitName = '<LOC tsksst403_name>Experimental Quantum Gateway',
         ConstructionBar = true,
         CommandCaps = { -- This is just for the wiki
             RULEUCC_Script = true,
@@ -216,6 +217,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tsksst403_help>Experimental Quantum Gateway',
     },
 }
 

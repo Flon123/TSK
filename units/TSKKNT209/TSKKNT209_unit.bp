@@ -72,7 +72,7 @@ UnitBlueprint {
         MaxHealth = 2715,
         SurfaceThreatLevel = 9,
     },
-    Description = '<LOC ss0319_desc>Field Engineering Ship',
+    Description = '<LOC tskknt209_desc>Field Engineering Ship',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -304,5 +304,8 @@ UnitBlueprint {
             Turreted = true,
             WeaponCategory = 'Anti Air',
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskknt209_help>Field Engineering Ship',
     },
 }

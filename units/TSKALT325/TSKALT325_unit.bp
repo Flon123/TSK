@@ -61,7 +61,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 9,
     },
-    Description = 'AntiSub hunter Tank',
+    Description = '<LOC tskalt325_desc>AntiSub hunter Tank',
     Display = {
         Abilities = {
             '<LOC ability_hover>Hover',
@@ -220,7 +220,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Purifier',
+        UnitName = '<LOC tskalt325_name>Purifier',
         UnitWeight = 1,
     },
     Intel = {

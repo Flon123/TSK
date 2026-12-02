@@ -121,7 +121,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = 'Light Air Transport',
+    Description = '<LOC tskaat108_desc>Light Air Transport',
     Display = {
         Abilities = {
             '<LOC ability_transport>Transport',
@@ -199,14 +199,14 @@ UnitBlueprint {
         Icon = 'air',
         SelectionPriority = 2,
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Chariot',
+        UnitName = '<LOC tskaat108_name>Chariot',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 32,
     },
     Interface = {
-        HelpText = '<LOC uaa0107_help>Light Air Transport',
+        HelpText = '<LOC tskaat108_help>Light Air Transport',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.45,

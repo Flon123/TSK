@@ -14,7 +14,7 @@
         Health = 69,
         MaxHealth = 69,
     },
-    Description = '<LOC ssa00002_desc>Hologram',
+    Description = '<LOC tskslt102_desc>Hologram',
     Display = {
         Mesh = {
             IconFadeInZoom = 99999999,
@@ -39,6 +39,7 @@
         BuildTime = 696,
     },
     General = {
+        UnitName = '<LOC tskslt102_name>Hologram',
         CapCost = 0,
         CommandCaps = {
             RULEUCC_Guard = true,
@@ -81,5 +82,8 @@
     SizeZ = 0.01,
     StrategicIconName = 'icon_bot_generic',
     StrategicIconSortPriority = 207,
+    Interface = {
+        HelpText = '<LOC tskslt102_help>Hologram',
+    },
 }
 

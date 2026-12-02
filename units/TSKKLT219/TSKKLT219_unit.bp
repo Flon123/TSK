@@ -43,7 +43,7 @@ UnitBlueprint {
         MaxHealth = 1400,
         RegenRate = 0,
     },
-    Description = '<LOC TacticalCenter>Tactical Center',
+    Description = '<LOC tskklt219_desc>Tactical Center',
     Display = {
 	    Abilities = {
             '<LOC TacticalCenterDesc1>Generates 1 additional tactical point.',
@@ -109,6 +109,7 @@ UnitBlueprint {
         SizeZ = 3,
     },
     General = {
+        UnitName = '<LOC tskklt219_name>Tactical Center',
         Category = 'Defense',
         Classification = 'RULEUC_MiscSupport',
         CommandCaps = {
@@ -131,7 +132,7 @@ UnitBlueprint {
         UnitWeight = 1,
     },
     Interface = {
-        HelpText = '<LOC urc1401_help>Cybran Civilian Structure',
+        HelpText = '<LOC tskklt219_help>Cybran Civilian Structure',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.95,

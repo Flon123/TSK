@@ -106,7 +106,7 @@
         SubThreatLevel = 81,
         SurfaceThreatLevel = 300,
     },
-    Description = 'Submarine-Battelship',
+    Description = '<LOC tskant312_desc>Submarine-Battelship',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -269,7 +269,7 @@
         FactionName = 'Aeon',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Illuminate',
+        UnitName = '<LOC tskant312_name>Illuminate',
         UnitWeight = 1,
     },
     Intel = {
@@ -279,7 +279,7 @@
         WaterVisionRadius = 100,
     },
     Interface = {
-        HelpText = 'Submarine Battleship',
+        HelpText = '<LOC tskant312_help>Submarine Battleship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1,

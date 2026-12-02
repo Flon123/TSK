@@ -64,7 +64,7 @@
         MaxHealth = 250,
 
     },
-    Description = '<LOC tskkst330_desc>Mobile Sensor Array',
+    Description = '<LOC tskalt326_desc>Mobile Sensor Array',
     Display = {
         AnimationActive = '/mods/TSK/units/TSKALT326/TSKALT326_aactive.sca',
         Abilities = {
@@ -161,7 +161,7 @@
         ToggleCaps = {
             RULEUTC_IntelToggle = true,
         },
-        UnitName = '<LOC tskast328_name>Metatron',
+        UnitName = '<LOC tskalt326_name>Metatron',
     },
     Intel = {
         OmniRadius = 100,
@@ -214,6 +214,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskalt326_help>Mobile Sensor Array',
     },
 }
 

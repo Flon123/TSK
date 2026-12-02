@@ -104,7 +104,7 @@
         MaxHealth = 5980,
         SurfaceThreatLevel = 15,
     },
-    Description = '<LOC sair0305>Heavy Gunship',
+    Description = '<LOC tsksat303_desc>Heavy Gunship',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -461,6 +461,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tsksat303_help>Heavy Gunship',
     },
 }
 

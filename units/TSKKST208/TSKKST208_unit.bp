@@ -62,7 +62,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 28,
     },
-    Description = '<LOC uab2301_desc>Point Defense',
+    Description = '<LOC tskkst208_desc>Point Defense',
     Display = {
         Abilities = {
             'Directfire',
@@ -131,7 +131,7 @@ UnitBlueprint {
         Icon = 'land',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Orthros',
+        UnitName = '<LOC tskkst208_name>Orthros',
         UnitWeight = 1,
 	    UpgradesTo = 'TSKKST333',
     },
@@ -139,7 +139,7 @@ UnitBlueprint {
         VisionRadius = 28,
     },
     Interface = {
-        HelpText = '<LOC uab2301_help>Point Defense',
+        HelpText = '<LOC tskkst208_help>Point Defense',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

@@ -364,5 +364,8 @@
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskult304_help>Mobile Satellite Uplink',
+    },
 }
 

@@ -136,7 +136,7 @@
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Experimental',
         UnitWeight = 1,
-        UnitName = 'Philadelphia',
+        UnitName = '<LOC tskust302_name>Philadelphia',
         UpgradesFrom = 'WEB1303',
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,

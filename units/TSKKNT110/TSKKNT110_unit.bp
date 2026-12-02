@@ -78,7 +78,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 9,
     },
-    Description = 'Aviso',
+    Description = '<LOC tskknt110_desc>Aviso',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -216,7 +216,7 @@
         FactionName = 'Cybran',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Gunboat',
+        UnitName = '<LOC tskknt110_name>Gunboat',
         UnitWeight = 1,
     },
 	ExpeWars_Enhancement = {  
@@ -262,7 +262,7 @@
         WaterVisionRadius = 18,
     },
     Interface = {
-        HelpText = 'Aviso',
+        HelpText = '<LOC tskknt110_help>Aviso',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.8,

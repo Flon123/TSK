@@ -54,7 +54,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 28,
     },
-    Description = 'Point Defense',
+    Description = '<LOC tskust202_desc>Point Defense',
     Display = {
         Abilities = {
             'Directfire',
@@ -122,14 +122,14 @@
         Icon = 'land',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Pack Gun',
+        UnitName = '<LOC tskust202_name>Pack Gun',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 28,
     },
     Interface = {
-        HelpText = 'Point Defense',
+        HelpText = '<LOC tskust202_help>Point Defense',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

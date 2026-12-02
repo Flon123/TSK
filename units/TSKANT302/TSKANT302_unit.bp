@@ -107,7 +107,7 @@ UnitBlueprint {
         SubThreatLevel = 81,
         SurfaceThreatLevel = 300,
     },
-    Description = 'Submarine-Cruiser',
+    Description = '<LOC tskant302_desc>Submarine-Cruiser',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -270,7 +270,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Illuminate',
+        UnitName = '<LOC tskant302_name>Illuminate',
         UnitWeight = 1,
     },
     Intel = {
@@ -280,7 +280,7 @@ UnitBlueprint {
         WaterVisionRadius = 100,
     },
     Interface = {
-        HelpText = 'Submarine Battleship',
+        HelpText = '<LOC tskant302_help>Submarine Battleship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1,

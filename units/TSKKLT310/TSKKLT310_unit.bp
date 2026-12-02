@@ -79,7 +79,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 30,
     },
-    Description = 'Heavy Siege Assault Bot',
+    Description = '<LOC tskklt310_desc>Heavy Siege Assault Bot',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -176,7 +176,7 @@ UnitBlueprint {
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = 'Ragnarok',
+        UnitName = '<LOC tskklt310_name>Ragnarok',
         UnitWeight = 1,
     },
     Intel = {
@@ -187,7 +187,7 @@ UnitBlueprint {
         WaterVisionRadius = 24,
     },
     Interface = {
-        HelpText = 'Heavy Siege Assault Bot',
+        HelpText = '<LOC tskklt310_help>Heavy Siege Assault Bot',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.55,

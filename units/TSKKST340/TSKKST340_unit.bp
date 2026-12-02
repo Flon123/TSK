@@ -43,7 +43,7 @@ UnitBlueprint {
         SurfaceThreatLevel = 0,
         ThreatLevel = 0,
     },
-    Description = 'TSKULPJ130',
+    Description = '<LOC tskkst340_desc>TSKULPJ130',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -84,7 +84,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         SelectionPriority = 5,
-		UnitName = 'TSKULPJ130',
+		UnitName = '<LOC tskkst340_name>TSKULPJ130',
         TechLevel = 'RULEUTL_Basic',
         UnitWeight = 1,
     },
@@ -92,7 +92,7 @@ UnitBlueprint {
         VisionRadius = 3,
     },
     Interface = {
-        HelpText = '<LOC uab5101_help>Wall Section',
+        HelpText = '<LOC tskkst340_help>Wall Section',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

@@ -74,7 +74,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 9,
     },
-    Description = 'Mobile Intel Generator',
+    Description = '<LOC tskult204_desc>Mobile Intel Generator',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -160,7 +160,7 @@
         ToggleCaps = {
             RULEUTC_IntelToggle = true,
         },
-        UnitName = 'Field Scanner',
+        UnitName = '<LOC tskult204_name>Field Scanner',
         UnitWeight = 1,
     },
     Intel = {
@@ -170,7 +170,7 @@
         VisionRadius = 62,
     },
     Interface = {
-        HelpText = 'Mobile Intel Generator',
+        HelpText = '<LOC tskult204_help>Mobile Intel Generator',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.3,

@@ -55,7 +55,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 31,
     },
-    Description = 'HydroCarbon Perimeter Monitoring System',
+    Description = '<LOC tskkst105_desc>HydroCarbon Perimeter Monitoring System',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -127,7 +127,7 @@ UnitBlueprint {
         Icon = 'amph',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Hacker',
+        UnitName = '<LOC tskkst105_name>Hacker',
         UnitWeight = 1,
         UpgradesTo = 'TSKKST213',
     },
@@ -135,7 +135,7 @@ UnitBlueprint {
         VisionRadius = 155,
     },
     Interface = {
-        HelpText = 'HydroCarbon Perimeter Monitoring System',
+        HelpText = '<LOC tskkst105_help>HydroCarbon Perimeter Monitoring System',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.2,

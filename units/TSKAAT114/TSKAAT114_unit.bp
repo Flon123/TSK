@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC SalvoLaserProjectiles>Calls in a salvo of laser projectiles.',
+    Description = '<LOC tskaat114_desc>Calls in a salvo of laser projectiles.',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -162,14 +162,14 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC LightRapidFireBarrage>Light Rapid Fire Artillery Barrage',
+        UnitName = '<LOC tskaat114_name>Light Rapid Fire Artillery Barrage',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskaat114_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

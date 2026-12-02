@@ -255,5 +255,8 @@
             Seabed = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskust309_help>Heavy Torpedo Launcher',
+    },
 }
 

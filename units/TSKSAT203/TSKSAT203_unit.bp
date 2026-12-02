@@ -115,7 +115,7 @@
         MaxHealth = 1235,
         SurfaceThreatLevel = 12,
     },
-    Description = '<LOC tskaat218_desc>Tactical Bomber',
+    Description = '<LOC tsksat203_desc>Tactical Bomber',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -343,6 +343,9 @@
             Sub = false,
             Water = false,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tsksat203_help>Tactical Bomber',
     },
 }
 

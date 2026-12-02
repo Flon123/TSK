@@ -50,7 +50,7 @@
         Health = 6000,
         MaxHealth = 6000,
     },
-    Description = '<LOC xsb1106_desc>Mass Storage',
+    Description = '<LOC tsksst207_desc>Mass Storage',
     Display = {
         BlinkingLights = {
             {
@@ -127,7 +127,7 @@
         FactionName = 'Seraphim',
         Icon = 'land',
         SelectionPriority = 5,
-        UnitName = '<LOC xsb1106_name>Vishyal',
+        UnitName = '<LOC tsksst207_name>Vishyal',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.4,
@@ -161,6 +161,9 @@
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tsksst207_help>Mass Storage',
     },
 }
 

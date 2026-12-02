@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC url0103_desc>Mobile Light Artillery',
+    Description = '<LOC tskkat105_desc>Mobile Light Artillery',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -162,14 +162,14 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC url0103_name>Medusa',
+        UnitName = '<LOC tskkat105_name>Medusa',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskkat105_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

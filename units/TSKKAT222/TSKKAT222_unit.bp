@@ -119,7 +119,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 4,
     },
-    Description = '<LOC FighterBomber>Fighter/Bomber',
+    Description = '<LOC tskkat222_desc>Fighter/Bomber',
     Display = {
         AttackReticuleSize = 3,
         LayerChangeEffects = {
@@ -203,7 +203,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = '<LOC dra0202_name>Corsair',
+        UnitName = '<LOC tskkat222_name>Corsair',
         UnitWeight = 1,
     },
     Intel = {
@@ -211,7 +211,7 @@ UnitBlueprint {
         VisionRadius = 32,
     },
     Interface = {
-        HelpText = '<LOC dra0202_help>Fighter/Bomber',
+        HelpText = '<LOC tskkat222_help>Fighter/Bomber',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1,

@@ -323,7 +323,7 @@ UnitBlueprint {
         VisionRadius = 30,
     },
     Interface = {
-        HelpText = '<LOC uel0202_help>Heavy Tank',
+        HelpText = '<LOC tskklt377_help>Heavy Tank',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

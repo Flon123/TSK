@@ -170,6 +170,7 @@ UnitBlueprint {
         SizeZ = 3,
     },
     General = {
+        UnitName = '<LOC tskast324_name>Shielded Mass Fabricator',
         FactionName = 'Aeon',
         Icon = 'land',
         OrderOverrides = {
@@ -232,5 +233,8 @@ UnitBlueprint {
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskast324_help>Shielded Mass Fabricator',
     },
 }

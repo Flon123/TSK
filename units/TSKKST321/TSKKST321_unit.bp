@@ -159,4 +159,7 @@ UnitBlueprint {
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskkst321_help>Cloakable Power Generator',
+    },
 }

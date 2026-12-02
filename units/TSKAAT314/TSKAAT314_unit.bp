@@ -122,7 +122,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 500,
     },
-    Description = '<LOC ExperimentalBomber>Experimental Bomber',
+    Description = '<LOC tskaat314_desc>Experimental Bomber',
     Display = {
         Abilities = {
 			'<LOC ability_aa>Anti-Air',
@@ -215,7 +215,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Hathor',
+        UnitName = '<LOC tskaat314_name>Hathor',
         UnitWeight = 1,
     },
     Intel = {
@@ -223,7 +223,7 @@ UnitBlueprint {
         VisionRadius = 70,
     },
     Interface = {
-        HelpText = '<LOC uaa0304_help>Strategic Bomber',
+        HelpText = '<LOC tskaat314_help>Strategic Bomber',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1,

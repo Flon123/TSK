@@ -66,7 +66,7 @@ UnitBlueprint {
         RegenRate = 0,
         SurfaceThreatLevel = 27,
     },
-    Description = 'Sniper Bot',
+    Description = '<LOC tskalt201_desc>Sniper Bot',
     Display = {
         AnimationWalk = '/mods/TSK/units/TSKALT201/TSKALT201_awalk.sca',
         AnimationWalkRate = 1.8,
@@ -135,14 +135,14 @@ UnitBlueprint {
         },
         FactionName = 'Aeon',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Predator',
+        UnitName = '<LOC tskalt201_name>Predator',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 25,
     },
     Interface = {
-    	HelpText = '<LOC Unit_Description_4103>Predator',
+    	HelpText = '<LOC tskalt201_help>Predator',
     },    
     LifeBarHeight = 0.15,
     LifeBarOffset = 0.35,

@@ -42,7 +42,7 @@
         MaxHealth = 1500,
         SurfaceThreatLevel = 5,
     },
-    Description = '<LOC sbui2103>Light Artillery Installation',
+    Description = '<LOC tskust102_desc>Light Artillery Installation',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -196,6 +196,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskust102_help>Light Artillery Installation',
     },
 }
 

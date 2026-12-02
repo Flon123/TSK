@@ -73,7 +73,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 85,
     },
-    Description = 'Light Caravel',
+    Description = '<LOC tsksnt101_desc>Light Caravel',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -156,7 +156,7 @@
         FactionName = 'Seraphim',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Ithalia',
+        UnitName = '<LOC tsksnt101_name>Ithalia',
         UnitWeight = 1,
     },
     Intel = {
@@ -166,7 +166,7 @@
         WaterVisionRadius = 28,
     },
     Interface = {
-        HelpText = ' Caravel',
+        HelpText = '<LOC tsksnt101_help> Caravel',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 3.45,

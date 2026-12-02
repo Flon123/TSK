@@ -54,7 +54,7 @@
         Health = 200,
         MaxHealth = 200,
     },
-    Description = '<LOC sbui5104>Light Air Staging Facility',
+    Description = '<LOC tskust105_desc>Light Air Staging Facility',
     Display = {
         Abilities = {
             '<LOC ability_airstaging>Air Staging',
@@ -152,6 +152,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskust105_help>Light Air Staging Facility',
     },
 }
 

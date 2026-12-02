@@ -113,7 +113,7 @@ UnitBlueprint {
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Advanced',
         UnitWeight = 1,
-        UnitName = 'Ailuin',
+        UnitName = '<LOC tskkst221_name>Ailuin',
     },
     Interface = {
         HelpText = '<LOC tskkst221_help>Medium Hydroelectric Power Generator',

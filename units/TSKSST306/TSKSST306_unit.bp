@@ -76,7 +76,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = '<LOC expshdser001_desc>Calibrated Shield Generator',
+    Description = '<LOC tsksst306_desc>Calibrated Shield Generator',
     Display = {
         Abilities = {
             '<LOC ability_hugeshielddome>Huge Shield Dome',
@@ -170,7 +170,7 @@
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = '<LOC expshdser001_name>Athanuhthethuum',
+        UnitName = '<LOC tsksst306_name>Athanuhthethuum',
         UnitWeight = 1,
         UpgradesFrom = 'xsb4301',
     },
@@ -178,7 +178,7 @@
         VisionRadius = 35,
     },
     Interface = {
-        HelpText = '<LOC EXPSHDSER001_help>Calibrated Shield Generator',
+        HelpText = '<LOC tsksst306_help>Calibrated Shield Generator',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.1,

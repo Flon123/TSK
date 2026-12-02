@@ -1,5 +1,5 @@
 ﻿UnitBlueprint{
-    Description = 'Ambush Droid',
+    Description = '<LOC tskalt104_desc>Ambush Droid',
     AI = {
         GuardRadius = 5,
         TargetBones = {
@@ -120,6 +120,7 @@
         TeleportTimeMod = 0.009,
     },
     General = {
+        UnitName = '<LOC tskalt104_name>Ambush Droid',
         CommandCaps = {
             RULEUCC_Attack = true,
             RULEUCC_CallTransport = false,
@@ -581,5 +582,8 @@
             Sub = true,
             Water = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskalt104_help>Ambush Droid',
     },
 }

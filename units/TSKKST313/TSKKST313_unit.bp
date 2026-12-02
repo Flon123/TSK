@@ -186,5 +186,8 @@
             Seabed = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskkst313_help>Armored Wall Segment',
+    },
 }
 

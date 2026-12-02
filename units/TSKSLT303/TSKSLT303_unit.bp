@@ -76,7 +76,7 @@
         Icon = 'land',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Basic',
-        UnitName = '<LOC TSKSLT301_name>Atha Yue',
+        UnitName = '<LOC tskslt303_name>Atha Yue',
         UnitWeight = 1,
     },
     Interface = {

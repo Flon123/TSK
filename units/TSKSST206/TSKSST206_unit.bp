@@ -51,7 +51,7 @@
         Health = 4320,
         MaxHealth = 4320,
     },
-    Description = '<LOC xsb1105_desc>Energy Storage',
+    Description = '<LOC tsksst206_desc>Energy Storage',
     Display = {
         Abilities = {
             '<LOC ability_deathaoe>Volatile',
@@ -124,7 +124,7 @@
         FactionName = 'Seraphim',
         Icon = 'land',
         SelectionPriority = 5,
-        UnitName = '<LOC xsb1105_name>Vishuyal',
+        UnitName = '<LOC tsksst206_name>Vishuyal',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.75,
@@ -172,6 +172,9 @@
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tsksst206_help>Energy Storage',
     },
 }
 

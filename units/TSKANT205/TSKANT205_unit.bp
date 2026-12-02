@@ -72,7 +72,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 85,
     },
-    Description = 'Heavy Suppression Ship',
+    Description = '<LOC tskant205_desc>Heavy Suppression Ship',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -163,7 +163,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Infiltrator Class',
+        UnitName = '<LOC tskant205_name>Infiltrator Class',
         UnitWeight = 1,
     },
     Intel = {
@@ -173,7 +173,7 @@ UnitBlueprint {
         WaterVisionRadius = 60,
     },
     Interface = {
-        HelpText = 'Bobmardment capital Ship',
+        HelpText = '<LOC tskant205_help>Bobmardment capital Ship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 3.45,

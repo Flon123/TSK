@@ -98,7 +98,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 60,
     },
-    Description = 'Advanced Tactical Submarine',
+    Description = '<LOC tskunt302_desc>Advanced Tactical Submarine',
     Display = {
         Abilities = {
             '<LOC ability_sonar>Sonar',
@@ -257,7 +257,7 @@
         FactionName = 'UEF',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Seawolf',
+        UnitName = '<LOC tskunt302_name>Seawolf',
         UnitWeight = 1,
     },
     Intel = {
@@ -266,7 +266,7 @@
         WaterVisionRadius = 48,
     },
     Interface = {
-        HelpText = 'Advanced Tactical Submarine',
+        HelpText = '<LOC tskunt302_help>Advanced Tactical Submarine',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.5,

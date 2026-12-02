@@ -105,7 +105,7 @@
         MaxHealth = 540,
         SurfaceThreatLevel = 2,
     },
-    Description = '<LOC sair0105>Light Gunship',
+    Description = '<LOC tsksat107_desc>Light Gunship',
     Display = {
         LayerChangeEffects = {
             AirLand = {
@@ -370,6 +370,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tsksat107_help>Light Gunship',
     },
 }
 

@@ -117,7 +117,7 @@
         ToggleCaps = {
             RULEUTC_ProductionToggle = true,
         },
-        UnitName = '<LOC xsb1302_name>Hyalatoh',
+        UnitName = '<LOC tsksst309_name>Hyalatoh',
     },
     Intel = {
         VisionRadius = 20,
@@ -159,6 +159,9 @@
             Land = true,
             Seabed = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tsksst309_help>Armored Mass Extractor',
     },
 }
 

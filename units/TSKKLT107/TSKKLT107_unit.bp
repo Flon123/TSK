@@ -89,7 +89,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 330,
     },
-    Description = 'Assault Mech',
+    Description = '<LOC tskklt107_desc>Assault Mech',
     Display = {
         Abilities = {
         },
@@ -164,14 +164,14 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'Land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Raptor',
+        UnitName = '<LOC tskklt107_name>Raptor',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 35,
     },
     Interface = {
-        HelpText = 'Assault Mech',
+        HelpText = '<LOC tskklt107_help>Assault Mech',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.76,

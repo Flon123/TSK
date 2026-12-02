@@ -254,5 +254,8 @@
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskslt205_help>Mobile Shield Generator',
+    },
 }
 

@@ -62,7 +62,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 1,
     },
-    Description = 'Ammunition Tank',
+    Description = '<LOC tskalt244_desc>Ammunition Tank',
     Display = {
         Abilities = {
             '<LOC ability_hover>Hover',
@@ -144,6 +144,7 @@ UnitBlueprint {
         }
     },
     General = {
+        UnitName = '<LOC tskalt244_name>Ammunition Tank',
         Category = 'Direct Fire',
         Classification = 'RULEUC_MilitaryVehicle',
         CommandCaps = {
@@ -183,7 +184,7 @@ UnitBlueprint {
         VisionRadius = 20,
     },
     Interface = {
-        HelpText = '<LOC ual0201_help>Light Tank',
+        HelpText = '<LOC tskalt244_help>Light Tank',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.4,

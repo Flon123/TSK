@@ -103,7 +103,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = 'Flying Saucer',
+    Description = '<LOC tsksat201_desc>Flying Saucer',
     Display = {
         LayerChangeEffects = {
             AirLand = {
@@ -172,14 +172,14 @@
         FactionName = 'Seraphim',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'ASham Ithum',
+        UnitName = '<LOC tsksat201_name>ASham Ithum',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 32,
     },
     Interface = {
-        HelpText = '<LOC uaa0203_help>Gunship',
+        HelpText = '<LOC tsksat201_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.55,

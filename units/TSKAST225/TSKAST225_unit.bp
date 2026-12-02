@@ -121,7 +121,7 @@ UnitBlueprint {
             RULEUTC_ProductionToggle = true,
         },
         UnitWeight = 1,
-        UnitName = 'Quynn',
+        UnitName = '<LOC tskast225_name>Quynn',
     },
     Interface = {
         HelpText = '<LOC tskast225_help>Medium Naval Mass Rig',

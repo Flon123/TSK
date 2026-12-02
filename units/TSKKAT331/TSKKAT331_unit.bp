@@ -125,7 +125,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = '<LOC ura0304_desc>Strategic Bomber',
+    Description = '<LOC tskkat331_desc>Strategic Bomber',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -243,7 +243,7 @@ UnitBlueprint {
         ToggleCaps = {
             RULEUTC_StealthToggle = true,
         },
-        UnitName = '<LOC ura0304_name>Revenant',
+        UnitName = '<LOC tskkat331_name>Revenant',
         UnitWeight = 1,
     },
     Intel = {
@@ -252,7 +252,7 @@ UnitBlueprint {
         VisionRadius = 32,
     },
     Interface = {
-        HelpText = '<LOC ura0304_help>Strategic Bomber',
+        HelpText = '<LOC tskkat331_help>Strategic Bomber',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.85,

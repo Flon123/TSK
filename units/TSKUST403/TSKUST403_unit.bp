@@ -53,7 +53,7 @@
         Health = 10000,
         MaxHealth = 10000,
     },
-    Description = '<LOC tskust403>Experimental Drop-Pod Artillery',
+    Description = '<LOC tskust403_desc>Experimental Drop-Pod Artillery',
     Display = {
         BlinkingLights = {
             {BLBone = 'Light1', BLScale = 1},
@@ -244,6 +244,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskust403_help>Experimental Drop-Pod Artillery',
     },
 }
 

@@ -120,7 +120,7 @@
             ShieldVerticalOffset = -.1,
         },
     },
-    Description = '<LOC tskast324_desc>Defence Engineer',
+    Description = '<LOC tskalt315_desc>Defence Engineer',
     Display = {
         Abilities = {
             '<LOC ability_engineeringsuite>Engineering Suite',
@@ -229,7 +229,7 @@
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = '<LOC tskast324_name>Bilmon',
+        UnitName = '<LOC tskalt315_name>Bilmon',
     },
     Intel = {
         VisionRadius = 26,
@@ -279,6 +279,9 @@
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskalt315_help>Defence Engineer',
     },
 }
 

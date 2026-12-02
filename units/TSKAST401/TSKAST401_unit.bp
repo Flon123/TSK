@@ -128,5 +128,8 @@
             Water = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskast401_help>Experimental Quantum Teleporter',
+    },
 }
 

@@ -183,5 +183,8 @@
             Land = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tsksst317_help>Shield Wall Section',
+    },
 }
 

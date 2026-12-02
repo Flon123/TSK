@@ -173,7 +173,7 @@ UnitBlueprint {
         VisionRadius = 25,
     },
     Interface = {
-        HelpText = '<LOC ANC_URL303_help>Heavy Siege Bot',
+        HelpText = '<LOC tskklt302_help>Heavy Siege Bot',
     },
     LifeBarHeight = 0.15,
     LifeBarOffset = 0.55,

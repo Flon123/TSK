@@ -29,7 +29,7 @@
         MaxHealth = 250,
         SurfaceThreatLevel = 7000,
     },
-    Description = '<LOC sbui2222>Nuke Mine',
+    Description = '<LOC tsksst311_desc>Nuke Mine',
     Display = {
         Abilities = {
             '<LOC ability_aquatic>Aquatic',
@@ -183,6 +183,9 @@
             Turreted = false,
             WeaponCategory = 'Death',
         },
+    },
+    Interface = {
+        HelpText = '<LOC tsksst311_help>Nuke Mine',
     },
 }
 

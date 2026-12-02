@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = '<LOC StunAnomaly>Calls in a Stun Anomaly.',
+    Description = '<LOC tskaat216_desc>Calls in a Stun Anomaly.',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -162,14 +162,14 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<LOC SupportArtilleryBarrage>Support Artillery Barrage',
+        UnitName = '<LOC tskaat216_name>Support Artillery Barrage',
         UnitWeight = 1,
     },
     Intel = {
         VisionRadius = 22,
     },
     Interface = {
-        HelpText = '<LOC uea0203_help>Gunship',
+        HelpText = '<LOC tskaat216_help>Gunship',
     },
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,

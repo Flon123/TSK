@@ -50,7 +50,7 @@ UnitBlueprint {
         MaxHealth = 7000,
         SurfaceThreatLevel = 23,
     },
-    Description = '<LOC sb2306_desc>Heavy Point Defense',
+    Description = '<LOC tskkst325_desc>Heavy Point Defense',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -233,5 +233,8 @@ UnitBlueprint {
         WreckageLayers = {
             Land = true,
         },
+    },
+    Interface = {
+        HelpText = '<LOC tskkst325_help>Heavy Point Defense',
     },
 }

@@ -430,5 +430,8 @@
             Water = true,
         },
     },
+    Interface = {
+        HelpText = '<LOC tskult405_help>Experimental Sensor Array',
+    },
 }
 
