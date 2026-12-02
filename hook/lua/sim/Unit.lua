@@ -97,30 +97,55 @@ do
         end,
 
         -- Сапёры (FIELDENGINEER) — разминирователи: лёгкий поток раз в 2.5 сек
-        -- в простое ищет ближайшую вражескую мину в зоне и реклеймит её.
-        -- Нагрузка минимальна: точечный запрос по категории MINE, только враги.
+        -- ищет ближайшую вражескую мину в зоне. Мины важнее любых приказов:
+        -- бросает всё и идёт разминировать. Недостижимые мины временно
+        -- исключаются, чтобы сапёр не залипал. Нагрузка минимальна.
         TSKMinesweeperThread = function(self)
+            local target, stuck, reissues, lastPos = nil, 0, 0, nil
+            local black = {}
             while not self.Dead do
                 WaitSeconds(2.5)
                 if self.Dead then return end
-                local q = self:GetCommandQueue()
-                if not q or table.getn(q) == 0 then
-                    local best, bestD = nil, 1e9
-                    local pos = self:GetPosition()
-                    local mines = self:GetAIBrain():GetUnitsAroundPoint(
-                        categories.MINE, pos, 15, 'Enemy')
-                    for _, m in pairs(mines) do
-                        if not m.Dead then
-                            local mp = m:GetPosition()
-                            local d = VDist2(pos[1], pos[3], mp[1], mp[3])
-                            if d < bestD then
-                                best = m
-                                bestD = d
-                            end
+                local pos = self:GetPosition()
+                if target and target.Dead then
+                    target, stuck, reissues, lastPos = nil, 0, 0, nil
+                end
+                local best, bestD = nil, 1e9
+                local mines = self:GetAIBrain():GetUnitsAroundPoint(
+                    categories.MINE, pos, 15, 'Enemy')
+                for _, m in pairs(mines) do
+                    if not m.Dead and not black[m] then
+                        local mp = m:GetPosition()
+                        local d = VDist2(pos[1], pos[3], mp[1], mp[3])
+                        if d < bestD then
+                            best = m
+                            bestD = d
                         end
                     end
-                    if best then
+                end
+                if best then
+                    if best ~= target then
+                        target, stuck, reissues, lastPos = best, 0, 0, pos
+                        IssueClearCommands({self})
                         IssueReclaim({self}, best)
+                    elseif bestD < 5 or (lastPos and VDist2(pos[1], pos[3], lastPos[1], lastPos[3]) > 0.5) then
+                        -- Копаем или идём к мине — всё нормально.
+                        stuck, reissues, lastPos = 0, 0, pos
+                    else
+                        -- Стоим далеко от мины ~20 сек: пробуем ещё раз,
+                        -- после 3 неудач считаем мину недостижимой и пропускаем.
+                        stuck = stuck + 1
+                        if stuck > 7 then
+                            reissues = reissues + 1
+                            if reissues > 2 then
+                                black[target] = true
+                                target, stuck, reissues, lastPos = nil, 0, 0, nil
+                            else
+                                IssueClearCommands({self})
+                                IssueReclaim({self}, target)
+                                stuck, lastPos = 0, pos
+                            end
+                        end
                     end
                 end
             end
