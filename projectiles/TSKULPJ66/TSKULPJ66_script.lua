@@ -5,11 +5,11 @@
 #**
 #**  Summary  :  Nuclear explosion script
 #**
-#**  Copyright © 2005,2006 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005,2006 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local NullShell = import('/lua/sim/defaultprojectiles.lua').NullShell
-local ModEffectTemplate = import('/mods/Commander Survival Kit Units/lua/CSKUnitsEffects.lua')
+local ModEffectTemplate = import('/mods/tsk/lua/CSKUnitsEffects.lua')
 
 TSKULPJ66 = Class(NullShell) {
     

@@ -1,4 +1,4 @@
-local CybNULLWEAPONproj = import('/mods/fa-total-mayhem/lua/TMprojectiles.lua').CybNULLWEAPONproj
+local CybNULLWEAPONproj = import('/mods/tsk/lua/TMprojectiles.lua').CybNULLWEAPONproj
 
 ---@class NULLWEAPONproj : CybNULLWEAPONproj
 NULLWEAPONproj = Class(CybNULLWEAPONproj){}

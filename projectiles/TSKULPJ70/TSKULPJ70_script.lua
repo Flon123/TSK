@@ -5,12 +5,12 @@
 #**
 #**  Summary  :  Nuclear explosion script
 #**
-#**  Copyright © 2005,2006 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005,2006 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local NullShell = import('/lua/sim/defaultprojectiles.lua').NullShell
 local EffectTemplate = import('/lua/EffectTemplates.lua')
-local ModEffectTemplate = import('/mods/Commander Survival Kit Units/lua/CSKUnitseffects.lua')
+local ModEffectTemplate = import('/mods/tsk/lua/CSKUnitsEffects.lua')
 local Util = import('/lua/utilities.lua')
 local RandomFloat = Util.GetRandomFloat
 

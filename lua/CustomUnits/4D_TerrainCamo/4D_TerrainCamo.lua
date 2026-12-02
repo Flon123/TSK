@@ -6,7 +6,7 @@
 --	Summary 	  : Allows a unit to take the appearance of nearby props.
 --
 
---	Copyright © 2024 4DFAF,  All rights reserved.
+--	Copyright ï¿½ 2024 4DFAF,  All rights reserved.
 ----------------------------------------------------------------------------
 --
 --	Add the following within a units PlayFxMuzzleSequence or other OnFire type event to remove Terrain Camo	
@@ -24,7 +24,7 @@
 --	Add these two line within the units lua script, adjusting the local unit info called as nessisary
 --
 --	local CLandUnit = import('/lua/cybranunits.lua').CLandUnit
---	ClandUnit = import('/mods/4DFAF/lua/CustomAbilities/4D_TerrainCamo/4D_TerrainCamo.lua').TerrainCamo( CLandUnit )
+--	ClandUnit = import('/mods/tsk/lua/CustomUnits/4D_TerrainCamo/4D_TerrainCamo.lua').TerrainCamo( CLandUnit )
 --
 ----------------------------------------------------------------------------
 

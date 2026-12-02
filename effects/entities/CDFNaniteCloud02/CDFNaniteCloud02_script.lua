@@ -1,6 +1,6 @@
 -- Flamethrower Projectile
 
-local CNaniteCloud02 = import('/mods/Commander Survival Kit Units/lua/CSKUnitsProjectiles.lua').CNaniteCloud02
+local CNaniteCloud02 = import('/mods/tsk/lua/CSKUnitsProjectiles.lua').CNaniteCloud02
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
 
 CDFNaniteCloud02 = Class(CNaniteCloud02) {

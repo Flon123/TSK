@@ -1,6 +1,6 @@
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 local Entity = import('/lua/sim/Entity.lua').Entity
-local CSKUEffectTemplate = import('/mods/Commander Survival Kit Units/lua/CSKUnitsEffectTemplates.lua')
+local CSKUEffectTemplate = import('/mods/tsk/lua/CSKUnitsEffectTemplates.lua')
 local util = import('/lua/utilities.lua')
 
 
