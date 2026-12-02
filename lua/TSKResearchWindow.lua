@@ -139,7 +139,7 @@ local TierTips = {
 local PrefixMap = {aeon = 'sar', uef = 'ser', cybran = 'srr', seraphim = 'ssr'}
 
 -- ===== helpers =====
-local function Trunc(s, n)
+function TSKTrunc(s, n)
     if string.len(s) <= n then return s end
     return string.sub(s, 1, n) .. '...'
 end
@@ -180,7 +180,7 @@ local function WrapText(s, limit)
     if string.len(cur) > 0 then table.insert(lines, cur) end
     return lines
 end
-local function Pad2(n)
+function TSKPad2(n)
     if n < 10 then return '0' .. n end
     return tostring(n)
 end
@@ -190,7 +190,7 @@ local Catalog = {list = {}, upgrades = {}, t = 0}
 -- Русское имя юнита из локализации мода (hook/loc/RU/strings_db.lua):
 -- ключи <unitid>_name. LOC понимает теги <LOC key>fallback — если ключа нет,
 -- вернётся fallback. (15.12: названия исследований больше не на английском.)
-local function LocalizedName(refId, fallback)
+function TSKRuName(refId, fallback)
     local key = string.lower(tostring(refId or ''))
     if key == '' then return fallback end
     local ok, res = pcall(LOC, '<LOC ' .. key .. '_name>x')
@@ -199,7 +199,7 @@ local function LocalizedName(refId, fallback)
 end
 
 -- id юнита-носителя из id исследования: у юнитов это <unitid>rnd.
-local function UnitIdOfResearchId(id)
+function TSKUnitIdOfResearchId(id)
     local x = string.lower(tostring(id or ''))
     if string.sub(x, -3) == 'rnd' then return string.sub(x, 1, -4) end
     return false
@@ -495,7 +495,7 @@ local function MakeRateControl(parent, x, y, w, path, key, labelSize, compact)
     return {SetValue = function(self, v) Apply(v) end}
 end
 
-local function LogOnce(msg)
+function TSKLogOnce(msg)
     -- 2026-11-21: routine beacons silenced (window confirmed working by playtests);
     -- error paths elsewhere still log with their own once-flags
     -- LOG('TSK research window: ' .. msg)
@@ -536,7 +536,7 @@ local function FactionColor()
     return FactionColors[pfx] or FactionColors.ser
 end
 
-local function NewText(parent, str, size, color)
+function TSKNewText(parent, str, size, color)
     local ok, t = pcall(function()
         local s = CleanText(str)
         if string.find(s, '<LOC', 1, true) then s = string.gsub(s, '<LOC[^>]*>', '') end
@@ -547,7 +547,7 @@ local function NewText(parent, str, size, color)
     if ok then return t end
     return nil
 end
-local function NewBox(parent, color, w, h, lx, ly)
+function TSKNewBox(parent, color, w, h, lx, ly)
     local b = Bitmap(parent)
     b:SetSolidColor(color)
     b.Width:Set(w)
@@ -709,7 +709,7 @@ local function BuildBar()
     end)
     Bar.arrow = arrow
 
-    Bar.title = NewText(panel, 'Исследования', 11, 'FF7FD0FF')
+    Bar.title = TSKNewText(panel, 'Исследования', 11, 'FF7FD0FF')
     -- Lowered ~3px (user 27.11).
     if Bar.title then LayoutHelpers.AtLeftTopIn(Bar.title, panel, 10, 7) end
 
@@ -758,19 +758,19 @@ local function BuildBar()
     MakeBarSlider(panel, 4, 24, 160, '/mods/TSK/textures/tskhbar/mass_btn_up.dds', 'm')
     MakeBarSlider(panel, 4, 56, 160, '/mods/TSK/textures/tskhbar/energy_btn_up.dds', 'e')
 
-    Bar.tech = NewText(panel, 'Активного исследования нет', 10, 'FFE8EEF4')
+    Bar.tech = TSKNewText(panel, 'Активного исследования нет', 10, 'FFE8EEF4')
     if Bar.tech then LayoutHelpers.AtLeftTopIn(Bar.tech, panel, 10, 88) end
-    Bar.queue = NewText(panel, 'В очереди: 0', 9, 'FF8A97A6')
+    Bar.queue = TSKNewText(panel, 'В очереди: 0', 9, 'FF8A97A6')
     if Bar.queue then LayoutHelpers.AtLeftTopIn(Bar.queue, panel, 10, 103) end
 
 
-    Bar.track = NewBox(panel, 'FF12161C', 250, 10, 20, 124)
+    Bar.track = TSKNewBox(panel, 'FF12161C', 250, 10, 20, 124)
     Bar.fill = Bitmap(Bar.track)
     Bar.fill:SetSolidColor('FF5FBF6F')
     Bar.fill.Width:Set(0)
     Bar.fill.Height:Set(8)
     LayoutHelpers.AtLeftTopIn(Bar.fill, Bar.track, 1, 1)
-    Bar.pct = NewText(panel, '0%', 9, 'FFE8F4FF')
+    Bar.pct = TSKNewText(panel, '0%', 9, 'FFE8F4FF')
     if Bar.pct then LayoutHelpers.AtLeftTopIn(Bar.pct, panel, 252, 124) end
 end
 
@@ -824,13 +824,13 @@ local function UpdateBarState()
                     if string.lower(item.id) == string.lower(qid) then qn = item.name; break end
                 end
             end
-            qNames[ordN] = Trunc(CleanText(qn), 14)
+            qNames[ordN] = TSKTrunc(CleanText(qn), 14)
         end
     end
 
     local techText, queueText
     if name then
-        techText = 'Исследуется: ' .. Trunc(CleanText(name), 18)
+        techText = 'Исследуется: ' .. TSKTrunc(CleanText(name), 18)
     elseif q > 0 then
         techText = 'Ожидает запуска: ' .. tostring(q)
     else
@@ -926,12 +926,12 @@ local function HideTip()
     local ok = pcall(function()
         import('/lua/ui/game/tooltip.lua').DestroyMouseoverDisplay()
     end)
-    if not ok then LogOnce('tooltip hide failed') end
+    if not ok then TSKLogOnce('tooltip hide failed') end
 end
 local function ShowTip(data, px, py)
     if not Tip or not data or not Content then return end
     local ok = pcall(function()
-        Tip.title:SetText(Trunc(CleanText(data.tipTitle), 44))
+        Tip.title:SetText(TSKTrunc(CleanText(data.tipTitle), 44))
         local bodyLines = WrapText(CleanText(data.tipBody), 38)
         local bodyText = ''
         for i, l in bodyLines do
@@ -953,7 +953,7 @@ local function ShowTip(data, px, py)
         LayoutHelpers.AtLeftTopIn(Tip, Content, x, y)
         Tip:Show()
     end)
-    if not ok then LogOnce('tooltip show failed') end
+    if not ok then TSKLogOnce('tooltip show failed') end
 end
 
 -- ===== plate =====
@@ -1122,16 +1122,16 @@ local function CreatePlate(parent, x, y, w, h, data, fs)
     local nx = sx + slot + math.max(3, math.floor(w * 0.02))
     local avail = w - nx - pad
     local nameMax = math.floor(avail / math.max(3, fs.name * 0.62))
-    local nt = NewText(plate, Trunc(data.name, math.max(8, nameMax)), fs.name, 'FFE8EEF4')
+    local nt = TSKNewText(plate, TSKTrunc(data.name, math.max(8, nameMax)), fs.name, 'FFE8EEF4')
     if nt then LayoutHelpers.AtLeftTopIn(nt, plate, nx, math.max(1, math.floor(topH * 0.10))) end
-    local dt = NewText(plate, Trunc(data.desc, math.max(10, nameMax + 4)), fs.desc, 'FF8A93A0')
+    local dt = TSKNewText(plate, TSKTrunc(data.desc, math.max(10, nameMax + 4)), fs.desc, 'FF8A93A0')
     if dt then LayoutHelpers.AtLeftTopIn(dt, plate, nx, math.max(1, math.floor(topH * 0.55))) end
 
     -- price: bottom-left zone (small), centered under the icon column.
     -- NOTE AtCenterIn(control, parent, TOPoffset, LEFToffset) -- the vertical
     -- offset comes FIRST (layouthelpers.lua); swapped args once and the price
     -- flew to the top edge (playtest 08.11)
-    local ct = NewText(plate, tostring(data.cost), fs.cost, 'FF9FD0A0')
+    local ct = TSKNewText(plate, tostring(data.cost), fs.cost, 'FF9FD0A0')
     if ct then
         LayoutHelpers.AtCenterIn(ct, plate,
             math.floor((h - stripH) / 2),
@@ -1142,7 +1142,7 @@ local function CreatePlate(parent, x, y, w, h, data, fs)
     local tw = w - nx - pad
     local trh = math.max(4, math.floor(stripH * 0.45))
     local ty = h - math.floor((stripH + trh) / 2)
-    local track = NewBox(plate, 'FF12161C', tw, trh, nx, ty)
+    local track = TSKNewBox(plate, 'FF12161C', tw, trh, nx, ty)
     local fill = Bitmap(track)
     fill:SetSolidColor('FF5FBF6F')
     fill.Width:Set(0)
@@ -1151,17 +1151,17 @@ local function CreatePlate(parent, x, y, w, h, data, fs)
 
     -- queue ordinal square (MNB style): visible badge in top-right corner
     local qsz = math.max(12, math.floor(w * 0.11))
-    local qs = NewBox(plate, 'FF2C4A66', qsz, qsz, w - qsz - pad, pad)
-    local qt = NewText(qs, '', math.max(8, fs.cost - 1), 'FFE8F4FF')
+    local qs = TSKNewBox(plate, 'FF2C4A66', qsz, qsz, w - qsz - pad, pad)
+    local qt = TSKNewText(qs, '', math.max(8, fs.cost - 1), 'FFE8F4FF')
     if qt then LayoutHelpers.AtCenterIn(qt, qs, 0, 0) end
 
     -- golden outline for the special MK501 plates
     if data.gold then
         local g = math.max(1, math.floor(w * 0.008))
-        NewBox(plate, 'FFC9A86A', w, g, 0, 0)
-        NewBox(plate, 'FFC9A86A', w, g, 0, h - g)
-        NewBox(plate, 'FFC9A86A', g, h, 0, 0)
-        NewBox(plate, 'FFC9A86A', g, h, w - g, 0)
+        TSKNewBox(plate, 'FFC9A86A', w, g, 0, 0)
+        TSKNewBox(plate, 'FFC9A86A', w, g, 0, h - g)
+        TSKNewBox(plate, 'FFC9A86A', g, h, 0, 0)
+        TSKNewBox(plate, 'FFC9A86A', g, h, w - g, 0)
     end
 
     -- No extra faction edge here: user requested removing the blue line.
@@ -1227,10 +1227,10 @@ local function CreatePlate(parent, x, y, w, h, data, fs)
                 if not fa or fa <= 0 then return end
                 if not bLoggedClick then
                     bLoggedClick = true
-                    LogOnce('plate click key=' .. tostring(event.KeyCode) .. ' id=' .. fullid)
+                    TSKLogOnce('plate click key=' .. tostring(event.KeyCode) .. ' id=' .. fullid)
                 end
                 if not SimCallback then
-                    LogOnce('SimCallback global missing in UI env -- order NOT sent')
+                    TSKLogOnce('SimCallback global missing in UI env -- order NOT sent')
                     return
                 end
                 --engine mouse codes (see engine UI sources: the pair used
@@ -1241,7 +1241,7 @@ local function CreatePlate(parent, x, y, w, h, data, fs)
                     Shadow.queue[fullid] = nil
                     Shadow.pending[fullid] = nil
                     SimCallback({Func = 'TSKResearchCancel', Args = {army = fa, id = fullid}}, false)
-                    LogOnce('cancel order sent to sim: ' .. fullid)
+                    TSKLogOnce('cancel order sent to sim: ' .. fullid)
                     pcall(UpdateState)
                 elseif event.KeyCode == 1 then
                     -- Optimistic UI: show queue number immediately, keep until sim snapshot confirms.
@@ -1254,7 +1254,7 @@ local function CreatePlate(parent, x, y, w, h, data, fs)
                         Shadow.pending[fullid] = CurrentTime()
                     end
                     SimCallback({Func = 'TSKResearchEnqueue', Args = {army = fa, id = fullid}}, false)
-                    LogOnce('enqueue order sent to sim: ' .. fullid)
+                    TSKLogOnce('enqueue order sent to sim: ' .. fullid)
                     pcall(UpdateState)
                 end
             end)
@@ -1364,7 +1364,7 @@ local function BuildContent()
     badge.Height:Set(bsz)
     LayoutHelpers.AtLeftTopIn(badge, Content, CX, TOP)
     local names = { sar = 'Эоны', ser = 'ОФЗ', srr = 'Кибраны', ssr = 'Серафимы' }
-    local ft = NewText(Content, 'Фракция: ' .. names[ownP],
+    local ft = TSKNewText(Content, 'Фракция: ' .. names[ownP],
         math.max(11, math.floor(18 * kf)), 'FFE8F4FF')
     if ft then LayoutHelpers.AtLeftTopIn(ft, Content, CX + bw + 8, TOP + math.floor(TABH * 0.12)) end
 
@@ -1374,9 +1374,9 @@ local function BuildContent()
     -- defaultunits.lua hook). Rebuilt with the content on every resize.
     local cbw = math.max(90, math.floor(175 * kf))
     local cbBase = 'FF3A2626'
-    local cbtn = NewBox(Content, cbBase, cbw, TABH, cw - CX - cbw, TOP)
+    local cbtn = TSKNewBox(Content, cbBase, cbw, TABH, cw - CX - cbw, TOP)
     if cbtn then
-        local ctt = NewText(cbtn, 'Отменить очередь', math.max(6, math.floor(9 * kf)), 'FFF0C0C0')
+        local ctt = TSKNewText(cbtn, 'Отменить очередь', math.max(6, math.floor(9 * kf)), 'FFF0C0C0')
         if ctt then LayoutHelpers.AtCenterIn(ctt, cbtn, 0, 0) end
         cbtn.HandleEvent = function(self, event)
             if event.Type == 'MouseEnter' then
@@ -1402,7 +1402,7 @@ local function BuildContent()
                         --faction tab goes; other tabs keep waiting
                         local pfx = ActivePrefix()
                         SimCallback({Func = 'TSKResearchCancelAll', Args = {army = fa, prefix = pfx}}, false)
-                        LogOnce('cancel-all order sent to sim (tab ' .. tostring(pfx) .. ')')
+                        TSKLogOnce('cancel-all order sent to sim (tab ' .. tostring(pfx) .. ')')
                     end
                 end)
                 return true
@@ -1427,9 +1427,9 @@ local function BuildContent()
         local md = ModeOrder[mi]
         local active = (sMode == md)
         local mbw = math.min(math.max(120, math.floor(200 * kf)), maxMainW)
-        local mb = NewBox(Content, active and 'FF2C4A66' or 'FF1A222C', mbw, TABH, mx, mainTabY)
+        local mb = TSKNewBox(Content, active and 'FF2C4A66' or 'FF1A222C', mbw, TABH, mx, mainTabY)
         if mb then
-            local mt = NewText(mb, ModeNames[md], math.max(10, math.floor(19 * kf)),
+            local mt = TSKNewText(mb, ModeNames[md], math.max(10, math.floor(19 * kf)),
                 active and 'FFE8F4FF' or 'FF8A97A6')
             if mt then LayoutHelpers.AtCenterIn(mt, mb, 0, 0) end
             local picked = md
@@ -1452,9 +1452,9 @@ local function BuildContent()
     for ti = 1, table.getn(TierNames) do
         local active = (sTier == TierAt[ti])
         local tbw = math.min(math.max(96, math.floor(160 * kf)), maxTierW)
-        local tb = NewBox(Content, active and 'FF2C4A66' or 'FF1A222C', tbw, TABH, tx, tierTabY)
+        local tb = TSKNewBox(Content, active and 'FF2C4A66' or 'FF1A222C', tbw, TABH, tx, tierTabY)
         if tb then
-            local tt = NewText(tb, TierNames[ti], math.max(10, math.floor(19 * kf)),
+            local tt = TSKNewText(tb, TierNames[ti], math.max(10, math.floor(19 * kf)),
                 active and 'FFE8F4FF' or 'FF8A97A6')
             if tt then LayoutHelpers.AtCenterIn(tt, tb, 0, 0) end
             local picked = TierAt[ti]
@@ -1495,7 +1495,7 @@ local function BuildContent()
         h2 = math.max(28, math.floor((availH - labelH - (rowsNeeded - 1) * ugap) / rowsNeeded))
     end
     for m = 0, 4 do
-        local gt = NewText(Content, genNames[m + 1], math.max(7, math.floor(10 * kf)), 'FF5B6572')
+        local gt = TSKNewText(Content, genNames[m + 1], math.max(7, math.floor(10 * kf)), 'FF5B6572')
         if gt then
             LayoutHelpers.AtLeftTopIn(gt, Content,
                 CX + m * (w2 + ugap), CY)
@@ -1510,7 +1510,7 @@ local function BuildContent()
             for m = 0, 4 do
                 local x = CX + m * (w2 + ugap)
                 local y = CY + labelH + (row - 1) * (h2 + ugap)
-                local suffix = tostring(m + 1) .. Pad2(ln.n) .. '00'
+                local suffix = tostring(m + 1) .. TSKPad2(ln.n) .. '00'
                 local uid = 'tsk' .. prefix .. '9' .. suffix
                 local cm, ce = UpgradeCost(uid, ln.c[m + 1])
                         local lname = ln.ru
@@ -1579,13 +1579,13 @@ local function BuildContent()
         local function UX(c) return ux0 + (c - 1) * (uw + gapx0) end
         local function UY(r) return uy0 + (r - 1) * (uh + gapy0) end
 
-        local ct = NewText(Content, ModeNames[sMode] .. ' · ' .. (TierLabel[sTier] or TierNames[sTier]) ..
+        local ct = TSKNewText(Content, ModeNames[sMode] .. ' · ' .. (TierLabel[sTier] or TierNames[sTier]) ..
             ' · ' .. tostring(n) .. ' ед.',
             math.max(8, math.floor(12 * kf)), 'FF8A97A6')
         if ct then LayoutHelpers.AtRightTopIn(ct, Content, CX + 4, tierTabY + 6) end
 
         if n == 0 then
-            local et = NewText(Content, 'Нет исследований для этой вкладки',
+            local et = TSKNewText(Content, 'Нет исследований для этой вкладки',
                 math.max(8, math.floor(12 * kf)), 'FF8A97A6')
             if et then LayoutHelpers.AtLeftTopIn(et, Content, CX, CY + 30) end
         end
@@ -1595,7 +1595,7 @@ local function BuildContent()
             local item = list[k]
             -- 15.12 (user): русское имя из локализации мода вместо английского
             -- UnitName из блюпринта.
-            local rname = LocalizedName(UnitIdOfResearchId(item.id), item.name or item.id)
+            local rname = TSKRuName(TSKUnitIdOfResearchId(item.id), item.name or item.id)
             local col = math.mod(slot - 1, cols) + 1
             local row = math.floor((slot - 1) / cols) + 1
             local x, y = UX(col), UY(row)
@@ -1620,7 +1620,7 @@ local function BuildContent()
             end
             CreatePlate(Content, x, y, uw, uh, {
                 kind = 'unit',
-                name = Trunc(rname, 32),
+                name = TSKTrunc(rname, 32),
                 desc = (TierLabel[sTier] or TierNames[sTier]) .. ' · ' .. (item.cat == 'command' and 'апгрейд командира' or string.lower(item.id)),
                 cost = tostring(item.costM or 0) .. 'м ' .. tostring(item.costE or 0) .. 'э',
                 suffix = item.id,
@@ -1738,7 +1738,7 @@ local function BuildWindow()
 
     BuildContent()
     Win:Hide()
-    LogOnce('shell built (engine Window class): design ' .. math.floor(baseW) .. 'x' .. math.floor(baseH))
+    TSKLogOnce('shell built (engine Window class): design ' .. math.floor(baseW) .. 'x' .. math.floor(baseH))
 end
 
 -- ===== live state (sim -> UI) =====
@@ -1748,9 +1748,12 @@ end
 -- frame per second when the lab tick rewrote it. (Shadow itself is declared
 -- in the module-state block above -- plate handlers read it too.)
 
-local function UpdateState()
-    -- The catalogue is published once at game start, possibly while the window
-    -- is hidden: read it BEFORE the hidden-window early return.
+-- FA Lua 5.0 allows only 32 upvalues per function. UpdateState grew past that
+-- after the 15.12 additions and the whole module failed to compile (log
+-- game_508087: "too many upvalues (limit=32)" -> compact panel + window gone).
+-- Split into three helpers, each with its own small upvalue budget.
+
+local function UpdateCatalog()
     local okC, errC = pcall(function()
         local cat = Sync.TSKResearchCatalog
         if cat and cat.list and (cat.t or 0) > (Catalog.t or 0) then
@@ -1776,6 +1779,9 @@ local function UpdateState()
         bLoggedDlvErr = true
         LOG('TSK research window: catalogue read error: ' .. tostring(errC))
     end
+end
+
+local function UpdateDelivery()
     local delivered = nil
     local stamp = nil
     local okD, errD = pcall(function()
@@ -1797,9 +1803,9 @@ local function UpdateState()
     if delivered and stamp and stamp > Shadow.t then
         Shadow.t = stamp
         Shadow.recvAt = CurrentTime()
-        local function NormMap(src)
+        local function NormMap(src2)
             local t = {}
-            if src then for k, v in pairs(src) do t[string.lower(tostring(k))] = v end end
+            if src2 then for k, v in pairs(src2) do t[string.lower(tostring(k))] = v end end
             return t
         end
         Shadow.done = NormMap(delivered.done)
@@ -1849,9 +1855,9 @@ local function UpdateState()
             local m = table.getn(dq)
             while i <= m do
                 local sId = string.lower(tostring(dq[i] or ''))
-                local p = ResearchFactionOfId(sId)
-                tCnt[p] = (tCnt[p] or 0) + 1
-                simQueue[sId] = tCnt[p]
+                local pp = ResearchFactionOfId(sId)
+                tCnt[pp] = (tCnt[pp] or 0) + 1
+                simQueue[sId] = tCnt[pp]
                 i = i + 1
             end
         end
@@ -1885,9 +1891,64 @@ local function UpdateState()
 
         if not bLoggedNoSync then
             bLoggedNoSync = true
-            LogOnce('first sim sync delivered at stamp ' .. tostring(stamp))
+            TSKLogOnce('first sim sync delivered at stamp ' .. tostring(stamp))
         end
     end
+end
+
+local function UpdatePlates()
+    local prefix = ActivePrefix()
+    -- No pagination for unit tabs; iPage is kept for compat but unused.
+    for suffix, entry in Plates do
+        local id = string.lower(entry.fullid or (prefix .. '9' .. suffix))
+        local isDone = false
+        local frac = 0
+        if Shadow.done[id] then isDone = true end
+        if Shadow.live[id] then
+            frac = Shadow.live[id]
+        elseif Shadow.progress and Shadow.progress[id] then
+            local pr = Shadow.progress[id]
+            local c = CostById[id] or {m = 0, e = 0}
+            local fm = (c.m or 0) > 0 and ((tonumber(pr.m) or 0) / c.m) or 1
+            local fe = (c.e or 0) > 0 and ((tonumber(pr.e) or 0) / c.e) or 1
+            frac = math.min(fm, fe)
+            if frac < 0 then frac = 0 elseif frac > 1 then frac = 1 end
+        end
+        local activeId = string.lower(tostring(Shadow.active or ''))
+        if id == activeId and not isDone then
+            local elapsed = math.max(0, CurrentTime() - (tonumber(Shadow.recvAt) or 0))
+            frac = math.max(frac, math.min(0.98, frac + elapsed * 0.20))
+        end
+        if entry.ownerBar and activeId ~= '' and id == activeId then
+            pcall(function() entry.ownerBar:SetSolidColor('FFC9A86A') end)
+        end
+        if isDone then
+            entry.overlay:Show()
+            entry.fill.Width:Set(entry.trackW)
+        else
+            entry.overlay:Hide()
+            entry.fill.Width:Set(math.floor(entry.trackW * frac))
+        end
+        --queue ordinal square (stage 2): ALWAYS visible -- empty box = not
+        --in queue, number = position. Hiding it when idle made the whole
+        --queue feature invisible whenever an order failed to land.
+        local ord = Shadow.queue[id]
+        pcall(function()
+            entry.qs:Show()
+            if entry.qt then
+                if ord and not isDone then
+                    entry.qt:SetText(tostring(ord))
+                else
+                    entry.qt:SetText('')
+                end
+            end
+        end)
+    end
+end
+
+local function UpdateState()
+    UpdateCatalog()
+    UpdateDelivery()
     -- The compact panel is attached after vanilla orders are created; retry on
     -- every beat until that control cluster exists (replays may never have it).
     if not Bar.panel or not Bar.ordersBg then AttachPanel() end
@@ -1918,55 +1979,7 @@ local function UpdateState()
         bTabsDirty = false
         BuildContent()
     end
-    local prefix = ActivePrefix()
-
-    -- No pagination for unit tabs; iPage is kept for compat but unused.
-    for suffix, entry in Plates do
-        local id = string.lower(entry.fullid or (prefix .. '9' .. suffix))
-        local isDone = false
-        local frac = 0
-        if Shadow.done[id] then isDone = true end
-        if Shadow.live[id] then
-            frac = Shadow.live[id]
-        elseif Shadow.progress and Shadow.progress[id] then
-            local pr = Shadow.progress[id]
-            local c = CostById[id] or {m = 0, e = 0}
-            local fm = (c.m or 0) > 0 and ((tonumber(pr.m) or 0) / c.m) or 1
-            local fe = (c.e or 0) > 0 and ((tonumber(pr.e) or 0) / c.e) or 1
-            frac = math.min(fm, fe)
-            if frac < 0 then frac = 0 elseif frac > 1 then frac = 1 end
-        end
-        local activeId = string.lower(tostring(Shadow.active or ''))
-        if id == activeId and not isDone then
-            local elapsed = math.max(0, CurrentTime() - (tonumber(Shadow.recvAt) or 0))
-            frac = math.max(frac, math.min(0.98, frac + elapsed * 0.20))
-        end
-        local activeId = string.lower(tostring(Shadow.active or ''))
-        if entry.ownerBar and activeId ~= '' and id == activeId then
-            pcall(function() entry.ownerBar:SetSolidColor('FFC9A86A') end)
-        end
-        if isDone then
-            entry.overlay:Show()
-            entry.fill.Width:Set(entry.trackW)
-        else
-            entry.overlay:Hide()
-            entry.fill.Width:Set(math.floor(entry.trackW * frac))
-        end
-        --queue ordinal square (stage 2): ALWAYS visible -- empty box = not
-        --in queue, number = position. Hiding it when idle made the whole
-        --queue feature invisible whenever an order failed to land.
-        local ord = Shadow.queue[id]
-        pcall(function()
-            entry.qs:Show()
-            if entry.qt then
-                if ord and not isDone then
-                    entry.qt:SetText(tostring(ord))
-                else
-                    entry.qt:SetText('')
-                end
-            end
-        end)
-    end
+    UpdatePlates()
 end
 
 -- The compact left panel's "Все технологии" button opens this full tree.
@@ -2004,7 +2017,7 @@ function Install()
         import('/lua/ui/game/gamemain.lua').AddBeatFunction(OnBeat, true)
     end)
     if ok then
-        LogOnce('installed v12 (compact left research panel under orders, own faction only)')
+        TSKLogOnce('installed v12 (compact left research panel under orders, own faction only)')
     else
         LOG('TSK research window Install failed: ' .. tostring(err))
     end
