@@ -676,6 +676,14 @@ local function TSKCatalogClass(bp, id)
     if sid == 'uel0401' or (TSKCatHas(cats, 'MOBILE') and TSKCatHas(cats, 'FACTORY') and TSKCatHas(cats, 'LAND')) then
         return 'land'
     end
+    -- Мобильные (MOBILE) не бывают постройками: спутник-разведчик Vaxis
+    -- (TSKUAT305: MOBILE AIR SORTINTEL) должен попадать во вкладку «Воздух»,
+    -- а не в «Постройки» из-за SORTINTEL.
+    if TSKCatHas(cats, 'MOBILE') then
+        if TSKCatHas(cats, 'NAVAL') then return 'fleet' end
+        if TSKCatHas(cats, 'AIR') then return 'air' end
+        return 'land'
+    end
     -- STRUCTURE first (12.12): ENGINEERSTATION buildings (Mass Pump 3E,
     -- Bessemer Reactor, ...) carry ENGINEER but are buildings, not command
     -- units -- the extractor/generator/fabricator improvements must not
@@ -691,6 +699,9 @@ local function TSKCatalogClass(bp, id)
     if TSKCatHas(cats, 'AIR') then return 'air' end
     -- Командные = только ACU/SACU и инженеры. Транспорты и амфибии — обычные
     -- наземные/воздушные юниты, а неCommand tab (Percival xel0305 — T3 land).
+    -- 20.12 (user): сапёры/полевые инженеры (FIELDENGINEER) — наземные юниты,
+    -- вкладка «Специальное» удалена, они теперь в «Земле», а не в «Командных».
+    if TSKCatHas(cats, 'FIELDENGINEER') then return 'land' end
     if TSKCatHas(cats, 'COMMAND') or TSKCatHas(cats, 'COMMANDER')
        or TSKCatHas(cats, 'ENGINEER') then
         return 'command'

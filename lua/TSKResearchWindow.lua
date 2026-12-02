@@ -563,11 +563,10 @@ local bTabsDirty = false
 -- RU faction names (user 08.11): UEF = ОФЗ («Объединённая фракция Земли»),
 -- Aeon = Эоны, Cybran = Кибраны, Seraphim = Серафимы (the old 'ОНЗ' label
 -- was unreadable)
-local ModeOrder = {'buildings', 'fleet', 'land', 'air', 'command', 'upgrades', 'special'}
+local ModeOrder = {'buildings', 'fleet', 'land', 'air', 'command', 'upgrades'}
 local ModeNames = {
     buildings = 'Постройки', fleet = 'Флот', land = 'Земля',
     air = 'Воздух', command = 'Командные', upgrades = 'Апгрейды',
-    special = 'Специальное',
 }
 -- Пять подвкладок: T1/T2/T3/T4/Эксп. (порядок 12.12: T4 перед экспериментальными).
 -- Внутренние tier-значения остались прежними: 4 = экспериментальные, 5 = T4,
@@ -593,9 +592,6 @@ end
 local function UnitMatches(item, prefix)
     if not item or item.faction ~= prefix then return false end
     local tier = tonumber(item.tier) or 1
-    if sMode == 'special' then
-        return item.special == true and tier == sTier
-    end
     local cat = item.cat or 'land'
     return cat == sMode and tier == sTier
 end
@@ -1417,7 +1413,7 @@ local function BuildContent()
     -- The full window used to duplicate them (user 27.11), so no controls are
     -- created here; Rate.m/Rate.e stay shared through the compact panel.
 
-    -- Seven main tabs (including special sapper/naval engineers), then a
+    -- Six main tabs, then a
     -- second row with five tier sub-tabs. The defer keeps rebuilds out of the
     -- clicked control's own event handler.
     local mainTabY = TOP + TABH + TABGAP
