@@ -230,7 +230,33 @@ local bLoggedNoSync = false
 --shadow copy of the last delivered sim snapshot (see the sync section below);
 --declared here because plate click handlers read it
 local Shadow = {t = -1, done = {}, live = {}, queue = {}, progress = {}, active = false,
-    faction = false, drain = {m = 0, e = 0}, recvAt = 0, pending = {}}
+    faction = false, drain = {m = 0, e = 0}, recvAt = 0, pending = {},
+    disp = {}, dispAt = {}}
+
+-- Ratchet for the visible progress (20.12 user: the bar jumped back and
+-- forth). The sim value is monotonic within one research, but every fresh
+-- sync resets recvAt, so the old 'elapsed * rate' extrapolation collapsed
+-- back to the sim value and climbed again -- a sawtooth. We keep the shown
+-- fraction monotonic instead: it never drops below the last shown value,
+-- drifts only slightly ahead of the sim value (+8% cap), and resets when the
+-- research restarts from zero or completes.
+local function TSKRatchetFrac(sid, base, isActive, isDone)
+    if isDone then
+        Shadow.disp[sid] = nil
+        return 1
+    end
+    base = math.max(0, math.min(1, tonumber(base) or 0))
+    local now = CurrentTime()
+    local prev = tonumber(Shadow.disp[sid]) or 0
+    if base <= 0 and prev > 0 then prev = 0 end
+    local lastT = tonumber(Shadow.dispAt[sid]) or now
+    local dt = math.max(0, math.min(1, now - lastT))
+    local cap = math.min(0.98, base + 0.08)
+    local shown = math.min(cap, math.max(base, prev) + dt * 0.05)
+    Shadow.disp[sid] = shown
+    Shadow.dispAt[sid] = now
+    return shown
+end
 local bLoggedClick = false
 local bLoggedDlvErr = false
 -- Shared with the construction UI hook: upgrade buttons stay hidden until the
@@ -283,12 +309,8 @@ local function HBarFraction(id)
         f = math.min(fm, fe)
     end
     local activeId = string.lower(tostring(Shadow.active or ''))
-    if sid == activeId and not (Shadow.done and Shadow.done[sid]) then
-        local elapsed = math.max(0, CurrentTime() - (tonumber(Shadow.recvAt) or 0))
-        f = math.max(f, math.min(0.98, f + elapsed * 0.20))
-    end
-    if f < 0 then f = 0 elseif f > 1 then f = 1 end
-    return f
+    local isDone = Shadow.done and Shadow.done[sid]
+    return TSKRatchetFrac(sid, f, sid == activeId, isDone)
 end
 
 local function SendResearchRates()
@@ -1914,10 +1936,7 @@ local function UpdatePlates()
             if frac < 0 then frac = 0 elseif frac > 1 then frac = 1 end
         end
         local activeId = string.lower(tostring(Shadow.active or ''))
-        if id == activeId and not isDone then
-            local elapsed = math.max(0, CurrentTime() - (tonumber(Shadow.recvAt) or 0))
-            frac = math.max(frac, math.min(0.98, frac + elapsed * 0.20))
-        end
+        frac = TSKRatchetFrac(id, frac, id == activeId, isDone)
         if entry.ownerBar and activeId ~= '' and id == activeId then
             pcall(function() entry.ownerBar:SetSolidColor('FFC9A86A') end)
         end

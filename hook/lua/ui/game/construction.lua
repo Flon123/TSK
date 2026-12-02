@@ -152,6 +152,20 @@ do
         return false
     end
 
+    -- True when the selection stored by the base file can still be queried.
+    -- game_508205: the base FormatData crashed in EntityCategoryContains with
+    -- a stale/invalid selection object, and every later build-panel refresh
+    -- then ran on the emergency formatter, which had no upgrade arrows -- so
+    -- T2/T3 extractor upgrades disappeared from the build menu.
+    local function TSKSelectionValid()
+        local so = GetUpvalue(OldFormatData, 'sortedOptions')
+            or GetUpvalue(OldOnSelection, 'sortedOptions')
+        local sel = so and so.selection
+        if not sel or table.getn(sel) < 1 or not sel[1] then return false end
+        local okB, bp = pcall(sel[1].GetBlueprint, sel[1])
+        return okB and bp ~= nil
+    end
+
     -- Emergency formatter for the construction tab, used only when the
     -- game's own FormatData is broken (game_508123: the construction.lua
     -- shipped in the game's lua.nx2 calls a nil OldFormatData upvalue, so
@@ -201,6 +215,23 @@ do
         local IsRestricted = false
         pcall(function() IsRestricted = import('/lua/game.lua').IsRestricted end)
 
+        -- Upgrade arrows: the base formatter inserts an arrow before every
+        -- unit that is an upgrade of the selected structure (mex T1 -> T2 ->
+        -- T3, hydro, generators). Without them the emergency formatter hid
+        -- all structure upgrades (game_508205).
+        local isStructure = false
+        pcall(function()
+            local so = GetUpvalue(OldOnSelection, 'sortedOptions')
+            local sel = so and so.selection and so.selection[1]
+            if sel then
+                local bp = sel.GetBlueprint and sel:GetBlueprint() or false
+                isStructure = bp and bp.Categories
+                    and (table.find(bp.Categories, 'STRUCTURE') ~= nil)
+                    and not (table.find(bp.Categories, 'FACTORY')
+                             or table.find(bp.Categories, 'EXTERNALFACTORY')) or false
+            end
+        end)
+
         for _, units in sortedUnits do
             table.sort(units, SortFunc)
             if not table.empty(units) then
@@ -214,6 +245,11 @@ do
                         restrict = okR and resR or false
                     end
                     if not restrict then
+                        local bp = __blueprints[unit]
+                        if isStructure and bp and bp.General
+                           and bp.General.UpgradesFrom and bp.General.UpgradesFrom ~= 'none' then
+                            table.insert(retData, {type = 'arrow'})
+                        end
                         table.insert(retData, {type = 'item', id = unit})
                     end
                 end
@@ -223,7 +259,12 @@ do
     end
 
     function FormatData(unitData, type)
-        local okF, data = pcall(OldFormatData, unitData, type)
+        local okF, data
+        if type == 'construction' and not TSKSelectionValid() then
+            okF, data = false, 'TSK: selection invalid, using emergency formatter'
+        else
+            okF, data = pcall(OldFormatData, unitData, type)
+        end
         if not okF then
             if not bLoggedFormatFail then
                 bLoggedFormatFail = true
@@ -322,6 +363,11 @@ do
         for _, uid in built do
             local bp = bps[uid]
             local cats = bp and bp.Categories or {}
+            -- 20.12 (user): T4/experimental/special tabs must not show units
+            -- that are still research-locked: the unit is only listed once
+            -- its <uid>rnd research is finished.
+            local rid = string.lower(tostring(uid)) .. 'rnd'
+            if not (bps[rid] and not TSKResearchFinished(rid)) then
             if table.find(cats, 'TECH4') then
                 table.insert(t4, uid)
             elseif table.find(cats, 'EXPERIMENTAL') then
@@ -333,6 +379,7 @@ do
             if table.find(cats, 'MINE') or table.find(cats, 'SORTSPECIAL')
                or table.find(cats, 'WALL') or table.find(cats, 'FIELDENGINEER') then
                 table.insert(special, uid)
+            end
             end
         end
         for _, uid in t4 do RemoveFromTabs(so, {'t1', 't2', 't3', 't4'}, uid) end
@@ -383,6 +430,24 @@ do
 
     -- Пустые вкладки прячутся целиком (ванила оставляет их серыми).
     -- После скрытия вкладки перестраиваются, чтобы не оставалось дыр.
+    -- 20.12 (user): когда вкладка строительства закрыта (не нажата ни одна
+    -- из трёх верхних вкладок), иконки построек и юнитов оставались висеть на
+    -- экране. Прячем всю панель, если не активна ни одна вкладка.
+    local function TSKSyncPanelVisibility()
+        local controls = controls
+        if not controls or not controls.constructionGroup then return end
+        local anyChecked = false
+        pcall(function()
+            anyChecked = (controls.constructionTab and controls.constructionTab:IsChecked())
+                or (controls.selectionTab and controls.selectionTab:IsChecked())
+                or (controls.enhancementTab and controls.enhancementTab:IsChecked())
+                or false
+        end)
+        if not anyChecked and not controls.constructionGroup:IsHidden() then
+            controls.constructionGroup:Hide()
+        end
+    end
+
     local function TSKHideEmptyTabs()
         local so = GetUpvalue(OldFormatData, 'sortedOptions')
             or GetUpvalue(OldOnSelection, 'sortedOptions')
@@ -464,10 +529,20 @@ do
             TSKInstallTabs()
             local res = OldCreateTabs(kind)
             pcall(TSKHideEmptyTabs)
+            pcall(TSKSyncPanelVisibility)
             return res
         end
     else
         LOG('TSK construction: CreateTabs not found, TSK build tabs disabled')
+    end
+
+    local OldOnTabCheck = TSKCapture(function() return OnTabCheck end)
+    if OldOnTabCheck then
+        function OnTabCheck(self, checked)
+            local res = OldOnTabCheck(self, checked)
+            pcall(TSKSyncPanelVisibility)
+            return res
+        end
     end
 
     -- The install must not depend on CreateTabs being called through the
@@ -479,6 +554,7 @@ do
             local res = OldOnSelection(a, b, c)
             pcall(TSKPopulateCustomTabs)
             pcall(TSKHideEmptyTabs)
+            pcall(TSKSyncPanelVisibility)
             pcall(TSKScaleTabBar)
             return res
         end
@@ -509,6 +585,7 @@ do
         end)
         pcall(TSKPopulateCustomTabs)
         pcall(TSKHideEmptyTabs)
+        pcall(TSKSyncPanelVisibility)
         pcall(TSKScaleTabBar)
         if not done and not bLoggedHide then
             bLoggedHide = true
