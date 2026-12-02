@@ -476,8 +476,15 @@ do
                 or (controls.enhancementTab and controls.enhancementTab:IsChecked())
                 or false
         end)
-        if not anyChecked and not controls.constructionGroup:IsHidden() then
-            controls.constructionGroup:Hide()
+        if not anyChecked then
+            -- 21.12: при закрытии панели очищаем сетку, иначе «зависшие»
+            -- иконки юнитов остаются от прошлой вкладки строительства.
+            pcall(function()
+                controls.choices:Refresh(FormatData({}, 'construction'))
+            end)
+            if not controls.constructionGroup:IsHidden() then
+                controls.constructionGroup:Hide()
+            end
         end
     end
 
@@ -491,14 +498,23 @@ do
     -- сбрасываем его на реально отмеченную текущую вкладку (или nil).
     local TSKConstructionTabIDs = {t1 = true, t2 = true, t3 = true, t4 = true,
         exp = true, special = true, templates = true}
+    local function TSKCheckedMainTab()
+        local controls = controls
+        if not controls then return nil end
+        local ok, r = pcall(function() return controls.constructionTab:IsChecked() end)
+        if ok and r then return 'construction' end
+        ok, r = pcall(function() return controls.selectionTab:IsChecked() end)
+        if ok and r then return 'selection' end
+        ok, r = pcall(function() return controls.enhancementTab:IsChecked() end)
+        if ok and r then return 'enhancement' end
+        return nil
+    end
+
     local function TSKRepairActiveTab()
         local controls = controls
-        if not controls or not controls.constructionTab then return end
-        local bConstructionView = false
-        pcall(function() bConstructionView = controls.constructionTab:IsChecked() end)
-        if bConstructionView then return end
+        local view = TSKCheckedMainTab()
+        if not view or not controls or not controls.choices then return end
         local active = GetUpvalue(OldOnNestedTabCheck, 'activeTab')
-        if not active or not active.ID or not TSKConstructionTabIDs[active.ID] then return end
         local replacement = nil
         if controls.tabs then
             for _, tab in controls.tabs do
@@ -507,9 +523,48 @@ do
                 if bChecked then replacement = tab break end
             end
         end
+        -- Инвариант ванили: activeTab == единственная отмеченная вложенная
+        -- вкладка (для selection -- nil). Нарушение = устаревший указатель.
+        local bStale = false
+        if view == 'construction' then
+            bStale = not (replacement and active == replacement
+                and replacement.ID and TSKConstructionTabIDs[replacement.ID])
+        elseif view == 'enhancement' then
+            bStale = not (replacement and active == replacement and replacement.ID)
+        else
+            bStale = active ~= nil or replacement ~= nil
+        end
+        if not bStale then return end
         SetUpvalue(OldOnNestedTabCheck, 'activeTab', replacement)
-        LOG('TSK construction: repaired stale activeTab (was ' .. tostring(active.ID)
+        LOG('TSK construction: repaired stale activeTab (was ' .. tostring(active and active.ID)
             .. ', now ' .. tostring(replacement and replacement.ID or 'nil') .. ')')
+        -- Починка указателя не убирает УЖЕ нарисованное: перерисовываем сетку
+        -- правильным содержимым (или очищаем, если рисовать нечего).
+        pcall(function()
+            local so = GetUpvalue(OldFormatData, 'sortedOptions')
+                or GetUpvalue(OldOnSelection, 'sortedOptions')
+            local data = replacement and so and so[replacement.ID] or nil
+            if data and not table.empty(data) then
+                controls.choices:Refresh(FormatData(data, replacement.ID))
+                return
+            end
+            local bRedrawn = false
+            if controls.tabs and so then
+                for _, tab in controls.tabs do
+                    local d = so[tab.ID]
+                    local bHidden = false
+                    pcall(function() bHidden = tab:IsHidden() end)
+                    if d and not table.empty(d) and not bHidden then
+                        tab:SetCheck(true)
+                        bRedrawn = true
+                        break
+                    end
+                end
+            end
+            if not bRedrawn then
+                controls.choices:Refresh(FormatData({}, 'construction'))
+            end
+        end)
     end
 
     local function TSKHideEmptyTabs()

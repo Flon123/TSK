@@ -1355,6 +1355,10 @@ local function BuildContent()
     local CW = 10 + 4 * (PW + GAPX) + PW + 30   -- full tree width in design units
     local CH = CY + ROW0 + 13 * P + PH + 20     -- full tree height in design units
     local s = availW / CW
+    -- 21.12 (user): иконки не должны упираться в правый край окна —
+    -- держим справа воздух ~2 см, крайняя колонка уходит влево.
+    local GRIDPAD = math.max(40, math.floor(76 * kf))
+    s = (availW - GRIDPAD) / CW
     local sH = availH / CH
     if sH < s then s = sH end
     local w = PW * s
@@ -1512,11 +1516,11 @@ local function BuildContent()
         if UpgradeLineTier[ln.n] == sTier then rowsNeeded = rowsNeeded + 1 end
     end
     rowsNeeded = math.max(1, rowsNeeded)
-    local w2 = math.floor((availW - (gcols - 1) * ugap) / gcols)
+    local w2 = math.floor((availW - GRIDPAD - (gcols - 1) * ugap) / gcols)
     local h2 = math.floor((availH - labelH - (rowsNeeded - 1) * ugap) / rowsNeeded)
     w2 = math.max(140, math.min(w2, math.floor(300 * kf)))
-    if gcols * w2 + (gcols - 1) * ugap > availW then
-        w2 = math.max(90, math.floor((availW - (gcols - 1) * ugap) / gcols))
+    if gcols * w2 + (gcols - 1) * ugap > availW - GRIDPAD then
+        w2 = math.max(90, math.floor((availW - GRIDPAD - (gcols - 1) * ugap) / gcols))
     end
     h2 = math.max(40, math.min(h2, math.floor(86 * kf)))
     if rowsNeeded * h2 + (rowsNeeded - 1) * ugap + labelH > availH then
