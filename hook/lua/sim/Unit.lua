@@ -96,6 +96,46 @@ do
             return OldUnit.OnStartBuild(self, unitBeingBuilt, order)
         end,
 
+        -- Сапёры (FIELDENGINEER) — разминирователи: лёгкий поток раз в 2.5 сек
+        -- в простое ищет ближайшую вражескую мину в зоне и реклеймит её.
+        -- Нагрузка минимальна: точечный запрос по категории MINE, только враги.
+        TSKMinesweeperThread = function(self)
+            while not self.Dead do
+                WaitSeconds(2.5)
+                if self.Dead then return end
+                local q = self:GetCommandQueue()
+                if not q or table.getn(q) == 0 then
+                    local best, bestD = nil, 1e9
+                    local pos = self:GetPosition()
+                    local mines = self:GetAIBrain():GetUnitsAroundPoint(
+                        categories.MINE, pos, 15, 'Enemy')
+                    for _, m in pairs(mines) do
+                        if not m.Dead then
+                            local mp = m:GetPosition()
+                            local d = VDist2(pos[1], pos[3], mp[1], mp[3])
+                            if d < bestD then
+                                best = m
+                                bestD = d
+                            end
+                        end
+                    end
+                    if best then
+                        IssueReclaim({self}, best)
+                    end
+                end
+            end
+        end,
+
+        OnStopBeingBuilt = function(self, builder, layer)
+            OldUnit.OnStopBeingBuilt(self, builder, layer)
+            local bp = self:GetBlueprint()
+            local cats = (bp and bp.Categories) or {}
+            if table.find(cats, 'FIELDENGINEER') and not self.TSKMinesweeperForked then
+                self.TSKMinesweeperForked = true
+                self:ForkThread(self.TSKMinesweeperThread)
+            end
+        end,
+
         OnCreate = function(self)
             OldUnit.OnCreate(self)
             local bp = self:GetBlueprint()

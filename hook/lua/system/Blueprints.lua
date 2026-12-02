@@ -665,6 +665,17 @@ function TSKPrepareBrewLANMines(all_bps)
                 if not TSKHas(cats, c) then table.insert(cats, c) end
             end
             bp.Categories = cats
+            -- Сапёры (FIELDENGINEER) — разминирователи: мина их не подрывает,
+            -- они спокойно подходят и реклеймят её как обычный объект.
+            local weapons = bp.Weapon or {}
+            for _, wb in weapons do
+                if type(wb) == 'table' then
+                    local dis = tostring(wb.TargetRestrictDisallow or '')
+                    if not string.find(dis, 'FIELDENGINEER', 1, true) then
+                        wb.TargetRestrictDisallow = dis .. ' FIELDENGINEER'
+                    end
+                end
+            end
         end
         -- Сапёры и морские инженеры получают право строить MINE, обычные
         -- инженеры/командиры — нет.
