@@ -903,7 +903,7 @@ function RNDGenerateBaseResearchItemBlueprint(all_bps, newid, id, bp)
     local econ = bp.Economy or {}
     local sizescale = math.max( ((phys.SkirtSizeX or bp.SizeX or 4) / 2), ((phys.SkirtSizeZ or bp.SizeZ or 4) / 2) )
     local locid = string.lower(newid)
-    local unitname = (bp.General and bp.General.UnitName) or id
+    local unitname = string.gsub((bp.General and bp.General.UnitName) or id, '^%s*<LOC[^>]*>', '')
     all_bps[newid] = {
         BlueprintId = newid,
         ResearchId = id,
