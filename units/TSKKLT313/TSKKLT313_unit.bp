@@ -72,7 +72,7 @@
         Abilities = {
             '<LOC ability_factory>Factory',
         },
-        AnimationOpen = '/mods/TSK/units/TSKKST319/TSKKST319_aopen.sca',
+        AnimationOpen = '/mods/TSK/units/TSKKLT313/TSKKLT313_aopen.sca',
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

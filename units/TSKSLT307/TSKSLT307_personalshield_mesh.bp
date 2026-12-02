@@ -2,10 +2,10 @@
     IconFadeInZoom = 130,
     LODs = {
         {
-            MeshName = '/mods/Antares Unit Pack/units/TSKSLT307/TSKSLT307_lod0.scm',
-            AlbedoName = '/mods/Antares Unit Pack/units/TSKSLT307/TSKSLT307_albedo.dds',
-            NormalsName = '/mods/Antares Unit Pack/units/TSKSLT307/TSKSLT307_normalsTS.dds',
-            SpecularName = '/mods/Antares Unit Pack/units/TSKSLT307/TSKSLT307_specteam.dds',
+            MeshName = '/mods/TSK/units/TSKSLT307/TSKSLT307_lod0.scm',
+            AlbedoName = '/mods/TSK/units/TSKSLT307/TSKSLT307_Albedo.dds',
+            NormalsName = '/mods/TSK/units/TSKSLT307/TSKSLT307_normalsTS.dds',
+            SpecularName = '/mods/TSK/units/TSKSLT307/TSKSLT307_SpecTeam.dds',
             LookupName = '/textures/environment/Falloff_seraphim_lookup.dds',
             SecondaryName = '/effects/entities/PhaseShield/PhaseShieldLookup.dds',
 

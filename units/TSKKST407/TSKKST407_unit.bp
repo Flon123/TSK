@@ -59,9 +59,9 @@ UnitBlueprint {
                 {
                     LODCutoff = 200,
                     ShaderName = 'Insect',
-                    AlbedoName = '/mods/TSK/units/TSKULT124/TSKULT124_albedo.dds',
-                    NormalsName = '/mods/TSK/units/TSKULT124/TSKULT124_normalsts.dds',
-                    SpecularName = '/mods/TSK/units/TSKULT124/TSKULT124_specteam.dds',
+                    AlbedoName = '/mods/TSK/units/TSKKNT207/TSKKNT207_Albedo.dds',
+                    NormalsName = '/mods/TSK/units/TSKKNT207/TSKKNT207_normalsTS.dds',
+                    SpecularName = '/mods/TSK/units/TSKKNT207/TSKKNT207_SpecTeam.dds',
                 },
             },
         },

@@ -1,4 +1,4 @@
-UnitBlueprint {
+﻿UnitBlueprint {
     AI = {
         TargetBones = {
 			'TSKKNT110',
@@ -94,7 +94,7 @@ UnitBlueprint {
                 Weight = 100,
             },
 			{
-                Animation = '/mods/TSK/units/TSKKNT110/urs01002_asink.sca',
+                Animation = '/units/urs01002/urs01002_asink.sca',
                 AnimationRateMax = 0.8,
                 AnimationRateMin = 0.5,
                 Weight = 100,

@@ -139,12 +139,11 @@
     Description = 'Land Hunter',
     Display = {
 		AnimationsFly = {
-            Idle = '/mods/TSK/units/TSKKAT123/TSKKAT123_Aidle.sca',
-			WalkEnd = '/mods/v/units/TSKKAT123/TSKKAT123_AWings.sca',
-			TotalFly = {Animation = '/mods/TSK/units/TSKKAT123/TSKKAT123_AWings.sca', Rate = 2.0},
+            Idle = '/mods/TSK/units/TSKKAT304/TSKKAT304_Aidle.sca',
+			TotalFly = {Animation = '/mods/TSK/units/TSKKAT304/TSKKAT304_AWings.sca', Rate = 2.0},
         },
-		AnimationLand = '/mods/TSK/units/Cybran/Air/TSKKAT123/TSKKAT123_Aland.sca',
-        AnimationTakeOff = '/mods/TSK/units/TSKKAT123/TSKKAT123_Atakeoff.sca',
+        AnimationLand = '/mods/TSK/units/TSKKAT304/TSKKAT304_Aland.sca',
+        AnimationTakeOff = '/mods/TSK/units/TSKKAT304/TSKKAT304_Atakeoff.sca',
         LayerChangeEffects = {
             AirLand = {
                 Effects = {
@@ -344,7 +343,7 @@
             Turreted = true,
             WeaponCategory = 'Direct Fire Experimental',
             WeaponRepackTimeout = 1,
-            WeaponUnpackAnimation = '/mods/TSK/units/TSKKAT123/TSKKAT123_Action.sca',
+            WeaponUnpackAnimation = '/mods/TSK/units/TSKKAT304/TSKKAT304_Action.sca',
             WeaponUnpackAnimationRate = 1,
             WeaponUnpackLocksMotion = false,
             WeaponUnpacks = true,

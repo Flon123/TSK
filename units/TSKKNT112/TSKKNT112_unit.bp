@@ -82,19 +82,19 @@
         },
         AnimationDeath = {
             {
-                Animation = '/mods/expcruiser/units/TSKKNT112/TSKKNT112_asink.sca',
+                Animation = '/mods/TSK/units/TSKKNT112/TSKKNT112_Asink.sca',
                 AnimationRateMax = 1.2,
                 AnimationRateMin = 0.8,
                 Weight = 100,
             },
             {
-                Animation = '/mods/expcruiser/units/TSKKNT112/TSKKNT112_asink02.sca',
+                Animation = '/mods/TSK/units/TSKKNT112/TSKKNT112_Asink02.sca',
                 AnimationRateMax = 1.2,
                 AnimationRateMin = 0.8,
                 Weight = 100,
             },
             {
-                Animation = '/mods/expcruiser/units/TSKKNT112/TSKKNT112_asink03.sca',
+                Animation = '/mods/TSK/units/TSKKNT112/TSKKNT112_Asink03.sca',
                 AnimationRateMax = 1.2,
                 AnimationRateMin = 0.8,
                 Weight = 100,

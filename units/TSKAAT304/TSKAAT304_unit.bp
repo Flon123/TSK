@@ -169,10 +169,10 @@
             '<LOC ability_repairs>Repairs',
             '<LOC ability_aa>Anti-Air',
         },
-        AnimationIdle = '/mods/TSK/units/TSKAST329/TSKAST329_flap.sca',
+        AnimationIdle = '/mods/TSK/units/TSKAAT304/TSKAAT304_flap.sca',
         AnimationDeath = {
             {
-                Animation = '/mods/TSK/units/TSKAST329/TSKAST329_Death.sca',
+                Animation = '/mods/TSK/units/TSKAAT304/TSKAAT304_Death.sca',
                 AnimationRateMax = 0.5,
                 AnimationRateMin = 0.3,
                 Weight = 100,

@@ -106,16 +106,21 @@
         'TRANSPORTBUILTBYTIER3FACTORY',
         'VISIBLETORECON',
         'RECLAIMABLE',
-        'TRANSPORTFOCUS',
+        'TRANSPORTFOCUS',
+
+
         'OVERLAYCOUNTERINTEL',
         'CANNOTUSEAIRSTAGING',
     },
     CollisionOffsetY = -0.4,
     Defense = {
         AirThreatLevel = 24,
-        ArmorType = 'Light',
+        ArmorType = 'Light',
+
         Health = 5000,
-        MaxHealth = 5000,
+        MaxHealth = 5000,
+
+
         SurfaceThreatLevel = 60,
     },
     Description = '<LOC sair0306>Heavy Air Transport',
@@ -128,7 +133,7 @@
         },
         AnimationIdle = '/units/ura0104/ura0104_Aidle.sca',
         AnimationLand = '/units/ura0104/ura0104_Aland.sca',
-        AnimationOpen = '/mods/TSK/units/tskkst331/tskkst331_Aopen.sca',
+        AnimationOpen = '/mods/TSK/units/TSKKAT312/TSKKAT312_Aopen.sca',
         AnimationTakeOff = '/units/ura0104/ura0104_Atakeoff.sca',
         ForcedBuildSpin = 90,
         LayerChangeEffects = {

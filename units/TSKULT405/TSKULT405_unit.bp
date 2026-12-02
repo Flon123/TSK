@@ -90,8 +90,8 @@
         },
         Tarmacs = {
             {
-                Albedo = '/mods/TSK/env/common/decals/Tarmacs/Tar18x_01_albedo.dds',
-                Normal = '/mods/TSK/env/common/decals/Tarmacs/Tar18x_01_normals.dds',
+                Albedo = 'Tarmacs/Tar12x_01_albedo',
+                Normal = 'Tarmacs/Tar12x_01_normals',
                 Length = 25.6, Width = 25.6, FadeOut = 150,
                 Orientations = {0, 90, 180, 270},
                 RemoveWhenDead = false,
@@ -399,7 +399,8 @@
     LifeBarHeight = 0.075,
     LifeBarOffset = 7,
     LifeBarSize = 15,
-    Physics = {
+    Physics = {
+
         FlattenSkirt = true,
         MeshExtentsX = 15,
         MeshExtentsY = 7,

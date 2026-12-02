@@ -1,4 +1,4 @@
-UnitBlueprint {
+﻿UnitBlueprint {
     AI = {
         GuardReturnRadius = 60,
         GuardScanRadius = 45,
@@ -113,7 +113,7 @@ UnitBlueprint {
     StrategicIconName = 'icon_fighter1_antiair',
     StrategicIconSortPriority = 75,
     Display = {
-        Icon = '/textures/ui/common/icons/units/TSKKAT123_icon.dds',
+        Icon = 'TSKKAT123',
         Mesh = {
             IconFadeInZoom = 130,
             LODs = {

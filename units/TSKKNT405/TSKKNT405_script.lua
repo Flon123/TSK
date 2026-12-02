@@ -32,7 +32,7 @@ tskknt405 = Class(CSubUnit) {
     OnCreate = function(self)
         CSubUnit.OnCreate(self)
         self.OpenAnimManips = {}
-        self.OpenAnimManips[1] = CreateAnimator(self):PlayAnim('/mods/TSK/units/TSKULEX14/TSKULEX14_aopen.sca'):SetRate(-1)
+        self.OpenAnimManips[1] = CreateAnimator(self):PlayAnim('/mods/TSK/units/TSKKNT405/TSKKNT405_Aopen.sca'):SetRate(-1)
         for i = 2, 6 do
             self.OpenAnimManips[i] = CreateAnimator(self):PlayAnim('/mods/TSK/units/TSKULEX14/TSKULEX14_aopen0' .. i .. '.sca'):SetRate(-1)
         end

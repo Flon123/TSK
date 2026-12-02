@@ -36,14 +36,14 @@ TSKAST320 = Class(AWalkingLandUnit) {
 
     OnFailedTeleport = function(self)
         AWalkingLandUnit.OnFailedTeleport(self)
-        self.TeleAnimManip:PlayAnim('/mods/TSK/units/TSKAST320/TSKAST320_TeleAnim.sca')
+        self.TeleAnimManip:PlayAnim('/mods/TSK/units/TSKALT309/TSKALT309_TeleAnim.sca')
         self.TeleAnimManip:SetAnimationFraction(1)
         self.TeleAnimManip:SetRate(-0.25)
         self.Trash:Add(self.TeleAnimManip)
     end,
 
     PlayTeleportChargeEffects = function(self, location)
-        self.TeleAnimManip:PlayAnim('/mods/TSK/units/TSKAST320/TSKAST320_TeleAnim.sca')
+        self.TeleAnimManip:PlayAnim('/mods/TSK/units/TSKALT309/TSKALT309_TeleAnim.sca')
         self.TeleAnimManip:SetRate(0.25)
         self.Trash:Add(self.TeleAnimManip)
         AWalkingLandUnit.PlayTeleportChargeEffects(self, location)
@@ -51,7 +51,7 @@ TSKAST320 = Class(AWalkingLandUnit) {
 
     PlayTeleportInEffects = function(self)
         AWalkingLandUnit.PlayTeleportInEffects(self)
-        self.TeleAnimManip:PlayAnim('/mods/TSK/units/TSKAST320/TSKAST320_TeleAnim.sca')
+        self.TeleAnimManip:PlayAnim('/mods/TSK/units/TSKALT309/TSKALT309_TeleAnim.sca')
         self.TeleAnimManip:SetAnimationFraction(1)
         self.TeleAnimManip:SetRate(-0.25)
         self.Trash:Add(self.TeleAnimManip)

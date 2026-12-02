@@ -61,7 +61,7 @@
         RegenRate = 5,
         Shield = {
             ImpactEffects = 'SeraphimShieldHit01',
-            OwnerShieldMesh = '/mods/BreLAN/units/TSKSLT307/TSKSLT307_personalshield_mesh.bp',
+            OwnerShieldMesh = '/mods/TSK/units/TSKSLT307/TSKSLT307_personalshield_mesh.bp',
             RegenAssistMult = 0,
             ShieldEnergyDrainRechargeTime = 0,
             ShieldMaxHealth = 0,
@@ -84,19 +84,19 @@
         },
         AnimationDeath = {
             {
-                Animation = '/mods/BreLAN/units/TSKSLT307/TSKSLT307_ADeath.sca',
+                Animation = '/mods/TSK/units/TSKSLT307/TSKSLT307_aDeath.sca',
                 AnimationRateMax = 1.5,
                 AnimationRateMin = 0.5,
                 Weight = 100,
             },
             {
-                Animation = '/mods/BreLAN/units/TSKSLT307/TSKSLT307_ADeath02.sca',
+                Animation = '/mods/TSK/units/TSKSLT307/TSKSLT307_adeath02.sca',
                 AnimationRateMax = 1.5,
                 AnimationRateMin = 0.5,
                 Weight = 100,
             },
             {
-                Animation = '/mods/BreLAN/units/TSKSLT307/TSKSLT307_ADeath03.sca',
+                Animation = '/mods/TSK/units/TSKSLT307/TSKSLT307_adeath03.sca',
                 AnimationRateMax = 1.5,
                 AnimationRateMin = 0.5,
                 Weight = 100,
@@ -154,13 +154,13 @@
         SpawnRandomRotation = false,
         TransportAnimation = {
             {
-                Animation = '/mods/BreLAN/units/TSKSLT307/TSKSLT307_afold.sca',
+                Animation = '/mods/TSK/units/TSKSLT307/TSKSLT307_afold.sca',
                 Weight = 100,
             },
         },
         TransportDropAnimation = {
             {
-                Animation = '/mods/BreLAN/units/TSKSLT307/TSKSLT307_aunfold.sca',
+                Animation = '/mods/TSK/units/TSKSLT307/TSKSLT307_aunfold.sca',
                 Weight = 100,
             },
         },

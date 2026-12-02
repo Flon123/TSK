@@ -93,7 +93,6 @@ UnitBlueprint {
         },	
 		AnimationDeath = {
 			{
-				Animation = '/mods/TSK/units/TSKKLT111/TSKKLT111_adeath01.sca',
 				AnimationRateMax = 1.15,
 				AnimationRateMin = 1.05,
 				Weight = 1,

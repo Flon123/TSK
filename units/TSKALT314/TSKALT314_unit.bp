@@ -94,19 +94,19 @@
         },
         AnimationDeath = {
             {
-                Animation = '/mods/TSK/units/tskast323/tskast323_Adeath01.sca',
+                Animation = '/mods/TSK/units/TSKALT314/TSKALT314_adeath01.sca',
                 AnimationRateMax = 3,
                 AnimationRateMin = 2.5,
                 Weight = 100,
             },
             {
-                Animation = '/mods/TSK/units/tskast323/tskast323_Adeath02.sca',
+                Animation = '/mods/TSK/units/TSKALT314/TSKALT314_adeath02.sca',
                 AnimationRateMax = 3,
                 AnimationRateMin = 2.5,
                 Weight = 100,
             },
             {
-                Animation = '/mods/TSK/units/tskast323/tskast323_Adeath03.sca',
+                Animation = '/mods/TSK/units/TSKALT314/TSKALT314_adeath03.sca',
                 AnimationRateMax = 3,
                 AnimationRateMin = 2.5,
                 Weight = 100,

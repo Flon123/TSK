@@ -53,7 +53,8 @@
         ArmorType = 'Normal',
         EconomyThreatLevel = 5,
         Health = 1000,
-        MaxHealth = 1000,
+        MaxHealth = 1000,
+
         Shield = {
             ImpactEffects = 'AeonShieldHit01',
             ImpactMesh = '/effects/entities/ShieldSection01/ShieldSection01_mesh',
@@ -78,13 +79,13 @@
         },
         AnimationDeath = {
             {
-                Animation = '/mods/TSK/units/tskast327/tskast327_Adeath.sca',
+                Animation = '/mods/TSK/units/TSKALT318/TSKALT318_Adeath.sca',
                 AnimationRateMax = 1.6,
                 AnimationRateMin = 1.5,
                 Weight = 100,
             },
         },
-        AnimationOpen = '/mods/TSK/units/TSKAST327/TSKAST327_aopen.sca',
+        AnimationOpen = '/mods/TSK/units/TSKALT318/TSKALT318_Aopen.sca',
         IdleEffects = {
             Land = {
                 Effects = {
@@ -147,10 +148,10 @@
             },
         },
         TransportAnimation = {
-            {Weight = 100, Animation = '/mods/TSK/units/TSKAST327/TSKAST327_Atransportfold.sca'},
+            {Weight = 100, Animation = '/mods/TSK/units/TSKALT318/TSKALT318_Atransportfold.sca'},
         },
         TransportDropAnimation = {
-            {Weight = 100, Animation = '/mods/TSK/units/TSKAST327/TSKAST327_Atransportunfold.sca'},
+            {Weight = 100, Animation = '/mods/TSK/units/TSKALT318/TSKALT318_Atransportunfold.sca'},
         },
         UniformScale = 0.02,
     },
@@ -191,7 +192,8 @@
     LifeBarOffset = 0.3,
     LifeBarSize = 0.8,
     Physics = {
-        BankingSlope = 0.5,
+        BankingSlope = 0.5,
+
         Elevation = 0.25,
         MaxAcceleration = 4,
         MaxBrake = 4,
@@ -200,12 +202,14 @@
         MaxSteerForce = 1000,
         MeshExtentsX = 1,
         MeshExtentsY = 0.65,
-        MeshExtentsZ = 1,
+        MeshExtentsZ = 1,
+
         MotionType = 'RULEUMT_Amphibious',
         RotateBodyWhileMoving = true,
         RotateOnSpot = true,
         RotateOnSpotThreshold = 0.1,
-        TurnFacingRate = 120,
+        TurnFacingRate = 120,
+
         TurnRate = 150,
     },
     SelectionSizeX = 0.55,

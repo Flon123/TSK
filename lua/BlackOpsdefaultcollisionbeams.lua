@@ -383,7 +383,7 @@ JuggLaserCollisionBeam = Class(HawkCollisionBeam) {
     TerrainImpactType = 'LargeBeam02',
     TerrainImpactScale = 0.02,
 
-    FxBeam = {'/mods/TSK/emitters/jugg_laser_beam_01_emit.bp'},
+    FxBeam = {'/mods/TSK/effects/emitters/jugg_laser_beam_01_emit.bp'},
     FxBeamEndPoint = {
         '/effects/emitters/quantum_generator_end_01_emit.bp',
         '/effects/emitters/quantum_generator_end_03_emit.bp',

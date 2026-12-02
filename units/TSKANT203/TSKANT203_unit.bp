@@ -79,15 +79,15 @@
         },
         AnimationDeath = {
             {
-                Animation = '/mods/TSK/units/TSKAST225/TSKAST225_adeath01.sca',
+                Animation = '/mods/TSK/units/TSKANT203/TSKANT203_Adeath01.sca',
                 Weight = 100,
             },
             {
-                Animation = '/mods/TSK/units/TSKAST225/TSKAST225_adeath02.sca',
+                Animation = '/mods/TSK/units/TSKANT203/TSKANT203_Adeath02.sca',
                 Weight = 100,
             },
             {
-                Animation = '/mods/TSK/units/TSKAST225/TSKAST225_adeath03.sca',
+                Animation = '/mods/TSK/units/TSKANT203/TSKANT203_Adeath03.sca',
                 Weight = 100,
             },
         },

@@ -89,13 +89,13 @@
         },
         AnimationDeath = {
             {
-                Animation = '/mods/TSK/units/TSKKST221/TSKKST221_Death.sca',
+                Animation = '/mods/TSK/units/TSKKNT202/TSKKNT202_Death.sca',
                 AnimationRateMax = 0.1,
                 AnimationRateMin = 0.1,
                 Weight = 40,
             },
             {
-                Animation = '/mods/TSK/units/TSKKST221/TSKKST221_Death2.sca',
+                Animation = '/mods/TSK/units/TSKKNT202/TSKKNT202_Death2.sca',
                 AnimationRateMax = 0.1,
                 AnimationRateMin = 0.1,
                 Weight = 40,

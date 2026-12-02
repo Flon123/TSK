@@ -1,4 +1,4 @@
-UnitBlueprint {
+﻿UnitBlueprint {
     AI = {
         AttackAngle = 60,
         GuardReturnRadius = 130,
@@ -83,9 +83,7 @@ UnitBlueprint {
     },
     Description = '<LOC tskknt403_desc>Experimental Dreadnaught',
     Display = {
-        Icon = '/textures/ui/common/icons/units/TSKKNT403_icon.dds',
-        Icon = '/textures/ui/common/icons/units/TSKKNT403_icon.dds',
-        Icon = '/textures/ui/common/icons/units/TSKKNT403_icon.dds',
+        Icon = 'TSKKNT403',
         Abilities = {
             '<LOC ability_aa>Anti-Air',
             '<LOC ability_radar>Radar',

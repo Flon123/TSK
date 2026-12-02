@@ -69,7 +69,7 @@
         Abilities = {
             '<LOC ability_hover>Hover',
         },
-        AnimationOpen = '/mods/TSK/units/TSKAST318/TSKAST318_Aopen.sca',
+        AnimationOpen = '/mods/TSK/units/TSKALT307/TSKALT307_Aopen.sca',
         Mesh = {
             IconFadeInZoom = 130,
             LODs = {
@@ -398,7 +398,7 @@
             Turreted = true,
             WeaponCategory = 'Direct Fire',
             WeaponRepackTimeout = 1,
-            WeaponUnpackAnimation = '/mods/TSK/units/TSKAST318/TSKAST318_Aopen.sca',
+            WeaponUnpackAnimation = '/mods/TSK/units/TSKALT307/TSKALT307_Aopen.sca',
             WeaponUnpackAnimationRate = 1,
             WeaponUnpackLocksMotion = false,
             WeaponUnpacks = true,

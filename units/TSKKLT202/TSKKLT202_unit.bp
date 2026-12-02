@@ -75,13 +75,13 @@
         },
 		AnimationDeath = {
             {
-                Animation = '/mods/TSK/units/TSKKST207/TSKKST207_Adeath01.sca',
+                Animation = '/mods/TSK/units/TSKKLT202/TSKKLT202_Adeath01.sca',
                 AnimationRateMax = 1.25,
                 AnimationRateMin = 0.75,
                 Weight = 1,
             },
         },
-        AnimationWalk = '/mods/TSK/units/TSKKST207/TSKKST207_awalk.sca',
+        AnimationWalk = '/mods/TSK/units/TSKKLT202/TSKKLT202_Awalk.sca',
         AnimationWalkRate = 1,
         Mesh = {
             IconFadeInZoom = 130,

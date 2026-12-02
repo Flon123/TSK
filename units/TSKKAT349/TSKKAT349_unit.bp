@@ -1,4 +1,4 @@
-UnitBlueprint {
+﻿UnitBlueprint {
     AI = {
         GuardReturnRadius = 60,
         GuardScanRadius = 45,
@@ -116,9 +116,7 @@ UnitBlueprint {
     },
     Description = 'Drone Gunship',
     Display = {
-        Icon = '/textures/ui/common/icons/units/TSKKAT349_icon.dds',
-        Icon = '/textures/ui/common/icons/units/TSKKAT349_icon.dds',
-        Icon = '/textures/ui/common/icons/units/TSKKAT349_icon.dds',
+        Icon = 'TSKKAT349',
         Mesh = {
             IconFadeInZoom = 130,
             LODs = {

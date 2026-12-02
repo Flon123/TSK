@@ -68,12 +68,17 @@
         'DIRECTFIRE',
         'VISIBLETORECON',
         'RECLAIMABLE',
-        'TANK',
+        'TANK',
+
     },
-    Defense = {
-        ArmorType = 'Normal',
+    Defense = {
+
+        ArmorType = 'Normal',
+
         Health = 9000,
-        MaxHealth = 9000,
+        MaxHealth = 9000,
+
+
         SurfaceThreatLevel = 33,
     },
     Description = '<LOC tskast322_desc>Armored Assault Tank',
@@ -162,7 +167,7 @@
         },
         TransportAnimation = {
             {
-                Animation = '/mods/TSK/units/TSKAST322/TSKAST322_Afold.sca',
+                Animation = '/mods/TSK/units/TSKALT313/TSKALT313_Afold.sca',
                 Weight = 100,
             },
         },
@@ -197,7 +202,9 @@
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,
     LifeBarSize = 0.95,
-    Physics = {
+    Physics = {
+
+
         MaxAcceleration = 2,
         MaxBrake = 2,
         MaxSpeed = 2,
@@ -205,10 +212,12 @@
         MaxSteerForce = 5,
         MeshExtentsX = 1,
         MeshExtentsY = 0.5,
-        MeshExtentsZ = 1,
+        MeshExtentsZ = 1,
+
         MotionType = 'RULEUMT_Amphibious',
         RotateOnSpot = true,
-        RotateOnSpotThreshold = 0.1,
+        RotateOnSpotThreshold = 0.1,
+
         TurnRate = 60,
     },
     SelectionSizeX = 0.7,

@@ -114,11 +114,11 @@ TSKULPJ70 = Class(NullShell) {
 
         # Create initial fireball dome effect
         local FireballDomeYOffset = -0.5
-        self:CreateProjectile('/mods/Commander Survival Kit Units/effects/Entities/Cybran/TSKULPJ65/TSKULPJ65_proj.bp',0,FireballDomeYOffset,0,0,0,1)
+        self:CreateProjectile('/mods/TSK/projectiles/TSKULPJ65/TSKULPJ65_proj.bp',0,FireballDomeYOffset,0,0,0,1)
         
         # Create projectile that controls plume effects
         local PlumeEffectYOffset = -0.25
-        self:CreateProjectile('/mods/Commander Survival Kit Units/effects/Entities/Cybran/TSKULPJ66/TSKULPJ66_proj.bp',0,PlumeEffectYOffset,0,0,0,1)        
+        self:CreateProjectile('/mods/TSK/projectiles/TSKULPJ66/TSKULPJ66_proj.bp',0,PlumeEffectYOffset,0,0,0,1)        
         
         
         for k, v in ModEffectTemplate.TCNukeRings01 do
@@ -148,7 +148,7 @@ TSKULPJ70 = Class(NullShell) {
         for i = 0, (sides-1) do
             local X = math.sin(i*angle)
             local Z = math.cos(i*angle)
-            self:CreateProjectile('/mods/Commander Survival Kit Units/effects/Entities/Cybran/TSKULPJ72/TSKULPJ72_proj.bp', X * OffsetMod , 0.25, Z * OffsetMod, X, 0, Z)
+            self:CreateProjectile('/mods/TSK/projectiles/TSKULPJ72/TSKULPJ72_proj.bp', X * OffsetMod , 0.25, Z * OffsetMod, X, 0, Z)
                 :SetVelocity(velocity):SetAcceleration(-0.25)
         end   
     end,  
@@ -163,7 +163,7 @@ TSKULPJ70 = Class(NullShell) {
         for i = 0, (sides-1) do
             local X = math.sin(i*angle)
             local Z = math.cos(i*angle)
-            local proj =  self:CreateProjectile('/mods/Commander Survival Kit Units/effects/Entities/Cybran/TSKULPJ73/TSKULPJ73_proj.bp', X * OffsetMod , 0.5, Z * OffsetMod, X, 0, Z)
+            local proj =  self:CreateProjectile('/mods/TSK/projectiles/TSKULPJ73/TSKULPJ73_proj.bp', X * OffsetMod , 0.5, Z * OffsetMod, X, 0, Z)
                 :SetVelocity(velocity)
             table.insert( projectiles, proj )
         end  
@@ -187,7 +187,7 @@ TSKULPJ70 = Class(NullShell) {
         for i = 0, (sides-1) do
             local x = math.sin(i*angle) * OffsetMod
             local z = math.cos(i*angle) * OffsetMod
-            local proj = self:CreateProjectile('/mods/Commander Survival Kit Units/effects/Entities/Cybran/TSKULPJ67/TSKULPJ67_proj.bp', x, HeightOffset, z, x, 0, z)
+            local proj = self:CreateProjectile('/mods/TSK/projectiles/TSKULPJ67/TSKULPJ67_proj.bp', x, HeightOffset, z, x, 0, z)
                 :SetVelocity(velocity)
             table.insert(projectiles, proj)
         end   
@@ -232,7 +232,7 @@ TSKULPJ70 = Class(NullShell) {
 			local x = math.sin(i*angle+RandomFloat(-angle/2, angle/4)) * magnitude
 			local z = math.cos(i*angle+RandomFloat(-angle/2, angle/4)) * magnitude
 			local velocity = RandomFloat( 1, 3 ) * 0.5
-			self:CreateProjectile('/mods/Commander Survival Kit Units/effects/Entities/Cybran/TSKULPJ69/TSKULPJ69_proj.bp', x, RandomFloat(outer_lower_height, outer_upper_height), z, x, 0, z)
+			self:CreateProjectile('/mods/TSK/projectiles/TSKULPJ69/TSKULPJ69_proj.bp', x, RandomFloat(outer_lower_height, outer_upper_height), z, x, 0, z)
 				:SetVelocity(x * velocity, 0, z * velocity)
 		end 
 		for k, v in ModEffectTemplate.TCNukeRings01 do

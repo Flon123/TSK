@@ -354,7 +354,7 @@ PurplePhotonicLaserCollisionBeam = Class(SCCollisionBeam) {
     TerrainImpactType = 'LargeBeam01',
     TerrainImpactScale = 3,
     FxBeamStartPoint = {},
-    FxBeam = {'/mods/Commander Survival Kit Units/effects/emitters/photonic_purple_beam_01_emit.bp'},
+    FxBeam = {'/mods/TSK/projectiles/TSKULPJ129/emitters/photonic_purple_beam_01_emit.bp'},
     FxBeamEndPoint = ModEffectTemplate.CPurplePhotonicLaserEndPoint01,
 	SplatTexture = 'czar_mark01_albedo',
     ScorchSplatDropTime = 0.25,
@@ -404,7 +404,7 @@ MicrowaveLaserCollisionBeam03 = Class(SCCollisionBeam) {
     TerrainImpactType = 'LargeBeam01',
     TerrainImpactScale = 3,
     FxBeamStartPoint = {},
-    FxBeam = {'/mods/Commander Survival Kit Units/effects/emitters/impulse_laser_beam_03_emit.bp'},
+    FxBeam = {'/mods/TSK/projectiles/TSKULPJ129/emitters/impulse_laser_beam_03_emit.bp'},
     FxBeamEndPoint = EffectTemplate.CMicrowaveLaserEndPoint01,
     SplatTexture = 'czar_mark01_albedo',
     ScorchSplatDropTime = 0.25,
@@ -452,7 +452,7 @@ MicrowaveLaserCollisionBeam03 = Class(SCCollisionBeam) {
 MicrowaveLaserCollisionBeam04 = Class(MicrowaveLaserCollisionBeam03) {
     TerrainImpactScale = 1,
     FxBeamStartPoint = EffectTemplate.CMicrowaveLaserMuzzle01,
-    FxBeam = {'/mods/Commander Survival Kit Units/effects/emitters/impulse_laser_beam_02_emit.bp'},
+    FxBeam = {'/mods/TSK/projectiles/TSKULPJ129/emitters/impulse_laser_beam_02_emit.bp'},
     FxBeamEndPoint = EffectTemplate.CMicrowaveLaserEndPoint01,
 }
 
@@ -461,7 +461,7 @@ ADFTeniumLaserBeam = Class(SCCollisionBeam) {
     TerrainImpactType = 'LargeBeam01',
     TerrainImpactScale = 0,
     FxBeamStartPoint = {},
-    FxBeam = {'/mods/Commander Survival Kit Units/effects/emitters/tenium_laser_beam_02_emit.bp'},
+    FxBeam = {'/mods/TSK/projectiles/TSKULPJ129/emitters/tenium_laser_beam_02_emit.bp'},
     FxBeamEndPoint = ModEffectTemplate.TeniumLaserEndPoint01,
     SplatTexture = 'czar_mark01_albedo',
     ScorchSplatDropTime = 0.25,
@@ -511,7 +511,7 @@ ADFTeniumLaserBeam2 = Class(SCCollisionBeam) {
     TerrainImpactType = 'LargeBeam01',
     TerrainImpactScale = 1,
     FxBeamStartPoint = {},
-    FxBeam = {'/mods/Commander Survival Kit Units/effects/emitters/tenium_laser_beam_03_emit.bp'},
+    FxBeam = {'/mods/TSK/projectiles/TSKULPJ129/emitters/tenium_laser_beam_03_emit.bp'},
     FxBeamEndPoint = ModEffectTemplate.TeniumLaserEndPoint01,
     SplatTexture = 'czar_mark01_albedo',
     ScorchSplatDropTime = 0.25,
@@ -561,7 +561,7 @@ ADFTeniumLaserBeam3 = Class(SCCollisionBeam) {
     TerrainImpactType = 'LargeBeam01',
     TerrainImpactScale = 3,
     FxBeamStartPoint = {},
-    FxBeam = {'/mods/Commander Survival Kit Units/effects/emitters/tenium_laser_beam_04_emit.bp'},
+    FxBeam = {'/mods/TSK/projectiles/TSKULPJ129/emitters/tenium_laser_beam_04_emit.bp'},
     FxBeamEndPoint = ModEffectTemplate.TeniumLaserEndPoint01,
     SplatTexture = 'czar_mark01_albedo',
     ScorchSplatDropTime = 0.25,
@@ -1119,13 +1119,13 @@ LightGreenCollisionBeam = Class(CollisionBeam) {
 	     '/effects/emitters/flash_04_emit.bp', 
 	},
     FxBeam = {
-		'/mods/Commander Survival Kit Units/effects/emitters/light_green_laserbeam_01_emit.bp'
+		'/mods/TSK/projectiles/TSKULPJ129/emitters/light_green_laserbeam_01_emit.bp'
 	},
     FxBeamEndPoint = {
 		'/effects/emitters/hiro_beam_generator_hit_02_emit.bp',
-		'/mods/Commander Survival Kit Units/effects/emitters/green_laserbeam_hit_02_emit.bp',
+		'/mods/TSK/projectiles/TSKULPJ129/emitters/green_laserbeam_hit_02_emit.bp',
 		--'/effects/emitters/hiro_beam_generator_hit_04_emit.bp',
-		'/mods/Commander Survival Kit Units/effects/emitters/green_laserbeam_hit_05_emit.bp',
+		'/mods/TSK/projectiles/TSKULPJ129/emitters/green_laserbeam_hit_05_emit.bp',
 	},
     SplatTexture = 'czar_mark01_albedo',
     ScorchSplatDropTime = 0.25,
@@ -1182,9 +1182,9 @@ GreenCollisionBeam = Class(CollisionBeam) {
 	},
     FxBeamEndPoint = {
 		'/effects/emitters/hiro_beam_generator_hit_02_emit.bp',
-		'/mods/Commander Survival Kit Units/effects/emitters/green_laserbeam_hit_02_emit.bp',
+		'/mods/TSK/projectiles/TSKULPJ129/emitters/green_laserbeam_hit_02_emit.bp',
 		--'/effects/emitters/hiro_beam_generator_hit_04_emit.bp',
-		'/mods/Commander Survival Kit Units/effects/emitters/green_laserbeam_hit_05_emit.bp',
+		'/mods/TSK/projectiles/TSKULPJ129/emitters/green_laserbeam_hit_05_emit.bp',
 	},
     SplatTexture = 'czar_mark01_albedo',
     ScorchSplatDropTime = 0.25,

@@ -12,7 +12,7 @@ local EffectTemplate = import('/lua/EffectTemplates.lua')
 local BlackOpsEffectTemplate = import('/mods/TSK/lua/BlackOpsEffectTemplates.lua')
 local Util = import('/lua/utilities.lua')
 local BasiliskNukeEffect04 = '/mods/TSK/projectiles/MGQAIPlasmaArty01/MGQAIPlasmaArty01_proj.bp'
-local BasiliskNukeEffect05 = '/mods/TSK/effects/Entities/BasiliskNukeEffect05/CybranNukeEffect05_proj.bp'
+local BasiliskNukeEffect05 = '/mods/TSK/effects/Entities/BasiliskNukeEffect05/BasiliskNukeEffect05_proj.bp'
 
 BasiliskNukeEffectController01 = Class(NullShell) {
     PassData = function(self, Data)

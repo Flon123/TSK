@@ -69,11 +69,11 @@ UnitBlueprint {
             IconFadeInZoom = 130,
             LODs = {
                 {
-					AlbedoName = '/mods/TSK/units/TSKULT119/TSKULT119_Albedo.dds',
-					NormalsName = '/mods/TSK/units/TSKULT119/TSKULT119_NormalsTS.DDS',
+					AlbedoName = '/mods/TSK/units/TSKKNT207/TSKKNT207_Albedo.dds',
+					NormalsName = '/mods/TSK/units/TSKKNT207/TSKKNT207_normalsTS.dds',
                     LODCutoff = 320,
                     ShaderName = 'Insect',
-					SpecularName = '/mods/TSK/units/TSKULT119/TSKULT119_SpecTeam.dds',
+					SpecularName = '/mods/TSK/units/TSKKNT207/TSKKNT207_SpecTeam.dds',
                 },
             },
         },

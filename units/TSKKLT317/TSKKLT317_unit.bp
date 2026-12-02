@@ -71,23 +71,23 @@
         Abilities = {
             '<LOC ability_stun>EMP Weapon',
         },
-        AnimationWalk = '/mods/TSK/units/TSKKST320/TSKKST320_AWalk01.sca',
+        AnimationWalk = '/mods/TSK/units/TSKKLT317/TSKKLT317_AWalk01.sca',
         AnimationWalkRate = 4.4,
         AnimationDeath = {
             {
-                Animation = '/mods/TSK/units/TSKKST320/TSKKST320_ADeath01.sca',
+                Animation = '/mods/TSK/units/TSKKLT317/TSKKLT317_ADeath01.sca',
                 AnimationRateMax = 1.5,
                 AnimationRateMin = 0.75,
                 Weight = 1,
             },
             {
-                Animation = '/mods/TSK/units/TSKKST320/TSKKST320_ADeath02.sca',
+                Animation = '/mods/TSK/units/TSKKLT317/TSKKLT317_ADeath02.sca',
                 AnimationRateMax = 1.5,
                 AnimationRateMin = 0.75,
                 Weight = 1,
             },
             {
-                Animation = '/mods/TSK/units/TSKKST320/TSKKST320_ADeath03.sca',
+                Animation = '/mods/TSK/units/TSKKLT317/TSKKLT317_ADeath03.sca',
                 AnimationRateMax = 1.5,
                 AnimationRateMin = 0.75,
                 Weight = 1,

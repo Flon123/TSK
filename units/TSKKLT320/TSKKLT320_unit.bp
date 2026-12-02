@@ -67,13 +67,13 @@
         },
         AnimationDeath = {
             {
-                Animation = '/mods/TSK/units/TSKKST322/TSKKST322_adeath01.sca',
+                Animation = '/mods/TSK/units/TSKKLT320/TSKKLT320_adeath01.sca',
                 AnimationRateMax = 2.5,
                 AnimationRateMin = 1.2,
                 Weight = 1,
             },
         },
-        AnimationWalk = '/mods/TSK/units/TSKKST322/TSKKST322_AWalk04.sca',
+        AnimationWalk = '/mods/TSK/units/TSKKLT320/TSKKLT320_AWalk04.sca',
         AnimationWalkRate = 2.1,
         Mesh = {
             IconFadeInZoom = 130,
@@ -107,13 +107,13 @@
         SpawnRandomRotation = true,
         TransportAnimation = {
             {
-                Animation = '/mods/TSK/units/TSKKST322/TSKKST322_ALoad.sca',
+                Animation = '/mods/TSK/units/TSKKLT320/TSKKLT320_ALoad.sca',
                 Weight = 100,
             },
         },
         TransportDropAnimation = {
             {
-                Animation = '/mods/TSK/units/TSKKST322/TSKKST322_AUnload.sca',
+                Animation = '/mods/TSK/units/TSKKLT320/TSKKLT320_AUnload.sca',
                 Weight = 100,
             },
         },

@@ -78,7 +78,8 @@
         ArmorType = 'Normal',
         EconomyThreatLevel = 61,
         Health = 580,
-        MaxHealth = 580,
+        MaxHealth = 580,
+
     },
     Description = '<LOC tskkst330_desc>Mobile Sensor Array',
     Display = {
@@ -89,7 +90,7 @@
             '<LOC ability_personalstealth>Personal Stealth',
             '<LOC ability_radar>Radar',
         },
-        AnimationOpen = '/mods/TSK/units/TSKKST330/TSKKST330_AOpen.sca',
+        AnimationOpen = '/mods/TSK/units/TSKKLT328/TSKKLT328_AOpen.sca',
         BlinkingLights = {
             {
                 BLBone = 'AttachPoint',
@@ -199,15 +200,19 @@
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.7,
     LifeBarSize = 1.75,
-    Physics = {
+    Physics = {
+
+
         MaxAcceleration = 3.5,
         MaxBrake = 3.5,
         MaxSpeed = 3.5,
         MaxSpeedReverse = 0,
-        MaxSteerForce = 10,
+        MaxSteerForce = 10,
+
         MotionType = 'RULEUMT_Land',
         RotateOnSpot = false,
-        RotateOnSpotThreshold = 1,
+        RotateOnSpotThreshold = 1,
+
         TurnRate = 75,
     },
     SelectionCenterOffsetX = 0,

@@ -70,19 +70,19 @@ UnitBlueprint {
         },
         AnimationDeath = {
             {
-                Animation = '/mods/TSK/units/TSKAST329/TSKAST329_death01.sca',
+                Animation = '/mods/TSK/units/TSKALT330/TSKALT330_death01.sca',
                 AnimationRateMax = 6,
                 AnimationRateMin = 5,
                 Weight = 1,
             },
             {
-                Animation = '/mods/TSK/units/TSKAST329/TSKAST329_death02.sca',
+                Animation = '/mods/TSK/units/TSKALT330/TSKALT330_death02.sca',
                 AnimationRateMax = 2.5,
                 AnimationRateMin = 1.5,
                 Weight = 1,
             },
         },
-        AnimationWalk = '/mods/TSK/units/TSKAST329/TSKAST329_walk.sca',
+        AnimationWalk = '/mods/TSK/units/TSKALT330/TSKALT330_walk.sca',
         AnimationWalkRate = 6,
         Mesh = {
             IconFadeInZoom = 130,
@@ -115,13 +115,13 @@ UnitBlueprint {
         SpawnRandomRotation = true,
         TransportAnimation = {
             {
-                Animation = '/mods/TSK/units/TSKAST329/TSKAST329_fold.sca',
+                Animation = '/mods/TSK/units/TSKALT330/TSKALT330_fold.sca',
                 Weight = 100,
             },
         },
         TransportDropAnimation = {
             {
-                Animation = '/mods/TSK/units/TSKAST329/TSKAST329_unfold.sca',
+                Animation = '/mods/TSK/units/TSKALT330/TSKALT330_unfold.sca',
                 Weight = 100,
             },
         },
@@ -309,7 +309,7 @@ UnitBlueprint {
             Turreted = false,
             WeaponCategory = 'Anti Air',
             WeaponRepackTimeout = 5,
-            WeaponUnpackAnimation = '/mods/TSK/units/TSKAST329/TSKAST329_unpack.sca',
+            WeaponUnpackAnimation = '/mods/TSK/units/TSKALT330/TSKALT330_unpack.sca',
             WeaponUnpackAnimationRate = 4,
             WeaponUnpackLocksMotion = false,
             WeaponUnpacks = true,

@@ -81,15 +81,15 @@ UnitBlueprint {
         },
         AnimationDeath = {
             {
-                Animation = '/mods/TSK/units/TSKAST226/TSKAST226_adeath01.sca',
+                Animation = '/mods/TSK/units/TSKANT205/TSKANT205_Adeath01.sca',
                 Weight = 100,
             },
             {
-                Animation = '/mods/TSK/units/TSKAST226/TSKAST226_adeath02.sca',
+                Animation = '/mods/TSK/units/TSKANT205/TSKANT205_Adeath02.sca',
                 Weight = 100,
             },
             {
-                Animation = '/mods/TSK/units/TSKAST226/TSKAST226_adeath03.sca',
+                Animation = '/mods/TSK/units/TSKANT205/TSKANT205_Adeath03.sca',
                 Weight = 100,
             },
         },

@@ -1,4 +1,4 @@
-UnitBlueprint {
+﻿UnitBlueprint {
     AI = {
         InitialAutoMode = true,
     },
@@ -88,9 +88,7 @@ UnitBlueprint {
     },
     Description = '<LOC tskknt402_desc>Experimental Strategic Missile Submarine',
     Display = {
-        Icon = '/textures/ui/common/icons/units/TSKKNT402_icon.dds',
-        Icon = '/textures/ui/common/icons/units/TSKKNT402_icon.dds',
-        Icon = '/textures/ui/common/icons/units/TSKKNT402_icon.dds',
+        Icon = 'TSKKNT402',
         Abilities = {
             '<LOC ability_stun>EMP Weapon',
             '<LOC ability_manuallaunch>Manual Launch',

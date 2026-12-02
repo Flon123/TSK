@@ -44,11 +44,13 @@ UnitBlueprint {
             'CYBRAN',
     },
     CollisionOffsetY = -0.25,
-    Defense = {
+    Defense = {
+
         ArmorType = 'Structure',
         EconomyThreatLevel = 3149,
         Health = 6950,
-        MaxHealth = 6950,
+        MaxHealth = 6950,
+
         Shield = {
             ImpactEffects = 'CybranShieldHit01',
             ImpactMesh = '/effects/entities/ShieldSection01/ShieldSection01b_mesh',
@@ -62,7 +64,9 @@ UnitBlueprint {
             ShieldRegenStartTime = 1,
             ShieldSize = 80,
             ShieldVerticalOffset = -20,
-        },
+        },
+
+
     },
     Description = '<LOC TSKKST405>Experimental Shield Generator',
     Display = {
@@ -83,15 +87,15 @@ UnitBlueprint {
                 {
                     LODCutoff = 200,
                     ShaderName = 'Insect',
-                    AlbedoName = '/mods/TSK/units/TSKULT120/TSKULT120_albedo.dds',
-                    SpecularName = '/mods/TSK/units/TSKULT120/TSKULT120_specteam.dds',
+                    AlbedoName = '/mods/TSK/units/TSKKNT207/TSKKNT207_Albedo.dds',
+                    SpecularName = '/mods/TSK/units/TSKKNT207/TSKKNT207_SpecTeam.dds',
                 },
                 {
                     LODCutoff = 300,
                     ShaderName = 'Insect',
-                    AlbedoName = '/mods/TSK/units/TSKULT120/TSKULT120_lod1_albedo.dds',
-                    NormalsName = '/mods/TSK/units/TSKULT120/TSKULT120_lod1_normalsTS.dds',
-                    SpecularName = '/mods/TSK/units/TSKULT120/TSKULT120_lod1_specteam.dds',
+                    AlbedoName = '/mods/TSK/units/TSKKNT207/TSKKNT207_Albedo.dds',
+                    NormalsName = '/mods/TSK/units/TSKKNT207/TSKKNT207_normalsTS.dds',
+                    SpecularName = '/mods/TSK/units/TSKKNT207/TSKKNT207_SpecTeam.dds',
                 },
             },
         },
@@ -141,13 +145,18 @@ UnitBlueprint {
     LifeBarHeight = 0.075,
     LifeBarOffset = 2.7,
     LifeBarSize = 5,
-    Physics = {
-        FlattenSkirt = true,
+    Physics = {
+
+
+        FlattenSkirt = true,
+
+
         MotionType = 'RULEUMT_None',
         SkirtOffsetX = -1.5,
         SkirtOffsetZ = -1.5,
         SkirtSizeX = 8,
-        SkirtSizeZ = 8,
+        SkirtSizeZ = 8,
+
     },
     SelectionSizeX = 3.1,
     SelectionSizeZ = 3.1,

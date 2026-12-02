@@ -115,7 +115,7 @@ UnitBlueprint {
             '<LOC ability_aa>Anti-Air',
             '<LOC ability_deathaoe>Volatile',
         },
-		AnimationBuild = '/mods/TSK/hook/units/uas0408/uas0408_build.sca',
+		AnimationBuild = '/mods/TSK/units/TSKALT410/UAS0408_Build.sca',
         --AnimationActivate = '/mods/TSK/hook/units/UAL0408/UAL0408_aactivate.sca',
         --[[AnimationDeath = {
             {

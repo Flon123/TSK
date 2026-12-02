@@ -91,7 +91,7 @@
             '<LOC ability_amphibious>Amphibious',
             'Torpedoes',
         },
-        AnimationWater = '/mods/TSK/units/TSKKST323/TSKKST323_awater.sca',
+        AnimationWater = '/mods/TSK/units/TSKKLT321/TSKKLT321_awater.sca',
         IdleEffects = {
             Water = {
                 Effects = {

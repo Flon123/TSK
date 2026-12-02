@@ -102,7 +102,6 @@
         },
         AnimationDeath = {
             {
-                Animation = '/mods/TSK/units/BRMT1BEETLE/BRMT1BEETLE_Death1.sca',
                 AnimationRateMax = 1.47,
                 AnimationRateMin = 1.47,
                 Weight = 100,
@@ -498,7 +497,7 @@
             MuzzleSalvoSize = 1,
             MuzzleVelocity = 40,
 			PrefersPrimaryWeaponTarget = true,
-            ProjectileId = '/mods/TotalMayhem/projectiles/NULLWEAPON/NULLWEAPON_proj.bp',
+            ProjectileId = '/mods/TSK/projectiles/NullWeapon/NULLWEAPON_proj.bp',
             ProjectileLifetimeUsesMultiplier = 1,
             ProjectilesPerOnFire = 1,
             RackBones = {

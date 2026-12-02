@@ -1,4 +1,4 @@
-UnitBlueprint {
+﻿UnitBlueprint {
     AI = {
         TargetBones = {
             'Blade03',
@@ -71,12 +71,12 @@ UnitBlueprint {
             IconFadeInZoom = 130,
             LODs = {
                 {
-					AlbedoName = '/mods/TSK/units/TSKULT113/TSKULT113_Albedo.dds',
-					NormalsName = '/mods/TSK/units/TSKULT113/TSKULT113_NormalsTS.DDS',
+					AlbedoName = '/Units/uab1103/uab1103_Albedo.dds',
+					NormalsName = '/Units/uab1103/uab1103_NormalsTS.DDS',
                     LODCutoff = 320,
                    -- MeshName = '/mods/TSK/units/TSKULT113/TSKULT113_LOD0.scm',
                     ShaderName = 'Aeon',
-					SpecularName = '/mods/TSK/units/TSKULT113/TSKULT113_SpecTeam.dds',
+					SpecularName = '/Units/uab1103/uab1103_SpecTeam.dds',
                 },
             },
         },

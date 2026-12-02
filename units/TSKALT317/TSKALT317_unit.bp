@@ -79,7 +79,8 @@
         ArmorType = 'Normal',
         EconomyThreatLevel = 85,
         Health = 2800,
-        MaxHealth = 2800,
+        MaxHealth = 2800,
+
     },
     Description = '<LOC tskult305_desc>Mobile Strategic Missile Defense',
     Display = {
@@ -88,13 +89,13 @@
         },
         AnimationDeath = {
             {
-                Animation = '/mods/TSK/units/tskast326/tskast326_Adeath.sca',
+                Animation = '/mods/TSK/units/TSKALT317/TSKALT317_Adeath.sca',
                 AnimationRateMax = 1.6,
                 AnimationRateMin = 1.5,
                 Weight = 100,
             },
         },
-        AnimationWalk = '/mods/TSK/units/tskast326/tskast326_Awalk.sca',
+        AnimationWalk = '/mods/TSK/units/TSKALT317/TSKALT317_Awalk.sca',
         AnimationWalkRate = 2.1,
         Mesh = {
             IconFadeInZoom = 130,
@@ -118,13 +119,13 @@
         },
         TransportAnimation = {
             {
-                Animation = '/mods/TSK/units/TSKAST326/TSKAST326_Alegfold.sca',
+                Animation = '/mods/TSK/units/TSKALT317/TSKALT317_Alegfold.sca',
                 Weight = 100,
             },
         },
         TransportDropAnimation = {
             {
-                Animation = '/mods/TSK/units/TSKAST326/TSKAST326_Alegunfold.sca',
+                Animation = '/mods/TSK/units/TSKALT317/TSKALT317_Alegunfold.sca',
                 Weight = 100,
             },
         },
@@ -160,14 +161,18 @@
     LifeBarOffset = 0.5,
     LifeBarSize = 1.25,
     Physics = {
-        BackUpDistance = 4,
+        BackUpDistance = 4,
+
+
         MaxAcceleration = 0.8,
         MaxBrake = 0.8,
         MaxSpeed = 0.8,
         MaxSpeedReverse = 0.8,
-        MaxSteerForce = 5,
+        MaxSteerForce = 5,
+
         MotionType = 'RULEUMT_Land',
-        RotateOnSpot = false,
+        RotateOnSpot = false,
+
         TurnRate = 60,
     },
     SelectionSizeX = 0.8,
@@ -245,7 +250,7 @@
             Turreted = false,
             WeaponCategory = 'Defense',
             WeaponRepackTimeout = 1,
-            WeaponUnpackAnimation = '/mods/TSK/units/tskast326/TSKAST326_Aunfold.sca',
+            WeaponUnpackAnimation = '/mods/TSK/units/TSKALT317/TSKALT317_Aunfold.sca',
             WeaponUnpackAnimationRate = 1.5,
             WeaponUnpacks = true,
         },
