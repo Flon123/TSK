@@ -21,6 +21,7 @@ function ModBlueprints(all_blueprints)
     TSKInstallBrewLANBuildings(all_blueprints.Unit)
     TSKInstallBrewLANSpecialUnits(all_blueprints.Unit)
     TSKGateFactoriesByEngineer(all_blueprints.Unit)
+    TSKFixFieldEngineerCats(all_blueprints.Unit)
     GenerateResearchItemBPs(all_blueprints.Unit)
     GenerateTSKUpgradeResearchBPs(all_blueprints.Unit)
 end
@@ -883,6 +884,49 @@ function TSKGateFactoriesByEngineer(all_bps)
         end
     end
     LOG('TSK research: factory engineer-tier gate added to ' .. tostring(n) .. ' T2/T3 factories')
+end
+
+-- 12.12: field engineers (sappers) carry BrewLAN-only BUILTBYLANDTIER*FACTORY
+-- categories, so no vanilla land factory could ever build them. Give land
+-- factories an explicit FIELDENGINEER entry per tier instead of adding
+-- BUILTBYTIER*FACTORY to the sapper: the latter would also match the air
+-- factory's generic 'BUILTBYTIER*FACTORY <fac> MOBILE CONSTRUCTION' entry.
+function TSKFixFieldEngineerCats(all_bps)
+    local n = 0
+    for id, bp in pairs(all_bps) do
+        local sid = string.lower(id or '')
+        if string.sub(sid, -3) ~= 'rnd'
+           and not (string.sub(sid, 1, 3) == 'tsk' and string.sub(sid, 7, 7) == '9'
+                    and string.sub(sid, -2) == '00')
+           and bp.Categories and bp.Economy then
+            local cats = bp.Categories
+            if table.find(cats, 'FACTORY') and table.find(cats, 'STRUCTURE')
+               and table.find(cats, 'LAND') then
+                local fac = string.upper((bp.General and bp.General.FactionName) or '')
+                if fac == '' then
+                    if table.find(cats, 'UEF') then fac = 'UEF'
+                    elseif table.find(cats, 'AEON') then fac = 'AEON'
+                    elseif table.find(cats, 'CYBRAN') then fac = 'CYBRAN'
+                    elseif table.find(cats, 'SERAPHIM') then fac = 'SERAPHIM' end
+                end
+                if fac ~= '' then
+                    local maxTier = 1
+                    if table.find(cats, 'TECH3') then maxTier = 3
+                    elseif table.find(cats, 'TECH2') then maxTier = 2 end
+                    for t = 1, maxTier do
+                        local entry = 'FIELDENGINEER ' .. fac .. ' MOBILE LAND CONSTRUCTION TECH'
+                            .. tostring(t)
+                        if not table.find(bp.Economy.BuildableCategory or {}, entry) then
+                            bp.Economy.BuildableCategory = bp.Economy.BuildableCategory or {}
+                            table.insert(bp.Economy.BuildableCategory, entry)
+                            n = n + 1
+                        end
+                    end
+                end
+            end
+        end
+    end
+    LOG('TSK research: field-engineer build entries added to ' .. tostring(n) .. ' land factory tiers')
 end
 
 function GenerateResearchItemBPs(all_bps)

@@ -185,6 +185,8 @@ local function Pad2(n)
     return tostring(n)
 end
 
+local Catalog = {list = {}, upgrades = {}, t = 0}
+
 local function ResearchFactionOfId(id)
     local x = string.lower(id or '')
     if string.sub(x, 1, 3) == 'tsk' and string.sub(x, 7, 7) == '9' then
@@ -220,7 +222,6 @@ local iLastDoneCount = -1
 local sMode = 'buildings'
 local sTier = 1
 local iPage = 1
-local Catalog = {list = {}, upgrades = {}, t = 0}  -- catalogue from sim
 local CostById = {}                     -- full research id -> {m, e}
 local FactionColors = {ser = 'FF3D7EC4', sar = 'FF72A83D', srr = 'FFC0392B', ssr = 'FF9A5CB6'}
 -- One table instead of four separate upvalues. BuildContent was hitting the
@@ -549,9 +550,13 @@ local ModeNames = {
     air = 'Воздух', command = 'Командные', upgrades = 'Апгрейды',
     special = 'Специальное',
 }
--- Пять подвкладок: T1/T2/T3/Эксп./T4. T4 — отдельный уровень улучшений
--- BrewLAN, experimental всё ещё остаётся четвёртой вкладкой.
-local TierNames = {'T1', 'T2', 'T3', 'Эксп.', 'T4'}
+-- Пять подвкладок: T1/T2/T3/T4/Эксп. (порядок 12.12: T4 перед экспериментальными).
+-- Внутренние tier-значения остались прежними: 4 = экспериментальные, 5 = T4,
+-- поэтому отображаемая позиция маппится через TierAt.
+local TierNames = {'T1', 'T2', 'T3', 'T4', 'Эксп.'}
+local TierAt = {1, 2, 3, 5, 4}
+local TierLabel = {}
+for pos, val in TierAt do TierLabel[val] = TierNames[pos] end
 -- The existing 14 boost lines are kept, but shown four-to-a-tier in the
 -- four boost sub-tabs.
 local UpgradeLineTier = {
@@ -1249,14 +1254,16 @@ local function BuildContent()
     local chh = CG.Bottom() - CG.Top()
     local kf = cw / baseW
     TW = math.max(220, math.floor(300 * kf))
-    local CX = math.max(4, math.floor(10 * kf))
+    -- 12.12: рамка окна рисует белую линию ~12px от края клиента — контент
+    -- больше не должен её перекрывать.
+    local CX = math.max(14, math.floor(20 * kf))
     -- 27.11: tabs 1.6x bigger for readability.
     local TABH = math.max(32, math.floor(42 * kf))
     local TABGAP = math.max(6, math.floor(10 * kf))
     -- rows: faction/cancel, seven main tabs, five tier tabs
     local CY = 2 + 3 * TABH + 3 * TABGAP + math.max(4, math.floor(8 * kf))
     local availW = cw - 2 * CX
-    local availH = chh - CY - math.max(4, math.floor(10 * kf))
+    local availH = chh - CY - math.max(14, math.floor(20 * kf))
     -- straight rows, wide plates (user 08.11: drop the honeycomb -- plain
     -- lines, there is room; stretch plates horizontally so the text fits)
     -- Bigger plates/icons/letters after the 27.11 playtest.
@@ -1387,14 +1394,14 @@ local function BuildContent()
     local tx = CX
     local maxTierW = math.max(96, math.floor((availW - (table.getn(TierNames) - 1) * TABGAP) / table.getn(TierNames)))
     for ti = 1, table.getn(TierNames) do
-        local active = (sTier == ti)
+        local active = (sTier == TierAt[ti])
         local tbw = math.min(math.max(96, math.floor(160 * kf)), maxTierW)
         local tb = NewBox(Content, active and 'FF2C4A66' or 'FF1A222C', tbw, TABH, tx, tierTabY)
         if tb then
             local tt = NewText(tb, TierNames[ti], math.max(10, math.floor(19 * kf)),
                 active and 'FFE8F4FF' or 'FF8A97A6')
             if tt then LayoutHelpers.AtCenterIn(tt, tb, 0, 0) end
-            local picked = ti
+            local picked = TierAt[ti]
             tb.HandleEvent = function(self, event)
                 if event.Type == 'ButtonPress' then
                     sTier = picked
@@ -1410,12 +1417,32 @@ local function BuildContent()
 
     if sMode == 'upgrades' then
     -- 14 boost lines are preserved but grouped into the four boost sub-tabs.
+    -- 12.12: plates scale with the window like the unit grid — the fixed
+    -- 5-column sheet used tree-scale sizes and spilled past the frame.
     local genNames = {'поколение 0 — старт', 'поколение 1', 'поколение 2', 'поколение 3', 'поколение 4'}
+    local gcols = 5
+    local ugap = math.max(6, math.floor(12 * kf))
+    local labelH = math.max(12, math.floor(16 * kf))
+    local rowsNeeded = 0
+    for _, ln in Lines do
+        if UpgradeLineTier[ln.n] == sTier then rowsNeeded = rowsNeeded + 1 end
+    end
+    rowsNeeded = math.max(1, rowsNeeded)
+    local w2 = math.floor((availW - (gcols - 1) * ugap) / gcols)
+    local h2 = math.floor((availH - labelH - (rowsNeeded - 1) * ugap) / rowsNeeded)
+    w2 = math.max(140, math.min(w2, math.floor(300 * kf)))
+    if gcols * w2 + (gcols - 1) * ugap > availW then
+        w2 = math.max(90, math.floor((availW - (gcols - 1) * ugap) / gcols))
+    end
+    h2 = math.max(40, math.min(h2, math.floor(86 * kf)))
+    if rowsNeeded * h2 + (rowsNeeded - 1) * ugap + labelH > availH then
+        h2 = math.max(28, math.floor((availH - labelH - (rowsNeeded - 1) * ugap) / rowsNeeded))
+    end
     for m = 0, 4 do
         local gt = NewText(Content, genNames[m + 1], math.max(7, math.floor(10 * kf)), 'FF5B6572')
         if gt then
             LayoutHelpers.AtLeftTopIn(gt, Content,
-                CX + m * (w + TABGAP), CY + h + 2)
+                CX + m * (w2 + ugap), CY)
         end
     end
 
@@ -1425,8 +1452,8 @@ local function BuildContent()
     for L, ln in Lines do
         if UpgradeLineTier[ln.n] == sTier then
             for m = 0, 4 do
-                local x = CX + m * (w + TABGAP)
-                local y = CY + h + math.floor(24 * kf) + (row - 1) * (h + TABGAP)
+                local x = CX + m * (w2 + ugap)
+                local y = CY + labelH + (row - 1) * (h2 + ugap)
                 local suffix = tostring(m + 1) .. Pad2(ln.n) .. '00'
                 local uid = 'tsk' .. prefix .. '9' .. suffix
                 local cm, ce = UpgradeCost(uid, ln.c[m + 1])
@@ -1435,7 +1462,7 @@ local function BuildContent()
                 local ltip = Tips[ln.n](m + 1)
                 if ln.names and ln.names[m + 1] then lname = ln.names[m + 1] end
                 if ln.descs and ln.descs[m + 1] then ldesc = ln.descs[m + 1]; ltip = ln.descs[m + 1] end
-                CreatePlate(Content, x, y, w, h, {
+                CreatePlate(Content, x, y, w2, h2, {
                     kind = 'mk',
                     gold = (m == 4 and ln.extra),
                     name = lname,
@@ -1496,7 +1523,7 @@ local function BuildContent()
         local function UX(c) return ux0 + (c - 1) * (uw + gapx0) end
         local function UY(r) return uy0 + (r - 1) * (uh + gapy0) end
 
-        local ct = NewText(Content, ModeNames[sMode] .. ' · ' .. TierNames[sTier] ..
+        local ct = NewText(Content, ModeNames[sMode] .. ' · ' .. (TierLabel[sTier] or TierNames[sTier]) ..
             ' · ' .. tostring(n) .. ' ед.',
             math.max(8, math.floor(12 * kf)), 'FF8A97A6')
         if ct then LayoutHelpers.AtRightTopIn(ct, Content, CX + 4, tierTabY + 6) end
@@ -1535,7 +1562,7 @@ local function BuildContent()
             CreatePlate(Content, x, y, uw, uh, {
                 kind = 'unit',
                 name = Trunc(item.name or item.id, 32),
-                desc = TierNames[sTier] .. ' · ' .. (item.cat == 'command' and 'апгрейд командира' or string.lower(item.id)),
+                desc = (TierLabel[sTier] or TierNames[sTier]) .. ' · ' .. (item.cat == 'command' and 'апгрейд командира' or string.lower(item.id)),
                 cost = tostring(item.costM or 0) .. 'м ' .. tostring(item.costE or 0) .. 'э',
                 suffix = item.id,
                 iconId = item.id,

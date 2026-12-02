@@ -419,7 +419,10 @@ function LayoutTabs(controls)
             end
         end
         controls.midBG1:SetTexture(UIUtil.UIFile('/game/construct-panel/construct-panel_bmp_m1.dds'))
-        controls.midBG1.Right:Set(prevControl.Right)
+        -- hidden-tab sweep can leave no visible tab; never Set(nil) on a LazyVar (12.12)
+        if prevControl and prevControl.Right then
+            controls.midBG1.Right:Set(prevControl.Right)
+        end
         controls.midBG2:SetTexture(UIUtil.UIFile('/game/construct-panel/construct-panel_bmp_m2.dds'))
         controls.midBG3:SetTexture(UIUtil.UIFile('/game/construct-panel/construct-panel_bmp_m3.dds'))
         controls.minBG:SetTexture(UIUtil.UIFile('/game/construct-panel/construct-panel_bmp_l.dds'))
