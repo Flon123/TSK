@@ -265,7 +265,8 @@ function TSKLockAllButBasicEconomy(all_bps)
     local n = 0
     for id, bp in pairs(all_bps) do
         local sid = string.lower(id)
-        if not TSKAllowedAtStart[sid] and string.sub(sid, -3) ~= 'rnd'
+        -- Ванильные юниты не блокируются исследованиями вообще.
+        if not TSKIsVanillaId(id) and not TSKAllowedAtStart[sid] and string.sub(sid, -3) ~= 'rnd'
            and TSKIsBuildableBP(bp) and not TSKHas(bp.Categories, 'TSKBROKENQUARANTINE') then
             local isT23Engineer = TSKHas(bp.Categories, 'ENGINEER')
                 and (TSKHas(bp.Categories, 'TECH2') or TSKHas(bp.Categories, 'TECH3'))
@@ -309,140 +310,6 @@ function TSKLockCustomUnitBPs(all_bps)
         end
     end
 end
-
---------------------------------------------------------------------------------
--- Things in preparation of RND
---------------------------------------------------------------------------------
-function RNDPrepareScript(all_bps)
-    for id, bp in all_bps do
-        --Hard link upgrades, instead of soft-category linking, to prevent splurged links
-        --If they don't have a buildable category, we probably don't want to mess with it, and the upgrade tag is probably a mistake. Also make sure the thing exists.
-        if bp.General.UpgradesTo and bp.Economy.BuildableCategory and not table.find(bp.Economy.BuildableCategory, bp.General.UpgradesTo) and all_bps[bp.General.UpgradesTo] then
-            table.insert(bp.Economy.BuildableCategory, bp.General.UpgradesTo)
-            table.remove(all_bps[bp.General.UpgradesTo].Categories, TableFindSubstrings(all_bps[bp.General.UpgradesTo].Categories, 'BUILTBY', 'FACTORY'))
-        end
-        if bp.Categories and id ~= 'zzz6969' then -- zzz6969 is a cat dump unit for compatibility
-            --Create extended tech 1 restriction and allow the ACU to build them after the research
-            if table.find(bp.Categories, 'BUILTBYTIER1ENGINEER') and not table.find(bp.Categories, 'BUILTBYCOMMANDER') then
-                table.insert(bp.Categories, 'RESEARCHLOCKEDTECH1')
-                table.insert(bp.Categories, 'BUILTBYCOMMANDER')
-            end
-            --Kill off TEIR N requirements from all build categories
-            --Levels the playing field for tech, so it's handled entirely by the research
-            CategoryArrayRemoveTierN(all_bps, bp.Economy.BuildableCategory)
-            CategoryArrayRemoveTierN(all_bps, bp.Categories)
-            --Construction sort down on existing units will now cause upgrades to be appearing on a tech level bellow where players will expect.
-            --so it gets removed here. The tech level researches still use them.
-            if table.find(bp.Categories, 'CONSTRUCTIONSORTDOWN') then
-                table.removeByValue(bp.Categories, 'CONSTRUCTIONSORTDOWN')
-            end
-            --Harmonise built by commander and built by engineer
-            if table.find(bp.Categories, 'BUILTBYCOMMANDER') and not table.find(bp.Categories, 'BUILTBYENGINEER') then
-                table.insert(bp.Categories, 'BUILTBYENGINEER')
-            elseif not table.find(bp.Categories, 'BUILTBYCOMMANDER') and table.find(bp.Categories, 'BUILTBYENGINEER') then
-                table.insert(bp.Categories, 'BUILTBYCOMMANDER')
-            end
-        end
-    end
-end
-
---------------------------------------------------------------------------------
--- Restrict a few vanilla units
---------------------------------------------------------------------------------
-function RestrictExistingBlueprints(all_bps)
-    local restrict = {
-        --Tech 1 power generators, force use of wind turbines early game.
-        'ueb1101',
-        'uab1101',
-        'urb1101',
-        'xsb1101',
-        --Tech 2 power generators, slow down tech 2 with the half reactors.
-        'ueb1201',
-        'uab1201',
-        'urb1201',
-        'xsb1201',
-    }
-    for i, id in restrict do
-        if all_bps[id] then
-            table.insert(all_bps[id].Categories, 'RESEARCHLOCKED')
-        end
-    end
-end
-
---------------------------------------------------------------------------------
--- Rebalance a few vanilla units
---------------------------------------------------------------------------------
-function RebalanceExistingBlueprints(all_bps)
-    local t3radars = {
-        uab3104 = 'tskast313',
-        ueb3104 = 'tskust311',
-        urb3104 = 'tskkst311',
-        xsb3104 = 'tsksst315',--Forgot the optics tracking facility was already TSKSST314
-    }
-    for id, omniID in t3radars do
-        local bp = all_bps[id]
-        local omnibp = all_bps[omniID]
-        if bp and omnibp then
-            if bp.Intel.OmniRadius and bp.Intel.OmniRadius ~= 0 and bp.Economy.MaintenanceConsumptionPerSecondEnergy and bp.Economy.BuildCostEnergy and bp.Economy.BuildCostMass and bp.Economy.BuildTime then
-                --Scale omni radii
-                omnibp.Intel.OmniRadius = bp.Intel.OmniRadius * 1.5
-                bp.Intel.OmniRadius = nil
-
-                --Remove omni categories
-                if bp.Categories and type(bp.Categories) == 'table' then
-                    table.removeByValue(bp.Categories, 'OMNI')
-                    table.removeByValue(bp.Categories, 'OVERLAYOMNI')
-                    if not table.find(bp.Categories, 'RADAR') then
-                        table.insert(bp.Categories, 'RADAR')
-                    end
-                end
-
-                --Remove omni visiual elements
-                if bp.Display.Abilities and type(bp.Display.Abilities) == 'table' then
-                    table.removeByValue(bp.Display.Abilities, 'Omni')
-                    table.removeByValue(bp.Display.Abilities, 'Omni Sensor')
-                    table.removeByValue(bp.Display.Abilities, '<LOC ability_omni>Omni Sensor')
-                end
-                if bp.General.OrderOverrides.RULEUTC_IntelToggle then
-                    bp.General.OrderOverrides.RULEUTC_IntelToggle.bitmapId = 'radar'
-                    bp.General.OrderOverrides.RULEUTC_IntelToggle.helpText = 'toggle_radar'
-                end
-                bp.Description = '<LOC ueb3201_desc>Radar System'
-
-                --Scale health
-                omnibp.Defense.Health = bp.Defense.Health * 5
-                omnibp.Defense.MaxHealth = bp.Defense.MaxHealth * 5
-
-                --Scale costs
-                omnibp.Economy.MaintenanceConsumptionPerSecondEnergy = bp.Economy.MaintenanceConsumptionPerSecondEnergy * 1.5
-                omnibp.Economy.BuildCostEnergy = bp.Economy.BuildCostEnergy * 1.2
-                omnibp.Economy.BuildCostEnergy = bp.Economy.BuildCostEnergy * 1.2
-                omnibp.Economy.BuildTime = bp.Economy.BuildTime * 1.2
-
-                --Adjust costs
-                bp.Economy.MaintenanceConsumptionPerSecondEnergy = bp.Economy.MaintenanceConsumptionPerSecondEnergy * 0.5
-                bp.Economy.BuildCostEnergy = bp.Economy.BuildCostEnergy / 3 * 2
-                bp.Economy.BuildCostMass = bp.Economy.BuildCostMass / 3 * 2
-                bp.Economy.BuildTime = bp.Economy.BuildTime / 3 * 2
-            end
-        end
-    end
-end
-
---------------------------------------------------------------------------------
--- Create build categories for the amphib/sub/seaplane factories
---------------------------------------------------------------------------------
-function RNDDefineNewFactoryBuildCategories(all_bps)
-    for id, bp in all_bps do
-        if TableFindSubstrings(bp.Categories, 'BUILTBY', 'FACTORY') and (string.upper(bp.Physics.MotionType or 'nope') == 'RULEUMT_HOVER' or string.lower(bp.Physics.MotionType or 'nope') == 'ruleumt_amphibiousfloating') then
-            table.insert(bp.Categories, 'BUILTBYAMPHFACTORY')
-        end
-    end
-end
-
---------------------------------------------------------------------------------
--- Make some research items
---------------------------------------------------------------------------------
 
 --------------------------------------------------------------------------------
 -- TSK research panel: per-faction upgrade research blueprints.
@@ -775,6 +642,14 @@ function TSKPrepareBrewLANMines(all_bps)
         local sid = string.lower(id)
         local cats = bp.Categories or {}
         if TSKHas(cats, 'MINE') and TSKIsBuildableBP(bp) then
+            -- Цена обычных и морских мин ×5.
+            if not TSKIsVanillaId(id) then
+                local econ = bp.Economy or {}
+                econ.BuildCostMass = math.floor((econ.BuildCostMass or 0) * 5)
+                econ.BuildCostEnergy = math.floor((econ.BuildCostEnergy or 0) * 5)
+                econ.BuildTime = math.floor((econ.BuildTime or 0) * 5)
+                bp.Economy = econ
+            end
             local fac = 'UEF'
             if TSKHas(cats, 'AEON') then fac = 'AEON' end
             if TSKHas(cats, 'CYBRAN') then fac = 'CYBRAN' end
@@ -830,7 +705,8 @@ function TSKInstallBrewLANSpecialUnits(all_bps)
     local n = 0
     for id, bp in pairs(all_bps) do
         local sid = string.upper(id or '')
-        if TSKBrewLANSpecialUnits[sid] and TSKIsBuildableBP(bp) then
+        -- Ванильные юниты (XSL0105/0208/0309 и т.п.) не блокируем и не трогаем.
+        if TSKBrewLANSpecialUnits[sid] and not TSKIsVanillaId(id) and TSKIsBuildableBP(bp) then
             if not TSKHas(bp.Categories, 'RESEARCHLOCKED') then
                 table.insert(bp.Categories, 'RESEARCHLOCKED')
                 n = n + 1
@@ -861,7 +737,10 @@ function TSKGateFactoriesByEngineer(all_bps)
     local n = 0
     for id, bp in pairs(all_bps) do
         local sid = string.lower(id or '')
-        if string.sub(sid, -3) ~= 'rnd'
+        -- Ванильные фабрики остаются ванильными: строятся только апгрейдом,
+        -- без тега TSKENGFAC. Тег получают только фабрики наших юнитов.
+        if not TSKIsVanillaId(id)
+           and string.sub(sid, -3) ~= 'rnd'
            and not (string.sub(sid, 1, 3) == 'tsk' and string.sub(sid, 7, 7) == '9'
                     and string.sub(sid, -2) == '00')
            and bp.Categories and bp.Economy then
@@ -969,30 +848,18 @@ function GenerateResearchItemBPs(all_bps)
     -- items were generated in game 506238). Two passes keep every unit.
     local ids = {}
     for id, bp in all_bps do
-        local sid = string.lower(id)
-        local isResearch = (string.sub(sid, -3) == 'rnd')
-            or (string.sub(sid, 1, 3) == 'tsk' and string.sub(sid, 7, 7) == '9'
-                and string.sub(sid, -2) == '00')
-        local shouldHave = bp.Categories and table.find(bp.Categories, 'RESEARCHLOCKED')
-        if TSKIsExtraT4Upgrade(sid) and sid ~= 'tskult405'
-           and not TSKHas(bp.Categories, 'TECH4') then
-            table.insert(bp.Categories, 'TECH4')
-        end
-        if not shouldHave and not isResearch and not TSKAllowedAtStart[sid]
-           and not TSKHas(bp.Categories, 'TSKBROKENQUARANTINE')
-           and TSKIsBuildableBP(bp) then
-            -- Defensive: ensure vanilla/buildable units get research-locked.
-            local isT23Engineer = TSKHas(bp.Categories, 'ENGINEER')
-                and (TSKHas(bp.Categories, 'TECH2') or TSKHas(bp.Categories, 'TECH3'))
-                and not TSKHas(bp.Categories, 'EXPERIMENTAL')
-                and not TSKHas(bp.Categories, 'COMMAND') and not TSKHas(bp.Categories, 'SUBCOMMANDER')
-            if not isT23Engineer then
-                table.insert(bp.Categories, 'RESEARCHLOCKED')
-                shouldHave = true
+        -- Ванильные юниты не участвуют в исследованиях: никаких RESEARCHLOCKED
+        -- и rnd-предметов для них не создаём.
+        if not TSKIsVanillaId(id) then
+            local sid = string.lower(id)
+            local shouldHave = bp.Categories and table.find(bp.Categories, 'RESEARCHLOCKED')
+            if TSKIsExtraT4Upgrade(sid) and sid ~= 'tskult405'
+               and not TSKHas(bp.Categories, 'TECH4') then
+                table.insert(bp.Categories, 'TECH4')
             end
-        end
-        if shouldHave then
-            table.insert(ids, id)
+            if shouldHave then
+                table.insert(ids, id)
+            end
         end
     end
     local gen, faGen, faSeen = 0, 0, 0
@@ -1194,41 +1061,6 @@ function RNDGiveUniqueMeshBlueprints(all_bps, newid, ref)
     }
 end
 
---This isn't nessessary for its original purpose, but it doesn't hurt to keep it around
---It's also a mess for cleanup, since it leaves table floating nowhere. Possible memory leak?
-function CleanupDuplicateArrayKeys(array)
-    local original = array
-    local new = {}
-    for i, v in array do
-        if v and not table.find(new, v) then
-            table.insert(new, v)
-        end
-    end
-    return new
-end
-
-function CategoryArrayRemoveTierN(all_bps, table)
-    if type(table) == "table" and table[1] and TableFindSubstrings(table, 'BUILTBY', 'TIER') then
-        for i, cat in table do
-            if string.find(cat, 'BUILTBY') and string.find(cat, 'TIER') then
-                -- Keep factory/engineer tier build categories intact for TSK research flow.
-                -- Only neutralize legacy COMMAND-tier categories.
-                if not string.find(cat, 'FACTORY') and not string.find(cat, 'ENGINEER') then
-                    DumpOldBuiltByCategories(all_bps, cat)
-                    table[i] = string.gsub(cat, "TIER%d", "")
-                end
-            end
-        end
-    end
-end
-
-function DumpOldBuiltByCategories(all_bps, cat)
-    --This dumping of old categories is so that they remain valid categories, but categories that do nothing when other mods affect and reference them.
-    if not all_bps.zzz6969 then all_bps.zzz6969 = {BlueprintId = 'zzz6969',Categories = {'NOTHINGIMPORTANT'}} end
-    if all_bps.zzz6969 and not table.find(all_bps.zzz6969.Categories, cat) then
-        table.insert(all_bps.zzz6969.Categories, cat)
-    end
-end
 
 
 end
