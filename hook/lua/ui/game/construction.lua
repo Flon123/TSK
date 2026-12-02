@@ -6,19 +6,29 @@
 -- (SORTSPECIAL units + BrewLAN mines), in addition to the vanilla templates tab.
 --------------------------------------------------------------------------------
 do
-    local OldFormatData = FormatData
-    -- NOTE: direct global references, NOT rawget(_G, ...) - in the FA UI
-    -- sandbox _G is not the real globals table and rawget sees nothing
-    -- (the log proved it: rawget missed the base-file globals while the
-    -- direct capture in the gamemain hook works).
-    local OldCreateTabs = CreateTabs
-    local OldOnSelection = OnSelection
-    local OldOnNestedTabCheck = OnNestedTabCheck
+    -- Base globals are captured through pcall: in the FA strict UI sandbox a
+    -- plain read of a missing global THROWS and silently kills the whole hook
+    -- chunk (game_508123: the hook died before wrapping FormatData and
+    -- OnSelection, so selection ran the raw base file whose patched
+    -- FormatData crashed the build menu). Direct references, NOT
+    -- rawget(_G, ...): _G is not the real globals table in this sandbox and
+    -- rawget sees nothing (proved by the gamemain hook logs).
+    local function TSKCapture(fn)
+        local ok, v = pcall(fn)
+        if ok then return v end
+        return nil
+    end
+
+    local OldFormatData = TSKCapture(function() return FormatData end)
+    local OldCreateTabs = TSKCapture(function() return CreateTabs end)
+    local OldOnSelection = TSKCapture(function() return OnSelection end)
+    local OldOnNestedTabCheck = TSKCapture(function() return OnNestedTabCheck end)
     local bLoggedHide = false
     local bTabsInited = false
     local bTabsFailed = false
 
-    LOG('TSK construction: hook loaded (CreateTabs=' .. tostring(OldCreateTabs ~= nil)
+    LOG('TSK construction: hook loaded (FormatData=' .. tostring(OldFormatData ~= nil)
+        .. ', CreateTabs=' .. tostring(OldCreateTabs ~= nil)
         .. ', OnSelection=' .. tostring(OldOnSelection ~= nil)
         .. ', OnNestedTabCheck=' .. tostring(OldOnNestedTabCheck ~= nil) .. ')')
 
@@ -142,8 +152,89 @@ do
         return false
     end
 
+    -- Emergency formatter for the construction tab, used only when the
+    -- game's own FormatData is broken (game_508123: the construction.lua
+    -- shipped in the game's lua.nx2 calls a nil OldFormatData upvalue, so
+    -- the vanilla build menu never fills in). Groups the buildables the
+    -- same way vanilla does: SORT* categories separated by spacers.
+    local bLoggedFormatFail = false
+    local function TSKFallbackFormatConstruction(unitData)
+        local retData = {}
+        local function SortFunc(u1, u2)
+            local b1 = __blueprints[u1]
+            local b2 = __blueprints[u2]
+            local v1 = b1.BuildIconSortPriority or b1.StrategicIconSortPriority or 0
+            local v2 = b2.BuildIconSortPriority or b2.StrategicIconSortPriority or 0
+            if v1 >= v2 then
+                return false
+            end
+            return true
+        end
+
+        local sortCategories = {
+            categories.SORTCONSTRUCTION,
+            categories.SORTECONOMY,
+            categories.SORTDEFENSE,
+            categories.SORTSTRATEGIC,
+            categories.SORTINTEL,
+            categories.SORTOTHER,
+        }
+        local miscCats = categories.ALLUNITS
+        local sortedUnits = {}
+        for i, v in sortCategories do
+            local category = v
+            local index = i - 1
+            while index > 0 do
+                category = category - sortCategories[index]
+                index = index - 1
+            end
+            table.insert(sortedUnits, EntityCategoryFilterDown(category, unitData))
+            miscCats = miscCats - v
+        end
+        table.insert(sortedUnits, EntityCategoryFilterDown(miscCats, unitData))
+
+        pcall(function()
+            if CreateExtraControls then CreateExtraControls('construction') end
+            if SetSecondaryDisplay then SetSecondaryDisplay('buildQueue') end
+        end)
+
+        local IsRestricted = false
+        pcall(function() IsRestricted = import('/lua/game.lua').IsRestricted end)
+
+        for _, units in sortedUnits do
+            table.sort(units, SortFunc)
+            if not table.empty(units) then
+                if not table.empty(retData) then
+                    table.insert(retData, {type = 'spacer'})
+                end
+                for _, unit in units do
+                    local restrict = false
+                    if IsRestricted then
+                        local okR, resR = pcall(IsRestricted, unit, GetFocusArmy())
+                        restrict = okR and resR or false
+                    end
+                    if not restrict then
+                        table.insert(retData, {type = 'item', id = unit})
+                    end
+                end
+            end
+        end
+        return retData
+    end
+
     function FormatData(unitData, type)
-        local data = OldFormatData(unitData, type)
+        local okF, data = pcall(OldFormatData, unitData, type)
+        if not okF then
+            if not bLoggedFormatFail then
+                bLoggedFormatFail = true
+                LOG('TSK construction: base FormatData failed, switching to the TSK emergency formatter (' .. tostring(data) .. ')')
+            end
+            if type == 'construction' then
+                data = TSKFallbackFormatConstruction(unitData)
+            else
+                error(data)
+            end
+        end
         if not data then return data end
 
         local out, hidden = {}, {}
