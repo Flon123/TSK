@@ -1819,10 +1819,11 @@ local function UpdateDelivery()
         if iLastDoneCount >= 0 and doneCount ~= iLastDoneCount then
             -- 15.12 (user): после завершения исследования меню строительства
             -- обновляется само: TSKRefreshConstruction (хук construction.lua)
-            -- перезапускает OnSelection с текущим выделением. rawget(_G,...)
-            -- в UI-песочнице не видит базовые глобалы — только прямые ссылки.
-            local refresh = TSKRefreshConstruction or RefreshUI
-            if refresh then pcall(refresh) end
+            -- перезапускает OnSelection с текущим выделением. Строгий Lua кидает
+            -- ошибку при чтении несуществующего глобала (game_508100), поэтому
+            -- вызов под pcall; запасной путь — ванильный RefreshUI.
+            local okR = pcall(function() TSKRefreshConstruction() end)
+            if not okR then pcall(function() RefreshUI() end) end
         end
         iLastDoneCount = doneCount
         if delivered.faction then Shadow.faction = delivered.faction end
@@ -1932,23 +1933,33 @@ local function UpdatePlates()
         --queue ordinal square (stage 2): ALWAYS visible -- empty box = not
         --in queue, number = position. Hiding it when idle made the whole
         --queue feature invisible whenever an order failed to land.
+        -- 15.12 (user): пустой квадрат очереди читался как «что-то исследуется» —
+        -- показываем его только у реально стоящих в очереди проектов.
         local ord = Shadow.queue[id]
         pcall(function()
-            entry.qs:Show()
-            if entry.qt then
+            if entry.qs then
                 if ord and not isDone then
-                    entry.qt:SetText(tostring(ord))
+                    entry.qs:Show()
+                    if entry.qt then entry.qt:SetText(tostring(ord)) end
                 else
-                    entry.qt:SetText('')
+                    entry.qs:Hide()
                 end
             end
         end)
     end
 end
 
+local bLoggedBeatErr = false
 local function UpdateState()
-    UpdateCatalog()
-    UpdateDelivery()
+    -- 15.12: каждый хелпер под своим pcall — сбой одного (например, чтение
+    -- чужого глобала в строгом Lua) больше не убивает остаток бита: ресайз,
+    -- пересборку контента и полоски прогресса.
+    local ok1, err1 = pcall(UpdateCatalog)
+    local ok2, err2 = pcall(UpdateDelivery)
+    if not (ok1 and ok2) and not bLoggedBeatErr then
+        bLoggedBeatErr = true
+        LOG('TSK research window: beat error: ' .. tostring(err1 or err2))
+    end
     -- The compact panel is attached after vanilla orders are created; retry on
     -- every beat until that control cluster exists (replays may never have it).
     if not Bar.panel or not Bar.ordersBg then AttachPanel() end
@@ -1979,7 +1990,11 @@ local function UpdateState()
         bTabsDirty = false
         BuildContent()
     end
-    UpdatePlates()
+    local okP, errP = pcall(UpdatePlates)
+    if not okP and not bLoggedBeatErr then
+        bLoggedBeatErr = true
+        LOG('TSK research window: plates error: ' .. tostring(errP))
+    end
 end
 
 -- The compact left panel's "Все технологии" button opens this full tree.

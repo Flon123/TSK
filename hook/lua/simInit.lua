@@ -25,11 +25,15 @@ function BeginSession()
             iBeat = iBeat + 1
 
             if not fnCatalog then fnCatalog = TSKResolve('TSKResearchPublishCatalog') end
-            if fnCatalog then
-                if not bCatalog or math.mod(iBeat, 80) == 0 then
-                    bCatalog = true
-                    local okC, errC = pcall(fnCatalog)
-                    if not okC then LOG('TSK research panel: catalog publish error: ' .. tostring(errC)) end
+            -- 15.12: публикуем каталог ОДИН раз. Каждая перепубликация несла
+            -- новый seq, окно помечало контент грязным и пересобирало все 1256
+            -- пластин каждые 20 секунд (game_508100: 216 публикаций за сессию).
+            if fnCatalog and not bCatalog then
+                bCatalog = true
+                local okC, errC = pcall(fnCatalog)
+                if not okC then
+                    bCatalog = false
+                    LOG('TSK research panel: catalog publish error: ' .. tostring(errC))
                 end
             end
 

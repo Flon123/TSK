@@ -420,4 +420,9 @@ do
             LOG('TSK construction: refresh after research failed (no selection?)')
         end
     end
+    -- This file is imported as a module: a plain `function TSKRefreshConstruction`
+    -- lands in the module env and is INVISIBLE to the research window chunk
+    -- (game_508100: "access to nonexistent global variable"). Publish to the
+    -- real globals table so other UI chunks can call it.
+    _G.TSKRefreshConstruction = TSKRefreshConstruction
 end
