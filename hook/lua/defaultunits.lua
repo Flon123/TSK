@@ -456,30 +456,6 @@ TSKResearchComplete = function(army, id)
     if rawget(_G, 'TSKQueuePurge') then pcall(_G.TSKQueuePurge, army, id) end
     local prog = rawget(_G, 'TSKResearchProgress')
     if prog and prog[army] then prog[army][id] = nil end
-    -- If this was a commander enhancement unlock, unrestrict it for existing cmd units.
-    local map = rawget(_G,'TSKEnhancementResearchMap')
-    if map then
-        local sid = string.lower(id)
-        local prefix = nil
-        for p,_ in pairs(map) do if string.sub(sid,4,6)==p then prefix=p break end end
-        if prefix then
-            local tech = tonumber(string.sub(sid,8,10)) or 0
-            if tech >= 800 and tech < 900 then
-                local defs = (rawget(_G,'TSKEnhancementDefs') or {})[prefix] or {}
-                local n = tech - 800
-                local key = nil
-                for _,d in defs do if d.n == n then key=d.key break end end
-                if key then
-                    local units = GetArmyBrain(army):GetListOfUnits(categories.COMMAND + categories.SUBCOMMANDER, false)
-                    for _,u in units or {} do
-                        if not u.Dead and ScenarioFramework and ScenarioFramework.RestrictEnhancements then
-                            -- no direct unrestrict API common; rely on sim gate + recreate? keep minimal
-                        end
-                    end
-                end
-            end
-        end
-    end
     TSKResearchBuffSweep()
     TSKPushSnapshot()
     LOG('TSK research panel: completed ' .. id .. ' for army ' .. tostring(army))
@@ -702,9 +678,11 @@ local function TSKCatalogClass(bp, id)
     -- 20.12 (user): сапёры/полевые инженеры (FIELDENGINEER) — наземные юниты,
     -- вкладка «Специальное» удалена, они теперь в «Земле», а не в «Командных».
     if TSKCatHas(cats, 'FIELDENGINEER') then return 'land' end
+    -- Вкладка «Командные» удалена: у командира/САКУ улучшения как в ваниле,
+    -- всегда доступны, инженеры — обычные юниты вкладки «Земля».
     if TSKCatHas(cats, 'COMMAND') or TSKCatHas(cats, 'COMMANDER')
        or TSKCatHas(cats, 'ENGINEER') then
-        return 'command'
+        return 'land'
     end
     -- FA/DLC fallback by id letter 3: b=buildings, l=land, a=air, s=sea.
     local kind = string.sub(sid, 3, 3)
@@ -866,58 +844,6 @@ TSKResearchPublishCatalog = function()
                 e = tonumber(e.BuildCostEnergy) or 0,
                 name = (bp.General and bp.General.UnitName) or id,
             }
-        end
-    end
-    -- Commander enhancement unlock researches (tsk<prefix>9 8xx 00)
-    for id, bp in pairs(__blueprints) do
-        local sid = string.lower(id)
-        if string.sub(sid, 1, 3) == 'tsk' and string.sub(sid, 7, 7) == '9' and string.sub(sid, -2) == '00' then
-            local tech = tonumber(string.sub(sid, 8, 10)) or 0
-            if tech >= 800 and tech < 900 then
-                local prefix = TSKResearchFactionOf(id)
-                local econ = bp.Economy or {}
-                local n = tech - 800
-                local tier = 1
-                if n >= 21 then tier = 2 end
-                if n >= 31 then tier = 3 end
-                local icon = sid
-                -- 12.12 (user): commander/SACU enhancement researches use the
-                -- vanilla in-game enhancement icons
-                -- (/game/<fac>-enhancements/<Icon>_btn_up.dds) instead of
-                -- building icons. The icon name comes from the vanilla ACU
-                -- Enhancements[key].Icon of the same faction.
-                local iconPath = '/icons/units/uel0301_icon.dds'
-                do
-                    local defs = rawget(_G, 'TSKEnhancementDefs') or {}
-                    local defKey = nil
-                    for _, e in (defs[prefix] or {}) do
-                        if e.n == n then defKey = e.key break end
-                    end
-                    local acuId = ({ser = 'uel0301', sar = 'uab0301', srr = 'url0301', ssr = 'xsl0301'})[prefix]
-                    local facDir = ({ser = 'uef', sar = 'aeon', srr = 'cybran', ssr = 'seraphim'})[prefix]
-                    local acuBp = acuId and __blueprints[acuId] or nil
-                    if defKey and facDir and acuBp and acuBp.Enhancements
-                       and acuBp.Enhancements[defKey] and acuBp.Enhancements[defKey].Icon then
-                        iconPath = '/game/' .. facDir .. '-enhancements/'
-                            .. tostring(acuBp.Enhancements[defKey].Icon) .. '_btn_up.dds'
-                    end
-                end
-                table.insert(list, {
-                    id = sid,
-                    faction = prefix or '',
-                    name = (bp.General and bp.General.UnitName) or id,
-                    icon = icon,
-                    iconPath = iconPath,
-                    costM = econ.BuildCostMass or 0,
-                    costE = econ.BuildCostEnergy or 0,
-                    time = econ.BuildTime or 0,
-                    tier = tier,
-                    cat = 'command',
-                    hp = 0, dmg = 0, speed = 0, buildTime = 0,
-                    abilities = {'Апгрейд командира'},
-                    desc = (bp.Interface and bp.Interface.HelpText) or (bp.Description) or '',
-                })
-            end
         end
     end
     table.sort(list, function(a, b)

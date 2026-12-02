@@ -37,15 +37,7 @@ do
                 local urid = unitMap[uid][string.lower(tostring(enh or ''))]
                 if urid then return urid end
             end
-            local cats = bp.Categories or {}
-            local isCmd = table.find(cats, 'COMMAND') or table.find(cats, 'SUBCOMMANDER')
-            if not isCmd then return nil end
-            local fac = (bp.General and bp.General.FactionName) or nil
-            local prefix = ({UEF='ser',AEON='sar',CYBRAN='srr',SERAPHIM='ssr'})[string.upper(fac or '')]
-            if not prefix then return nil end
-            local map = rawget(_G,'TSKEnhancementResearchMap')
-            if not map or not map[prefix] then return nil end
-            return map[prefix][enh]
+            return nil
         end,
 
         TSKCanApplyEnhancement = function(self, enh)
@@ -161,34 +153,5 @@ do
             end
         end,
 
-        OnCreate = function(self)
-            OldUnit.OnCreate(self)
-            local bp = self:GetBlueprint()
-            if not bp then return end
-            local cats = bp.Categories or {}
-            local isCmd = table.find(cats, 'COMMAND') or table.find(cats, 'SUBCOMMANDER')
-            if not isCmd then return end
-            local fac = (bp.General and bp.General.FactionName) or nil
-            local prefix = ({UEF='ser',AEON='sar',CYBRAN='srr',SERAPHIM='ssr'})[string.upper(fac or '')]
-            if not prefix then return end
-            local map = rawget(_G,'TSKEnhancementResearchMap')
-            if not map or not map[prefix] then return end
-            local done = (rawget(_G,'TSKResearchDone') or {})[self:GetArmy()] or {}
-            local restr = {}
-            for key, rid in pairs(map[prefix]) do
-                if not done[string.lower(rid)] then table.insert(restr, key) end
-            end
-            if table.getn(restr) > 0 then
-                self:ForkThread(function(unit, r)
-                    WaitTicks(10)
-                    if unit.Dead then return end
-                    if ScenarioFramework and ScenarioFramework.RestrictEnhancements then
-                        pcall(ScenarioFramework.RestrictEnhancements, r)
-                    elseif import('/lua/enhancementcommon.lua').RestrictEnhancements then
-                        pcall(import('/lua/enhancementcommon.lua').RestrictEnhancements, r)
-                    end
-                end, self, restr)
-            end
-        end,
     }
 end

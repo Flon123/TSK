@@ -585,10 +585,10 @@ local bTabsDirty = false
 -- RU faction names (user 08.11): UEF = ОФЗ («Объединённая фракция Земли»),
 -- Aeon = Эоны, Cybran = Кибраны, Seraphim = Серафимы (the old 'ОНЗ' label
 -- was unreadable)
-local ModeOrder = {'buildings', 'fleet', 'land', 'air', 'command', 'upgrades'}
+local ModeOrder = {'buildings', 'fleet', 'land', 'air', 'special', 'upgrades'}
 local ModeNames = {
     buildings = 'Постройки', fleet = 'Флот', land = 'Земля',
-    air = 'Воздух', command = 'Командные', upgrades = 'Апгрейды',
+    air = 'Воздух', special = 'Специальное', upgrades = 'Апгрейды',
 }
 -- Пять подвкладок: T1/T2/T3/T4/Эксп. (порядок 12.12: T4 перед экспериментальными).
 -- Внутренние tier-значения остались прежними: 4 = экспериментальные, 5 = T4,
@@ -613,6 +613,9 @@ end
 
 local function UnitMatches(item, prefix)
     if not item or item.faction ~= prefix then return false end
+    -- Мины, стены, сапёры и морские инженеры — только во вкладке «Специальное»,
+    -- целиком (без разбивки по тирам).
+    if item.special then return sMode == 'special' end
     local tier = tonumber(item.tier) or 1
     local cat = item.cat or 'land'
     return cat == sMode and tier == sTier
@@ -1641,7 +1644,7 @@ local function BuildContent()
             CreatePlate(Content, x, y, uw, uh, {
                 kind = 'unit',
                 name = TSKTrunc(rname, 32),
-                desc = (TierLabel[sTier] or TierNames[sTier]) .. ' · ' .. (item.cat == 'command' and 'апгрейд командира' or string.lower(item.id)),
+                desc = (TierLabel[sTier] or TierNames[sTier]) .. ' · ' .. string.lower(item.id),
                 cost = tostring(item.costM or 0) .. 'м ' .. tostring(item.costE or 0) .. 'э',
                 suffix = item.id,
                 iconId = item.id,

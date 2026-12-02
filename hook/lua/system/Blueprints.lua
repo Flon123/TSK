@@ -374,94 +374,7 @@ function TSKMakeUpgradeBP(all_bps, prefix, faction, techid, researchId, techCat,
     }
 end
 
-local TSKEnhancementDefs = {
-    ser = { -- UEF
-        {n=1, key='AdvancedEngineering', name='Продвинутая инженерия', desc='Разблокирует T2 инженерные апгрейды ACU.'},
-        {n=2, key='T3Engineering', name='Инженерия T3', desc='Разблокирует T3 инженерные апгрейды ACU.'},
-        {n=3, key='ResourceAllocation', name='Распределение ресурсов', desc='Разблокирует Resource Allocation для ACU.'},
-        {n=4, key='DamageStablization', name='Стабилизация урона', desc='Разблокирует стабилизацию урона ACU.'},
-        {n=5, key='HeavyAntiMatterCannon', name='Тяжёлая антиматериальная пушка', desc='Разблокирует тяжёлую пушку ACU.'},
-        -- LeftPod/RightPod: no separate research, unlocked by commander pod module.
-        {n=8, key='Shield', name='Щит', desc='Разблокирует щит ACU.'},
-        {n=9, key='ShieldGeneratorField', name='Генератор щита', desc='Разблокирует полевой щит ACU.'},
-        {n=10, key='TacticalMissile', name='Тактическая ракета', desc='Разблокирует тактические ракеты ACU.'},
-        {n=11, key='TacticalNukeMissile', name='Тактическая ракета с БЧ', desc='Разблокирует тактическую ядерную ракету ACU.'},
-        {n=12, key='Teleporter', name='Телепорт', desc='Разблокирует телепорт ACU.'},
-        {n=21, key='AdvancedCoolingUpgrade', name='SACU: улучшенное охлаждение', desc='Разблокирует охлаждение для SACU.'},
-        {n=22, key='HighExplosiveOrdnance', name='SACU: фугасные боеприпасы', desc='Разблокирует усиленные боеприпасы SACU.'},
-        -- SACU Pod: no separate research, unlocked by pod module.
-        {n=24, key='RadarJammer', name='SACU: постановщик помех', desc='Разблокирует постановщик помех SACU.'},
-        {n=25, key='ResourceAllocation', name='SACU: распределение ресурсов', desc='Разблокирует Resource Allocation для SACU.'},
-        {n=26, key='SensorRangeEnhancer', name='SACU: дальность сенсоров', desc='Разблокирует усиление сенсоров SACU.'},
-        {n=27, key='Shield', name='SACU: щит', desc='Разблокирует щит SACU.'},
-        {n=28, key='ShieldGeneratorField', name='SACU: поле щита', desc='Разблокирует полевой щит SACU.'},
-    },
-    sar = { -- Aeon
-        {n=1, key='AdvancedEngineering', name='Продвинутая инженерия', desc='Разблокирует T2 инженерные апгрейды ACU.'},
-        {n=2, key='T3Engineering', name='Инженерия T3', desc='Разблокирует T3 инженерные апгрейды ACU.'},
-        {n=3, key='ResourceAllocation', name='Распределение ресурсов', desc='Разблокирует Resource Allocation для ACU.'},
-        {n=4, key='ResourceAllocationAdvanced', name='Продвинутое распределение ресурсов', desc='Разблокирует улучшенный Resource Allocation ACU.'},
-        {n=5, key='ChronoDampener', name='Хроно-гаситель', desc='Разблокирует Chrono Dampener ACU.'},
-        {n=6, key='CrysalisBeam', name='Луч хризалиды', desc='Разблокирует Crysalis Beam ACU.'},
-        {n=7, key='EnhancedSensors', name='Улучшенные сенсоры', desc='Разблокирует улучшенные сенсоры ACU.'},
-        {n=8, key='HeatSink', name='Теплоотвод', desc='Разблокирует Heat Sink ACU.'},
-        {n=9, key='Shield', name='Щит', desc='Разблокирует щит ACU.'},
-        {n=10, key='ShieldHeavy', name='Тяжёлый щит', desc='Разблокирует тяжёлый щит ACU.'},
-        {n=11, key='Teleporter', name='Телепорт', desc='Разблокирует телепорт ACU.'},
-        {n=21, key='EngineeringFocusingModule', name='SACU: фокусировка инженерии', desc='Разблокирует инженерный модуль SACU.'},
-        {n=22, key='ResourceAllocation', name='SACU: распределение ресурсов', desc='Разблокирует Resource Allocation для SACU.'},
-        {n=23, key='Sacrifice', name='SACU: жертвование', desc='Разблокирует Sacrifice для SACU.'},
-        {n=24, key='Shield', name='SACU: щит', desc='Разблокирует щит SACU.'},
-        {n=25, key='ShieldHeavy', name='SACU: тяжёлый щит', desc='Разблокирует тяжёлый щит SACU.'},
-        {n=26, key='StabilitySuppressant', name='SACU: стабилизатор конструкции', desc='Разблокирует Stability Suppressant SACU.'},
-        {n=27, key='SystemIntegrityCompensator', name='SACU: целостность системы', desc='Разблокирует System Integrity Compensator SACU.'},
-        {n=28, key='Teleporter', name='SACU: телепорт', desc='Разблокирует телепорт SACU.'},
-    },
-    srr = { -- Cybran
-        {n=1, key='AdvancedEngineering', name='Продвинутая инженерия', desc='Разблокирует T2 инженерные апгрейды ACU.'},
-        {n=2, key='T3Engineering', name='Инженерия T3', desc='Разблокирует T3 инженерные апгрейды ACU.'},
-        {n=3, key='ResourceAllocation', name='Распределение ресурсов', desc='Разблокирует Resource Allocation для ACU.'},
-        {n=4, key='MicrowaveLaserGenerator', name='СВЧ-лазер', desc='Разблокирует Microwave Laser ACU.'},
-        {n=5, key='CoolingUpgrade', name='Улучшенное охлаждение', desc='Разблокирует Cooling Upgrade ACU.'},
-        {n=6, key='StealthGenerator', name='Генератор стелса', desc='Разблокирует Stealth Generator ACU.'},
-        {n=7, key='CloakingGenerator', name='Генератор невидимости', desc='Разблокирует Cloaking Generator ACU.'},
-        {n=8, key='NaniteTorpedoTube', name='Нанитовая торпедная установка', desc='Разблокирует торпедную установку ACU.'},
-        {n=9, key='Teleporter', name='Телепорт', desc='Разблокирует телепорт ACU.'},
-        {n=21, key='CloakingGenerator', name='SACU: невидимость', desc='Разблокирует маскировку SACU.'},
-        {n=22, key='EMPCharge', name='SACU: ЭМИ-заряд', desc='Разблокирует EMP Charge SACU.'},
-        {n=23, key='FocusConvertor', name='SACU: преобразователь фокуса', desc='Разблокирует Focus Convertor SACU.'},
-        {n=24, key='NaniteMissileSystem', name='SACU: нанитовые ракеты', desc='Разблокирует Nanite Missile System SACU.'},
-        {n=25, key='ResourceAllocation', name='SACU: распределение ресурсов', desc='Разблокирует Resource Allocation для SACU.'},
-        {n=26, key='SelfRepairSystem', name='SACU: саморемонт', desc='Разблокирует Self Repair System SACU.'},
-        {n=27, key='StealthGenerator', name='SACU: стелс', desc='Разблокирует Stealth Generator SACU.'},
-        {n=28, key='Switchback', name='SACU: рывок', desc='Разблокирует Switchback SACU.'},
-    },
-    ssr = { -- Seraphim
-        {n=1, key='AdvancedEngineering', name='Продвинутая инженерия', desc='Разблокирует T2 инженерные апгрейды ACU.'},
-        {n=2, key='T3Engineering', name='Инженерия T3', desc='Разблокирует T3 инженерные апгрейды ACU.'},
-        {n=3, key='ResourceAllocation', name='Распределение ресурсов', desc='Разблокирует Resource Allocation для ACU.'},
-        {n=4, key='ResourceAllocationAdvanced', name='Продвинутое распределение ресурсов', desc='Разблокирует улучшенный Resource Allocation ACU.'},
-        {n=5, key='DamageStabilization', name='Стабилизация урона', desc='Разблокирует стабилизацию урона ACU.'},
-        {n=6, key='DamageStabilizationAdvanced', name='Продвинутая стабилизация урона', desc='Разблокирует продвинутую стабилизацию урона ACU.'},
-        {n=7, key='BlastAttack', name='Взрывная атака', desc='Разблокирует Blast Attack ACU.'},
-        {n=8, key='RateOfFire', name='Скорострельность', desc='Разблокирует Rate of Fire ACU.'},
-        {n=9, key='Missile', name='Ракеты', desc='Разблокирует ракетный апгрейд ACU.'},
-        {n=10, key='Overcharge', name='Сверхзаряд', desc='Разблокирует улучшенный Overcharge ACU.'},
-        {n=11, key='RegenAura', name='Аура регенерации', desc='Разблокирует Regen Aura ACU.'},
-        {n=12, key='AdvancedRegenAura', name='Продвинутая аура регенерации', desc='Разблокирует Advanced Regen Aura ACU.'},
-        {n=13, key='Teleporter', name='Телепорт', desc='Разблокирует телепорт ACU.'},
-        {n=21, key='DamageStabilization', name='SACU: стабилизация урона', desc='Разблокирует стабилизацию урона SACU.'},
-        {n=22, key='EngineeringThroughput', name='SACU: пропускная способность', desc='Разблокирует Engineering Throughput SACU.'},
-        {n=23, key='EnhancedSensors', name='SACU: улучшенные сенсоры', desc='Разблокирует Enhanced Sensors SACU.'},
-        {n=24, key='Missile', name='SACU: ракеты', desc='Разблокирует ракетный апгрейд SACU.'},
-        {n=25, key='Overcharge', name='SACU: сверхзаряд', desc='Разблокирует Overcharge SACU.'},
-        {n=26, key='Shield', name='SACU: щит', desc='Разблокирует щит SACU.'},
-        {n=27, key='Teleporter', name='SACU: телепорт', desc='Разблокирует телепорт SACU.'},
-    },
-}
-
 function GenerateTSKUpgradeResearchBPs(all_bps)
-    local map = {}
     local tiers = {
         {1, 'RESEARCHLOCKEDTECH1', 'TECH1',        2500,  900, 'Исследование T1',             1, 'SORTCONSTRUCTION', 0},
         {2, 'TECH2',               'TECH2',        4000, 1800, 'Исследование T2',             2, 'SORTCONSTRUCTION', 0},
@@ -485,7 +398,6 @@ function GenerateTSKUpgradeResearchBPs(all_bps)
         {14, 'Турели — живучесть', 'SORTDEFENSE'},
     }
     for faction, prefix in pairs({UEF = 'ser', Aeon = 'sar', Cybran = 'srr', Seraphim = 'ssr'}) do
-        map[prefix] = map[prefix] or {}
         -- Tier unlock plates disabled: units/buildings are researched directly.
         for _, ln in ipairs(lines) do
             for L = 1, 5 do
@@ -505,13 +417,6 @@ function GenerateTSKUpgradeResearchBPs(all_bps)
                     techCat, c[1], c[2], label, desc,
                     L, ln[3], c[3])
             end
-        end
-        local defs = TSKEnhancementDefs[prefix] or {}
-        for _, e in ipairs(defs) do
-            local techid = 800 + e.n
-            local uid = TSKMakeUpgradeBP(all_bps, prefix, faction, techid, 'ENH' .. tostring(e.n),
-                'TECH1', 1800, 900, e.name, e.desc .. ' После исследования апгрейд можно купить в командире.', 1, 'SORTCONSTRUCTION', 50 + e.n)
-            map[prefix][e.key] = string.lower('tsk' .. prefix .. '9' .. tostring(techid) .. '00')
         end
     end
     -- EXPERIMENTAL-радар ОФЗ TSKULT405: каждая его активная «тарелка»
@@ -534,8 +439,6 @@ function GenerateTSKUpgradeResearchBPs(all_bps)
         end
     end
     _G.TSKUnitEnhancementResearchMap = {tskult405 = unitMap}
-    _G.TSKEnhancementResearchMap = map
-    _G.TSKEnhancementDefs = TSKEnhancementDefs
 end
 
 -- cost/table [level][line] = {mass, time, sort priority} — mirrors the mnb tree

@@ -130,24 +130,12 @@ do
     local function TSKEnhancementLocked(item)
         local enh = string.lower(tostring(item and item.id or ''))
         if enh == '' or string.find(enh, 'remove', 1, true) then return false end
+        -- Улучшения командира/САКУ теперь как в ваниле — всегда доступны.
+        -- Гейтинг остался только для «тарелок» экспериментального радара TSKULT405.
         local rid = nil
         local unitId = string.lower(tostring(item and item.unitID or ''))
         local umap = TSKUnitEnhancementResearchMap
         if umap and umap[unitId] then rid = umap[unitId][enh] end
-        if not rid then
-            local fac = ''
-            local sel = GetUpvalue(OldOnSelection, 'sortedOptions')
-            sel = sel and sel.selection and sel.selection[1]
-            local bp = sel and sel.GetBlueprint and sel:GetBlueprint()
-            local name = bp and bp.General and bp.General.FactionName or ''
-            fac = ({UEF = 'ser', AEON = 'sar', CYBRAN = 'srr', SERAPHIM = 'ssr'})[string.upper(name)] or ''
-            local cmap = TSKEnhancementResearchMap
-            if cmap and fac ~= '' and cmap[fac] then
-                for key, mapId in pairs(cmap[fac]) do
-                    if string.lower(key) == enh then rid = mapId break end
-                end
-            end
-        end
         if rid and not TSKResearchFinished(rid) then return true, rid end
         return false
     end
@@ -366,8 +354,14 @@ do
             -- 20.12 (user): T4/experimental/special tabs must not show units
             -- that are still research-locked: the unit is only listed once
             -- its <uid>rnd research is finished.
+            -- Исключение как в симе (Unit.lua OnStartBuild): Т2/Т3 сапёры
+            -- бесплатны, показываем их в «Специальном» сразу.
+            local isT23Engineer = table.find(cats, 'ENGINEER')
+                and (table.find(cats, 'TECH2') or table.find(cats, 'TECH3'))
+                and not table.find(cats, 'EXPERIMENTAL')
+                and not table.find(cats, 'COMMAND') and not table.find(cats, 'SUBCOMMANDER')
             local rid = string.lower(tostring(uid)) .. 'rnd'
-            if not (bps[rid] and not TSKResearchFinished(rid)) then
+            if isT23Engineer or not (bps[rid] and not TSKResearchFinished(rid)) then
             if table.find(cats, 'TECH4') then
                 table.insert(t4, uid)
             elseif table.find(cats, 'EXPERIMENTAL') then
@@ -393,10 +387,28 @@ do
         -- 12.12 (user): specials (mines/walls) are removed from t1/t2/t3/t4/exp,
         -- so those tabs must be re-rendered too when one of them is open,
         -- otherwise removed units keep showing until the tab is reselected.
-        if active and controls and controls.choices
+        -- game_508295: при выделении САКУ вкладки строительства заменяются
+        -- вкладками улучшений — устаревший activeTab указывает на уничтоженную
+        -- вкладку, и Refresh рисовал юниты поверх панели САКУ (иконки
+        -- «не убирались»). Обновляем только живую, видимую и отмеченную вкладку.
+        if active and controls and controls.choices and active.ID
            and (active.ID == 't4' or active.ID == 'exp' or active.ID == 'special'
                 or active.ID == 't1' or active.ID == 't2' or active.ID == 't3') then
-            controls.choices:Refresh(FormatData(so[active.ID], 'construction'))
+            local bAlive = false
+            if controls.tabs then
+                for _, tab in controls.tabs do
+                    if tab.ID == active.ID then
+                        local bHidden, bChecked = false, true
+                        pcall(function() bHidden = tab:IsHidden() end)
+                        pcall(function() bChecked = tab:IsChecked() end)
+                        bAlive = not bHidden and bChecked
+                        break
+                    end
+                end
+            end
+            if bAlive then
+                controls.choices:Refresh(FormatData(so[active.ID], 'construction'))
+            end
         end
     end
 
