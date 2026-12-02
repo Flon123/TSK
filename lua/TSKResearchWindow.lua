@@ -187,6 +187,24 @@ end
 
 local Catalog = {list = {}, upgrades = {}, t = 0}
 
+-- Русское имя юнита из локализации мода (hook/loc/RU/strings_db.lua):
+-- ключи <unitid>_name. LOC понимает теги <LOC key>fallback — если ключа нет,
+-- вернётся fallback. (15.12: названия исследований больше не на английском.)
+local function LocalizedName(refId, fallback)
+    local key = string.lower(tostring(refId or ''))
+    if key == '' then return fallback end
+    local ok, res = pcall(LOC, '<LOC ' .. key .. '_name>x')
+    if ok and res and res ~= '' and res ~= 'x' then return res end
+    return fallback
+end
+
+-- id юнита-носителя из id исследования: у юнитов это <unitid>rnd.
+local function UnitIdOfResearchId(id)
+    local x = string.lower(tostring(id or ''))
+    if string.sub(x, -3) == 'rnd' then return string.sub(x, 1, -4) end
+    return false
+end
+
 local function ResearchFactionOfId(id)
     local x = string.lower(id or '')
     if string.sub(x, 1, 3) == 'tsk' and string.sub(x, 7, 7) == '9' then
@@ -218,6 +236,7 @@ local bLoggedDlvErr = false
 -- Shared with the construction UI hook: upgrade buttons stay hidden until the
 -- matching <unit id>rnd research is finished.
 local iLastDoneCount = -1
+local iLastCW, iLastCH = -1, -1   -- client size at last BuildContent (resize watch)
 -- seven main tabs; each has five tier sub-tabs (T1/T2/T3/experimental/T4)
 local sMode = 'buildings'
 local sTier = 1
@@ -999,6 +1018,37 @@ local function CreatePlate(parent, x, y, w, h, data, fs)
                     LayoutHelpers.AtLeftTopIn(ic, box, inset, inset)
                     drawn = true
                 end
+                -- 15.12 (user): у части исследований нет своей иконки <id>rnd —
+                -- падали в общую карту-фолбэк и получали «чужие» одинаковые
+                -- иконки. Сначала пробуем иконку юнита-носителя (id без 'rnd'),
+                -- затем фракционную папку текстур мода.
+                local refid = string.sub(iconid, -3) == 'rnd' and string.sub(iconid, 1, -4) or false
+                if not drawn and refid then
+                    local rp = '/mods/TSK/icons/units/' .. refid .. '_icon.dds'
+                    if DiskGetFileInfo(rp) then
+                        local ic = Bitmap(box)
+                        ic:SetTexture(rp)
+                        ic.Width:Set(iside)
+                        ic.Height:Set(iside)
+                        LayoutHelpers.AtLeftTopIn(ic, box, inset, inset)
+                        drawn = true
+                    end
+                end
+                if not drawn then
+                    local facDir = ({ser = 'uef', sar = 'aeon', srr = 'cybran', ssr = 'seraphim'})[data.fac]
+                    local cand = refid or iconid
+                    if facDir then
+                        local fp = '/mods/TSK/textures/ui/' .. facDir .. '/icons/units/' .. cand .. '_icon.dds'
+                        if DiskGetFileInfo(fp) then
+                            local ic = Bitmap(box)
+                            ic:SetTexture(fp)
+                            ic.Width:Set(iside)
+                            ic.Height:Set(iside)
+                            LayoutHelpers.AtLeftTopIn(ic, box, inset, inset)
+                            drawn = true
+                        end
+                    end
+                end
                 if not drawn then
                     local fb = data.iconPath
                     local drawnFb = false
@@ -1150,7 +1200,8 @@ local function CreatePlate(parent, x, y, w, h, data, fs)
                     if bp.ResearchId and __blueprints[bp.ResearchId] then
                         showId = bp.ResearchId
                     end
-                    import('/mods/TSK/lua/TSKUnitInfoPanel.lua').ShowBP(real, showId, data.iconPath)
+                    -- 15.12 (user): в правой панели наверху — название, внизу — id.
+                    import('/mods/TSK/lua/TSKUnitInfoPanel.lua').ShowBP(real, showId, data.iconPath, data.tipTitle)
                 end
             end)
             return true
@@ -1255,15 +1306,20 @@ local function BuildContent()
     local kf = cw / baseW
     TW = math.max(220, math.floor(300 * kf))
     -- 12.12: рамка окна рисует белую линию ~12px от края клиента — контент
-    -- больше не должен её перекрывать.
-    local CX = math.max(14, math.floor(20 * kf))
+    -- больше не должен её перекрывать. 15.12 (user): инсеты пропорциональны
+    -- размеру окна и добавлен верхний отступ TOP — бейдж/фракция/кнопка
+    -- отмены и обе строки табов больше не наезжают на белую линию ни сверху,
+    -- ни слева, ни справа.
+    local CX = math.max(16, math.floor(24 * kf))
+    local TOP = math.max(10, math.floor(16 * kf))
+    local BOT = math.max(16, math.floor(24 * kf))
     -- 27.11: tabs 1.6x bigger for readability.
     local TABH = math.max(32, math.floor(42 * kf))
     local TABGAP = math.max(6, math.floor(10 * kf))
     -- rows: faction/cancel, seven main tabs, five tier tabs
-    local CY = 2 + 3 * TABH + 3 * TABGAP + math.max(4, math.floor(8 * kf))
+    local CY = TOP + 3 * TABH + 3 * TABGAP + math.max(4, math.floor(8 * kf))
     local availW = cw - 2 * CX
-    local availH = chh - CY - math.max(14, math.floor(20 * kf))
+    local availH = chh - CY - BOT
     -- straight rows, wide plates (user 08.11: drop the honeycomb -- plain
     -- lines, there is room; stretch plates horizontally so the text fits)
     -- Bigger plates/icons/letters after the 27.11 playtest.
@@ -1306,11 +1362,11 @@ local function BuildContent()
     local bw = math.floor(bsz * 2.8)
     badge.Width:Set(bw)
     badge.Height:Set(bsz)
-    LayoutHelpers.AtLeftTopIn(badge, Content, CX, 2)
+    LayoutHelpers.AtLeftTopIn(badge, Content, CX, TOP)
     local names = { sar = 'Эоны', ser = 'ОФЗ', srr = 'Кибраны', ssr = 'Серафимы' }
     local ft = NewText(Content, 'Фракция: ' .. names[ownP],
         math.max(11, math.floor(18 * kf)), 'FFE8F4FF')
-    if ft then LayoutHelpers.AtLeftTopIn(ft, Content, CX + bw + 8, 2 + math.floor(TABH * 0.12)) end
+    if ft then LayoutHelpers.AtLeftTopIn(ft, Content, CX + bw + 8, TOP + math.floor(TABH * 0.12)) end
 
     -- cancel-all button (15.11, user order): top-right corner of the client
     -- area, on the tab row level. One order wipes the whole WAITING queue;
@@ -1318,7 +1374,7 @@ local function BuildContent()
     -- defaultunits.lua hook). Rebuilt with the content on every resize.
     local cbw = math.max(90, math.floor(175 * kf))
     local cbBase = 'FF3A2626'
-    local cbtn = NewBox(Content, cbBase, cbw, TABH, cw - CX - cbw, 2)
+    local cbtn = NewBox(Content, cbBase, cbw, TABH, cw - CX - cbw, TOP)
     if cbtn then
         local ctt = NewText(cbtn, 'Отменить очередь', math.max(6, math.floor(9 * kf)), 'FFF0C0C0')
         if ctt then LayoutHelpers.AtCenterIn(ctt, cbtn, 0, 0) end
@@ -1362,8 +1418,8 @@ local function BuildContent()
     -- Seven main tabs (including special sapper/naval engineers), then a
     -- second row with five tier sub-tabs. The defer keeps rebuilds out of the
     -- clicked control's own event handler.
-    local mainTabY = 2 + TABH + TABGAP
-    local tierTabY = 2 + 2 * TABH + 2 * TABGAP
+    local mainTabY = TOP + TABH + TABGAP
+    local tierTabY = TOP + 2 * TABH + 2 * TABGAP
     local mx = CX
     -- keep the whole tab row inside the client area on narrow windows
     local maxMainW = math.max(120, math.floor((availW - (table.getn(ModeOrder) - 1) * TABGAP) / table.getn(ModeOrder)))
@@ -1537,6 +1593,9 @@ local function BuildContent()
         local slot = 1
         for k = 1, n do
             local item = list[k]
+            -- 15.12 (user): русское имя из локализации мода вместо английского
+            -- UnitName из блюпринта.
+            local rname = LocalizedName(UnitIdOfResearchId(item.id), item.name or item.id)
             local col = math.mod(slot - 1, cols) + 1
             local row = math.floor((slot - 1) / cols) + 1
             local x, y = UX(col), UY(row)
@@ -1561,13 +1620,14 @@ local function BuildContent()
             end
             CreatePlate(Content, x, y, uw, uh, {
                 kind = 'unit',
-                name = Trunc(item.name or item.id, 32),
+                name = Trunc(rname, 32),
                 desc = (TierLabel[sTier] or TierNames[sTier]) .. ' · ' .. (item.cat == 'command' and 'апгрейд командира' or string.lower(item.id)),
                 cost = tostring(item.costM or 0) .. 'м ' .. tostring(item.costE or 0) .. 'э',
                 suffix = item.id,
                 iconId = item.id,
                 iconPath = item.iconPath,
-                tipTitle = item.name or item.id,
+                fac = item.faction,
+                tipTitle = rname,
                 tipBody = body .. sHint,
                 px = x, py = y,
             }, fs)
@@ -1695,6 +1755,10 @@ local function UpdateState()
         local cat = Sync.TSKResearchCatalog
         if cat and cat.list and (cat.t or 0) > (Catalog.t or 0) then
             Catalog = cat
+            -- 15.12 (user): окно собралось раньше каталога и показывало пустую
+            -- сетку, пока не ткнёшь ещё раз — помечаем контент грязным, бид
+            -- пересоберёт его (и при открытом окне, и при следующем открытии).
+            bTabsDirty = true
             CostById = {}
             for _, item in cat.list do
                 CostById[string.lower(item.id)] = {m = tonumber(item.costM) or 0,
@@ -1747,7 +1811,11 @@ local function UpdateState()
         local doneCount = 0
         for _ in pairs(Shadow.done) do doneCount = doneCount + 1 end
         if iLastDoneCount >= 0 and doneCount ~= iLastDoneCount then
-            local refresh = rawget(_G, 'RefreshUI')
+            -- 15.12 (user): после завершения исследования меню строительства
+            -- обновляется само: TSKRefreshConstruction (хук construction.lua)
+            -- перезапускает OnSelection с текущим выделением. rawget(_G,...)
+            -- в UI-песочнице не видит базовые глобалы — только прямые ссылки.
+            local refresh = TSKRefreshConstruction or RefreshUI
             if refresh then pcall(refresh) end
         end
         iLastDoneCount = doneCount
@@ -1824,8 +1892,26 @@ local function UpdateState()
     -- every beat until that control cluster exists (replays may never have it).
     if not Bar.panel or not Bar.ordersBg then AttachPanel() end
     UpdateBarState()
-    if not Win or Win:IsHidden() then return end
+    if not Win or Win:IsHidden() then
+        -- 15.12: окно могли ресайзнуть/передвинуть в скрытом состоянии —
+        -- форсируем пересборку при следующем открытии.
+        iLastCW, iLastCH = -1, -1
+        return
+    end
     if not Plates or not Content then return end
+    -- 15.12 (user): ресайз окна не масштабировал контент — двиг engine Window
+    -- не всегда вызывает наш OnResizeSet, поэтому следим за размером клиента
+    -- здесь: изменился больше чем на 2px — пересобираем контент.
+    local okSz, cwNow, chhNow = pcall(function()
+        local cg = Win:GetClientGroup()
+        return cg.Right() - cg.Left(), cg.Bottom() - cg.Top()
+    end)
+    if okSz then
+        if iLastCW >= 0 and (math.abs(cwNow - iLastCW) > 2 or math.abs(chhNow - iLastCH) > 2) then
+            bTabsDirty = true
+        end
+        iLastCW, iLastCH = cwNow, chhNow
+    end
     --deferred content rebuild: mode/page switch -- never inside a control's
     --own event handler
     if bTabsDirty then

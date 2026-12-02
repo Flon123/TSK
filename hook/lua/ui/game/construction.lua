@@ -388,4 +388,36 @@ do
             return res
         end
     end
+
+    -- 15.12 (user): меню строительства не обновлялось после завершения
+    -- исследования — приходилось заново выделять командира/завод. Окно
+    -- исследований зовёт эту функцию: полный прогон OnSelection на текущем
+    -- выделении пересобирает sortedOptions (включая T2/T3 заводы и вкладку T4)
+    -- и заново прогоняет наши кастомные вкладки. rawget(_G,...) в UI-песочнице
+    -- не видит базовые глобалы, поэтому окно зовёт её прямым именем.
+    function TSKRefreshConstruction()
+        local done = pcall(function()
+            local sel = GetSelectedUnits and GetSelectedUnits() or false
+            if not sel or table.empty(sel) then return end
+            local cats = {}
+            for _, u in sel do
+                local bp = u.GetBlueprint and u:GetBlueprint() or false
+                local bc = bp and bp.Economy and bp.Economy.BuildableCategory or false
+                if bc then
+                    for _, catEntry in bc do table.insert(cats, catEntry) end
+                end
+            end
+            if table.empty(cats) then return end
+            if OldOnSelection then
+                OnSelection(cats, sel, false)
+            end
+        end)
+        pcall(TSKPopulateCustomTabs)
+        pcall(TSKHideEmptyTabs)
+        pcall(TSKScaleTabBar)
+        if not done and not bLoggedHide then
+            bLoggedHide = true
+            LOG('TSK construction: refresh after research failed (no selection?)')
+        end
+    end
 end

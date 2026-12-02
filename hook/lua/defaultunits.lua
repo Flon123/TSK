@@ -685,14 +685,16 @@ local function TSKCatalogClass(bp, id)
        or TSKCatHas(cats, 'SORTCONSTRUCTION') or TSKCatHas(cats, 'SORTINTEL') then
         return 'buildings'
     end
+    -- 15.12 (user): морские инженеры — во вкладку «Морские», а не в
+    -- «Командные»: проверка NAVAL идёт ДО проверки ENGINEER/COMMAND.
+    if TSKCatHas(cats, 'NAVAL') then return 'fleet' end
+    if TSKCatHas(cats, 'AIR') then return 'air' end
     -- Командные = только ACU/SACU и инженеры. Транспорты и амфибии — обычные
     -- наземные/воздушные юниты, а неCommand tab (Percival xel0305 — T3 land).
     if TSKCatHas(cats, 'COMMAND') or TSKCatHas(cats, 'COMMANDER')
        or TSKCatHas(cats, 'ENGINEER') then
         return 'command'
     end
-    if TSKCatHas(cats, 'NAVAL') then return 'fleet' end
-    if TSKCatHas(cats, 'AIR') then return 'air' end
     -- FA/DLC fallback by id letter 3: b=buildings, l=land, a=air, s=sea.
     local kind = string.sub(sid, 3, 3)
     if kind == 'b' then return 'buildings' end

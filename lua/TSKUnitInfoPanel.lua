@@ -162,6 +162,9 @@ local function Build()
 
     P.name = NewText(panel, '', 11, 'FF7FD0FF')
     if P.name then LayoutHelpers.AtLeftTopIn(P.name, panel, 6, 160) end
+    -- 15.12 (user): наверху — название, в самом низу — id (поменяны местами).
+    P.idtext = NewText(panel, '', 8, 'FF8A93A0')
+    if P.idtext then LayoutHelpers.AtLeftTopIn(P.idtext, panel, 8, 322) end
 
     local ys = {176, 190, 204, 218, 232, 246}
     for i = 1, 6 do
@@ -180,7 +183,7 @@ local function SetLine(i, text)
     if P.lines[i] then pcall(function() P.lines[i]:SetText(text) end) end
 end
 
-local function ShowUnit(bp, id, iconPath)
+local function ShowUnit(bp, id, iconPath, displayName)
     if not bp or P.hidden then return end
     Build()
     P.current = bp
@@ -242,10 +245,30 @@ local function ShowUnit(bp, id, iconPath)
         pcall(function() P.icon:SetSolidColor('FF1B242E') end)
     end
 
-    local name = bp.Name or id or ''
-    local okLoc, locName = pcall(function() return LOC(name) end)
-    if okLoc and locName and locName ~= '' then name = locName end
+    -- 15.12 (user): здесь показывался id (bp.Name у юнитов нет) — теперь
+    -- сначала имя из подсказки платки, затем локализация <unitid>_name,
+    -- затем UnitName; id переехал в нижнюю строку панели.
+    local bid = string.lower(tostring(bp.BlueprintId or id or ''))
+    local name = ''
+    if displayName and displayName ~= '' then
+        name = displayName
+    else
+        local okTag, tagRes = pcall(function() return LOC('<LOC ' .. bid .. '_name>x') end)
+        if okTag and tagRes and tagRes ~= '' and tagRes ~= 'x' then
+            name = tagRes
+        else
+            local okLoc, locName = pcall(function() return LOC(bp.Name or '') end)
+            if okLoc and locName and locName ~= '' then
+                name = locName
+            elseif bp.General and bp.General.UnitName then
+                local okU, u = pcall(function() return LOC(bp.General.UnitName) end)
+                name = (okU and u) or bp.General.UnitName
+            end
+        end
+    end
+    if name == '' then name = id or '' end
     if P.name then pcall(function() P.name:SetText(Trunc(name, 28)) end) end
+    if P.idtext then pcall(function() P.idtext:SetText(Trunc(string.upper(tostring(id or bid)), 30)) end) end
 
     local eco = bp.Economy or {}
     local def = bp.Defense or {}
@@ -318,8 +341,8 @@ end
 
 -- Public hooks: the build menu goes through UnitViewDetail, while the TSK
 -- research plates have their own hover handler and call these directly.
-function ShowBP(bp, id, iconPath)
-    local ok, err = pcall(ShowUnit, bp, id, iconPath)
+function ShowBP(bp, id, iconPath, displayName)
+    local ok, err = pcall(ShowUnit, bp, id, iconPath, displayName)
     if not ok and not P.errLogged then
         P.errLogged = true
         LOG('TSK unit info panel: show error: ' .. tostring(err))
