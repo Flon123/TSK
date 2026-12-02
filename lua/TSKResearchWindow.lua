@@ -1310,9 +1310,11 @@ local function BuildContent()
     -- размеру окна и добавлен верхний отступ TOP — бейдж/фракция/кнопка
     -- отмены и обе строки табов больше не наезжают на белую линию ни сверху,
     -- ни слева, ни справа.
-    local CX = math.max(16, math.floor(24 * kf))
-    local TOP = math.max(10, math.floor(16 * kf))
-    local BOT = math.max(16, math.floor(24 * kf))
+    -- 15.12: минимумы подняты — белая линия рамки идёт ~12px от края клиента,
+    -- при мелком окне старые минимумы (10–16px) её задевали.
+    local CX = math.max(18, math.floor(24 * kf))
+    local TOP = math.max(16, math.floor(20 * kf))
+    local BOT = math.max(18, math.floor(24 * kf))
     -- 27.11: tabs 1.6x bigger for readability.
     local TABH = math.max(32, math.floor(42 * kf))
     local TABGAP = math.max(6, math.floor(10 * kf))
