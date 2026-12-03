@@ -56,7 +56,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Heavy Point Defense',
+    Description = '<LOC urbcb0300_desc>Heavy Point Defense',
     Display = {
 	    AnimationPermOpen = '/mods/Commander Survival Kit Units/units/Cybran/Structures/URBCB0300/URBCB0300_aactivate.sca',
         Mesh = {
@@ -130,7 +130,7 @@ UnitBlueprint {
         Icon = 'land',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'The Stinger Mark-1',
+        UnitName = '<LOC urbcb0300_name>The Stinger Mark-1',
         UnitWeight = 1,
     },
     Intel = {

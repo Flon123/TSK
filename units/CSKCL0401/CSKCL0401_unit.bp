@@ -84,7 +84,7 @@ UnitBlueprint {
         SubThreatLevel = 40,
         SurfaceThreatLevel = 330,
     },
-    Description = 'Experimental Siege Walker',
+    Description = '<LOC cskcl0401_desc>Experimental Siege Walker',
     Display = {
         Abilities = {
             '<LOC ability_deathaoe>Volatile',
@@ -238,7 +238,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'King Stalker',
+        UnitName = '<LOC cskcl0401_name>King Stalker',
         UnitWeight = 1,
     },
     Intel = {

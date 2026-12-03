@@ -69,7 +69,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Combat Scout',
+    Description = '<LOC csktl0313_desc>Combat Scout',
     Display = {
 	    Abilities = {
             '<LOC ability_radar>Radar',
@@ -155,7 +155,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'M10 Bradley',
+        UnitName = '<LOC csktl0313_name>M10 Bradley',
         UnitWeight = 1,
     },
     Intel = {

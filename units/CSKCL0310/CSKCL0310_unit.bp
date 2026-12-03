@@ -64,7 +64,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 3,
     },
-    Description = 'Advanced Gatling Tank Bot',
+    Description = '<LOC cskcl0310_desc>Advanced Gatling Tank Bot',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -139,7 +139,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Exterminator Mark I Version A',
+        UnitName = '<LOC cskcl0310_name>Exterminator Mark I Version A',
         UnitWeight = 1,
     },
     Intel = {

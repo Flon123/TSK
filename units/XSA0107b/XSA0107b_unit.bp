@@ -125,7 +125,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = 'Light Air Transport',
+    Description = '<LOC xsa0107b_desc>Light Air Transport',
     Display = {
         Abilities = {
             '<LOC ability_transport>Transport',
@@ -224,7 +224,7 @@ UnitBlueprint {
         Icon = 'air',
         SelectionPriority = 2,
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Vish',
+        UnitName = '<LOC xsa0107b_name>Vish',
         UnitWeight = 1,
     },
     Intel = {

@@ -106,7 +106,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = 'Thunderstorm',
+    Description = '<LOC uwx0200_desc>Thunderstorm',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -153,7 +153,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Thunderstorm',
+        UnitName = '<LOC uwx0200_name>Thunderstorm',
         UnitWeight = 0.8,
     },
     Intel = {

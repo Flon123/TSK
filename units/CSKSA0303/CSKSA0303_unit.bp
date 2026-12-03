@@ -132,7 +132,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Patrol Gunship',
+    Description = '<LOC csksa0303_desc>Patrol Gunship',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -227,7 +227,7 @@ UnitBlueprint {
         Icon = 'air',
         SelectionPriority = 2,
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Itha Vulthuu',
+        UnitName = '<LOC csksa0303_name>Itha Vulthuu',
         UnitWeight = 1,
     },
     Intel = {

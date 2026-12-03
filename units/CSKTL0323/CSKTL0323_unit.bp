@@ -69,7 +69,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Super Heavy Assault Tank',
+    Description = '<LOC csktl0323_desc>Super Heavy Assault Tank',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -143,7 +143,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'E671: Jupiter',
+        UnitName = '<LOC csktl0323_name>E671: Jupiter',
         UnitWeight = 1,
     },
     Intel = {

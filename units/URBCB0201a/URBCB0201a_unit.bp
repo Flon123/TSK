@@ -40,7 +40,7 @@ UnitBlueprint {
         SurfaceThreatLevel = 0,
         ThreatLevel = 0,
     },
-    Description = 'Laser Fence Beam Dummy',
+    Description = '<LOC urbcb0201a_desc>Laser Fence Beam Dummy',
     Display = {
 	AnimationOpen = '/mods/Commander Survival Kit Units/units/Cybran/Structures/Fences/URBCB0201/URBCB0201_Aopen.sca',
         DamageEffects = {

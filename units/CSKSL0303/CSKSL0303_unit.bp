@@ -61,7 +61,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Combat Multifunction Tripod',
+    Description = '<LOC csksl0303_desc>Combat Multifunction Tripod',
     Display = {
 	    Abilities = {
 			'Random Weapon Variations',
@@ -352,7 +352,7 @@ UnitBlueprint {
         FactionName = 'Seraphim',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Isanthu Kthan',
+        UnitName = '<LOC csksl0303_name>Isanthu Kthan',
         UnitWeight = 1,
     },
     Intel = {

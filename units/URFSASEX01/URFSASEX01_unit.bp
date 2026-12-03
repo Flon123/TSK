@@ -221,7 +221,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Rodanit',
+        UnitName = '<LOC urfsasex01_name>Rodanit',
         UnitWeight = 1,
     },
     Intel = {

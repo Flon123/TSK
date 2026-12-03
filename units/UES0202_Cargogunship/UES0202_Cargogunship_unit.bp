@@ -108,7 +108,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Cargo Gunship',
+    Description = '<LOC ues0202_cargogunship_desc>Cargo Gunship',
     Display = {
         ForcedBuildSpin = 0,
         IdleEffects = {
@@ -228,7 +228,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Vertol CH-150',
+        UnitName = '<LOC ues0202_cargogunship_name>Vertol CH-150',
         UnitWeight = 1,
     },
     Intel = {

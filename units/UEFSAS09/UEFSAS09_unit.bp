@@ -119,7 +119,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Heavy Bomber',
+    Description = '<LOC uefsas09_desc>Heavy Bomber',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -248,7 +248,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'B-1265 Preacher',
+        UnitName = '<LOC uefsas09_name>B-1265 Preacher',
         UnitWeight = 1,
     },
     Intel = {

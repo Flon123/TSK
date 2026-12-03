@@ -79,7 +79,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 225,
     },
-    Description = 'Experimental Battleship',
+    Description = '<LOC cskcs0500_desc>Experimental Battleship',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -187,7 +187,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Universe Class',
+        UnitName = '<LOC cskcs0500_name>Universe Class',
         UnitWeight = 1,
     },
     Intel = {

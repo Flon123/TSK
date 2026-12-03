@@ -66,7 +66,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = 'Ammunition Factory',
+    Description = '<LOC urb9000_desc>Ammunition Factory',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,

@@ -161,7 +161,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = '<RapidFireBarrage>Rapid Fire Artillery Barrage',
+        UnitName = '<LOC uafsrf0300_name><RapidFireBarrage>Rapid Fire Artillery Barrage',
         UnitWeight = 1,
     },
     Intel = {

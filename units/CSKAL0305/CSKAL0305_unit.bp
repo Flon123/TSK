@@ -61,7 +61,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 1,
     },
-    Description = 'Hover Beam Tank',
+    Description = '<LOC cskal0305_desc>Hover Beam Tank',
     Display = {
         Abilities = {
             '<LOC ability_hover>Hover',
@@ -158,7 +158,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Royal Osiris',
+        UnitName = '<LOC cskal0305_name>Royal Osiris',
         UnitWeight = 1,
     },
     Intel = {

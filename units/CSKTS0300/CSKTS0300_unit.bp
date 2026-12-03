@@ -84,7 +84,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 60,
     },
-    Description = 'Guided Missile Destroyer',
+    Description = '<LOC cskts0300_desc>Guided Missile Destroyer',
     Display = {
         Abilities = {
 		    '<LOC ability_airstaging>Air Staging',
@@ -215,7 +215,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Aleigh Burke Class',
+        UnitName = '<LOC cskts0300_name>Aleigh Burke Class',
         UnitWeight = 1,
     },
     Intel = {

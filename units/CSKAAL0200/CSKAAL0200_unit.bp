@@ -61,7 +61,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 1,
     },
-    Description = 'Ammunition Tank',
+    Description = '<LOC cskaal0200_desc>Ammunition Tank',
     Display = {
         Abilities = {
             '<LOC ability_hover>Hover',

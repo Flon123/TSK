@@ -50,7 +50,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 500,
     },
-    Description = 'Experimental Magnet Defense',
+    Description = '<LOC urbcb0400_desc>Experimental Magnet Defense',
     Display = {
         Abilities = {
             '<LOC ability_deathaoe>Volatile',
@@ -139,7 +139,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         SelectionPriority = 5,
-		UnitName = 'CMX-1700: Magnetar',
+		UnitName = '<LOC urbcb0400_name>CMX-1700: Magnetar',
         TechLevel = 'RULEUTL_Advanced',
         UnitWeight = 1,
 		OrderOverrides = {

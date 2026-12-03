@@ -61,7 +61,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 3,
     },
-    Description = 'Shredder Drone',
+    Description = '<LOC cskcl0201_desc>Shredder Drone',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -132,7 +132,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Eraser Mark-1',
+        UnitName = '<LOC cskcl0201_name>Eraser Mark-1',
         UnitWeight = 1,
     },
     Intel = {

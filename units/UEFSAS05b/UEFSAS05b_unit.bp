@@ -116,7 +116,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 4,
     },
-    Description = 'Fighter/Bomber',
+    Description = '<LOC uefsas05b_desc>Fighter/Bomber',
     Display = {
         AttackReticuleSize = 4,
         LayerChangeEffects = {

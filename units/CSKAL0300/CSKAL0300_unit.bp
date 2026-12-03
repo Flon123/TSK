@@ -77,7 +77,7 @@ UnitBlueprint {
         SubThreatLevel = 9,
         SurfaceThreatLevel = 27,
     },
-    Description = 'Siege Tripod',
+    Description = '<LOC cskal0300_desc>Siege Tripod',
     Display = {
         AnimationDeath = {
             {
@@ -137,7 +137,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Mysterian',
+        UnitName = '<LOC cskal0300_name>Mysterian',
         UnitWeight = 1,
     },
     Intel = {

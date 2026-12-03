@@ -239,7 +239,7 @@ UnitBlueprint {
         Icon = 'air',
         SelectionPriority = 2,
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Minntha',
+        UnitName = '<LOC xsfsas09_name>Minntha',
         UnitWeight = 1,
     },
     Intel = {

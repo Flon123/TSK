@@ -1,5 +1,5 @@
 UnitBlueprint{
-    Description = 'Ambush Droid',
+    Description = '<LOC cskal0304_desc>Ambush Droid',
     AI = {
         GuardRadius = 5,
         TargetBones = {

@@ -61,7 +61,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Mobile Missile Battery Tripod',
+    Description = '<LOC csksl0304_desc>Mobile Missile Battery Tripod',
     Display = {
 	    Abilities = {
 		    '<LOC ability_amphibious>Amphibious',
@@ -156,7 +156,7 @@ UnitBlueprint {
         FactionName = 'Seraphim',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Isanthu Xhantha',
+        UnitName = '<LOC csksl0304_name>Isanthu Xhantha',
         UnitWeight = 1,
     },
     Intel = {

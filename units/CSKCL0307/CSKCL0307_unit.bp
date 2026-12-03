@@ -64,7 +64,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 9,
     },
-    Description = 'Advanced Mobile Bomb',
+    Description = '<LOC cskcl0307_desc>Advanced Mobile Bomb',
     Display = {
         Abilities = {
 		    '<LOC ability_cloak>Cloaking (Available in Stationary Mode only)',
@@ -152,7 +152,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'CB-1: Ganit',
+        UnitName = '<LOC cskcl0307_name>CB-1: Ganit',
         UnitWeight = 1,
 		InstantDeathOnSelfDestruct = true,
     },

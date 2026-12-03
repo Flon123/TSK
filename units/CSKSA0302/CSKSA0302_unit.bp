@@ -136,7 +136,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Heavy Bomber',
+    Description = '<LOC csksa0302_desc>Heavy Bomber',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -238,7 +238,7 @@ UnitBlueprint {
         Icon = 'air',
         SelectionPriority = 2,
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Minntha',
+        UnitName = '<LOC csksa0302_name>Minntha',
         UnitWeight = 1,
     },
     Intel = {

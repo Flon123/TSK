@@ -103,7 +103,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = 'Flying Saucer',
+    Description = '<LOC cskaa0201_desc>Flying Saucer',
     Display = {
         LayerChangeEffects = {
             AirLand = {
@@ -171,7 +171,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Royal Companion',
+        UnitName = '<LOC cskaa0201_name>Royal Companion',
         UnitWeight = 1,
     },
     Intel = {

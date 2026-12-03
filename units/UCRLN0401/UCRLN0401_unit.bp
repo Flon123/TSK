@@ -42,7 +42,7 @@ UnitBlueprint {
         SurfaceThreatLevel = 0,
         ThreatLevel = 0,
     },
-    Description = 'Nanites',
+    Description = '<LOC ucrln0401_desc>Nanites',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -83,7 +83,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         SelectionPriority = 5,
-		UnitName = 'Nanites',
+		UnitName = '<LOC ucrln0401_name>Nanites',
         TechLevel = 'RULEUTL_Basic',
         UnitWeight = 1,
     },

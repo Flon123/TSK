@@ -87,7 +87,7 @@ UnitBlueprint {
         SubThreatLevel = 60,
         SurfaceThreatLevel = 500,
     },
-    Description = 'Experimental Assembly Walker',
+    Description = '<LOC cskal0401_desc>Experimental Assembly Walker',
     Display = {
 		AnimationActivate = '/mods/Commander Survival Kit Units/units/Aeon/Land/CSKAL0400/CSKAL0400_adrop.sca',
 	    BuildAttachBone = 'Attachpoint',
@@ -713,7 +713,7 @@ UnitBlueprint {
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = 'Shisa',
+        UnitName = '<LOC cskal0401_name>Shisa',
         UnitWeight = 1,
     },
     Intel = {

@@ -114,7 +114,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = 'Cargo Plane',
+    Description = '<LOC uel0105_cargoplane_desc>Cargo Plane',
     Display = {
         Abilities = {
 		    'Land Reinforcement Cargo',
@@ -225,7 +225,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'air',
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'C-170A Skymaster',
+        UnitName = '<LOC uel0105_cargoplane_name>C-170A Skymaster',
         UnitWeight = 1,
     },
     Intel = {

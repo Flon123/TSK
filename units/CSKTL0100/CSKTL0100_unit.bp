@@ -61,7 +61,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0.1,
     },
-    Description = 'Light Mobile Maser Cannon',
+    Description = '<LOC csktl0100_desc>Light Mobile Maser Cannon',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -130,7 +130,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'land',
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'MC-100 Beamer',
+        UnitName = '<LOC csktl0100_name>MC-100 Beamer',
         UnitWeight = 1,
     },
     Intel = {

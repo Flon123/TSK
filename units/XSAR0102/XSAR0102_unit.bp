@@ -41,7 +41,7 @@ UnitBlueprint {
     },
     General = {
 		CapCost = 0,
-	    UnitName = 'Ia-atha',
+	    UnitName = '<LOC xsar0102_name>Ia-atha',
         FactionName = 'Seraphim',
         Icon = 'land',
         SelectionPriority = 5,

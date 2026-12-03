@@ -58,7 +58,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 3,
     },
-    Description = 'Cargo',
+    Description = '<LOC xel0306_container_desc>Cargo',
     Display = {
 	    AnimationOpen = '/mods/Commander Survival Kit/units/Reinforcements/Air/UEF/Airdrop/Container/Land Unit/UEL0304_Container/UEL0304_Container_aopen.sca',
         Mesh = {
@@ -108,7 +108,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Container Type G-67',
+        UnitName = '<LOC xel0306_container_name>Container Type G-67',
         UnitWeight = 1,
     },
     Intel = {

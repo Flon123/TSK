@@ -64,7 +64,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Recycling Tripod',
+    Description = '<LOC csksl0302_desc>Recycling Tripod',
     Display = {
 	    Abilities = {
 		    'Reclaim',
@@ -173,7 +173,7 @@ UnitBlueprint {
         FactionName = 'Seraphim',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Isanthu Asthum',
+        UnitName = '<LOC csksl0302_name>Isanthu Asthum',
         UnitWeight = 1,
     },
     Intel = {

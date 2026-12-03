@@ -77,7 +77,7 @@ UnitBlueprint {
         SubThreatLevel = 40,
         SurfaceThreatLevel = 330,
     },
-    Description = 'Experimental Defense Walker',
+    Description = '<LOC cskcl0400_desc>Experimental Defense Walker',
     Display = {
         Abilities = {
             '<LOC ability_amphibious>Amphibious',
@@ -137,7 +137,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Centipedarix K-47',
+        UnitName = '<LOC cskcl0400_name>Centipedarix K-47',
         UnitWeight = 1,
     },
     Intel = {

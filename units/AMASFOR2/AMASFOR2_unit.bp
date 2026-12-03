@@ -114,7 +114,7 @@ UnitBlueprint {
         SubThreatLevel = 20,
         SurfaceThreatLevel = 425,
     },
-    Description = 'Experimental Fortress MKII',
+    Description = '<LOC amasfor2_desc>Experimental Fortress MKII',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -209,7 +209,7 @@ UnitBlueprint {
         Icon = 'sea',
         TechLevel = 'RULEUTL_Secret',
      
-        UnitName = 'Fortress MKII Class',
+        UnitName = '<LOC amasfor2_name>Fortress MKII Class',
         UnitWeight = 1,
     },
     Intel = {

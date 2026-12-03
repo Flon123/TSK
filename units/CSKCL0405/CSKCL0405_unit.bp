@@ -80,7 +80,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 500,
     },
-    Description = 'Experimental Support Cyborg',
+    Description = '<LOC cskcl0405_desc>Experimental Support Cyborg',
     Display = {
         Abilities = {
 		    '<LOC ability_aa>Anti-Air',
@@ -197,7 +197,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Cyberthanus G:37',
+        UnitName = '<LOC cskcl0405_name>Cyberthanus G:37',
         UnitWeight = 1,
     },
     Intel = {

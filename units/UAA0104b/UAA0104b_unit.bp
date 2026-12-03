@@ -131,7 +131,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 8,
     },
-    Description = 'Air Transport',
+    Description = '<LOC uaa0104b_desc>Air Transport',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -211,7 +211,7 @@ UnitBlueprint {
         Icon = 'air',
         SelectionPriority = 2,
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Aluminar',
+        UnitName = '<LOC uaa0104b_name>Aluminar',
         UnitWeight = 1,
     },
     Intel = {

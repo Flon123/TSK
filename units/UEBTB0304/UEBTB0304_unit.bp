@@ -67,7 +67,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = 'HQ Communications Center',
+    Description = '<LOC uebtb0304_desc>HQ Communications Center',
     Display = {
         Abilities = {
             'Can Call Airdrop Land Reinforcements (Coming with Factory Containers)',

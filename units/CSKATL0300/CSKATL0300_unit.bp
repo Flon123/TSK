@@ -69,7 +69,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Ammunition Tank',
+    Description = '<LOC cskatl0300_desc>Ammunition Tank',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,

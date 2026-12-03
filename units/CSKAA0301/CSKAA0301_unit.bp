@@ -118,7 +118,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Heavy Bomber',
+    Description = '<LOC cskaa0301_desc>Heavy Bomber',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -202,7 +202,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Oberon',
+        UnitName = '<LOC cskaa0301_name>Oberon',
         UnitWeight = 1,
     },
     Intel = {

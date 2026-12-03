@@ -73,7 +73,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 12,
     },
-    Description = 'Medium Mobile Maser Cannon',
+    Description = '<LOC csktl0201_desc>Medium Mobile Maser Cannon',
     Display = {
 		Abilities = {
 			'Has Freezer Grenade Launchers',
@@ -151,7 +151,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'land',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'MC-200 Hacker',
+        UnitName = '<LOC csktl0201_name>MC-200 Hacker',
         UnitWeight = 1,
     },
     Intel = {

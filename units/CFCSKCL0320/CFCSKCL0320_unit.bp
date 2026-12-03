@@ -65,7 +65,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Super Heavy Tank',
+    Description = '<LOC cfcskcl0320_desc>Super Heavy Tank',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -180,7 +180,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Bronx Mark IV',
+        UnitName = '<LOC cfcskcl0320_name>Bronx Mark IV',
         UnitWeight = 1,
     },
     Intel = {

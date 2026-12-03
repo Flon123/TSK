@@ -136,7 +136,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Advanced Gunship',
+    Description = '<LOC cskca0300_desc>Advanced Gunship',
     Display = {
 		AnimationsFly = {
             Idle = '/mods/Commander Survival Kit Units/units/Cybran/Air/CSKCA0300/CSKCA0300_Aidle.sca',
@@ -206,7 +206,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
 		Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Meganula MkII',
+        UnitName = '<LOC cskca0300_name>Meganula MkII',
         UnitWeight = 1,
     },
     Intel = {

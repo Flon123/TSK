@@ -118,7 +118,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Groundattack Fighter',
+    Description = '<LOC cskta0311_desc>Groundattack Fighter',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -218,7 +218,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'A-50 Thunderbolt X',
+        UnitName = '<LOC cskta0311_name>A-50 Thunderbolt X',
         UnitWeight = 1,
     },
     Intel = {

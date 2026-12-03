@@ -135,7 +135,7 @@ UnitBlueprint {
         SubThreatLevel = 60,
         SurfaceThreatLevel = 500,
     },
-    Description = 'Experimental Quadruped Fortress',
+    Description = '<LOC cskal0404_desc>Experimental Quadruped Fortress',
     Display = {
         Abilities = {
 		    '<LOC ability_carrier>Carrier',
@@ -284,7 +284,7 @@ UnitBlueprint {
             },
         },
         SelectionPriority = 3,
-		UnitName = 'Royal Guardian',
+		UnitName = '<LOC cskal0404_name>Royal Guardian',
         TechLevel = 'RULEUTL_Secret',
         UnitWeight = 0,
     },

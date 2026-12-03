@@ -47,7 +47,7 @@ UnitBlueprint {
         SurfaceThreatLevel = 0,
         ThreatLevel = 0,
     },
-    Description = 'Vulcano',
+    Description = '<LOC cskuutx0401_desc>Vulcano',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -100,7 +100,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'land',
         SelectionPriority = 5,
-		UnitName = 'Vulcano',
+		UnitName = '<LOC cskuutx0401_name>Vulcano',
         TechLevel = 'RULEUTL_Basic',
         UnitWeight = 1,
     },

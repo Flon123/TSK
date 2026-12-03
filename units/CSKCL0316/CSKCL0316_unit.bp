@@ -63,7 +63,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 3,
     },
-    Description = 'Heavy Advanced Beam Tank',
+    Description = '<LOC cskcl0316_desc>Heavy Advanced Beam Tank',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -139,7 +139,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Obelisker',
+        UnitName = '<LOC cskcl0316_name>Obelisker',
         UnitWeight = 1,
     },
     Intel = {

@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = 'Armored Engineering Drone',
+    Description = '<LOC xea0010_desc>Armored Engineering Drone',
     Display = {
         Abilities = {
             '<LOC ability_engineeringsuite>Engineering Suite',
@@ -189,7 +189,7 @@ UnitBlueprint {
         },
         SelectionPriority = 6,
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Guard Median Mark I',
+        UnitName = '<LOC xea0010_name>Guard Median Mark I',
         UnitWeight = 1,
     },
     Intel = {

@@ -116,7 +116,7 @@ UnitBlueprint {
         SubThreatLevel = 18,
         SurfaceThreatLevel = 0,
     },
-    Description = 'Torpedo Bomber',
+    Description = '<LOC cskca0303_desc>Torpedo Bomber',
     Display = {
 	    Abilities = {
             '<LOC ability_sonar>Sonar',
@@ -214,7 +214,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Neronit',
+        UnitName = '<LOC cskca0303_name>Neronit',
         UnitWeight = 1,
     },
     Intel = {

@@ -112,7 +112,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Patrol Gunship',
+    Description = '<LOC cskta0313_desc>Patrol Gunship',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -186,7 +186,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Knockheed A140',
+        UnitName = '<LOC cskta0313_name>Knockheed A140',
         UnitWeight = 1,
     },
     Intel = {

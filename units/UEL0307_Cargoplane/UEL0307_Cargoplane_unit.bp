@@ -114,7 +114,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 8,
     },
-    Description = 'Cargo Plane',
+    Description = '<LOC uel0307_cargoplane_desc>Cargo Plane',
     Display = {
         Abilities = {
 		    'Land Reinforcement Cargo',
@@ -225,7 +225,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'BC-77 Globemaster',
+        UnitName = '<LOC uel0307_cargoplane_name>BC-77 Globemaster',
         UnitWeight = 1,
     },
     Intel = {

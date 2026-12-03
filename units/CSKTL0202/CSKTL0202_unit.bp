@@ -74,7 +74,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 12,
     },
-    Description = 'Dual Maser Attack Tank',
+    Description = '<LOC csktl0202_desc>Dual Maser Attack Tank',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -149,7 +149,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'land',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'MDC Wolga',
+        UnitName = '<LOC csktl0202_name>MDC Wolga',
         UnitWeight = 1,
     },
     Intel = {

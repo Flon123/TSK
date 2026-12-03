@@ -73,7 +73,7 @@ UnitBlueprint {
         SubThreatLevel = 21,
         SurfaceThreatLevel = 45,
     },
-    Description = 'Artillery Battleship',
+    Description = '<LOC cskts0201_desc>Artillery Battleship',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -181,7 +181,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Fuso Class',
+        UnitName = '<LOC cskts0201_name>Fuso Class',
         UnitWeight = 1,
     },
     Intel = {

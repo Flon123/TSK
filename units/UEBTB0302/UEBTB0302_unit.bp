@@ -56,7 +56,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Seismic Defense',
+    Description = '<LOC uebtb0302_desc>Seismic Defense',
     Display = {
 	    Abilities = {
             'Generates EarthQuakes',
@@ -133,7 +133,7 @@ UnitBlueprint {
         },
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Groundpreventer 7000',
+        UnitName = '<LOC uebtb0302_name>Groundpreventer 7000',
         UnitWeight = 1,
     },
     Intel = {

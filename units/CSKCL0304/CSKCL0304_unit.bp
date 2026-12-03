@@ -69,7 +69,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 9,
     },
-    Description = 'Heavy Sniper Tripod',
+    Description = '<LOC cskcl0304_desc>Heavy Sniper Tripod',
     Display = {
         Abilities = {
             '<LOC ability_deathaoe>Volatile',
@@ -178,7 +178,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'C8: Lockdown Mark II',
+        UnitName = '<LOC cskcl0304_name>C8: Lockdown Mark II',
         UnitWeight = 1,
     },
     Intel = {

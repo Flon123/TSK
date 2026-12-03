@@ -107,7 +107,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = 'Missile Gunship',
+    Description = '<LOC cskta0210_desc>Missile Gunship',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -182,7 +182,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Vell AH-51 Cobra',
+        UnitName = '<LOC cskta0210_name>Vell AH-51 Cobra',
         UnitWeight = 1,
     },
     Intel = {

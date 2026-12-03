@@ -77,7 +77,7 @@ UnitBlueprint {
             ShieldVerticalOffset = 0,
         },
     },
-    Description = 'Assault Bot',
+    Description = '<LOC cskcl0202_desc>Assault Bot',
     Display = {
 	    AnimationDeath = {
             {
@@ -157,7 +157,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Rollmonite V-230',
+        UnitName = '<LOC cskcl0202_name>Rollmonite V-230',
         UnitWeight = 1,
     },
     Intel = {

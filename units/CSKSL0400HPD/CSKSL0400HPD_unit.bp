@@ -100,7 +100,7 @@
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = 'Hardpoint',
+    Description = '<LOC csksl0400hpd_desc>Hardpoint',
     Display = {
         Abilities = {
             '<LOC ability_engineeringsuite>Engineering Suite',
@@ -203,7 +203,7 @@
         #},
         SelectionPriority = 6,
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Hardpoint',
+        UnitName = '<LOC csksl0400hpd_name>Hardpoint',
         UnitWeight = 1,
     },
     Intel = {

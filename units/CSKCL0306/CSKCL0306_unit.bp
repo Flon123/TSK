@@ -61,7 +61,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Mobile Missile Battery',
+    Description = '<LOC cskcl0306_desc>Mobile Missile Battery',
     Display = {
 	    AnimationDeath = {
             {
@@ -126,7 +126,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'CG-167: Sphire',
+        UnitName = '<LOC cskcl0306_name>CG-167: Sphire',
         UnitWeight = 1,
     },
     Intel = {

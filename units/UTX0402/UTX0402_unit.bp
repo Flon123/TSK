@@ -38,7 +38,7 @@ UnitBlueprint {
         SurfaceThreatLevel = 0,
         ThreatLevel = 0,
     },
-    Description = 'Pyroclastic Smoke',
+    Description = '<LOC utx0402_desc>Pyroclastic Smoke',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -79,7 +79,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'land',
         SelectionPriority = 5,
-		UnitName = 'Pyroclastic Smoke',
+		UnitName = '<LOC utx0402_name>Pyroclastic Smoke',
         TechLevel = 'RULEUTL_Basic',
         UnitWeight = 1,
     },

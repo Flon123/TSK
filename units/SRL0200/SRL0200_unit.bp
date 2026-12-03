@@ -103,7 +103,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 34,
     },
-    Description = 'Tactical Ballistic Missile Walker',
+    Description = '<LOC srl0200_desc>Tactical Ballistic Missile Walker',
     Display = {
         AnimationDeath = {
             {
@@ -250,7 +250,7 @@ UnitBlueprint {
         ToggleCaps = {
 			RULEUTC_StealthToggle = true,
         },
-        UnitName = 'Eradicator',
+        UnitName = '<LOC srl0200_name>Eradicator',
         UnitWeight = 1,
     },
     Intel = {

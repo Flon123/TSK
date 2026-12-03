@@ -74,7 +74,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 12,
     },
-    Description = 'Mobile Medium Maser Cannon',
+    Description = '<LOC csktl0317_desc>Mobile Medium Maser Cannon',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -149,7 +149,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'land',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'MC-380 Omega',
+        UnitName = '<LOC csktl0317_name>MC-380 Omega',
         UnitWeight = 1,
     },
     Intel = {

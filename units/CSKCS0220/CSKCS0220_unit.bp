@@ -77,7 +77,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 45,
     },
-    Description = 'Mobile Naval Weapon Platform',
+    Description = '<LOC cskcs0220_desc>Mobile Naval Weapon Platform',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -195,7 +195,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Cyros Class',
+        UnitName = '<LOC cskcs0220_name>Cyros Class',
         UnitWeight = 1,
     },
     Intel = {

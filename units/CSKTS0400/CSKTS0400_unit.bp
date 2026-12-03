@@ -84,7 +84,7 @@ UnitBlueprint {
         SubThreatLevel = 40,
         SurfaceThreatLevel = 380,
     },
-    Description = 'Experimental Battlecruiser',
+    Description = '<LOC cskts0400_desc>Experimental Battlecruiser',
     Display = {
         Abilities = {
 		    '<LOC ability_airstaging>Air Staging',
@@ -223,7 +223,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Experimental',
-        UnitName = 'Zumwalt Class',
+        UnitName = '<LOC cskts0400_name>Zumwalt Class',
         UnitWeight = 1,
     },
     Intel = {

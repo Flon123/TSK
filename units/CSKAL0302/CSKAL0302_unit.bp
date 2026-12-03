@@ -83,7 +83,7 @@ UnitBlueprint {
         SubThreatLevel = 40,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Assault Tripod',
+    Description = '<LOC cskal0302_desc>Assault Tripod',
     Display = {
         AnimationDeath = {
             {
@@ -187,7 +187,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Deroy (Short Leg Variant)',
+        UnitName = '<LOC cskal0302_name>Deroy (Short Leg Variant)',
         UnitWeight = 1,
     },
     Intel = {

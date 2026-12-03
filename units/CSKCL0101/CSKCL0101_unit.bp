@@ -64,7 +64,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 3,
     },
-    Description = 'Assault Tank Bot',
+    Description = '<LOC cskcl0101_desc>Assault Tank Bot',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -139,7 +139,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Hunter Killer Mark I',
+        UnitName = '<LOC cskcl0101_name>Hunter Killer Mark I',
         UnitWeight = 1,
     },
     Intel = {

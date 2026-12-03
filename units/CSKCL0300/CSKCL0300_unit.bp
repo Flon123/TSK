@@ -74,7 +74,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 9,
     },
-    Description = 'Armored Siege Walker',
+    Description = '<LOC cskcl0300_desc>Armored Siege Walker',
     Display = {
         Abilities = {
             '<LOC ability_deathaoe>Volatile',
@@ -139,7 +139,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Death Stalker',
+        UnitName = '<LOC cskcl0300_name>Death Stalker',
         UnitWeight = 1,
     },
     Intel = {

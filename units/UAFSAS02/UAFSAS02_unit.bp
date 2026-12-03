@@ -198,7 +198,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Fugion',
+        UnitName = '<LOC uafsas02_name>Fugion',
         UnitWeight = 1,
     },
     Intel = {

@@ -466,6 +466,48 @@ do
     -- 20.12 (user): когда вкладка строительства закрыта (не нажата ни одна
     -- из трёх верхних вкладок), иконки построек и юнитов оставались висеть на
     -- экране. Прячем всю панель, если не активна ни одна вкладка.
+    -- v22 (user): при снятии выделения (клик по пустому месту) панель строительства
+    -- иногда оставалась висеть с иконками юнитов и вкладками: ванильный
+    -- OnSelection(empty) лишь зовёт layout.OnSelection(true), а отмеченные
+    -- вкладки остаются unchecked-состояния не получают. Гасим всё принудительно:
+    -- снимаем отметки со ВСЕХ вкладок, чистим сетку и прячем группу.
+    local function TSKClearAndHidePanel()
+        local controls = controls
+        if not controls then return end
+        pcall(function()
+            if controls.constructionTab and controls.constructionTab:IsChecked() then
+                controls.constructionTab:SetCheck(false, true)
+            end
+            if controls.selectionTab and controls.selectionTab:IsChecked() then
+                controls.selectionTab:SetCheck(false, true)
+            end
+            if controls.enhancementTab and controls.enhancementTab:IsChecked() then
+                controls.enhancementTab:SetCheck(false, true)
+            end
+        end)
+        if controls.tabs then
+            for _, tab in controls.tabs do
+                pcall(function()
+                    if tab:IsChecked() then tab:SetCheck(false, true) end
+                end)
+            end
+        end
+        pcall(function()
+            if controls.choices then
+                controls.choices:Refresh(FormatData({}, 'construction'))
+            end
+        end)
+        pcall(function()
+            if controls.secondaryChoices then
+                controls.secondaryChoices:Refresh(FormatData({}, 'construction'))
+            end
+        end)
+        SetUpvalue(OldOnNestedTabCheck, 'activeTab', nil)
+        if controls.constructionGroup and not controls.constructionGroup:IsHidden() then
+            controls.constructionGroup:Hide()
+        end
+    end
+
     local function TSKSyncPanelVisibility()
         local controls = controls
         if not controls or not controls.constructionGroup then return end
@@ -697,6 +739,12 @@ do
         function OnSelection(a, b, c)
             TSKInstallTabs()
             local res = OldOnSelection(a, b, c)
+            -- v22 (user): пустое выделение = панель обязана исчезнуть целиком.
+            local selEmpty = (type(b) ~= 'table') or (table.getn(b) == 0)
+            if selEmpty then
+                pcall(TSKClearAndHidePanel)
+                return res
+            end
             pcall(TSKRepairActiveTab)
             pcall(TSKPopulateCustomTabs)
             pcall(TSKHideEmptyTabs)

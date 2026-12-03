@@ -56,7 +56,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Lightning Cannon',
+    Description = '<LOC uebtb0200_desc>Lightning Cannon',
     Display = {
 	    Abilities = {
             '<LOC ability_upgradable>Upgradeable',
@@ -130,7 +130,7 @@ UnitBlueprint {
         Icon = 'land',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Zeus Mark I',
+        UnitName = '<LOC uebtb0200_name>Zeus Mark I',
         UnitWeight = 1,
 		UpgradesTo = 'uebtb0300',
     },
