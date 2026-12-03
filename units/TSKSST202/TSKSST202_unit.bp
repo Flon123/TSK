@@ -67,7 +67,6 @@
             '<LOC ability_deathaoe>Volatile',
         },
         AnimationDeath = {
-            ,
         },
         DamageEffects = {
             {

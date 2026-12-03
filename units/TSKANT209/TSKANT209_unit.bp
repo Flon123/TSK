@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskant209_desc>Submarine Hunter',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

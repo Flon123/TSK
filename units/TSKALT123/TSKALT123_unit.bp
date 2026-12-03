@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskalt123_desc>Mobile Light Artillery',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

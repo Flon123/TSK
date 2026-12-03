@@ -133,9 +133,6 @@ UnitBlueprint {
             '<LOC ability_stratmissiledef>Strategic Missile Defense',
         },
         AnimationDeath = {
-            ,
-            ,
-            ,
         },
         IdleEffects = {
             Water = {
@@ -289,7 +286,6 @@ UnitBlueprint {
     Weapon = {
         {
             AboveWaterTargetsOnly = true,
-            ,
             Audio = {
                 BarrelLoop = Sound {
                     Bank = 'UAS',
@@ -376,7 +372,6 @@ UnitBlueprint {
         },
         {
             AboveWaterTargetsOnly = true,
-            ,
             Audio = {
                 BarrelLoop = Sound {
                     Bank = 'UAS',
@@ -463,7 +458,6 @@ UnitBlueprint {
         },
         {
             AboveWaterTargetsOnly = true,
-            ,
             Audio = {
                 BarrelLoop = Sound {
                     Bank = 'UAS',
@@ -550,7 +544,6 @@ UnitBlueprint {
         },
         {
             AboveWaterTargetsOnly = true,
-            ,
             Audio = {
                 BarrelLoop = Sound {
                     Bank = 'UAS',
@@ -636,7 +629,6 @@ UnitBlueprint {
             WeaponCategory = 'Direct Fire Naval',
         },
         {
-            ,
             Audio = {
                 BarrelLoop = Sound {
                     Bank = 'UAS',
@@ -723,7 +715,6 @@ UnitBlueprint {
         },
         {
             AboveWaterTargetsOnly = true,
-            ,
             Audio = {
                 BarrelLoop = Sound {
                     Bank = 'UAS',
@@ -811,7 +802,6 @@ UnitBlueprint {
         },
         {
             AboveWaterTargetsOnly = true,
-            ,
             Audio = {
                 BarrelLoop = Sound {
                     Bank = 'UAS',

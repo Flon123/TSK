@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskant308_desc>Battleship',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

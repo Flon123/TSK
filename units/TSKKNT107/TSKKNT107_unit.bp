@@ -82,9 +82,6 @@ UnitBlueprint {
 			'<LOC ability_personalstealth>Personal Stealth',
         },
         AnimationDeath = {
-            ,
-            ,
-            ,
         },
         IdleEffects = {
             Water = {

@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskalt124_desc>Mobile Anti-Air Gun',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

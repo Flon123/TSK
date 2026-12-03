@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskant206_desc>Air Attack Boat',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

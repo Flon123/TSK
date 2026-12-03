@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskalt122_desc>Land Scout',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

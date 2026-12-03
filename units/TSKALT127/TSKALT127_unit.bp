@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskalt127_desc>Light Tank',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

@@ -79,9 +79,7 @@
             '<LOC ability_aquatic>Aquatic',
             '<LOC ability_engineeringsuite>Engineering Suite',
         },
-        ,
         AnimationDeath = {
-            ,
         },
         Mesh = {
             IconFadeInZoom = 130,

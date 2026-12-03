@@ -79,9 +79,6 @@
             '<LOC ability_sonar>Sonar',
         },
         AnimationDeath = {
-            ,
-            ,
-            ,
         },
         IdleEffects = {
             Water = {

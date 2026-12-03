@@ -105,7 +105,6 @@ UnitBlueprint {
             '<LOC ability_torpedo>Torpedoes',
         },
         AnimationDeath = {
-            ,
         },
         IdleEffects = {
             Sub = {

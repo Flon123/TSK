@@ -56,9 +56,6 @@ UnitBlueprint {
             '<LOC ability_airstaging>Air Staging',
         },
         AnimationDeath = {
-            ,
-            ,
-            ,
         },
         Mesh = {
             IconFadeInZoom = 130,

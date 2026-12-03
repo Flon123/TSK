@@ -79,7 +79,6 @@ UnitBlueprint {
             '<LOC ability_hugeshielddome>Huge Shield Dome',
         },
         AnimationDeath = {
-            ,
         },
         Mesh = {
             IconFadeInZoom = 130,

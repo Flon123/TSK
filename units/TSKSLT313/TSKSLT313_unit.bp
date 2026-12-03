@@ -69,7 +69,6 @@
             '<LOC ability_radar>Radar',
         },
         AnimationDeath = {
-            ,
         },
         IdleEffects = {
             Land = {

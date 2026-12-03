@@ -61,7 +61,6 @@
     Description = '<LOC tsksst312_desc>Heavy Point Defense',
     Display = {
         AnimationDeath = {
-            ,
         },
         Mesh = {
             IconFadeInZoom = 130,

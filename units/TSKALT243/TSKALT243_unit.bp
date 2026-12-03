@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskalt243_desc>Mobile Shield Generator',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

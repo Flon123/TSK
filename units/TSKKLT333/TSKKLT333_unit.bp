@@ -95,7 +95,6 @@ UnitBlueprint {
             },
         },
         TransportAnimation = {
-            ,
         },
         UniformScale = 0.030,--0.18*1.3,
     },

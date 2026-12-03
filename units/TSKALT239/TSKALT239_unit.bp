@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskalt239_desc>Mobile Missile Launcher',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

@@ -71,7 +71,6 @@
             '<LOC ability_tacmissiledef>Tactical Missile Defense',
         },
         AnimationDeath = {
-            ,
         },
         IdleEffects = {
             Land = {

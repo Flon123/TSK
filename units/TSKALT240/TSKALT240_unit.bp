@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskalt240_desc>Heavy Tank',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskalt242_desc>Mobile AA Flak Artillery',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

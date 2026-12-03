@@ -118,7 +118,6 @@ UnitBlueprint {
         },
         AnimationActivate = '/mods/TSK/units/TSKKLT408/TSKKLT408_awake.sca',
         AnimationDeath = {
-            ,
         },
         AnimationWalk = '/mods/TSK/units/TSKKLT408/TSKKLT408_AWalk.sca',
         AnimationWalkRate = 2,

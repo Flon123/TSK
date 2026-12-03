@@ -80,7 +80,6 @@ UnitBlueprint {
             '<LOC ability_aquatic>Aquatic',
             '<LOC ability_engineeringsuite>Engineering Suite',
         },
-        ,
         AnimationDeath = {
             {
                 Animation = '/mods/TSK/units/TSKAST212/TSKAST212_Adeath.sca',

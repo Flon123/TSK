@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskant208_desc>Cruiser',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

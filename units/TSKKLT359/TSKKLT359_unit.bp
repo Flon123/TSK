@@ -70,7 +70,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskklt359_desc>Drop Drill Capsule',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

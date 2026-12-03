@@ -76,7 +76,6 @@
         Abilities = {
             '<LOC ability_deploys>Deploys to fire, and can be locked into position',
         },
-        ,
         AnimationActivate = '/mods/TSK/units/TSKULT101/TSKULT101_AClose.sca',
         Mesh = {
             IconFadeInZoom = 130,
@@ -288,7 +287,6 @@
             Turreted = true,
             WeaponCategory = 'Artillery',
             WeaponRepackTimeout = 1,
-            ,
             WeaponUnpackAnimationRate = 3,
             WeaponUnpackLocksMotion = true,
             WeaponUnpacks = true,

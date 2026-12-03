@@ -73,9 +73,6 @@
             '<LOC ability_engineeringsuite>Engineering Suite',
         },
         AnimationDeath = {
-            ,
-            ,
-            ,
         },
         IdleEffects = {
             Water = {

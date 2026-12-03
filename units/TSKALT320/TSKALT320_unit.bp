@@ -94,9 +94,6 @@ UnitBlueprint {
             },
         },
         AnimationDeath = {
-            ,
-            ,
-            ,
         },
         Mesh = {
             IconFadeInZoom = 130,

@@ -177,7 +177,6 @@
             },
         },
         TransportAnimation = {
-            ,
         },
         UniformScale = 0.05,
     },

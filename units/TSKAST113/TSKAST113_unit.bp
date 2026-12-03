@@ -57,7 +57,6 @@ UnitBlueprint {
     Description = '<LOC tskast113_desc>Wind Generator',
     Display = {
         AnimationDeath = {
-            ,
         },
         Mesh = {
             IconFadeInZoom = 130,

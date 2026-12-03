@@ -119,7 +119,6 @@
             '<LOC ability_deathaoe>Volatile',
         },
         AnimationDeath = {
-            ,
         },
         AnimationWalk = '/mods/TSK/units/tskslt402/tskslt402_awalk01.sca',
         AnimationWalkRate = 1.7,

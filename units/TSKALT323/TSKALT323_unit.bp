@@ -86,7 +86,6 @@ UnitBlueprint {
                 Weight = 100,
             },
         },
-        ,
         IdleEffects = {
             Land = {
                 Effects = {

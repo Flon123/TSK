@@ -125,7 +125,6 @@ UnitBlueprint {
         PlaceholderMeshName = 'UXB0000',
         SpawnRandomRotation = true,
         TransportAnimation = {
-            ,
         },
         UniformScale = 0.04,
     },

@@ -210,7 +210,6 @@
             Turreted = false,
             WeaponCategory = 'Defense',
             WeaponRepackTimeout = 1,
-            ,
             WeaponUnpackAnimationRate = 10,
             WeaponUnpacks = true,
         },

@@ -68,7 +68,6 @@
             '<LOC ability_artillerydef>Artillery Defense',
         },
         AnimationDeath = {
-            ,
         },
         Mesh = {
             IconFadeInZoom = 130,

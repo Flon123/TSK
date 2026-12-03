@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskant309_desc>Aircraft Carrier',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

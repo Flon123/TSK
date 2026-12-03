@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskalt348_desc>Sniper Bot',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

@@ -80,9 +80,6 @@
             '<LOC ability_submersible>Submersible',
         },
         AnimationDeath = {
-            ,
-            ,
-            ,
         },
         IdleEffects = {
             Water = {

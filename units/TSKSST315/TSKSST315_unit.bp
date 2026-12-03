@@ -37,7 +37,6 @@
             '<LOC ability_omni>Omni Sensor',
         },
         AnimationDeath = {
-            ,
         },
         IdleEffects = {
             Land = {

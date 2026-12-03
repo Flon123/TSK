@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskalt125_desc>Engineer',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

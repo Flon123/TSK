@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskalt349_desc>Shield Disrupter',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

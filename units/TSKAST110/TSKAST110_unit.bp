@@ -77,9 +77,6 @@ UnitBlueprint {
             '<LOC ability_upgradable>Upgradeable',
         },
         AnimationDeath = {
-            ,
-            ,
-            ,
         },
         Mesh = {
             IconFadeInZoom = 130,

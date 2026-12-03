@@ -79,9 +79,6 @@
             '<LOC ability_torpedo>Torpedoes',
         },
         AnimationDeath = {
-            ,
-            ,
-            ,
         },
         IdleEffects = {
             Water = {

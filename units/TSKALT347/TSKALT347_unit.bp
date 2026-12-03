@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskalt347_desc>Mobile Heavy Artillery',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

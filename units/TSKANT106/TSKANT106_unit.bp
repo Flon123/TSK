@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskant106_desc>Frigate',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

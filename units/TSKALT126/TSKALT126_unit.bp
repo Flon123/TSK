@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskalt126_desc>Light Assault Bot',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

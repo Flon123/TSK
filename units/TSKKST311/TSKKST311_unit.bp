@@ -53,7 +53,6 @@
             '<LOC ability_omni>Omni Sensor',
         },
         AnimationDeath = {
-            ,
         },
         BlinkingLights = {
             {BLBone = 'R_001', BLScale = 1},

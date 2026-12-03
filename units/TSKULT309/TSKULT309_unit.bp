@@ -68,7 +68,6 @@
         Abilities = {
             '<LOC ability_airstaging>Air Staging',
         },
-        ,
         Mesh = {
             IconFadeInZoom = 130,
             LODs = {

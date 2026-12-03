@@ -60,7 +60,6 @@
         },
         AnimationOn = '/mods/TSK/units/TSKSST303/TSKSST303_Aactivate.sca',
         AnimationDeath = {
-            ,
         },
         DamageEffects = {
             {

@@ -96,9 +96,6 @@ UnitBlueprint {
             'Personal Shield',
         },
         AnimationDeath = {
-            ,
-            ,
-            ,
         },
         IdleEffects = {
             Water = {

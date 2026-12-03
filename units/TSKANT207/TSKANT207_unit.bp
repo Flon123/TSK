@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskant207_desc>Destroyer',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

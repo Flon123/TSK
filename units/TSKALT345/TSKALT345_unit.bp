@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskalt345_desc>Drop Supply Station',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

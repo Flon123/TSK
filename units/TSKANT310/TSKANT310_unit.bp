@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskant310_desc>Strategic Missile Submarine',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

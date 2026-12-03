@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskalt241_desc>Assault Tank',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

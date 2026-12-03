@@ -71,7 +71,6 @@ UnitBlueprint {
     },
     Description = '<LOC tskalt344_desc>Drop Beam Support Turret',
     Display = {
-        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,
