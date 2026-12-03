@@ -36,18 +36,10 @@ do
                     .. ' GetRestrictions=' .. tostring(rawget(_G, 'GetRestrictions') ~= nil))
             end
             -- TSK: every RESEARCHLOCKED blueprint is blocked by its own ID.
-            -- T2/T3 engineers stay free because their factory is the real gate.
             for id, bp in pairs(__blueprints or {}) do
                 if bp and bp.Categories and table.find(bp.Categories, 'RESEARCHLOCKED') then
                     if categories[id] then
-                        local cats = bp.Categories or {}
-                        local isT23Engineer = table.find(cats, 'ENGINEER')
-                            and (table.find(cats, 'TECH2') or table.find(cats, 'TECH3'))
-                            and not table.find(cats, 'EXPERIMENTAL')
-                            and not table.find(cats, 'COMMAND') and not table.find(cats, 'SUBCOMMANDER')
-                        if not isT23Engineer then
-                            TSKRestrictById(strArmy, id)
-                        end
+                        TSKRestrictById(strArmy, id)
                     end
                 end
             end
