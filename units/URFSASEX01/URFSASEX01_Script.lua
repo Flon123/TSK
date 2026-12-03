@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  UEF Strategic Bomber Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local CAirUnit = import('/lua/defaultunits.lua').AirUnit
@@ -13,7 +13,7 @@ local TIFSmallYieldNuclearBombWeapon = import('/lua/terranweapons.lua').TIFSmall
 local CWeapons = import('/lua/cybranweapons.lua')
 local CDFHeavyDisintegratorWeapon = CWeapons.CDFLaserDisintegratorWeapon02
 local CAAMissileNaniteWeapon = import('/lua/cybranweapons.lua').CAAMissileNaniteWeapon
-local CDFHeavyMicrowaveLaserGeneratorCom = import('/mods/Commander Survival Kit/lua/FireSupportBarrages.lua').CDFHeavyPurpleMicrowaveLaserGenerator
+local CDFHeavyMicrowaveLaserGeneratorCom = import('/mods/TSK/lua/CSK/FireSupportBarrages.lua').CDFHeavyPurpleMicrowaveLaserGenerator
 local AirStrikeMechanic = ScenarioInfo.Options.AirStrikeMechanic
 
 URFSASEX01 = Class(CAirUnit) {

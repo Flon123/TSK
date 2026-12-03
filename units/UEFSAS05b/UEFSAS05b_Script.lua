@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  UEF Supersonic Fighter Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local TAirUnit = import('/lua/defaultunits.lua').AirUnit
@@ -21,7 +21,7 @@ UEFSAS05b = Class(TAirUnit) {
 		self:RotateWings()
         self:RotateTowardsMid()
 		self.Plane01 = import('/lua/sim/Entity.lua').Entity()
-		BombMesh = '/mods/Commander Survival Kit/projectiles/TIFArmorPiercingBomb01/Deco_mesh',
+		BombMesh = '/mods/TSK/projectiles/TIFArmorPiercingBomb01/Deco_mesh',
         self.Plane01:AttachBoneTo( -1, self, 'Bomb' )
         self.Plane01:SetMesh(BombMesh)
         self.Plane01:SetDrawScale(0.118)

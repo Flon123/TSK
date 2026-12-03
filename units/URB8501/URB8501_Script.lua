@@ -5,7 +5,7 @@
 #** 
 #**  Summary  :  Cybran Agricultural Center, Ver1
 #** 
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local StructureUnit = import('/lua/defaultunits.lua').StructureUnit
 
@@ -15,7 +15,7 @@ URB8501 = Class(StructureUnit) {
         StructureUnit.OnStopBeingBuilt(self,builder,layer)
 		self.Entity = import('/lua/sim/Entity.lua').Entity({Owner = self,})
         self.Entity:AttachBoneTo( -1, self, 'Spinner' )
-        self.Entity:SetMesh('/mods/Commander Survival Kit/effects/entities/Symbols/Cybran/Tactical/Tactical_mesh')
+        self.Entity:SetMesh('/mods/TSK/effects/entities/Symbols/Cybran/Tactical/Tactical_mesh')
         self.Entity:SetDrawScale(0.25)
         self.Entity:SetVizToAllies('Intel')
         self.Entity:SetVizToNeutrals('Intel')

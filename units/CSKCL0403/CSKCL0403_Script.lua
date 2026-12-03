@@ -5,13 +5,13 @@
 #**
 #**  Summary  :  Cybran Siege Assault Bot Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local CWalkingLandUnit = import('/lua/defaultunits.lua').WalkingLandUnit
 local Weapon = import('/lua/sim/Weapon.lua').Weapon
 local cWeapons = import('/lua/cybranweapons.lua')
-local ModWeapons = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua')
+local ModWeapons = import('/mods/TSK/lua/CSKUnitsWeapons.lua')
 local CDFHeavyPhotonicLaserGenerator = ModWeapons.CDFHeavyPhotonicLaserGenerator
 local CDFPhotonicWeapon = ModWeapons.CDFPhotonicWeapon
 local CDFBrackmanCrabHackPegLauncherWeapon = cWeapons.CDFBrackmanCrabHackPegLauncherWeapon

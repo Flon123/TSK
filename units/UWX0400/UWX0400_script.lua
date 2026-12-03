@@ -5,17 +5,17 @@
 #**
 #**  Summary  :  UEF Gunship Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local TAirUnit = import('/lua/defaultunits.lua').AirUnit
 local WeaponsFile = import ('/lua/seraphimweapons.lua')
-local TornadoBeam2 = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua').TornadoBeam2
+local TornadoBeam2 = import('/mods/TSK/lua/CSKUnitsWeapons.lua').TornadoBeam2
 local SDFUnstablePhasonBeam = import('/lua/seraphimweapons.lua').SDFUnstablePhasonBeam
 local R, Ceil = Random, math.ceil
 local Util = import('/lua/utilities.lua')
 local RandomFloat = Util.GetRandomFloat
-local ModEffectpath = '/mods/Commander Survival Kit Units/effects/emitters/'
+local ModEffectpath = '/mods/TSK/effects/emitters/'
 
 UWX0400 = Class(TAirUnit) {
 

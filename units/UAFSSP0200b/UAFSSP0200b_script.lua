@@ -7,12 +7,12 @@
 #**				 It is Selectable and Untargetable by enemy Units.				
 #**				 It attacks enemy Units automatically in Range and will be destroyed after 10 Seconds.
 #**              
-#**  Copyright © 2022 Fire Support Manager by CDRMV
+#**  Copyright ï¿½ 2022 Fire Support Manager by CDRMV
 #****************************************************************************
 
 local StructureUnit = import('/lua/defaultunits.lua').StructureUnit
 local AIUtils = import('/lua/ai/aiutilities.lua')
-local Modpath = '/mods/Commander Survival Kit/effects/emitters/'
+local Modpath = '/mods/TSK/effects/emitters/'
 local R, Ceil = Random, math.ceil
 local Util = import('/lua/utilities.lua')
 local RandomFloat = Util.GetRandomFloat

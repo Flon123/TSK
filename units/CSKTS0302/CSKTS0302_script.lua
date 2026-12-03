@@ -4,7 +4,7 @@
 #**
 #**  Summary  :  UEF Aircraft Carrier Script
 #**
-#**  Copyright © 2023 Commander Survival Kit
+#**  Copyright ï¿½ 2023 Commander Survival Kit
 #****************************************************************************
 
 local EffectTemplate = import('/lua/EffectTemplates.lua')
@@ -182,7 +182,7 @@ CSKTS0302 = Class(TSeaUnit) {
     OnStopBeingBuilt = function(self,builder,layer)
         TSeaUnit.OnStopBeingBuilt(self,builder,layer)
 		self.Plane01 = import('/lua/sim/Entity.lua').Entity()
-		PlaneMesh1 = '/mods/Commander Survival Kit Units/Decorations/Plane02_mesh',
+		PlaneMesh1 = '/mods/TSK/Decorations/Plane02_mesh',
         self.Plane01:AttachBoneTo( -1, self, 'AttachPoint01' )
         self.Plane01:SetMesh(PlaneMesh1)
         self.Plane01:SetDrawScale(0.060)
@@ -191,7 +191,7 @@ CSKTS0302 = Class(TSeaUnit) {
         self.Plane01:SetVizToEnemies('Intel')
 		
 		self.Plane02 = import('/lua/sim/Entity.lua').Entity()
-		PlaneMesh2 = '/mods/Commander Survival Kit Units/Decorations/Plane01_mesh',
+		PlaneMesh2 = '/mods/TSK/Decorations/Plane01_mesh',
         self.Plane02:AttachBoneTo( -1, self, 'AttachPoint02' )
         self.Plane02:SetMesh(PlaneMesh2)
         self.Plane02:SetDrawScale(0.040)
@@ -200,7 +200,7 @@ CSKTS0302 = Class(TSeaUnit) {
         self.Plane02:SetVizToEnemies('Intel')
 		
 		self.Plane03= import('/lua/sim/Entity.lua').Entity()
-		PlaneMesh3 = '/mods/Commander Survival Kit Units/Decorations/Plane02_mesh',
+		PlaneMesh3 = '/mods/TSK/Decorations/Plane02_mesh',
         self.Plane03:AttachBoneTo( -1, self, 'AttachPoint03' )
         self.Plane03:SetMesh(PlaneMesh3)
         self.Plane03:SetDrawScale(0.060)
@@ -210,7 +210,7 @@ CSKTS0302 = Class(TSeaUnit) {
         ChangeState(self, self.IdleState)
 		
 		self.Plane04 = import('/lua/sim/Entity.lua').Entity()
-		PlaneMesh4 = '/mods/Commander Survival Kit Units/Decorations/Plane02_mesh',
+		PlaneMesh4 = '/mods/TSK/Decorations/Plane02_mesh',
         self.Plane04:AttachBoneTo( -1, self, 'AttachPoint04' )
         self.Plane04:SetMesh(PlaneMesh4)
         self.Plane04:SetDrawScale(0.060)
@@ -219,7 +219,7 @@ CSKTS0302 = Class(TSeaUnit) {
         self.Plane04:SetVizToEnemies('Intel')
 		
 		self.Plane05 = import('/lua/sim/Entity.lua').Entity()
-		PlaneMesh5 = '/mods/Commander Survival Kit Units/Decorations/Plane01_mesh',
+		PlaneMesh5 = '/mods/TSK/Decorations/Plane01_mesh',
         self.Plane05:AttachBoneTo( -1, self, 'AttachPoint05' )
         self.Plane05:SetMesh(PlaneMesh5)
         self.Plane05:SetDrawScale(0.040)
@@ -228,7 +228,7 @@ CSKTS0302 = Class(TSeaUnit) {
         self.Plane05:SetVizToEnemies('Intel')
 		
 		self.Engi01 = import('/lua/sim/Entity.lua').Entity()
-		EngiMesh1 = '/mods/Commander Survival Kit Units/Decorations/Engi_mesh',
+		EngiMesh1 = '/mods/TSK/Decorations/Engi_mesh',
         self.Engi01:AttachBoneTo( -1, self, 'AttachPoint06' )
         self.Engi01:SetMesh(EngiMesh1)
         self.Engi01:SetDrawScale(0.040)
@@ -237,7 +237,7 @@ CSKTS0302 = Class(TSeaUnit) {
         self.Engi01:SetVizToEnemies('Intel')
 		
 		self.Plane06 = import('/lua/sim/Entity.lua').Entity()
-		PlaneMesh6 = '/mods/Commander Survival Kit Units/Decorations/Plane03_mesh',
+		PlaneMesh6 = '/mods/TSK/Decorations/Plane03_mesh',
         self.Plane06:AttachBoneTo( -1, self, 'AttachPoint07' )
         self.Plane06:SetMesh(PlaneMesh6)
         self.Plane06:SetDrawScale(0.030)
@@ -246,7 +246,7 @@ CSKTS0302 = Class(TSeaUnit) {
         self.Plane06:SetVizToEnemies('Intel')
 		
 		self.Plane08 = import('/lua/sim/Entity.lua').Entity()
-		PlaneMesh8 = '/mods/Commander Survival Kit Units/Decorations/Plane03_mesh',
+		PlaneMesh8 = '/mods/TSK/Decorations/Plane03_mesh',
         self.Plane08:AttachBoneTo( -1, self, 'AttachPoint08' )
         self.Plane08:SetMesh(PlaneMesh8)
         self.Plane08:SetDrawScale(0.030)
@@ -255,7 +255,7 @@ CSKTS0302 = Class(TSeaUnit) {
         self.Plane08:SetVizToEnemies('Intel')
 		
 		self.Plane09 = import('/lua/sim/Entity.lua').Entity()
-		PlaneMesh9 = '/mods/Commander Survival Kit Units/Decorations/Plane02_mesh',
+		PlaneMesh9 = '/mods/TSK/Decorations/Plane02_mesh',
         self.Plane09:AttachBoneTo( -1, self, 'AttachPoint10' )
         self.Plane09:SetMesh(PlaneMesh9)
         self.Plane09:SetDrawScale(0.060)
@@ -264,7 +264,7 @@ CSKTS0302 = Class(TSeaUnit) {
         self.Plane09:SetVizToEnemies('Intel')
 		
 		self.Plane10 = import('/lua/sim/Entity.lua').Entity()
-		PlaneMesh10 = '/mods/Commander Survival Kit Units/Decorations/Plane01_mesh',
+		PlaneMesh10 = '/mods/TSK/Decorations/Plane01_mesh',
         self.Plane10:AttachBoneTo( -1, self, 'AttachPoint09' )
         self.Plane10:SetMesh(PlaneMesh10)
         self.Plane10:SetDrawScale(0.040)

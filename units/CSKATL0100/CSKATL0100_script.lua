@@ -5,12 +5,12 @@
 #**
 #**  Summary  :  UEF Mobile Missile Launcher Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local TLandUnit = import('/lua/defaultunits.lua').MobileUnit
 local AIUtils = import('/lua/ai/aiutilities.lua')
-local TAmunitionWeapon = import('/mods/Commander Survival Kit Ammunition/lua/CSKAmmunitionWeapons.lua').TAmunitionWeapon
+local TAmunitionWeapon = import('/mods/TSK/lua/CSKAmmunitionWeapons.lua').TAmunitionWeapon
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
 local explosion = import('/lua/defaultexplosions.lua')
@@ -31,7 +31,7 @@ CSKATL0100 = Class(TLandUnit) {
 
 	OnStopBeingBuilt = function(self,builder,layer)
 		TLandUnit.OnStopBeingBuilt(self,builder,layer)
-		AmmunitionMesh = '/mods/Commander Survival Kit Ammunition/Decorations/UEF/Ammunition_mesh'
+		AmmunitionMesh = '/mods/TSK/Decorations/UEF/Ammunition_mesh'
 		self.AmmunitionStorage = self:GetBlueprint().Economy.Ammunition.AmmunitionStorage
 		self.MaxAmmunitionStorage = self:GetBlueprint().Economy.Ammunition.MaxAmmunitionStorage
 		self:SetScriptBit('RULEUTC_WeaponToggle', true)
@@ -54,7 +54,7 @@ CSKATL0100 = Class(TLandUnit) {
 	
 	UpdateButtonThread = function(self)
 	while true do
-	import("/mods/Commander Survival Kit Ammunition/UI/Main.lua").ManageButton(self)
+	import("/mods/TSK/UI/Main.lua").ManageButton(self)
 	WaitSeconds(0.1)	
 	end	
     end,
@@ -75,7 +75,7 @@ CSKATL0100 = Class(TLandUnit) {
         end
 		if bit == 7 then
 		local ammo = self.UpdateAmmoDialogValueThread(self.AmmunitionStorage)
-		import("/mods/Commander Survival Kit Ammunition/UI/Main.lua").UnitDialog(self, tostring(ammo) ..'/' .. tostring(self.MaxAmmunitionStorage), true)
+		import("/mods/TSK/UI/Main.lua").UnitDialog(self, tostring(ammo) ..'/' .. tostring(self.MaxAmmunitionStorage), true)
         end
     end,
 

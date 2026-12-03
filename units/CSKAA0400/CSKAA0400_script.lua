@@ -5,13 +5,13 @@
 #**
 #**  Summary  :  Aeon Gunship Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local AAirUnit = import('/lua/defaultunits.lua').AirUnit
 local AAAZealotMissileWeapon = import('/lua/aeonweapons.lua').AAAZealotMissileWeapon
-local ADFPhasonLaser = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua').ADFMiniPhasonLaser
-local ModWeaponsFile = import("/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua")
+local ADFPhasonLaser = import('/mods/TSK/lua/CSKUnitsWeapons.lua').ADFMiniPhasonLaser
+local ModWeaponsFile = import("/mods/TSK/lua/CSKUnitsWeapons.lua")
 local ADFTeniumCannonWeapon = ModWeaponsFile.ADFTeniumCannonWeapon
 
 CSKAA0400 = Class(AAirUnit) {

@@ -5,17 +5,17 @@
 #**
 #**  Summary  :  Aeon Siege Assault Bot Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local AWalkingLandUnit = import('/lua/defaultunits.lua').WalkingLandUnit
 local ADFLaserHighIntensityWeapon = import('/lua/aeonweapons.lua').ADFLaserHighIntensityWeapon
-local CSKUWeaponFile = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua')
+local CSKUWeaponFile = import('/mods/TSK/lua/CSKUnitsWeapons.lua')
 local ADFHeavyGreenLaserBeamWeapon = CSKUWeaponFile.ADFHeavyGreenLaserBeamWeapon
 local ADFCannonQuantumWeapon = import('/lua/aeonweapons.lua').ADFCannonQuantumWeapon
 local AAAZealotMissileWeapon = import('/lua/aeonweapons.lua').AAAZealotMissileWeapon
 local AAMWillOWisp = import('/lua/aeonweapons.lua').AAMWillOWisp
-local CSKUWeaponFile = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua')
+local CSKUWeaponFile = import('/mods/TSK/lua/CSKUnitsWeapons.lua')
 local ADFGreenLaserBeamWeapon = CSKUWeaponFile.ADFGreenLaserBeamWeapon
 local EffectUtil = import('/lua/EffectUtilities.lua')
 local Util = import('/lua/utilities.lua')
@@ -118,7 +118,7 @@ CSKAL0303 = Class(AWalkingLandUnit) {
 		local army = self:GetArmy()
 		local position = self:GetPosition()
 		local orientation = 0
-		decal = CreateDecal(position, orientation, '/mods/Commander Survival Kit Units/icons/aeon_symbol.dds', '', 'Albedo', 15, 15, 500, 600, army)
+		decal = CreateDecal(position, orientation, '/mods/TSK/icons/aeon_symbol.dds', '', 'Albedo', 15, 15, 500, 600, army)
 		self.ArmSlider1 = CreateSlider(self, 'Body')
         self.Trash:Add(self.ArmSlider1)
 		self.ArmSlider1:SetGoal(0, 1000, 0)

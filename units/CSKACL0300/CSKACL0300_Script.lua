@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  Cybran Heavy Tank Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local CLandUnit = import('/lua/defaultunits.lua').MobileUnit
@@ -23,7 +23,7 @@ CSKACL0300 = Class(CLandUnit) {
 	
 	UpdateButtonThread = function(self)
 	while true do
-	import("/mods/Commander Survival Kit Ammunition/UI/Main.lua").ManageButton(self)
+	import("/mods/TSK/UI/Main.lua").ManageButton(self)
 	WaitSeconds(0.1)	
 	end	
     end,
@@ -44,7 +44,7 @@ CSKACL0300 = Class(CLandUnit) {
         end
 		if bit == 7 then
 		local ammo = self.UpdateAmmoDialogValueThread(self.AmmunitionStorage)
-		import("/mods/Commander Survival Kit Ammunition/UI/Main.lua").UnitDialog(self, tostring(ammo) ..'/' .. tostring(self.MaxAmmunitionStorage), true)
+		import("/mods/TSK/UI/Main.lua").UnitDialog(self, tostring(ammo) ..'/' .. tostring(self.MaxAmmunitionStorage), true)
         end
     end,
 

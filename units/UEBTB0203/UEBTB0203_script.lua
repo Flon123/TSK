@@ -5,11 +5,11 @@
 #**
 #**  Summary  :  Cybran Light Infantry Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local TStructureUnit = import('/lua/defaultunits.lua').StructureUnit
-local WeaponFile = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua')
+local WeaponFile = import('/mods/TSK/lua/CSKUnitsWeapons.lua')
 local TDFHeavyGreenPlasmaCannonWeapon = WeaponFile.TDFHeavyGreenPlasmaCannonWeapon
 
 UEBTB0203 = Class(TStructureUnit) {

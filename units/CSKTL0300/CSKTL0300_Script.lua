@@ -5,12 +5,12 @@
 #**
 #**  Summary  :  UEF Mobile Heavy Artillery Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local TLandUnit = import('/lua/defaultunits.lua').MobileUnit
 local TDFGaussCannonWeapon = import('/lua/terranweapons.lua').TDFGaussCannonWeapon
-local Modpath = '/mods/Commander Survival Kit Units/effects/emitters/'
+local Modpath = '/mods/TSK/effects/emitters/'
 local AIUtils = import('/lua/ai/aiutilities.lua')
 CSKTL0300 = Class(TLandUnit) {
     Weapons = {
@@ -55,11 +55,11 @@ CSKTL0300 = Class(TLandUnit) {
     end,
 	
 	OnTransportOrdered = function(self)
-		local Dooropen = CreateAnimator(self):PlayAnim('/mods/Commander Survival Kit Units/units/UEF/Land Units/CSKTL0300/CSKTL0300_DoorOpen.sca'):SetRate(1)
+		local Dooropen = CreateAnimator(self):PlayAnim('/mods/TSK/units/UEF/Land Units/CSKTL0300/CSKTL0300_DoorOpen.sca'):SetRate(1)
     end,
 	
 	OnTransportAttach = function(self, attachBone, unit)
-		local Dooropen = CreateAnimator(self):PlayAnim('/mods/Commander Survival Kit Units/units/UEF/Land Units/CSKTL0300/CSKTL0300_DoorOpen.sca')
+		local Dooropen = CreateAnimator(self):PlayAnim('/mods/TSK/units/UEF/Land Units/CSKTL0300/CSKTL0300_DoorOpen.sca')
 		TLandUnit.OnTransportAttach(self, attachBone, unit)
 		self:ForkThread( 
 		function()
@@ -71,7 +71,7 @@ CSKTL0300 = Class(TLandUnit) {
     end,
 
     OnTransportDetach = function(self, attachBone, unit)
-		local Dooropen = CreateAnimator(self):PlayAnim('/mods/Commander Survival Kit Units/units/UEF/Land Units/CSKTL0300/CSKTL0300_DoorOpen.sca'):SetRate(1)
+		local Dooropen = CreateAnimator(self):PlayAnim('/mods/TSK/units/UEF/Land Units/CSKTL0300/CSKTL0300_DoorOpen.sca'):SetRate(1)
         local pos
         if not self.Dying then
             pos = unit:GetPosition()

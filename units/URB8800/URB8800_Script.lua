@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  UEF Heavy Tank Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 local CLandUnit = import('/lua/defaultunits.lua').MobileUnit
@@ -14,7 +14,7 @@ local CIFGrenadeWeapon = import('/lua/cybranweapons.lua').CIFGrenadeWeapon
 local CIFArtilleryWeapon = import('/lua/cybranweapons.lua').CIFArtilleryWeapon
 local EffectUtils = import('/lua/effectutilities.lua')
 local Effects = import('/lua/effecttemplates.lua')
-local ModeffectPath = '/mods/Commander Survival Kit/effects/emitters/'
+local ModeffectPath = '/mods/TSK/effects/emitters/'
 
 URB8800 = Class(CLandUnit) {
 
@@ -69,7 +69,7 @@ URB8800 = Class(CLandUnit) {
         wep4:SetEnabled(false)
 		self.OpenAnimManip = CreateAnimator(self)
         self.Trash:Add(self.OpenAnimManip)
-        self.OpenAnimManip:PlayAnim('/mods/Commander Survival Kit/units/Drop Stuff/Cybran/Turrets/URB8800/URB8800_aactivate.sca', false):SetRate(0)
+        self.OpenAnimManip:PlayAnim('/mods/TSK/units/Drop Stuff/Cybran/Turrets/URB8800/URB8800_aactivate.sca', false):SetRate(0)
 						WaitSeconds(5)
 						self.OpenAnimManip:SetRate(1)
 						WaitFor(self.OpenAnimManip)

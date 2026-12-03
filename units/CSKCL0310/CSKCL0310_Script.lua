@@ -5,15 +5,15 @@
 #**
 #**  Summary  :  Cybran Heavy Tank Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local CLandUnit = import('/lua/defaultunits.lua').MobileUnit
-local ModWeaponsFile = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua')
+local ModWeaponsFile = import('/mods/TSK/lua/CSKUnitsWeapons.lua')
 local CDFLaserIridiumWeapon = ModWeaponsFile.CDFLaserIridiumWeapon
 local EffectUtils = import('/lua/effectutilities.lua')
 local Effects = import('/lua/effecttemplates.lua')
-local DummyTurretWeapon = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua').DummyTurretWeapon
+local DummyTurretWeapon = import('/mods/TSK/lua/CSKUnitsWeapons.lua').DummyTurretWeapon
 CSKCL0310 = Class(CLandUnit) {
     Weapons = {
       MainGun = Class(CDFLaserIridiumWeapon) {},

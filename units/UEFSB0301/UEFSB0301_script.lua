@@ -7,12 +7,12 @@
 #**				 It is Selectable and Untargetable by enemy Units.				
 #**				 It attacks enemy Units automatically in Range and will be destroyed after 10 Seconds.
 #**              
-#**  Copyright © 2022 Fire Support Manager by CDRMV
+#**  Copyright ï¿½ 2022 Fire Support Manager by CDRMV
 #****************************************************************************
 
 local TAirUnit = import('/lua/defaultunits.lua').AirUnit
 local WeaponsFile = import("/lua/terranweapons.lua")
-local ModWeaponsFile = import("/mods/Commander Survival Kit/lua/FireSupportBarrages.lua")
+local ModWeaponsFile = import("/mods/TSK/lua/CSK/FireSupportBarrages.lua")
 local TDFHiroPlasmaCannon2 = ModWeaponsFile.TDFHiroPlasmaCannon2
 local TOrbitalDeathLaserBeamWeapon2 = ModWeaponsFile.TOrbitalDeathLaserBeamWeapon2
 local R, Ceil = Random, math.ceil

@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  UEF Gunship Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local TAirUnit = import('/lua/defaultunits.lua').AirUnit
@@ -13,7 +13,7 @@ local SDFUnstablePhasonBeam = import('/lua/seraphimweapons.lua').SDFUnstablePhas
 local R, Ceil = Random, math.ceil
 local Util = import('/lua/utilities.lua')
 local RandomFloat = Util.GetRandomFloat
-local ModEffectpath = '/mods/Commander Survival Kit Units/effects/emitters/'
+local ModEffectpath = '/mods/TSK/effects/emitters/'
 
 UWX0100 = Class(TAirUnit) {
 
@@ -53,7 +53,7 @@ UWX0100 = Class(TAirUnit) {
                 while (interval < 61) do
 				local orientation = RandomFloat(0,2*math.pi)
 				local position = self:GetPosition()
-				CreateDecal(position, orientation, '/mods/Commander Survival Kit Units/env/common/Tund_Snow_albedo.dds', '', 'Albedo', 200, 200, 5000, 0, self:GetArmy())
+				CreateDecal(position, orientation, '/mods/TSK/env/common/Tund_Snow_albedo.dds', '', 'Albedo', 200, 200, 5000, 0, self:GetArmy())
 				WaitSeconds(3)
 				LOG(interval)
 					if interval == 60 then 

@@ -5,14 +5,14 @@
 #**
 #**  Summary  :  Cybran Tier 2 Power Generator Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local CMagnetStructureUnit = import('/lua/defaultunits.lua').StructureUnit
 
 URBCB0400 = Class(CMagnetStructureUnit) {
     AmbientEffects = 'CT2PowerAmbient',
-    CircleMesh = '/mods/Commander Survival Kit Units/effects/Entities/CybranRayShield/CybranRayShield_mesh',
+    CircleMesh = '/mods/TSK/effects/Entities/CybranRayShield/CybranRayShield_mesh',
 	MagnetThread = function(self)
 		local Pos = self:GetPosition()
 		while true do
@@ -255,7 +255,7 @@ URBCB0400 = Class(CMagnetStructureUnit) {
 			self.Trash:Add(self.InnerSpinner7)
 			self.Trash:Add(self.InnerSpinner8)
 			self:RemoveToggleCap('RULEUTC_SpecialToggle')
-		    self.Effect1 = CreateAttachedEmitter(self,0,self:GetArmy(), '/mods/Commander Survival Kit Units/effects/emitters/magnet_01_emit.bp'):ScaleEmitter(2)
+		    self.Effect1 = CreateAttachedEmitter(self,0,self:GetArmy(), '/mods/TSK/effects/emitters/magnet_01_emit.bp'):ScaleEmitter(2)
             self.Trash:Add(self.Effect1)
 			self:SetMaintenanceConsumptionActive()
 			self.MagnetThreadHandle = self:ForkThread(self.MagnetThread)
@@ -289,7 +289,7 @@ URBCB0400 = Class(CMagnetStructureUnit) {
 			self.RayShieldEntity3:SetVizToAllies('Intel')
 			self.RayShieldEntity3:SetVizToNeutrals('Intel')
 			self.RayShieldEntity3:SetVizToEnemies('Intel')
-		    self.Effect1 = CreateAttachedEmitter(self,0,self:GetArmy(), '/mods/Commander Survival Kit Units/effects/emitters/magnet_01_emit.bp'):ScaleEmitter(2)
+		    self.Effect1 = CreateAttachedEmitter(self,0,self:GetArmy(), '/mods/TSK/effects/emitters/magnet_01_emit.bp'):ScaleEmitter(2)
             self.Trash:Add(self.Effect1)
 			self:SetMaintenanceConsumptionActive()
 			self.MagnetThreadHandle = self:ForkThread(self.MagnetThread)

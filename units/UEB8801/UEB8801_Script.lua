@@ -5,11 +5,11 @@
 #**
 #**  Summary  :  UEF Heavy Tank Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local TLandUnit = import('/lua/defaultunits.lua').ConstructionUnit
 local CreateDefaultBuildBeams2 = import('/lua/EffectUtilities.lua').CreateDefaultBuildBeams2
-local ModWeaponFile = import('/mods/Commander Survival Kit/lua/FireSupportBarrages.lua')
+local ModWeaponFile = import('/mods/TSK/lua/CSK/FireSupportBarrages.lua')
 local TDFArmedBuildLaser = ModWeaponFile.TDFArmedBuildLaser
 UEB8801 = Class(TLandUnit) {
 

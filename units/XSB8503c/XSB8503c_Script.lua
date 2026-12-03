@@ -3,10 +3,10 @@
 #**  File     :  /cdimage/units/XSC1301/XSC1301_script.lua 
 #** 
 #** 
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local StructureUnit = import('/lua/defaultunits.lua').StructureUnit
-local ModeffectPath = '/mods/Commander Survival Kit/effects/emitters/'
+local ModeffectPath = '/mods/TSK/effects/emitters/'
 
 XSB8503c = Class(StructureUnit) {
 

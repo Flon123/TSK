@@ -5,12 +5,12 @@
 #**
 #**  Summary  :  UEF Mobile Heavy Artillery Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local version = tonumber( (string.gsub(string.gsub(GetVersion(), '1.5.', ''), '1.6.', '')) )
 local TLandUnit = import('/lua/defaultunits.lua').MobileUnit
 local explosion = import('/lua/defaultexplosions.lua')
-local TMobileAdvancedKamikazeBombWeapon = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua').TMobileAdvancedKamikazeBombWeapon
+local TMobileAdvancedKamikazeBombWeapon = import('/mods/TSK/lua/CSKUnitsWeapons.lua').TMobileAdvancedKamikazeBombWeapon
 local CreateDeathExplosion = explosion.CreateDefaultHitExplosionAtBone
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat

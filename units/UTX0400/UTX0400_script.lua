@@ -5,11 +5,11 @@
 #**
 #**  Summary  :  UEF Medium Tank Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local LandUnit = import('/lua/defaultunits.lua').MobileUnit
-local ModEffectpath = '/mods/Commander Survival Kit/effects/emitters/'
+local ModEffectpath = '/mods/TSK/effects/emitters/'
 local R, Ceil = Random, math.ceil
 local Util = import('/lua/utilities.lua')
 local RandomFloat = Util.GetRandomFloat

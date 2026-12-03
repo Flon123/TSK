@@ -5,11 +5,11 @@
 #**
 #**  Summary  :  Aeon Heavy Gun Tower Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local AStructureUnit = import('/lua/defaultunits.lua').StructureUnit
-local ADFPhasonLaser = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua').ADFMiniPhasonLaser
+local ADFPhasonLaser = import('/mods/TSK/lua/CSKUnitsWeapons.lua').ADFMiniPhasonLaser
 
 UABAB0300 = Class(AStructureUnit) {
     Weapons = {

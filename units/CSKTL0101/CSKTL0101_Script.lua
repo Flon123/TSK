@@ -5,13 +5,13 @@
 #**
 #**  Summary  :  UEF Light Assault Bot Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local TWalkingLandUnit = import('/lua/defaultunits.lua').WalkingLandUnit
 local TDFMachineGunWeapon = import('/lua/terranweapons.lua').TDFMachineGunWeapon
 local Util = import('/lua/utilities.lua')
-local ModTexPath = '/mods/Commander Survival Kit Units/textures/particles/'
-local ModEmPath = '/mods/Commander Survival Kit Units/effects/emitters/'
+local ModTexPath = '/mods/TSK/textures/particles/'
+local ModEmPath = '/mods/TSK/effects/emitters/'
    
 CSKTL0101 = Class(TWalkingLandUnit) {
     Weapons = {

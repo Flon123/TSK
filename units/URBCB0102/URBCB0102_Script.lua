@@ -4,7 +4,7 @@
 #** 
 #**  Summary  :  UEF Bunker Script 
 #** 
-#**  Copyright © 2023 Commander Survival Kit.  All rights reserved.
+#**  Copyright ï¿½ 2023 Commander Survival Kit.  All rights reserved.
 #****************************************************************************
 local StructureUnit = import('/lua/defaultunits.lua').StructureUnit
 local CDFLaserPulseLightWeapon = import('/lua/cybranweapons.lua').CDFLaserPulseLightWeapon
@@ -57,7 +57,7 @@ URBCB0102 = Class(StructureUnit) {
     end,
 	
 	OnTransportOrdered = function(self)
-		local Dooropen = CreateAnimator(self):PlayAnim('/mods/Commander Survival Kit Units/units/Cybran/Structures/URBCB0102/URBCB0102_DoorOpen.sca'):SetRate(1)
+		local Dooropen = CreateAnimator(self):PlayAnim('/mods/TSK/units/Cybran/Structures/URBCB0102/URBCB0102_DoorOpen.sca'):SetRate(1)
     end,
 	
 	OnTransportAttach = function(self, attachBone, unit)
@@ -73,7 +73,7 @@ URBCB0102 = Class(StructureUnit) {
 		self:SetWeaponEnabledByLabel('MainGun07', true)
 		self:SetWeaponEnabledByLabel('MainGun08', true)
 		self:SetWeaponEnabledByLabel('MainGun09', true)
-		local Dooropen = CreateAnimator(self):PlayAnim('/mods/Commander Survival Kit Units/units/Cybran/Structures/URBCB0102/URBCB0102_DoorOpen.sca')
+		local Dooropen = CreateAnimator(self):PlayAnim('/mods/TSK/units/Cybran/Structures/URBCB0102/URBCB0102_DoorOpen.sca')
 		StructureUnit.OnTransportAttach(self, attachBone, unit)
 		self:ForkThread( 
 		function()
@@ -97,7 +97,7 @@ URBCB0102 = Class(StructureUnit) {
 		self:SetWeaponEnabledByLabel('MainGun07', false)
 		self:SetWeaponEnabledByLabel('MainGun08', false)
 		self:SetWeaponEnabledByLabel('MainGun09', false)
-		local Dooropen = CreateAnimator(self):PlayAnim('/mods/Commander Survival Kit Units/units/Cybran/Structures/URBCB0102/URBCB0102_DoorOpen.sca'):SetRate(1)
+		local Dooropen = CreateAnimator(self):PlayAnim('/mods/TSK/units/Cybran/Structures/URBCB0102/URBCB0102_DoorOpen.sca'):SetRate(1)
         local pos
         if not self.Dying then
             pos = unit:GetPosition()

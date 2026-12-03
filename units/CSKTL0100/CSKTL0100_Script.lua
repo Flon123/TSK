@@ -5,11 +5,11 @@
 #**
 #**  Summary  :  UEF Land Scout Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local TLandUnit = import('/lua/defaultunits.lua').MobileUnit
-local CSKUWeaponFile = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua')
+local CSKUWeaponFile = import('/mods/TSK/lua/CSKUnitsWeapons.lua')
 local TLightMaserBeamWeapon = CSKUWeaponFile.TLightMaserBeamWeapon
 
 

@@ -5,11 +5,11 @@
 #**
 #**  Summary  :  Cybran Heavy Tank Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local CLandUnit = import('/lua/defaultunits.lua').MobileUnit
-local ModWeaponsFile = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua')
+local ModWeaponsFile = import('/mods/TSK/lua/CSKUnitsWeapons.lua')
 local CDFLaserIridiumWeapon = ModWeaponsFile.CDFLaserIridiumWeapon
 local DummyTurretWeapon = ModWeaponsFile.DummyTurretWeapon
 local CAMZapperWeapon = import('/lua/cybranweapons.lua').CAMZapperWeapon
@@ -25,7 +25,7 @@ CSKCL0316 = Class(CLandUnit) {
 
     Weapons = {
 	  Dummy = Class(DummyTurretWeapon) {
-	  FxMuzzleFlash = {'/mods/Commander Survival Kit Units/effects/emitters/empty_flash_01_emit.bp',},
+	  FxMuzzleFlash = {'/mods/TSK/effects/emitters/empty_flash_01_emit.bp',},
 	  },
 	  Turret01 = Class(CAMZapperWeapon) {
 	  BeamType = CollisionBeamFile.ZapperCollisionBeam,

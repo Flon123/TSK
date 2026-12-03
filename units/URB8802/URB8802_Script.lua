@@ -5,10 +5,10 @@
 #**
 #**  Summary  :  UEF Heavy Tank Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local CLandUnit = import('/lua/defaultunits.lua').ConstructionUnit
-local ModEffectpath = '/mods/Commander Survival Kit/effects/emitters/'
+local ModEffectpath = '/mods/TSK/effects/emitters/'
 local EffectUtil = import('/lua/EffectUtilities.lua')
 local Buff = import('/lua/sim/Buff.lua')
 local AIUtils = import('/lua/ai/aiutilities.lua')

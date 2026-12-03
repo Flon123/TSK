@@ -5,12 +5,12 @@
 #**
 #**  Summary  :  UEF Mobile Missile Platform Script
 #**
-#**  Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2007 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local TLandUnit = import('/lua/defaultunits.lua').MobileUnit
 local WeaponsFile = import('/lua/terranweapons.lua')
-local WeaponFile = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua')
+local WeaponFile = import('/mods/TSK/lua/CSKUnitsWeapons.lua')
 local TDFHeavyMaserCannonWeapon = WeaponFile.TDFHeavyMaserCannonWeapon
 local TIFFragLauncherWeapon = WeaponsFile.TIFFragLauncherWeapon
 

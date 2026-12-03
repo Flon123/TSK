@@ -5,14 +5,14 @@
 #**
 #**  Summary  :  UEF Heavy Tank Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 local CLandUnit = import('/lua/defaultunits.lua').MobileUnit
 local CDFHeavyMicrowaveLaserGeneratorCom = import('/lua/cybranweapons.lua').CDFHeavyMicrowaveLaserGeneratorCom
 local EffectUtils = import('/lua/effectutilities.lua')
 local Effects = import('/lua/effecttemplates.lua')
-local ModeffectPath = '/mods/Commander Survival Kit/effects/emitters/'
+local ModeffectPath = '/mods/TSK/effects/emitters/'
 local CreateCybranBuildBeams = EffectUtils.CreateCybranBuildBeams
 
 URB8801 = Class(CLandUnit) {

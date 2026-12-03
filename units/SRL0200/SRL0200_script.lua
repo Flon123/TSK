@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  Cybran Rocket Bot Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local CWalkingLandUnit = import('/lua/defaultunits.lua').WalkingLandUnit
@@ -13,7 +13,7 @@ local CybranWeaponsFile = import('/lua/cybranweapons.lua')
 local CDFRocketIridiumWeapon = CybranWeaponsFile.CDFRocketIridiumWeapon
 local EffectUtil = import('/lua/EffectUtilities.lua')
 local CDFParticleCannonWeapon = import('/lua/cybranweapons.lua').CDFParticleCannonWeapon
-local DummyTurretWeapon = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua').DummyTurretWeapon
+local DummyTurretWeapon = import('/mods/TSK/lua/CSKUnitsWeapons.lua').DummyTurretWeapon
 
 SRL0200 = Class(CWalkingLandUnit) {
     Weapons = {

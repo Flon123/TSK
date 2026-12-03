@@ -5,12 +5,12 @@
 #**
 #**  Summary  :  UEF Mobile Heavy Artillery Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local TLandUnit = import('/lua/defaultunits.lua').MobileUnit
 local TDFGaussCannonWeapon = import('/lua/terranweapons.lua').TDFGaussCannonWeapon
-local Modpath = '/mods/Commander Survival Kit Units/effects/emitters/'
+local Modpath = '/mods/TSK/effects/emitters/'
 local Buff = import('/lua/sim/Buff.lua')
 local AIUtils = import('/lua/ai/aiutilities.lua')
 

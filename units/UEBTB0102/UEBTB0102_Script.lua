@@ -4,7 +4,7 @@
 #** 
 #**  Summary  :  UEF Bunker Script 
 #** 
-#**  Copyright © 2023 Commander Survival Kit.  All rights reserved.
+#**  Copyright ï¿½ 2023 Commander Survival Kit.  All rights reserved.
 #****************************************************************************
 local StructureUnit = import('/lua/defaultunits.lua').StructureUnit
 local TDFRiotWeapon = import('/lua/terranweapons.lua').TDFRiotWeapon
@@ -71,7 +71,7 @@ UEBTB0102 = Class(StructureUnit) {
     end,
 	
 	OnTransportOrdered = function(self)
-		local Dooropen = CreateAnimator(self):PlayAnim('/mods/Commander Survival Kit Units/units/UEF/Structures/UEBTB0102/UEBTB0102_DoorOpen.sca'):SetRate(1)
+		local Dooropen = CreateAnimator(self):PlayAnim('/mods/TSK/units/UEF/Structures/UEBTB0102/UEBTB0102_DoorOpen.sca'):SetRate(1)
     end,
 	
 	OnTransportAttach = function(self, attachBone, unit)
@@ -86,7 +86,7 @@ UEBTB0102 = Class(StructureUnit) {
 		self:SetWeaponEnabledByLabel('Riotgun06', true)
 		self:SetWeaponEnabledByLabel('Riotgun07', true)
 		self:SetWeaponEnabledByLabel('Riotgun08', true)
-		local Dooropen = CreateAnimator(self):PlayAnim('/mods/Commander Survival Kit Units/units/UEF/Structures/UEBTB0102/UEBTB0102_DoorOpen.sca')
+		local Dooropen = CreateAnimator(self):PlayAnim('/mods/TSK/units/UEF/Structures/UEBTB0102/UEBTB0102_DoorOpen.sca')
 		StructureUnit.OnTransportAttach(self, attachBone, unit)
 		self:ForkThread( 
 		function()
@@ -109,7 +109,7 @@ UEBTB0102 = Class(StructureUnit) {
 		self:SetWeaponEnabledByLabel('Riotgun06', false)
 		self:SetWeaponEnabledByLabel('Riotgun07', false)
 		self:SetWeaponEnabledByLabel('Riotgun08', false)
-		local Dooropen = CreateAnimator(self):PlayAnim('/mods/Commander Survival Kit Units/units/UEF/Structures/UEBTB0102/UEBTB0102_DoorOpen.sca'):SetRate(1)
+		local Dooropen = CreateAnimator(self):PlayAnim('/mods/TSK/units/UEF/Structures/UEBTB0102/UEBTB0102_DoorOpen.sca'):SetRate(1)
         local pos
         if not self.Dying then
             pos = unit:GetPosition()

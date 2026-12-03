@@ -5,7 +5,7 @@
 #** 
 #**  Summary  :  Aeon Manufacturing Center, Ver1
 #** 
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local StructureUnit = import('/lua/defaultunits.lua').StructureUnit
 
@@ -15,7 +15,7 @@ UEB8502 = Class(StructureUnit) {
         StructureUnit.OnStopBeingBuilt(self,builder,layer)
 		self.Entity = import('/lua/sim/Entity.lua').Entity({Owner = self,})
         self.Entity:AttachBoneTo( -1, self, 'L_Spinner01' )
-        self.Entity:SetMesh('/mods/Commander Survival Kit/effects/entities/Symbols/UEF/Reinforcement/Reinforcement_mesh')
+        self.Entity:SetMesh('/mods/TSK/effects/entities/Symbols/UEF/Reinforcement/Reinforcement_mesh')
         self.Entity:SetDrawScale(0.25)
         self.Entity:SetVizToAllies('Intel')
         self.Entity:SetVizToNeutrals('Intel')
@@ -23,7 +23,7 @@ UEB8502 = Class(StructureUnit) {
 
 		self.Entity2 = import('/lua/sim/Entity.lua').Entity({Owner = self,})
         self.Entity2:AttachBoneTo( -1, self, 'L_Spinner02' )
-        self.Entity2:SetMesh('/mods/Commander Survival Kit/effects/entities/Symbols/UEF/Tactical/Tactical_mesh')
+        self.Entity2:SetMesh('/mods/TSK/effects/entities/Symbols/UEF/Tactical/Tactical_mesh')
         self.Entity2:SetDrawScale(0.25)
         self.Entity2:SetVizToAllies('Intel')
         self.Entity2:SetVizToNeutrals('Intel')
@@ -31,7 +31,7 @@ UEB8502 = Class(StructureUnit) {
 		
 		self.Entity3 = import('/lua/sim/Entity.lua').Entity({Owner = self,})
         self.Entity3:AttachBoneTo( -1, self, 'R_Spinner01' )
-        self.Entity3:SetMesh('/mods/Commander Survival Kit/effects/entities/Symbols/UEF/Reinforcement/Reinforcement_mesh')
+        self.Entity3:SetMesh('/mods/TSK/effects/entities/Symbols/UEF/Reinforcement/Reinforcement_mesh')
         self.Entity3:SetDrawScale(0.25)
         self.Entity3:SetVizToAllies('Intel')
         self.Entity3:SetVizToNeutrals('Intel')
@@ -39,7 +39,7 @@ UEB8502 = Class(StructureUnit) {
 
 		self.Entity4 = import('/lua/sim/Entity.lua').Entity({Owner = self,})
         self.Entity4:AttachBoneTo( -1, self, 'R_Spinner02' )
-        self.Entity4:SetMesh('/mods/Commander Survival Kit/effects/entities/Symbols/UEF/Tactical/Tactical_mesh')
+        self.Entity4:SetMesh('/mods/TSK/effects/entities/Symbols/UEF/Tactical/Tactical_mesh')
         self.Entity4:SetDrawScale(0.25)
         self.Entity4:SetVizToAllies('Intel')
         self.Entity4:SetVizToNeutrals('Intel')

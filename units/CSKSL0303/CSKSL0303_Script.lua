@@ -4,13 +4,13 @@
 #**
 #**  Summary  :  Seraphim Heavy Bot Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local SWalkingLandUnit = import('/lua/defaultunits.lua').WalkingLandUnit
 local SDFUltraChromaticBeamGenerator = import('/lua/seraphimweapons.lua').SDFUltraChromaticBeamGenerator
 local SDFAireauBolterWeapon = import('/lua/seraphimweapons.lua').SDFAireauBolterWeapon02
 local SDFLightChronotronCannonWeapon = import('/lua/seraphimweapons.lua').SDFLightChronotronCannonWeapon
-local DummyTurretWeapon = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua').DummyTurretWeapon
+local DummyTurretWeapon = import('/mods/TSK/lua/CSKUnitsWeapons.lua').DummyTurretWeapon
 
 CSKSL0303 = Class(SWalkingLandUnit) {
     Weapons = {

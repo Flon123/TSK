@@ -7,12 +7,12 @@
 #**				 It is Selectable and Untargetable by enemy Units.				
 #**				 It attacks enemy Units automatically in Range and will be destroyed after 10 Seconds.
 #**              
-#**  Copyright © 2022 Fire Support Manager by CDRMV
+#**  Copyright ï¿½ 2022 Fire Support Manager by CDRMV
 #****************************************************************************
 
 local SAirUnit = import('/lua/defaultunits.lua').AirUnit
-local AIFMediumArtilleryStrike = import('/mods/Commander Survival Kit/lua/FireSupportBarrages.lua').AIFMediumArtilleryStrike
-local ModeffectPath = '/mods/Commander Survival Kit/effects/emitters/'
+local AIFMediumArtilleryStrike = import('/mods/TSK/lua/CSK/FireSupportBarrages.lua').AIFMediumArtilleryStrike
+local ModeffectPath = '/mods/TSK/effects/emitters/'
 
 XSFSSP0400 = Class(SAirUnit) {
     OnCreate = function(self)
@@ -48,7 +48,7 @@ XSFSSP0400 = Class(SAirUnit) {
 						self.Effect7:Destroy()
 						CreateLightParticle( self, 0, self:GetArmy(), 6, 10, 'glow_03', 'ramp_white_01' ) 
 						self.Sphere = import('/lua/sim/Entity.lua').Entity()
-						SphereMesh = '/mods/Commander Survival Kit/effects/Entities/Symbols/Seraphim/Logo/Logo_mesh',
+						SphereMesh = '/mods/TSK/effects/Entities/Symbols/Seraphim/Logo/Logo_mesh',
 						self.Sphere:AttachBoneTo( -1, self, 0 )
 						self.Sphere:SetMesh(SphereMesh)
 						self.Sphere:SetDrawScale(2.0)
@@ -103,7 +103,7 @@ XSFSSP0400 = Class(SAirUnit) {
 			self:Destroy()
 			elseif enemyunits[1] and not enemyunits[1].Dead and self:IsIdleState() then  
 			self.Sphere1 = import('/lua/sim/Entity.lua').Entity()
-			SphereMesh = '/mods/Commander Survival Kit/effects/Entities/Symbols/Seraphim/Logo/Logo_mesh',
+			SphereMesh = '/mods/TSK/effects/Entities/Symbols/Seraphim/Logo/Logo_mesh',
 			self.Sphere1:AttachBoneTo( -1, enemyunits[1], 0 )
 			self.Sphere1:SetParentOffset({0,2,0})
 			self.Sphere1:SetMesh(SphereMesh)

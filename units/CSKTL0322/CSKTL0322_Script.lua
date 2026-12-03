@@ -5,13 +5,13 @@
 #**
 #**  Summary  :  UEF Siege Assault Bot Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 local EffectUtils = import('/lua/effectutilities.lua')
 local Util = import('/lua/utilities.lua')
-local ModTexPath = '/mods/Commander Survival Kit Units/textures/particles/'
-local ModEmPath = '/mods/Commander Survival Kit Units/effects/emitters/'
+local ModTexPath = '/mods/TSK/textures/particles/'
+local ModEmPath = '/mods/TSK/effects/emitters/'
 local TerranWeaponFile = import('/lua/terranweapons.lua')
 local TWalkingLandUnit = import('/lua/defaultunits.lua').WalkingLandUnit
 local TDFRiotWeapon = TerranWeaponFile.TDFRiotWeapon
@@ -21,7 +21,7 @@ local TIFArtilleryWeapon = TerranWeaponFile.TIFArtilleryWeapon
 local TDFLightPlasmaCannonWeapon = TerranWeaponFile.TDFLightPlasmaCannonWeapon
 local TDFGaussCannonWeapon = TerranWeaponFile.TDFGaussCannonWeapon
 local TDFMachineGunWeapon = TerranWeaponFile.TDFMachineGunWeapon
-local WeaponFile = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua')
+local WeaponFile = import('/mods/TSK/lua/CSKUnitsWeapons.lua')
 local TDualMaserBeamWeapon = WeaponFile.TDualMaserBeamWeapon
 
 CSKTL0322 = Class(TWalkingLandUnit) {

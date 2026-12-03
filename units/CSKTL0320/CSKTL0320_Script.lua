@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  UEF Mobile Heavy Artillery Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local TLandUnit = import('/lua/defaultunits.lua').MobileUnit
 local TDFGaussCannonWeapon = import('/lua/terranweapons.lua').TDFGaussCannonWeapon
@@ -64,7 +64,7 @@ CSKTL0320 = Class(TLandUnit) {
 				self:SetWeaponEnabledByLabel('Riotgun02', false)
 				self:SetWeaponEnabledByLabel('GatlingGun', false)
 				self:SetWeaponEnabledByLabel('MissileWeapon', false)
-				CreateSplatOnBone(self, {0,0,0}, 'CSKTL0320', '/mods/Commander Survival Kit Units/Textures/worm_splat.dds', 5, 5.5, 100, 15, self:GetArmy())
+				CreateSplatOnBone(self, {0,0,0}, 'CSKTL0320', '/mods/TSK/Textures/worm_splat.dds', 5, 5.5, 100, 15, self:GetArmy())
 				else
 				CreateSplatOnBone(self, {0,0,0}, 'CSKTL0320', 'tank_treads_albedo', 2.4, 2.4, 100, 15, self:GetArmy())
 				end

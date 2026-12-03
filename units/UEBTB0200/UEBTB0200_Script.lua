@@ -5,11 +5,11 @@
 #**
 #**  Summary  :  UEF Heavy Gun Tower Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local TStructureUnit = import('/lua/defaultunits.lua').StructureUnit
-local TDFLightningBeam = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua').TDFLightningBeam
+local TDFLightningBeam = import('/mods/TSK/lua/CSKUnitsWeapons.lua').TDFLightningBeam
 local cWeapons = import('/lua/cybranweapons.lua')
 local CDFLaserHeavyWeapon = cWeapons.CDFLaserHeavyWeapon
 

@@ -15,7 +15,7 @@ Paracute_Dummy_01 = Class(TStructureUnit) {
 
 		ChuteLands = function (self)
 			self.Manip = CreateAnimator(self)
-			self.Manip:PlayAnim('/mods/Commander Survival Kit Units/projectiles/Parachutes/Paracute_Dummy_02/Paracute_Dummy_02_PARACHUTE_LAND_01.sca', false):SetRate(1.0)
+			self.Manip:PlayAnim('/mods/TSK/projectiles/Parachutes/Paracute_Dummy_02/Paracute_Dummy_02_PARACHUTE_LAND_01.sca', false):SetRate(1.0)
 			WaitSeconds(6)
 			self:Destroy()
 		end,

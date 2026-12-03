@@ -4,17 +4,17 @@
 #**
 #**  Summary  :  Seraphim Heavy Bot Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local SWalkingLandUnit = import('/lua/defaultunits.lua').ConstructionUnit
 local SIFZthuthaamArtilleryCannon = import('/lua/seraphimweapons.lua').SIFZthuthaamArtilleryCannon
-local SDFMiniChromaticBeamGenerator = import('/mods/Commander Survival Kit/lua/FireSupportBarrages.lua').SDFMiniChromaticBeamGenerator
-local Effects = '/mods/Commander Survival Kit/effects/emitters/seraphim_chromatic_beam_generator_beam03_emit.bp'
+local SDFMiniChromaticBeamGenerator = import('/mods/TSK/lua/CSK/FireSupportBarrages.lua').SDFMiniChromaticBeamGenerator
+local Effects = '/mods/TSK/effects/emitters/seraphim_chromatic_beam_generator_beam03_emit.bp'
 local utilities = import('/lua/utilities.lua')
 local CreateSeraphimBuildBeams = import('/lua/effectutilities.lua').CreateSeraphimBuildBeams
 local Util = import('/lua/utilities.lua')
 local RandomFloat = Util.GetRandomFloat
-local ModeffectPath = '/mods/Commander Survival Kit/effects/emitters/'
+local ModeffectPath = '/mods/TSK/effects/emitters/'
 
 
 XSB8801 = Class(SWalkingLandUnit) {
@@ -128,7 +128,7 @@ XSB8801 = Class(SWalkingLandUnit) {
 		self.ArmSlider1:SetSpeed(500)
 		self:ShowBone('Body', true) 
 		self.Dummy = import('/lua/sim/Entity.lua').Entity()
-		Dummy = '/mods/Commander Survival Kit/projectiles/Asteroid/Mesh/Asteroid_mesh',
+		Dummy = '/mods/TSK/projectiles/Asteroid/Mesh/Asteroid_mesh',
         self.Dummy:AttachBoneTo( -1, self, 'Body' )
         self.Dummy:SetMesh(Dummy)
         self.Dummy:SetDrawScale(0.000)
@@ -137,7 +137,7 @@ XSB8801 = Class(SWalkingLandUnit) {
         self.Dummy:SetVizToEnemies('Intel')
 		self.ArrivalEffect1 = CreateAttachedEmitter(self.Dummy,0,self:GetArmy(), '/effects/emitters/nuke_munition_launch_trail_04_emit.bp'):ScaleEmitter(4):OffsetEmitter(0,-1,0):SetEmitterParam('LIFETIME', -1):SetEmitterParam('REPEATTIME', -1)
 		self.ArrivalEffect2 = CreateAttachedEmitter(self.Dummy,0,self:GetArmy(), '/effects/emitters/nuke_munition_launch_trail_06_emit.bp'):ScaleEmitter(4):OffsetEmitter(0,-1,0):SetEmitterParam('LIFETIME', -1):SetEmitterParam('REPEATTIME', -1)
-		self.ArrivalEffect3 = CreateAttachedEmitter(self.Dummy,0,self:GetArmy(), '/mods/Commander Survival Kit/effects/emitters/fire_trail_08_emit.bp'):ScaleEmitter(4):OffsetEmitter(0,-1,0):SetEmitterParam('LIFETIME', -1):SetEmitterParam('REPEATTIME', -1)
+		self.ArrivalEffect3 = CreateAttachedEmitter(self.Dummy,0,self:GetArmy(), '/mods/TSK/effects/emitters/fire_trail_08_emit.bp'):ScaleEmitter(4):OffsetEmitter(0,-1,0):SetEmitterParam('LIFETIME', -1):SetEmitterParam('REPEATTIME', -1)
 		self:HideBone( 'Armor', true )
 		self:HideBone( 'Orb_B01', true )
 		self:HideBone( 'Orb_B02', true )

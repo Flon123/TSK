@@ -3,10 +3,10 @@
 #**  File     :  /cdimage/units/XSC1301/XSC1301_script.lua 
 #** 
 #** 
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local StructureUnit = import('/lua/defaultunits.lua').StructureUnit
-local ModeffectPath = '/mods/Commander Survival Kit/effects/emitters/'
+local ModeffectPath = '/mods/TSK/effects/emitters/'
 
 XSB8504c = Class(StructureUnit) {
 
@@ -15,7 +15,7 @@ XSB8504c = Class(StructureUnit) {
 		
 		self.Entity = import('/lua/sim/Entity.lua').Entity({Owner = self,})
         self.Entity:AttachBoneTo( -1, self, 'Mesh' )
-        self.Entity:SetMesh('/mods/Commander Survival Kit/meshes/Seraphim/Missile_mesh')
+        self.Entity:SetMesh('/mods/TSK/meshes/Seraphim/Missile_mesh')
         self.Entity:SetDrawScale(0.015)
         self.Entity:SetVizToAllies('Intel')
         self.Entity:SetVizToNeutrals('Intel')

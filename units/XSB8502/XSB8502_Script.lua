@@ -5,10 +5,10 @@
 #** 
 #**  Summary  :  Aeon Manufacturing Center, Ver1
 #** 
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local StructureUnit = import('/lua/defaultunits.lua').StructureUnit
-local ModeffectPath = '/mods/Commander Survival Kit/effects/emitters/'
+local ModeffectPath = '/mods/TSK/effects/emitters/'
 
 XSB8502 = Class(StructureUnit) {
 
@@ -17,7 +17,7 @@ XSB8502 = Class(StructureUnit) {
 		
 		self.Entity = import('/lua/sim/Entity.lua').Entity({Owner = self,})
         self.Entity:AttachBoneTo( -1, self, 'Mesh' )
-        self.Entity:SetMesh('/mods/Commander Survival Kit/meshes/Seraphim/Missile_mesh')
+        self.Entity:SetMesh('/mods/TSK/meshes/Seraphim/Missile_mesh')
         self.Entity:SetDrawScale(0.010)
         self.Entity:SetVizToAllies('Intel')
         self.Entity:SetVizToNeutrals('Intel')
@@ -26,7 +26,7 @@ XSB8502 = Class(StructureUnit) {
 		
 		self.Entity2 = import('/lua/sim/Entity.lua').Entity({Owner = self,})
         self.Entity2:AttachBoneTo( -1, self, 'Mesh2' )
-        self.Entity2:SetMesh('/mods/Commander Survival Kit/meshes/Seraphim/Missile_mesh')
+        self.Entity2:SetMesh('/mods/TSK/meshes/Seraphim/Missile_mesh')
         self.Entity2:SetDrawScale(0.010)
         self.Entity2:SetVizToAllies('Intel')
         self.Entity2:SetVizToNeutrals('Intel')

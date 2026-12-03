@@ -4,9 +4,9 @@
 #**
 #**  Summary  :  Crab egg
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
-local ModeffectPath = '/mods/Commander Survival Kit/effects/emitters/'
+local ModeffectPath = '/mods/TSK/effects/emitters/'
 local SAirFactoryUnit = import('/lua/defaultunits.lua').FactoryUnit
 local Util = import('/lua/utilities.lua')
 local RandomFloat = Util.GetRandomFloat

@@ -7,12 +7,12 @@
 #**				 It is Selectable and Untargetable by enemy Units.				
 #**				 It attacks enemy Units automatically in Range and will be destroyed after 10 Seconds.
 #**              
-#**  Copyright © 2022 Fire Support Manager by CDRMV
+#**  Copyright ï¿½ 2022 Fire Support Manager by CDRMV
 #****************************************************************************
 
 local AAirUnit = import('/lua/defaultunits.lua').AirUnit
-local AIFMediumArtilleryStrike = import('/mods/Commander Survival Kit/lua/FireSupportBarrages.lua').AIFMediumArtilleryStrike
-local ModeffectPath = '/mods/Commander Survival Kit/effects/emitters/'
+local AIFMediumArtilleryStrike = import('/mods/TSK/lua/CSK/FireSupportBarrages.lua').AIFMediumArtilleryStrike
+local ModeffectPath = '/mods/TSK/effects/emitters/'
 UAFSSP0301 = Class(AAirUnit) {
 
     OnCreate = function(self)
@@ -48,7 +48,7 @@ UAFSSP0301 = Class(AAirUnit) {
 						self.Effect7:Destroy()
 						CreateLightParticle( self, 0, self:GetArmy(), 6, 10, 'glow_03', 'ramp_white_01' ) 
 						self.Sphere = import('/lua/sim/Entity.lua').Entity()
-						SphereMesh = '/mods/Commander Survival Kit/units/Fire Support/Special/Aeon/UAFSSP0301/Sphere01/Sphere01_mesh',
+						SphereMesh = '/mods/TSK/units/Fire Support/Special/Aeon/UAFSSP0301/Sphere01/Sphere01_mesh',
 						self.Sphere:AttachBoneTo( -1, self, 0 )
 						self.Sphere:SetMesh(SphereMesh)
 						self.Sphere:SetDrawScale(3.0)

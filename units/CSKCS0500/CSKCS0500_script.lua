@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  Cybran Battleship Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local CSeaUnit = import('/lua/defaultunits.lua').MobileUnit
 local CybranWeaponsFile = import('/lua/cybranweapons.lua')
@@ -13,7 +13,7 @@ local CAAAutocannon = CybranWeaponsFile.CAAAutocannon
 local CDFProtonCannonWeapon = CybranWeaponsFile.CDFProtonCannonWeapon
 local CANNaniteTorpedoWeapon = CybranWeaponsFile.CANNaniteTorpedoWeapon
 local CAMZapperWeapon02 = CybranWeaponsFile.CAMZapperWeapon02
-local ModWeaponsFile = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua')
+local ModWeaponsFile = import('/mods/TSK/lua/CSKUnitsWeapons.lua')
 local CDFLaserIridiumWeapon = ModWeaponsFile.CDFLaserIridiumWeapon
 local CIFArtilleryWeapon = import('/lua/cybranweapons.lua').CIFArtilleryWeapon
 local CDFParticleCannonWeapon = import('/lua/cybranweapons.lua').CDFParticleCannonWeapon

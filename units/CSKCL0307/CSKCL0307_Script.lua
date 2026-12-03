@@ -5,12 +5,12 @@
 #**
 #**  Summary  :  Cybran Siege Assault Bot Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local version = tonumber( (string.gsub(string.gsub(GetVersion(), '1.5.', ''), '1.6.', '')) )
 local CWalkingLandUnit = import('/lua/defaultunits.lua').WalkingLandUnit
 local explosion = import('/lua/defaultexplosions.lua')
-local CMobileAdvancedKamikazeBombWeapon = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua').CMobileAdvancedKamikazeBombWeapon
+local CMobileAdvancedKamikazeBombWeapon = import('/mods/TSK/lua/CSKUnitsWeapons.lua').CMobileAdvancedKamikazeBombWeapon
 local CreateDeathExplosion = explosion.CreateDefaultHitExplosionAtBone
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 local RandomFloat = import('/lua/utilities.lua').GetRandomFloat

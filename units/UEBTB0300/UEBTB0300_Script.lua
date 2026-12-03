@@ -5,11 +5,11 @@
 #**
 #**  Summary  :  UEF Heavy Gun Tower Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local TStructureUnit = import('/lua/defaultunits.lua').StructureUnit
-local TDFLightningBeam = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua').TDFLightningBeam
+local TDFLightningBeam = import('/mods/TSK/lua/CSKUnitsWeapons.lua').TDFLightningBeam
 local cWeapons = import('/lua/cybranweapons.lua')
 local CDFLaserHeavyWeapon = cWeapons.CDFLaserHeavyWeapon
 
@@ -23,14 +23,14 @@ UEBTB0300 = Class(TStructureUnit) {
 
         OnGotTarget = function(self)
             TDFLightningBeam.IdleState.OnGotTarget(self)
-		 	self.BeamEffect1 = AttachBeamEntityToEntity(self.unit, 'Effect_B02_1', self.unit, 'Effect05', self.unit:GetArmy(), '/mods/Commander Survival Kit Units/effects/emitters/lightning_beam_02_emit.bp')
-		 	self.BeamEffect2 = 	AttachBeamEntityToEntity(self.unit, 'Effect_B02_3', self.unit, 'Effect08', self.unit:GetArmy(), '/mods/Commander Survival Kit Units/effects/emitters/lightning_beam_02_emit.bp')
-		 	self.BeamEffect3 = 	AttachBeamEntityToEntity(self.unit, 'Effect_B02_5', self.unit, 'Effect05.002', self.unit:GetArmy(), '/mods/Commander Survival Kit Units/effects/emitters/lightning_beam_02_emit.bp')
-		 	self.BeamEffect4 = 	AttachBeamEntityToEntity(self.unit, 'Effect_B02_7', self.unit, 'Effect07', self.unit:GetArmy(), '/mods/Commander Survival Kit Units/effects/emitters/lightning_beam_02_emit.bp')
-		self.BeamEffect5 = AttachBeamEntityToEntity(self.unit, 'Effect07', self.unit, 'Muzzle7', self.unit:GetArmy(), '/mods/Commander Survival Kit Units/effects/emitters/lightning_beam_02_emit.bp')
-		self.BeamEffect6 = AttachBeamEntityToEntity(self.unit, 'Effect08', self.unit, 'Muzzle8', self.unit:GetArmy(), '/mods/Commander Survival Kit Units/effects/emitters/lightning_beam_02_emit.bp')
-		self.BeamEffect7 = AttachBeamEntityToEntity(self.unit, 'Effect05.002', self.unit, 'Muzzle6', self.unit:GetArmy(), '/mods/Commander Survival Kit Units/effects/emitters/lightning_beam_02_emit.bp')
-		self.BeamEffect8 = AttachBeamEntityToEntity(self.unit, 'Effect05', self.unit, 'Muzzle5', self.unit:GetArmy(), '/mods/Commander Survival Kit Units/effects/emitters/lightning_beam_02_emit.bp')	
+		 	self.BeamEffect1 = AttachBeamEntityToEntity(self.unit, 'Effect_B02_1', self.unit, 'Effect05', self.unit:GetArmy(), '/mods/TSK/effects/emitters/lightning_beam_02_emit.bp')
+		 	self.BeamEffect2 = 	AttachBeamEntityToEntity(self.unit, 'Effect_B02_3', self.unit, 'Effect08', self.unit:GetArmy(), '/mods/TSK/effects/emitters/lightning_beam_02_emit.bp')
+		 	self.BeamEffect3 = 	AttachBeamEntityToEntity(self.unit, 'Effect_B02_5', self.unit, 'Effect05.002', self.unit:GetArmy(), '/mods/TSK/effects/emitters/lightning_beam_02_emit.bp')
+		 	self.BeamEffect4 = 	AttachBeamEntityToEntity(self.unit, 'Effect_B02_7', self.unit, 'Effect07', self.unit:GetArmy(), '/mods/TSK/effects/emitters/lightning_beam_02_emit.bp')
+		self.BeamEffect5 = AttachBeamEntityToEntity(self.unit, 'Effect07', self.unit, 'Muzzle7', self.unit:GetArmy(), '/mods/TSK/effects/emitters/lightning_beam_02_emit.bp')
+		self.BeamEffect6 = AttachBeamEntityToEntity(self.unit, 'Effect08', self.unit, 'Muzzle8', self.unit:GetArmy(), '/mods/TSK/effects/emitters/lightning_beam_02_emit.bp')
+		self.BeamEffect7 = AttachBeamEntityToEntity(self.unit, 'Effect05.002', self.unit, 'Muzzle6', self.unit:GetArmy(), '/mods/TSK/effects/emitters/lightning_beam_02_emit.bp')
+		self.BeamEffect8 = AttachBeamEntityToEntity(self.unit, 'Effect05', self.unit, 'Muzzle5', self.unit:GetArmy(), '/mods/TSK/effects/emitters/lightning_beam_02_emit.bp')	
         end,
     },
 	
@@ -88,14 +88,14 @@ UEBTB0300 = Class(TStructureUnit) {
 
         OnGotTarget = function(self)
             TDFLightningBeam.IdleState.OnGotTarget(self)
-		 	self.BeamEffect1 = AttachBeamEntityToEntity(self.unit, 'Effect_B02_1', self.unit, 'Effect05', self.unit:GetArmy(), '/mods/Commander Survival Kit Units/effects/emitters/lightning_beam_02_emit.bp')
-		 	self.BeamEffect2 = 	AttachBeamEntityToEntity(self.unit, 'Effect_B02_3', self.unit, 'Effect08', self.unit:GetArmy(), '/mods/Commander Survival Kit Units/effects/emitters/lightning_beam_02_emit.bp')
-		 	self.BeamEffect3 = 	AttachBeamEntityToEntity(self.unit, 'Effect_B02_5', self.unit, 'Effect05.002', self.unit:GetArmy(), '/mods/Commander Survival Kit Units/effects/emitters/lightning_beam_02_emit.bp')
-		 	self.BeamEffect4 = 	AttachBeamEntityToEntity(self.unit, 'Effect_B02_7', self.unit, 'Effect07', self.unit:GetArmy(), '/mods/Commander Survival Kit Units/effects/emitters/lightning_beam_02_emit.bp')
-		self.BeamEffect5 = AttachBeamEntityToEntity(self.unit, 'Effect07', self.unit, 'Muzzle7', self.unit:GetArmy(), '/mods/Commander Survival Kit Units/effects/emitters/lightning_beam_02_emit.bp')
-		self.BeamEffect6 = AttachBeamEntityToEntity(self.unit, 'Effect08', self.unit, 'Muzzle8', self.unit:GetArmy(), '/mods/Commander Survival Kit Units/effects/emitters/lightning_beam_02_emit.bp')
-		self.BeamEffect7 = AttachBeamEntityToEntity(self.unit, 'Effect05.002', self.unit, 'Muzzle6', self.unit:GetArmy(), '/mods/Commander Survival Kit Units/effects/emitters/lightning_beam_02_emit.bp')
-		self.BeamEffect8 = AttachBeamEntityToEntity(self.unit, 'Effect05', self.unit, 'Muzzle5', self.unit:GetArmy(), '/mods/Commander Survival Kit Units/effects/emitters/lightning_beam_02_emit.bp')	
+		 	self.BeamEffect1 = AttachBeamEntityToEntity(self.unit, 'Effect_B02_1', self.unit, 'Effect05', self.unit:GetArmy(), '/mods/TSK/effects/emitters/lightning_beam_02_emit.bp')
+		 	self.BeamEffect2 = 	AttachBeamEntityToEntity(self.unit, 'Effect_B02_3', self.unit, 'Effect08', self.unit:GetArmy(), '/mods/TSK/effects/emitters/lightning_beam_02_emit.bp')
+		 	self.BeamEffect3 = 	AttachBeamEntityToEntity(self.unit, 'Effect_B02_5', self.unit, 'Effect05.002', self.unit:GetArmy(), '/mods/TSK/effects/emitters/lightning_beam_02_emit.bp')
+		 	self.BeamEffect4 = 	AttachBeamEntityToEntity(self.unit, 'Effect_B02_7', self.unit, 'Effect07', self.unit:GetArmy(), '/mods/TSK/effects/emitters/lightning_beam_02_emit.bp')
+		self.BeamEffect5 = AttachBeamEntityToEntity(self.unit, 'Effect07', self.unit, 'Muzzle7', self.unit:GetArmy(), '/mods/TSK/effects/emitters/lightning_beam_02_emit.bp')
+		self.BeamEffect6 = AttachBeamEntityToEntity(self.unit, 'Effect08', self.unit, 'Muzzle8', self.unit:GetArmy(), '/mods/TSK/effects/emitters/lightning_beam_02_emit.bp')
+		self.BeamEffect7 = AttachBeamEntityToEntity(self.unit, 'Effect05.002', self.unit, 'Muzzle6', self.unit:GetArmy(), '/mods/TSK/effects/emitters/lightning_beam_02_emit.bp')
+		self.BeamEffect8 = AttachBeamEntityToEntity(self.unit, 'Effect05', self.unit, 'Muzzle5', self.unit:GetArmy(), '/mods/TSK/effects/emitters/lightning_beam_02_emit.bp')	
         end,
     },
 	

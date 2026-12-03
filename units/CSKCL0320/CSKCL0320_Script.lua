@@ -5,11 +5,11 @@
 #**
 #**  Summary  :  Cybran Heavy Tank Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local CLandUnit = import('/lua/defaultunits.lua').MobileUnit
-local ModWeaponsFile = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua')
+local ModWeaponsFile = import('/mods/TSK/lua/CSKUnitsWeapons.lua')
 local CDFLaserIridiumWeapon = ModWeaponsFile.CDFLaserIridiumWeapon
 
 CSKCL0320 = Class(CLandUnit) {
@@ -21,7 +21,7 @@ CSKCL0320 = Class(CLandUnit) {
         CLandUnit.OnStopBeingBuilt(self,builder,layer)
 		self.OpenAnimManip = CreateAnimator(self)
         self.Trash:Add(self.OpenAnimManip)
-        self.OpenAnimManip:PlayAnim('/mods/Commander Survival Kit Units/units/Cybran/Elite/Land/CSKCL0320/CSKCL0320_Spotlights.sca', true):SetRate(0.3)		
+        self.OpenAnimManip:PlayAnim('/mods/TSK/units/Cybran/Elite/Land/CSKCL0320/CSKCL0320_Spotlights.sca', true):SetRate(0.3)		
 	end,	
 }
 

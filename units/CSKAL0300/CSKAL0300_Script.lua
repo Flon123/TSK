@@ -5,10 +5,10 @@
 #**
 #**  Summary  :  Aeon Siege Assault Bot Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local AWalkingLandUnit = import('/lua/defaultunits.lua').WalkingLandUnit
-local CSKUWeaponFile = import('/mods/Commander Survival Kit Units/lua/CSKUnitsWeapons.lua')
+local CSKUWeaponFile = import('/mods/TSK/lua/CSKUnitsWeapons.lua')
 local ADFGreenLaserBeamWeapon = CSKUWeaponFile.ADFGreenLaserBeamWeapon
 
 CSKAL0300 = Class(AWalkingLandUnit) {    

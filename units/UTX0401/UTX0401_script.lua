@@ -7,12 +7,12 @@
 #**				 It is Selectable and Untargetable by enemy Units.				
 #**				 It attacks enemy Units automatically in Range and will be destroyed after 10 Seconds.
 #**              
-#**  Copyright © 2022 Fire Support Manager by CDRMV
+#**  Copyright ï¿½ 2022 Fire Support Manager by CDRMV
 #****************************************************************************
 
 local StructureUnit = import('/lua/defaultunits.lua').StructureUnit
 local DefaultProjectileWeapon = import('/lua/sim/DefaultWeapons.lua').DefaultProjectileWeapon
-local ModEffectpath = '/mods/Commander Survival Kit/effects/emitters/'
+local ModEffectpath = '/mods/TSK/effects/emitters/'
 local R, Ceil = Random, math.ceil
 local Util = import('/lua/utilities.lua')
 local RandomFloat = Util.GetRandomFloat
@@ -122,7 +122,7 @@ UTX0401 = Class(StructureUnit) {
 		self:SetScriptBit('RULEUTC_WeaponToggle', true)
 		
 		while true do
-		local Vulcano = import('/mods/Commander Survival Kit/UI/Layout/Values.lua').Vulcano
+		local Vulcano = import('/mods/TSK/UI/Layout/Values.lua').Vulcano
 		if Vulcano == true then
 		local sqrt, sin, min, log10 = math.sqrt, math.sin, math.min, math.log10	
 		for x = self.sX, self.eX do    
@@ -183,18 +183,18 @@ UTX0401 = Class(StructureUnit) {
 		if number == 0 then	
 		local terrainType = GetTerrainType( position[1], position[3] )
 						if terrainType.Style == 'Evergreen' or terrainType.Style == 'Tropical' or terrainType.Style == 'Default' or terrainType.Style == nil then
-		self.Decal = CreateDecal(position, orientation, '/mods/Commander Survival Kit/textures/particles/vulcano_normal.dds', '', 'Albedo', 60, 60, 600, 0, self:GetArmy())
+		self.Decal = CreateDecal(position, orientation, '/mods/TSK/textures/particles/vulcano_normal.dds', '', 'Albedo', 60, 60, 600, 0, self:GetArmy())
 		elseif terrainType.Style == 'Tundra' then
-		self.Decal = CreateDecal(position, orientation, '/mods/Commander Survival Kit/textures/particles/vulcano_ice.dds', '', 'Albedo', 50, 50, 600, 0, self:GetArmy())
+		self.Decal = CreateDecal(position, orientation, '/mods/TSK/textures/particles/vulcano_ice.dds', '', 'Albedo', 50, 50, 600, 0, self:GetArmy())
 		elseif terrainType.Style == 'Desert' or terrainType.Style == 'Geothermal' or terrainType.Style == 'Lava' or terrainType.Style == 'RedRock' then
-		self.Decal = CreateDecal(position, orientation, '/mods/Commander Survival Kit/textures/particles/vulcano_desert.dds', '', 'Albedo', 50, 50, 600, 0, self:GetArmy())
+		self.Decal = CreateDecal(position, orientation, '/mods/TSK/textures/particles/vulcano_desert.dds', '', 'Albedo', 50, 50, 600, 0, self:GetArmy())
 		end
 		self.Effect1 = CreateAttachedEmitter(self,'UTX0401',self:GetArmy(), ModEffectpath .. 'lava_fontaene_01_emit.bp'):ScaleEmitter(15):OffsetEmitter(0,-20,0)
         # Create projectile that controls plume effects
         local PlumeEffectYOffset = 1
-        self.Effect2 = self:CreateProjectileAtBone('/mods/Commander Survival Kit/effects/Entities/VolcanoEruptionEffect01/VolcanoEruptionEffect01_proj.bp','Eruption1')        
+        self.Effect2 = self:CreateProjectileAtBone('/mods/TSK/effects/Entities/VolcanoEruptionEffect01/VolcanoEruptionEffect01_proj.bp','Eruption1')        
         
-		self.Decal1 = CreateDecal(position, orientation, '/mods/Commander Survival Kit/textures/particles/lavaflow_albedo.dds', '', 'Albedo', 50, 50, 600, 0, self:GetArmy())
+		self.Decal1 = CreateDecal(position, orientation, '/mods/TSK/textures/particles/lavaflow_albedo.dds', '', 'Albedo', 50, 50, 600, 0, self:GetArmy())
 		number = number + 1
 		end			
 			if interval == 10 then

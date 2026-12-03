@@ -7,7 +7,7 @@
 #**				 It is Unselectable and Untargetable by enemy Units.				
 #**				 It attacks enemy Units automatically in Range and will be destroyed after 10 Seconds.
 #**              
-#**  Copyright © 2022 Fire Support Manager by CDRMV
+#**  Copyright ï¿½ 2022 Fire Support Manager by CDRMV
 #****************************************************************************
 
 local StructureUnit = import('/lua/defaultunits.lua').StructureUnit
@@ -18,7 +18,7 @@ XSFSSP0500b = Class(StructureUnit) {
 	
     OnStopBeingBuilt = function(self,builder,layer)
         StructureUnit.OnStopBeingBuilt(self,builder,layer)
-		self:CreateProjectile('/mods/Commander Survival Kit/effects/Entities/SmallDimensional/SmallDimensional_proj.bp',0,0,0,0,0,1) 
+		self:CreateProjectile('/mods/TSK/effects/Entities/SmallDimensional/SmallDimensional_proj.bp',0,0,0,0,0,1) 
     end,
 
 }

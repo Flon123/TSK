@@ -5,14 +5,14 @@
 #**
 #**  Summary  :  UEF Heavy Tank Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 local ALandUnit = import('/lua/defaultunits.lua').ConstructionUnit
 local EffectUtils = import('/lua/effectutilities.lua')
 local Explosion = import("/lua/defaultexplosions.lua")
 local Effects = import('/lua/effecttemplates.lua')
-local ModeffectPath = '/mods/Commander Survival Kit/effects/emitters/'
+local ModeffectPath = '/mods/TSK/effects/emitters/'
 local Buff = import('/lua/sim/Buff.lua')
 local AIUtils = import('/lua/ai/aiutilities.lua')
 local CreateAeonCommanderBuildingEffects = import('/lua/EffectUtilities.lua').CreateAeonCommanderBuildingEffects
@@ -151,7 +151,7 @@ UAB8802 = Class(ALandUnit) {
 		if number == 0 then
 		self.OpenAnimManip = CreateAnimator(self)
         self.Trash:Add(self.OpenAnimManip)
-        self.OpenAnimManip:PlayAnim('/mods/Commander Survival Kit/units/Drop Stuff/Aeon/Supply Station/UAB8802/UAB8802_activate.sca', false):SetRate(1)
+        self.OpenAnimManip:PlayAnim('/mods/TSK/units/Drop Stuff/Aeon/Supply Station/UAB8802/UAB8802_activate.sca', false):SetRate(1)
 		self.Effect1 = CreateAttachedEmitter(self,'Gravity_Effect',self:GetArmy(), ModeffectPath .. 'aeon_Ring_01_emit.bp'):ScaleEmitter(0.65)
 		self.Effect2 = CreateAttachedEmitter(self,'Gravity_Effect',self:GetArmy(), ModeffectPath .. 'aeon_Ring_02_emit.bp'):ScaleEmitter(0.65)
 		self.Effect3 = CreateAttachedEmitter(self,'Gravity_Effect',self:GetArmy(), '/effects/emitters/aeon_t1power_ambient_02_emit.bp'):ScaleEmitter(0.65)
@@ -557,7 +557,7 @@ UAB8802 = Class(ALandUnit) {
 		--self.Effect1 = CreateAttachedEmitter(self,'C',self:GetArmy(), ModeffectPath .. 'aeon_stargate_splash_01_emit.bp'):ScaleEmitter(0.45)
 		self.GateEffectEntity = import('/lua/sim/Entity.lua').Entity()
 		self.GateEffectEntity:AttachBoneTo(-1, self,'C')
-		self.GateEffectEntity:SetMesh('/mods/Commander Survival Kit/units/Drop Stuff/Aeon/Supply Station/UAB8802/Effect/Effect_Mesh')
+		self.GateEffectEntity:SetMesh('/mods/TSK/units/Drop Stuff/Aeon/Supply Station/UAB8802/Effect/Effect_Mesh')
 		self.GateEffectEntity:SetDrawScale(0.4)
 		self.GateEffectEntity:SetVizToAllies('Intel')
 		self.GateEffectEntity:SetVizToNeutrals('Intel')
