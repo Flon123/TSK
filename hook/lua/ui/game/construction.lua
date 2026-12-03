@@ -479,8 +479,32 @@ do
         if not anyChecked then
             -- 21.12: при закрытии панели очищаем сетку, иначе «зависшие»
             -- иконки юнитов остаются от прошлой вкладки строительства.
+            -- v20.3: усиленная очистка — Destroy всех детей grid + Refresh
             pcall(function()
-                controls.choices:Refresh(FormatData({}, 'construction'))
+                if controls.choices then
+                    -- Сначала очищаем данные
+                    controls.choices:Refresh(FormatData({}, 'construction'))
+                    -- Затем уничтожаем все дочерние элементы (иконки)
+                    if controls.choices.DestroyChildren then
+                        controls.choices:DestroyChildren()
+                    elseif controls.choices.items then
+                        for _, item in controls.choices.items do
+                            if item and item.Destroy then item:Destroy() end
+                        end
+                        controls.choices.items = {}
+                    end
+                    -- Принудительно скрываем все видимые иконки
+                    if controls.choices.Depth then
+                        local i = 0
+                        while true do
+                            local child = controls.choices:GetChild(i)
+                            if not child then break end
+                            if child.Hide then child:Hide() end
+                            if child.Destroy then child:Destroy() end
+                            i = i + 1
+                        end
+                    end
+                end
             end)
             if not controls.constructionGroup:IsHidden() then
                 controls.constructionGroup:Hide()
