@@ -34,4 +34,4 @@ AMAS302 = Class(ASeaUnit) {
 
 }
 
-TypeClass = AMAS302
+TypeClass = AMASBSHIP

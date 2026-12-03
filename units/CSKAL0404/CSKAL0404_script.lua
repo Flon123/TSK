@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  Aeon Sub Commander Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local AWalkingLandUnit = import('/lua/defaultunits.lua').WalkingLandUnit
@@ -22,4 +22,4 @@ UAL0301 = Class(AWalkingLandUnit) {
     
 }
 
-TypeClass = UAL0301
+TypeClass = CSKAL0404

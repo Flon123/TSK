@@ -7,7 +7,7 @@
 #**				 It is Selectable and Untargetable by enemy Units.				
 #**				 It attacks enemy Units automatically in Range and will be destroyed after 10 Seconds.
 #**              
-#**  Copyright © 2022 Fire Support Manager by CDRMV
+#**  Copyright ï¿½ 2022 Fire Support Manager by CDRMV
 #****************************************************************************
 
 local AirUnit = import('/lua/defaultunits.lua').AirUnit
@@ -42,4 +42,4 @@ USX0400 = Class(AirUnit) {
     end,
 }
 
-TypeClass = USX0400
+TypeClass = USX0500

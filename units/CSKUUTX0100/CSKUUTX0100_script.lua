@@ -47,4 +47,4 @@ CSKU = Class(StructureUnit) {
 
 }
 
-TypeClass = CSKU
+TypeClass = CSKUUTX0100

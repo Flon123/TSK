@@ -12,4 +12,4 @@ UERDR8800 = Class(CallAirDropDefenseBeacon) {
     end,
 }
 
-TypeClass = UERDR8800
+TypeClass = UERDT8800

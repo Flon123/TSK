@@ -5,7 +5,7 @@
 #** 
 #**  Summary  :  Earth Science Lab, Ver1
 #** 
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local StructureUnit = import('/lua/defaultunits.lua').StructureUnit
 
@@ -13,5 +13,5 @@ URB8502 = Class(StructureUnit) {
 }
 
 
-TypeClass = URB8502
+TypeClass = URB8510
 

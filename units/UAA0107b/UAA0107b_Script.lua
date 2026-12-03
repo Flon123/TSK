@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  Aeon T1 Transport Script
 #**
-#**  Copyright © 2006 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2006 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local AAirUnit = import('/lua/defaultunits.lua').AirUnit
@@ -36,4 +36,4 @@ UAA0107 = Class(AAirUnit) {
     end,
 }
 
-TypeClass = UAA0107
+TypeClass = UAA0107b

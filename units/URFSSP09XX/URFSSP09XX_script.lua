@@ -111,4 +111,4 @@ URFSSP05XX = Class(StructureUnit) {
 
 }
 
-TypeClass = URFSSP05XX
+TypeClass = URFSSP09XX

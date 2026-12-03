@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  UEF Strategic Bomber Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local TAirUnit = import('/lua/defaultunits.lua').AirUnit
@@ -180,4 +180,4 @@ end
 end,
 }
 
-TypeClass = UEL0111_Cargoplane
+TypeClass = CSKTA0315

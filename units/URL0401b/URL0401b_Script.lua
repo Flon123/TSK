@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  Cybran Heavy Mobile Artillery Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local CLandUnit = import('/lua/defaultunits.lua').MobileUnit
@@ -152,7 +152,7 @@ URL0401 = Class(CLandUnit) {
     },
 }
 
-TypeClass = URL0401
+TypeClass = URL0401b
 
 
 else
@@ -304,6 +304,6 @@ URL0401 = ClassUnit(CLandUnit) {
     },
 }
 
-TypeClass = URL0401
+TypeClass = URL0401b
 
 end

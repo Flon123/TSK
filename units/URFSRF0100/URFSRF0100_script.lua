@@ -28,4 +28,4 @@ URFS0100 = Class(CAirUnit) {
     end,
 }
 
-TypeClass = URFS0100
+TypeClass = URFSRF0100

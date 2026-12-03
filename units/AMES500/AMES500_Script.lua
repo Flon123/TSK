@@ -53,4 +53,4 @@ XES0402MK = Class(TSeaUnit) {
 
 }
 
-TypeClass = XES0402MK
+TypeClass = AMES500

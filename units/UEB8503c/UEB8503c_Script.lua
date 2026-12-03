@@ -72,5 +72,5 @@ UEB8503b = Class(StructureUnit) {
 }
 
 
-TypeClass = UEB8503b
+TypeClass = UEB8503c
 

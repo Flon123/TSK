@@ -75,4 +75,4 @@ CSKCL0316 = Class(CLandUnit) {
 	
 }
 
-TypeClass = CSKCL0316
+TypeClass = CSKCL0317

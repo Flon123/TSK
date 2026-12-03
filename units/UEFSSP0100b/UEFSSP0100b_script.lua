@@ -76,4 +76,4 @@ UEFSSP01XX = Class(StructureUnit) {
 
 }
 
-TypeClass = UEFSSP01XX
+TypeClass = UEFSSP0100b

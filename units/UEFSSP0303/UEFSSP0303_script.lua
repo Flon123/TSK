@@ -28,4 +28,4 @@ UESPFS0303 = Class(TAirUnit) {
     end,
 }
 
-TypeClass = UESPFS0303
+TypeClass = UEFSSP0303

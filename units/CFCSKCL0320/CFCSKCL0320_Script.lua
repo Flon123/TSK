@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  Cybran Heavy Tank Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local CLandUnit = import('/lua/defaultunits.lua').MobileUnit
@@ -19,4 +19,4 @@ CSKCL0320 = Class(CLandUnit) {
     },
 }
 
-TypeClass = CSKCL0320
+TypeClass = CFCSKCL0320

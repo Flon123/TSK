@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  Cybran Bomber Fighter Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local CAirUnit = import('/lua/defaultunits.lua').AirUnit
@@ -211,4 +211,4 @@ end,
     
 }
 
-TypeClass = URFSAS05
+TypeClass = URFSAS06

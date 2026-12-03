@@ -90,4 +90,4 @@ XSRS0304 = Class(SAirFactoryUnit) {
 
 }
 
-TypeClass = XSRS0304
+TypeClass = XSRS0302

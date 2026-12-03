@@ -99,4 +99,4 @@ UCRSN0103 = Class(StructureUnit) {
 
 }
 
-TypeClass = UCRSN0103
+TypeClass = UCRSN0201

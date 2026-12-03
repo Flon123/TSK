@@ -28,4 +28,4 @@ UAFS0200 = Class(AAirUnit) {
     end,
 }
 
-TypeClass = UAFS0200
+TypeClass = UAFSRF0200
