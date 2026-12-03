@@ -2,13 +2,13 @@
 -- File     :  /cdimage/units/TSKAAT119/TSKAAT119_script.lua
 -- Author(s):  John Comes, David Tomandl, Jessica St. Croix
 -- Summary  :  Aeon Long Range Artillery Script
--- Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+-- Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 -----------------------------------------------------------------
 
 local AAirUnit = import('/lua/aeonunits.lua').AAirUnit
-local ArtemisLaserGenerator = import('/mods/TSK/lua/brewlan/blackopsweapons.lua').ArtemisLaserGenerator
+local ArtemisLaserGenerator = import('/mods/TSK/lua/BrewLAN/BlackOpsWeapons.lua').ArtemisLaserGenerator
 local TDFMachineGunWeapon = import('/lua/terranweapons.lua').TDFMachineGunWeapon
-local BlackOpsEffectTemplate = import('/mods/TSK/lua/brewlan/blackopseffecttemplates.lua')
+local BlackOpsEffectTemplate = import('/mods/TSK/lua/BrewLAN/BlackOpsEffectTemplates.lua')
 local explosion = import('/lua/defaultexplosions.lua')
 local Effects = import('/lua/effecttemplates.lua')
 local EffectTemplate = import('/lua/EffectTemplates.lua')

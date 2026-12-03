@@ -7,11 +7,11 @@
 #**				 It is Selectable and Untargetable by enemy Units.				
 #**				 It attacks enemy Units automatically in Range and will be destroyed after 10 Seconds.
 #**              
-#**  Copyright © 2022 Fire Support Manager by CDRMV
+#**  Copyright ï¿½ 2022 Fire Support Manager by CDRMV
 #****************************************************************************
 
 local AAirUnit = import('/lua/defaultunits.lua').AirUnit
-local AIFMediumArtilleryStrike = import('/mods/TSK/lua/csk/firesupportbarrages.lua').AIFMediumArtilleryStrike
+local AIFMediumArtilleryStrike = import('/mods/TSK/lua/CSK/FireSupportBarrages.lua').AIFMediumArtilleryStrike
 
 TSKAAT320 = Class(AAirUnit) {
 

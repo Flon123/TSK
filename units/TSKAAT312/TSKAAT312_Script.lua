@@ -5,12 +5,12 @@
 #**
 #**  Summary  :  Aeon Strategic Bomber Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local AAirUnit = import('/lua/defaultunits.lua').AirUnit
 local AIFBombQuarkWeapon = import('/lua/aeonweapons.lua').AIFBombQuarkWeapon
-local ADFMiniPhasonLaser = import('/mods/TSK/lua/csk/firesupportbarrages.lua').ADFMiniPhasonLaser
+local ADFMiniPhasonLaser = import('/mods/TSK/lua/CSK/FireSupportBarrages.lua').ADFMiniPhasonLaser
 local AirStrikeMechanic = ScenarioInfo.Options.AirStrikeMechanic
 
 TSKAAT312 = Class(AAirUnit) {

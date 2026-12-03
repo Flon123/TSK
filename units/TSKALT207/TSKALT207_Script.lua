@@ -5,7 +5,7 @@
 --
 --  Summary  :  BRN Scavenger Medium Tank
 --
---  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+--  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 ----------------------------------------------------------------------------
 
 local TLandUnit = import('/lua/terranunits.lua').TLandUnit
@@ -13,7 +13,7 @@ local WeaponsFile = import('/lua/terranweapons.lua')
 local TDFGaussCannonWeapon = WeaponsFile.TDFLandGaussCannonWeapon
 local SCUDeathWeapon = import('/lua/sim/defaultweapons.lua').SCUDeathWeapon
 local EffectTemplate = import('/lua/EffectTemplates.lua')
-local TMEffectTemplate = import('/mods/TSK/lua/brewlan/tmeffecttemplates.lua')
+local TMEffectTemplate = import('/mods/TSK/lua/BrewLAN/TMEffectTemplates.lua')
 
 TSKALT207 = Class(TLandUnit) {
 

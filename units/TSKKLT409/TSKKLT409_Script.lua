@@ -2,13 +2,13 @@
 -- File     :  /cdimage/units/XRL0308/XRL0308_script.lua
 -- Author(s):  John Comes, David Tomandl, Jessica St. Croix
 -- Summary  :  Cybran Siege Assault Bot Script
--- Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+-- Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 -----------------------------------------------------------------
 
 local CWalkingLandUnit = import('/lua/cybranunits.lua').CWalkingLandUnit
 local Weapon = import('/lua/sim/Weapon.lua').Weapon
 local cWeapons = import('/lua/cybranweapons.lua')
-local CybranWeaponsFile2 = import('/mods/TSK/lua/brewlan/blackopsweapons.lua')
+local CybranWeaponsFile2 = import('/mods/TSK/lua/BrewLAN/BlackOpsWeapons.lua')
 local CDFLaserHeavyWeapon = cWeapons.CDFLaserHeavyWeapon
 local BassieCannonWeapon01 = CybranWeaponsFile2.BassieCannonWeapon01
 local BasiliskAAMissile01 = CybranWeaponsFile2.BasiliskAAMissile01
@@ -25,7 +25,7 @@ local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
 local Util = import('/lua/utilities.lua')
 local explosion = import('/lua/defaultexplosions.lua')
 local EffectTemplate = import('/lua/EffectTemplates.lua')
-local BlacOpsEffectTemplate = import('/mods/TSK/lua/brewlan/blackopseffecttemplates.lua')
+local BlacOpsEffectTemplate = import('/mods/TSK/lua/BrewLAN/BlackOpsEffectTemplates.lua')
 local CreateDeathExplosion = explosion.CreateDefaultHitExplosionAtBone
 
 TSKKLT409 = Class(CWalkingLandUnit) {

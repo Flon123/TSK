@@ -6,7 +6,7 @@
 -----------------------------------------------------------------
 
 local SShieldLandUnit = import('/lua/seraphimunits.lua').SShieldLandUnit
-local SeraLambdaFieldDestroyer = import('/mods/TSK/lua/BlackOpsDefaultAntiProjectile.lua').SeraLambdaFieldDestroyer
+local SeraLambdaFieldDestroyer = import('/mods/TSK/lua/BlackOpsdefaultantiprojectile.lua').SeraLambdaFieldDestroyer
 
 TSKSLT303 = Class(SShieldLandUnit) {
     -- Sets up parent call backs between drone and parent

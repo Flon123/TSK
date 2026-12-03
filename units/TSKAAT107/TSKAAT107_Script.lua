@@ -6,7 +6,7 @@
 -----------------------------------------------------------------
 
 local AAirUnit = import('/lua/aeonunits.lua').AAirUnit
-local ArtemisLaserGenerator = import('/mods/TSK/lua/BlackOpsWeapons.lua').ArtemisLaserGenerator
+local ArtemisLaserGenerator = import('/mods/TSK/lua/BlackOpsweapons.lua').ArtemisLaserGenerator
 local TDFMachineGunWeapon = import('/lua/terranweapons.lua').TDFMachineGunWeapon
 local BlackOpsEffectTemplate = import('/mods/TSK/lua/BlackOpsEffectTemplates.lua')
 local explosion = import('/lua/defaultexplosions.lua')

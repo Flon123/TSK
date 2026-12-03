@@ -2,16 +2,16 @@
 -- File     :  /cdimage/mods/TSK/units/TSKALT407/TSKALT407_script.lua
 -- Author(s):  John Comes, David Tomandl, Jessica St. Croix
 -- Summary  :  Aeon Long Range Artillery Script
--- Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+-- Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 -----------------------------------------------------------------
 
 local AWalkingLandUnit = import('/lua/aeonunits.lua').AWalkingLandUnit
-local WeaponsFile = import('/mods/TSK/lua/brewlan/blackopsweapons.lua')
+local WeaponsFile = import('/mods/TSK/lua/BrewLAN/BlackOpsWeapons.lua')
 local GoldenLaserGenerator = WeaponsFile.GoldenLaserGenerator
 local cWeapons = import('/lua/cybranweapons.lua')
 local CDFLaserHeavyWeapon = cWeapons.CDFLaserHeavyWeapon
 local explosion = import('/lua/defaultexplosions.lua')
-local BlackOpsEffectTemplate = import('/mods/TSK/lua/brewlan/blackopseffecttemplates.lua')
+local BlackOpsEffectTemplate = import('/mods/TSK/lua/BrewLAN/BlackOpsEffectTemplates.lua')
 
 TSKALT407 = Class(AWalkingLandUnit) {
     ChargeEffects01 = {

@@ -5,12 +5,12 @@
 #**
 #**  Summary  :  BRN Scavenger Medium Tank
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local TStructureUnit = import('/lua/terranunits.lua').TStructureUnit
 local EffectTemplate = import('/lua/EffectTemplates.lua')
-local TMEffectTemplate = import('/mods/TSK/lua/brewlan/tmeffecttemplates.lua')
+local TMEffectTemplate = import('/mods/TSK/lua/BrewLAN/TMEffectTemplates.lua')
 
 
 TSKAST107 = Class(TStructureUnit) {

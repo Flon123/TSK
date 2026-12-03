@@ -10,7 +10,7 @@ local WeaponsFile = import('/lua/cybranweapons.lua')
 local CANNaniteTorpedoWeapon = WeaponsFile.CANNaniteTorpedoWeapon
 local CDFElectronBolterWeapon = WeaponsFile.CDFElectronBolterWeapon
 local CKrilTorpedoLauncherWeapon = import('/lua/cybranweapons.lua').CKrilTorpedoLauncherWeapon
-local TorpRedirectField = import('/mods/TSK/lua/BlackOpsDefaultAntiProjectile.lua').TorpRedirectField
+local TorpRedirectField = import('/mods/TSK/lua/BlackOpsdefaultantiprojectile.lua').TorpRedirectField
 
 TSKKNT306 = Class(CSubUnit) {
     DeathThreadDestructionWaitTime = 0,

@@ -2,12 +2,12 @@
 -- File     :  /cdimage/units/TSKAAT403/TSKAAT403_script.lua
 -- Author(s):  John Comes
 -- Summary  :  Aeon CZAR Script
--- Copyright © 2006 Gas Powered Games, Inc.  All rights reserved.
+-- Copyright ï¿½ 2006 Gas Powered Games, Inc.  All rights reserved.
 -----------------------------------------------------------------
 
 local AAirUnit = import('/lua/aeonunits.lua').AAirUnit
 local aWeapons = import('/lua/aeonweapons.lua')
-local WeaponsFile = import('/mods/TSK/lua/brewlan/blackopsweapons.lua')
+local WeaponsFile = import('/mods/TSK/lua/BrewLAN/BlackOpsWeapons.lua')
 local AQuantumBeamGenerator = aWeapons.AQuantumBeamGenerator
 local AAAZealotMissileWeapon = aWeapons.AAAZealotMissileWeapon
 local AANDepthChargeBombWeapon = aWeapons.AANDepthChargeBombWeapon

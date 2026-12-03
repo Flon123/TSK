@@ -1,7 +1,7 @@
 ﻿-- Yenzotha Drone
 
 local AirDroneUnit = import('/mods/TSK/lua/BlackOpsunits.lua').AirDroneUnit
-local YenzothaExperimentalLaser02 = import ('/mods/TSK/lua/BlackOpsWeapons.lua').YenzothaExperimentalLaser02
+local YenzothaExperimentalLaser02 = import ('/mods/TSK/lua/BlackOpsweapons.lua').YenzothaExperimentalLaser02
 
 TSKSAT103 = Class(AirDroneUnit) {
 

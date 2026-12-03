@@ -2,12 +2,12 @@
 -- File     :  /cdimage/units/XRA0409/XRA0409_script.lua
 -- Author(s):  John Comes, David Tomandl
 -- Summary  :  Cybran T2 Air Transport Script
--- Copyright © 2006 Gas Powered Games, Inc.  All rights reserved.
+-- Copyright ï¿½ 2006 Gas Powered Games, Inc.  All rights reserved.
 -----------------------------------------------------------------
 
 local AirTransport = import('/lua/defaultunits.lua').AirTransport
 local explosion = import('/lua/defaultexplosions.lua')
-local weaponfile2 = import('/mods/TSK/lua/brewlan/blackopsweapons.lua')
+local weaponfile2 = import('/mods/TSK/lua/BrewLAN/BlackOpsWeapons.lua')
 local MartyrHeavyMicrowaveLaserGenerator = weaponfile2.MartyrHeavyMicrowaveLaserGenerator
 local CIFMissileStrategicWeapon = import('/lua/cybranweapons.lua').CIFMissileStrategicWeapon
 local RedHeavyTurboLaserWeapon = weaponfile2.RedHeavyTurboLaserWeapon
