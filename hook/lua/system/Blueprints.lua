@@ -24,6 +24,7 @@ function ModBlueprints(all_blueprints)
     TSKGiveEngineersFactoryTags(all_blueprints.Unit)
     TSKFixFieldEngineerCats(all_blueprints.Unit)
     TSKRetireLegacySystems(all_blueprints.Unit)
+    TSKFixStrategicIcons(all_blueprints.Unit)
     GenerateResearchItemBPs(all_blueprints.Unit)
     GenerateTSKUpgradeResearchBPs(all_blueprints.Unit)
 end
@@ -167,6 +168,62 @@ function TSKRetireLegacySystems(all_bps)
         end
     end
     LOG('TSK research: retired ' .. tostring(n) .. ' legacy research-center / ammunition-system units')
+end
+
+-- v22.1 (user): «стрелочка в круге» на карте. Движок ищет стратегические
+-- иконки ТОЛЬКО в корне /textures/ui/common/game/strategicicons/, а мод
+-- смонтирован как /mods/tsk/ — все иконки мода там недостижимы, и движок
+-- рисует вместо них дефолтную круговую стрелку (game_508575: Failed to load
+-- 'rest' icon для icon_land3_antimissile/icon_elite_generic/...).
+-- Чиним: наборы иконок, поставляемые модом (папка textures/ui/common/game/
+-- strategicicons/), переписываем на абсолютный путь /mods/TSK/..., а мусорные
+-- значения (число 0 из Total Mayhem/CSK-наследников) заменяем на заведомо
+-- существующий ванильный icon_structure_generic.
+local TSKStrategicIconSets = {
+    bot3_antimissile = true,
+    elite_generic = true,
+    factory1_research = true,
+    factory2_research = true,
+    factory3_intel = true,
+    factory3_research = true,
+    fighter1_antinavy = true,
+    fighter1_counterintel = true,
+    fighter2_counterintel = true,
+    fighter3_counterintel = true,
+    hero_generic = true,
+    land2_antimissile = true,
+    land3_antimissile = true,
+    satellite3_counterintel = true,
+    satellite3_intel = true,
+    ship1_engineer = true,
+    ship2_engineer = true,
+    ship3_engineer = true,
+    structure1_bomb = true,
+    structure2_bomb = true,
+    structure3_bomb = true,
+    titan_generic = true,
+}
+
+local TSKStrategicIconBase = '/mods/TSK/textures/ui/common/game/strategicicons/'
+
+function TSKFixStrategicIcons(all_bps)
+    if not all_bps then return end
+    local n = 0
+    for id, bp in pairs(all_bps) do
+        local icon = bp and bp.StrategicIconName or nil
+        if type(icon) == 'number' then
+            bp.StrategicIconName = 'icon_structure_generic'
+            n = n + 1
+        elseif type(icon) == 'string' and icon ~= '' then
+            local key = icon
+            if string.sub(key, 1, 5) == 'icon_' then key = string.sub(key, 6) end
+            if TSKStrategicIconSets[key] then
+                bp.StrategicIconName = TSKStrategicIconBase .. 'icon_' .. key
+                n = n + 1
+            end
+        end
+    end
+    LOG('TSK research: remapped ' .. tostring(n) .. ' strategic icon names to mod paths')
 end
 
 function TSKQuarantineNonVanillaUnits(all_bps)

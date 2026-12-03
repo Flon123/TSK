@@ -125,7 +125,7 @@ UnitBlueprint {
     SizeX = 0,
     SizeY = 0,
     SizeZ = 0,
-    StrategicIconName = 0,
+    StrategicIconName = 'icon_land_generic',
     StrategicIconSortPriority = 210,
     Weapon = {
         {

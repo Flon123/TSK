@@ -2017,7 +2017,12 @@ local function UpdateState()
     --own event handler
     if bTabsDirty then
         bTabsDirty = false
-        BuildContent()
+        -- v22.1: ошибка рендера не должна замораживать бит окна
+        local okC, errC = pcall(BuildContent)
+        if not okC and not bLoggedBeatErr then
+            bLoggedBeatErr = true
+            LOG('TSK research window: BuildContent error: ' .. tostring(errC))
+        end
     end
     local okP, errP = pcall(UpdatePlates)
     if not okP and not bLoggedBeatErr then
