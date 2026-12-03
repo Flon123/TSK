@@ -69,12 +69,6 @@ do
                     local cats = ubp.Categories or {}
                     if not table.find(cats, 'RESEARCHLOCKED') then return false, id end
                     local army = self:GetArmy()
-                    -- T2/T3 engineers are explicitly free when factory exists.
-                    local isT23Engineer = table.find(cats, 'ENGINEER')
-                        and (table.find(cats, 'TECH2') or table.find(cats, 'TECH3'))
-                        and not table.find(cats, 'EXPERIMENTAL')
-                        and not table.find(cats, 'COMMAND') and not table.find(cats, 'SUBCOMMANDER')
-                    if isT23Engineer then return false, id end
                     local blocked, missing = TSKUpgradeResearchBlocked(army, id)
                     if blocked then return true, id .. ' needs=' .. tostring(missing) end
                     return false, id

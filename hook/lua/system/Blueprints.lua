@@ -377,11 +377,9 @@ function TSKLockAllButBasicEconomy(all_bps)
         -- Ванильные юниты не блокируются исследованиями вообще.
         if not TSKIsVanillaId(id) and not TSKAllowedAtStart[sid] and string.sub(sid, -3) ~= 'rnd'
            and TSKIsBuildableBP(bp) and not TSKHas(bp.Categories, 'TSKBROKENQUARANTINE') then
-            local isT23Engineer = TSKHas(bp.Categories, 'ENGINEER')
-                and (TSKHas(bp.Categories, 'TECH2') or TSKHas(bp.Categories, 'TECH3'))
-                and not TSKHas(bp.Categories, 'EXPERIMENTAL')
-                and not TSKHas(bp.Categories, 'COMMAND') and not TSKHas(bp.Categories, 'SUBCOMMANDER')
-            if not isT23Engineer and not TSKHas(bp.Categories, 'RESEARCHLOCKED') then
+            -- 28.12 (user): T2/T3 field engineers are research units too —
+            -- every mod unit must be unlocked through its own research item.
+            if not TSKHas(bp.Categories, 'RESEARCHLOCKED') then
                 table.insert(bp.Categories, 'RESEARCHLOCKED')
                 n = n + 1
             end

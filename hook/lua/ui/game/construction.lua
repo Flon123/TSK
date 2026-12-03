@@ -370,14 +370,10 @@ do
             -- 20.12 (user): T4/experimental/special tabs must not show units
             -- that are still research-locked: the unit is only listed once
             -- its <uid>rnd research is finished.
-            -- Исключение как в симе (Unit.lua OnStartBuild): Т2/Т3 сапёры
-            -- бесплатны, показываем их в «Специальном» сразу.
-            local isT23Engineer = table.find(cats, 'ENGINEER')
-                and (table.find(cats, 'TECH2') or table.find(cats, 'TECH3'))
-                and not table.find(cats, 'EXPERIMENTAL')
-                and not table.find(cats, 'COMMAND') and not table.find(cats, 'SUBCOMMANDER')
+            -- 28.12 (user): T2/T3 field engineers also need their research —
+            -- no free units, the special tab shows them once researched.
             local rid = string.lower(tostring(uid)) .. 'rnd'
-            if isT23Engineer or not (bps[rid] and not TSKResearchFinished(rid)) then
+            if not (bps[rid] and not TSKResearchFinished(rid)) then
             if table.find(cats, 'TECH4') then
                 table.insert(t4, uid)
             elseif table.find(cats, 'EXPERIMENTAL') then
