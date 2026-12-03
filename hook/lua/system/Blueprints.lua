@@ -382,9 +382,12 @@ function TSKLockAllButBasicEconomy(all_bps)
     local n = 0
     for id, bp in pairs(all_bps) do
         local sid = string.lower(id)
-        -- 04.01 (user): EVERY unit shipped in /units gets its own research item,
+        -- 04.01 (user): every BUILDABLE unit gets its own research item,
         -- including vanilla-named variants (uaa0104b, uaar0101, ...).
+        -- Spawn-support units (drop capsules, cargo planes, unused structures)
+        -- are delivered by their parent units and must not clutter research.
         if not TSKAllowedAtStart[sid] and string.sub(sid, -3) ~= 'rnd'
+           and TSKIsBuildableBP(bp)
            and not TSKIsSystemDummy(id, bp)
            and not TSKHas(bp.Categories, 'TSKRETIRED')
            and not TSKHas(bp.Categories, 'TSKBROKENQUARANTINE') then
@@ -412,7 +415,8 @@ function TSKLockCustomUnitBPs(all_bps)
             -- research items themselves and the generated upgrade tree
             if string.sub(sid, -3) ~= 'rnd' and not (string.sub(sid, 1, 3) == 'tsk'
                and string.sub(sid, 7, 7) == '9' and string.sub(sid, -2) == '00') then
-                if not TSKAllowedAtStart[sid] and not TSKIsSystemDummy(id, bp)
+                if not TSKAllowedAtStart[sid] and TSKIsBuildableBP(bp)
+                   and not TSKIsSystemDummy(id, bp)
                    and not TSKHas(bp.Categories, 'TSKRETIRED')
                    and not TSKHas(bp.Categories, 'TSKBROKENQUARANTINE') then
                     table.insert(bp.Categories, 'RESEARCHLOCKED')

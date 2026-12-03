@@ -737,6 +737,13 @@ local function TSKCatalogTier(bp, idFallback)
     if TSKCatHas(cats, 'TECH3') then return 3 end
     if TSKCatHas(cats, 'TECH2') then return 2 end
     if TSKCatHas(cats, 'TECH1') then return 1 end
+    -- 04.01 (user): units without TECHx categories (mod/dlc blueprints that
+    -- only carry General.TechLevel) must still land in the right tier group.
+    local gtl = bp and bp.General and bp.General.TechLevel
+    if gtl == 'RULEUTL_Basic' then return 1 end
+    if gtl == 'RULEUTL_Advanced' then return 2 end
+    if gtl == 'RULEUTL_Secret' then return 3 end
+    if gtl == 'RULEUTL_Experimental' then return 4 end
     -- FA/DLC fallback: vanilla ids carry the tier in position 5 (xel0305 -> 3).
     local tier = tonumber(string.sub(id, 5, 5))
     if tier and tier >= 1 and tier <= 3 then return tier end
