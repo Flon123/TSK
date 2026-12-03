@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  Cybran Tier 1 Mass Extractor Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local CMassCollectionUnit = import('/lua/cybranunits.lua').CMassCollectionUnit
@@ -41,4 +41,4 @@ TSKKNT108 = Class(CMassCollectionUnit) {
     end,
 }
 
-TypeClass = TSKKNT108
+TypeClass = TSKKNT109

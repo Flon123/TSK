@@ -125,7 +125,7 @@
                 {
 					SpecularName = '/Units/urs0302/urs0302_SpecTeam.dds',
 					AlbedoName = '/Units/urs0302/urs0302_Albedo.dds',
-					NormalsName = '/Units/urs0302/urs0302_NormalsTS.DDS',
+					NormalsName = '/Units/urs0302/urs0302_NormalsTS.dds',
                     LODCutoff = 440,
                     ShaderName = 'Insect',
                 },

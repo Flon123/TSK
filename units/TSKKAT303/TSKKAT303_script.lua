@@ -66,4 +66,4 @@ tskkat303 = Class(CAirUnit) {
     #end,
 }
 
-TypeClass = tskkat303
+TypeClass = TSKKAT303

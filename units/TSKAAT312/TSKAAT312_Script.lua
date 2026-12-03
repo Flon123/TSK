@@ -10,7 +10,7 @@
 
 local AAirUnit = import('/lua/defaultunits.lua').AirUnit
 local AIFBombQuarkWeapon = import('/lua/aeonweapons.lua').AIFBombQuarkWeapon
-local ADFMiniPhasonLaser = import('/mods/TSK/lua/CSK/FireSupportBarrages.lua').ADFMiniPhasonLaser
+local ADFLaserLightWeapon = import('/lua/aeonweapons.lua').ADFLaserLightWeapon
 local AirStrikeMechanic = ScenarioInfo.Options.AirStrikeMechanic
 
 TSKAAT312 = Class(AAirUnit) {
@@ -102,7 +102,7 @@ TSKAAT312 = Class(AAirUnit) {
 		end
 		end,
 		},
-		BeamWeapon = Class(ADFMiniPhasonLaser) {},
+		BeamWeapon = Class(ADFLaserLightWeapon) {},
     },
 	
 	OnCreate = function(self)

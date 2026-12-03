@@ -114,7 +114,7 @@
             LODs = {
                 {
                     AlbedoName = '/mods/TSK/units/TSKKLT402/CybranTexture_albedo.dds',
-		    NormalsName = '/mods/TSK/units/TSKKLT402/CybranTexture_NormalsTS.DDS',
+		    NormalsName = '/mods/TSK/units/TSKKLT402/CybranTexture_NormalsTS.dds',
 		    SpecularName = '/mods/TSK/units/TSKKLT402/CybranTexture_SpecTeam1.dds',
                     LODCutoff = 500,
                     ShaderName = 'Insect',

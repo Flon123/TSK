@@ -99,18 +99,8 @@
             '<LOC ability_deathaoe>Volatile',
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/TSKULT403/TSKULT403_ADeath01.sca',
-                AnimationRateMax = 0.5,
-                AnimationRateMin = 0.4,
-                Weight = 0.5,
-            },
-            {
-                Animation = '/mods/TSK/units/TSKULT403/TSKULT403_ADeath01.sca',
-                AnimationRateMax = 0.5,
-                AnimationRateMin = 0.4,
-                Weight = 0.5,
-            },
+            ,
+            ,
 		},
         AnimationWalk = '/mods/TSK/units/TSKULT403/TSKULT403_Awalk01.sca',
         AnimationWalkRate = 1.1,

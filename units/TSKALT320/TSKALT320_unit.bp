@@ -94,24 +94,9 @@ UnitBlueprint {
             },
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/TSKALT320/TSKALT320_Adeath01.sca',
-                AnimationRateMax = 3,
-                AnimationRateMin = 2.5,
-                Weight = 100,
-            },
-            {
-                Animation = '/mods/TSK/units/TSKALT320/TSKALT320_Adeath02.sca',
-                AnimationRateMax = 3,
-                AnimationRateMin = 2.5,
-                Weight = 100,
-            },
-            {
-                Animation = '/mods/TSK/units/TSKALT320/TSKALT320_Adeath03.sca',
-                AnimationRateMax = 3,
-                AnimationRateMin = 2.5,
-                Weight = 100,
-            },
+            ,
+            ,
+            ,
         },
         Mesh = {
             IconFadeInZoom = 130,

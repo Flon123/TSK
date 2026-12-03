@@ -20,4 +20,4 @@ SMP0043 = Class(AAirUnit) {
     },
 }
 
-TypeClass = SMP0043
+TypeClass = TSKAAT102

@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  Cybran Siege Assault Bot Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local CWalkingLandUnit = import('/lua/cybranunits.lua').CWalkingLandUnit
@@ -73,4 +73,4 @@ tskklt306 = Class(CWalkingLandUnit)
 
 }
 
-TypeClass = tskklt306
+TypeClass = TSKKLT306

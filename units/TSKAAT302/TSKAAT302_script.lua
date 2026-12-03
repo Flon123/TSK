@@ -9,4 +9,4 @@ tskaat302 = Class(AAirUnit) {
     },
 }
 
-TypeClass = tskaat302
+TypeClass = TSKAAT302

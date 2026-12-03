@@ -70,7 +70,7 @@ UnitBlueprint {
     },
     Description = '<LOC tskklt353_desc>Drop Drill Capsule',
     Display = {
-        AnimationOpen = '/mods/TSK/meshes/Reinforcements/Land/Cybran/DropDrillCapsules/Mesh/Mesh_aopen.sca',
+        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

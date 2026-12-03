@@ -73,9 +73,9 @@
             LODs = {
                 {
 					AlbedoName = '/Units/uab1103/uab1103_Albedo.dds',
-					NormalsName = '/Units/uab1103/uab1103_NormalsTS.DDS',
+					NormalsName = '/Units/uab1103/uab1103_NormalsTS.dds',
                     LODCutoff = 320,
-                   -- MeshName = '/mods/TSK/units/TSKULT113/TSKULT113_LOD0.scm',
+                   -- MeshName = '/mods/TSK/units/TSKANT101/TSKANT101_LOD0.scm',
                     ShaderName = 'Aeon',
 					SpecularName = '/Units/uab1103/uab1103_SpecTeam.dds',
                 },

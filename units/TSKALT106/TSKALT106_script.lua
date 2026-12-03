@@ -8,4 +8,4 @@ TSKAST107 = Class(AConstructionUnit) {
     end,
 }
 
-TypeClass = TSKAST107
+TypeClass = TSKALT106

@@ -71,7 +71,7 @@ UnitBlueprint {
     },
     Description = '<LOC tskant308_desc>Battleship',
     Display = {
-        AnimationOpen = '/mods/TSK/meshes/Reinforcements/Land/Cybran/DropDrillCapsules/Mesh/Mesh_aopen.sca',
+        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

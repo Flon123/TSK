@@ -43,4 +43,4 @@ tskalt305 = Class( ALandUnit ) {
 
 }
 
-TypeClass = tskalt305
+TypeClass = TSKALT305

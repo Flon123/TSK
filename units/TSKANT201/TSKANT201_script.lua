@@ -18,4 +18,4 @@ tskant201 = Class(ASeaUnit) {
     },
 }
 
-TypeClass = tskant201
+TypeClass = TSKANT201

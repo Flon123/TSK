@@ -11,7 +11,7 @@
 #****************************************************************************
 
 local AAirUnit = import('/lua/defaultunits.lua').AirUnit
-local TIFMediumArtilleryStrike = import('/mods/TSK/lua/CSK/FireSupportBarrages.lua').TIFMediumArtilleryStrike
+local TIFArtilleryWeapon = import('/lua/terranweapons.lua').TIFArtilleryWeapon
 local AAMSaintWeapon = import('/lua/aeonweapons.lua').AAMSaintWeapon
 local nukeFiredOnGotTarget = false
 

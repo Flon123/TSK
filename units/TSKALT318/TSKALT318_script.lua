@@ -82,4 +82,4 @@ TSKAST327 = Class(AShieldHoverLandUnit) {
     end,
 }
 
-TypeClass = TSKAST327
+TypeClass = TSKALT318

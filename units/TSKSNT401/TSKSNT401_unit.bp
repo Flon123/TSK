@@ -91,24 +91,9 @@
             '<LOC ability_tacmissiledef>Tactical Missile Defense',
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/TSKSNT401/TSKSNT401_ADeath01.sca',
-                AnimationRateMax = 0.2,
-                AnimationRateMin = 0.1,
-                Weight = 100,
-            },
-            {
-                Animation = '/mods/TSK/units/TSKSNT401/TSKSNT401_ADeath02.sca',
-                AnimationRateMax = 0.2,
-                AnimationRateMin = 0.1,
-                Weight = 100,
-            },
-            {
-                Animation = '/mods/TSK/units/TSKSNT401/TSKSNT401_ADeath03.sca',
-                AnimationRateMax = 0.2,
-                AnimationRateMin = 0.1,
-                Weight = 100,
-            },
+            ,
+            ,
+            ,
         },
         IdleEffects = {
             Water = {

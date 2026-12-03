@@ -11,7 +11,7 @@
 #****************************************************************************
 
 local AAirUnit = import('/lua/defaultunits.lua').AirUnit
-local AIFMediumArtilleryStrike = import('/mods/TSK/lua/CSK/FireSupportBarrages.lua').AIFMediumArtilleryStrike
+local AIFArtilleryWeapon = import('/lua/aeonweapons.lua').AIFArtilleryWeapon
 local ModeffectPath = '/mods/TSK/effects/emitters/'
 TSKAAT325 = Class(AAirUnit) {
 

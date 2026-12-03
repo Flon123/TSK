@@ -149,7 +149,7 @@ UnitBlueprint {
             LODs = {
                 {
 					AlbedoName = '/Units/uas0202/uas0202_Albedo.dds',
-					NormalsName = '/Units/uas0202/uas0202_NormalsTS.DDS',
+					NormalsName = '/Units/uas0202/uas0202_NormalsTS.dds',
                     LODCutoff = 320,
                     ShaderName = 'Aeon',
 					SpecularName = '/Units/uas0202/uas0202_SpecTeam.dds',

@@ -55,4 +55,4 @@ tskant304 = Class(ASeaUnit) {
     end,
 }
 
-TypeClass = tskant304
+TypeClass = TSKANT304

@@ -4569,3 +4569,13 @@ tskust403_help="Экспериментальная капсульная арти
 tskknex01_name="Тайфун MkII"
 tskknex01_desc="Экспериментальная стратегическая ракетная подлодка."
 tskknex01_help="Экспериментальная стратегическая ракетная подлодка. 12 MIRV ядерных ракет и нанитные торпеды. Стелс под водой, сонар, ручной запуск."
+
+tskant210_name="Veil Class"
+tskant210_desc="Advanced Attack Frigate."
+tskant210_help="Advanced Attack Frigate."
+tsksnt403_name="Ilvishias"
+tsksnt403_desc="Tactical Carrier."
+tsksnt403_help="Tactical Carrier."
+tsksst404_name="TSKSST404"
+tsksst404_desc="Custom Unit."
+tsksst404_help="Custom Unit."

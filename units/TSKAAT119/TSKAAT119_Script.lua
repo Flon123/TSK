@@ -6,9 +6,9 @@
 -----------------------------------------------------------------
 
 local AAirUnit = import('/lua/aeonunits.lua').AAirUnit
-local ArtemisLaserGenerator = import('/mods/TSK/lua/BrewLAN/BlackOpsWeapons.lua').ArtemisLaserGenerator
+local TDFPlasmaGatlingCannonWeapon = import('/lua/terranweapons.lua').TDFPlasmaGatlingCannonWeapon
 local TDFMachineGunWeapon = import('/lua/terranweapons.lua').TDFMachineGunWeapon
-local BlackOpsEffectTemplate = import('/mods/TSK/lua/BrewLAN/BlackOpsEffectTemplates.lua')
+local BlackOpsEffectTemplate = import('/lua/terranweapons.lua')
 local explosion = import('/lua/defaultexplosions.lua')
 local Effects = import('/lua/effecttemplates.lua')
 local EffectTemplate = import('/lua/EffectTemplates.lua')
@@ -21,7 +21,7 @@ TSKAAT119 = Class(AAirUnit) {
     ChargeEffects03 = BlackOpsEffectTemplate.ArtemisMuzzleChargeeffect02,
 
     Weapons = {
-        BeamGun = Class(ArtemisLaserGenerator) {
+        BeamGun = Class(TDFPlasmaGatlingCannonWeapon) {
             OnCreate = function(self)
                 if not self.unit.SpinManip then
                     self.unit.SpinManip = CreateRotator(self.unit, 'Ring_1', 'y', nil, 270, 180, 60)
@@ -94,7 +94,7 @@ TSKAAT119 = Class(AAirUnit) {
                 if self.unit.SpinManip9 then
                     self.unit.SpinManip9:SetTargetSpeed(80)
                 end
-                ArtemisLaserGenerator.OnCreate(self)
+                TDFPlasmaGatlingCannonWeapon.OnCreate(self)
             end,
 
             PlayFxRackSalvoChargeSequence = function(self, muzzle)
@@ -197,7 +197,7 @@ TSKAAT119 = Class(AAirUnit) {
                     table.insert(self.unit.ChargeEffects03Bag, CreateAttachedEmitter(self.unit, 'ChargeAura07', self.unit:GetArmy(), v):ScaleEmitter(0.1):OffsetEmitter(0, 0.8, 0))
                 end
 
-                ArtemisLaserGenerator.PlayFxRackSalvoChargeSequence(self, muzzle)
+                TDFPlasmaGatlingCannonWeapon.PlayFxRackSalvoChargeSequence(self, muzzle)
             end,
 
             PlayFxRackSalvoReloadSequence = function(self)
@@ -234,7 +234,7 @@ TSKAAT119 = Class(AAirUnit) {
                 end
                 self.unit.ChargeEffects03Bag = {}
             end
-                ArtemisLaserGenerator.PlayFxRackSalvoReloadSequence(self)
+                TDFPlasmaGatlingCannonWeapon.PlayFxRackSalvoReloadSequence(self)
             end,
         },
         ArtemisCannon = Class(TDFMachineGunWeapon) {},

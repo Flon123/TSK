@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  UEF Heavy Tank Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local CLandUnit = import('/lua/terranunits.lua').TLandUnit
@@ -26,4 +26,4 @@ MK60 = Class(CConstructionUnit) {
     },
 }
 
-TypeClass = MK60
+TypeClass = TSKKLT321

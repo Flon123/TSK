@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  Seraphim Aircraft Carrier Script
 #**
-#**  Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2007 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local SSeaUnit = import('/lua/seraphimunits.lua').SSeaUnit
@@ -339,5 +339,5 @@ OnKilled = function(self, instigator, type, overkillRatio)
 end,
 }
 
-TypeClass = tsksnt403
+TypeClass = TSKSNT403
 

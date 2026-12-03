@@ -1,7 +1,7 @@
 #****************************************************************************
 #**  Summary  :  Aoen Heavy Tank Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local ALandUnit = import('/lua/aeonunits.lua').ALandUnit
 local WeaponsFile = import('/lua/aeonweapons.lua')
@@ -22,4 +22,4 @@ MK57 = Class(ALandUnit) {
     },
 }
 
-TypeClass = MK57
+TypeClass = TSKALT312

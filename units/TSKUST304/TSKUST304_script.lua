@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  UEF Long Range Artillery Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local EffectUtil = import('/lua/EffectUtilities.lua')
@@ -25,4 +25,4 @@ UEB2302 = Class(TStructureUnit) {
     },
 }
 
-TypeClass = UEB2302
+TypeClass = TSKUST304

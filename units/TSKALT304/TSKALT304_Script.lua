@@ -44,4 +44,4 @@ tskalt304 = Class(AWalkingLandUnit) {
 	
 }
 
-TypeClass = tskalt304
+TypeClass = TSKALT304

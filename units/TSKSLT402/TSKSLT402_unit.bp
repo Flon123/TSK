@@ -119,12 +119,7 @@
             '<LOC ability_deathaoe>Volatile',
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/tskslt402/tskslt402_Adeath01.sca',
-                AnimationRateMax = 0.45,
-                AnimationRateMin = 0.55,
-                Weight = 1,
-            },
+            ,
         },
         AnimationWalk = '/mods/TSK/units/tskslt402/tskslt402_awalk01.sca',
         AnimationWalkRate = 1.7,
@@ -431,7 +426,8 @@
     LifeBarSize = 5,
     Physics = {
         BackUpDistance = 15,
-        BankingSlope = 3,
+        BankingSlope = 3,
+
         Elevation = 1,
         LayerChangeOffsetHeight = -0.75,
         MaxAcceleration = 1.0,
@@ -441,7 +437,8 @@
         MaxSteerForce = 1000,
         MeshExtentsX = 4,
         MeshExtentsY = 5,
-        MeshExtentsZ = 4,
+        MeshExtentsZ = 4,
+
         MotionType = 'RULEUMT_Amphibious',
         RotateBodyWhileMoving = false,
         RotateOnSpot = false,
@@ -449,7 +446,8 @@
         SkirtOffsetX = -0,
         SkirtOffsetZ = -.5,
         SkirtSizeX = 6,
-        SkirtSizeZ = 8,
+        SkirtSizeZ = 8,
+
         TurnRate = 30,
     },
     SelectionCenterOffsetX = 0,

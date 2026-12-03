@@ -133,18 +133,9 @@ UnitBlueprint {
             '<LOC ability_stratmissiledef>Strategic Missile Defense',
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/TSKANT304/TSKANT304_adeath01.sca',
-                Weight = 100,
-            },
-            {
-                Animation = '/mods/TSK/units/TSKANT304/TSKANT304_adeath02.sca',
-                Weight = 100,
-            },
-            {
-                Animation = '/mods/TSK/units/TSKANT304/TSKANT304_adeath03.sca',
-                Weight = 100,
-            },
+            ,
+            ,
+            ,
         },
         IdleEffects = {
             Water = {
@@ -298,7 +289,7 @@ UnitBlueprint {
     Weapon = {
         {
             AboveWaterTargetsOnly = true,
-            AnimationOpen = '/mods/TSK/units/TSKANT304/TSKANT304_awepF01.sca',
+            ,
             Audio = {
                 BarrelLoop = Sound {
                     Bank = 'UAS',
@@ -385,7 +376,7 @@ UnitBlueprint {
         },
         {
             AboveWaterTargetsOnly = true,
-            AnimationOpen = '/mods/TSK/units/TSKANT304/TSKANT304_awepF01.sca',
+            ,
             Audio = {
                 BarrelLoop = Sound {
                     Bank = 'UAS',
@@ -472,7 +463,7 @@ UnitBlueprint {
         },
         {
             AboveWaterTargetsOnly = true,
-            AnimationOpen = '/mods/TSK/units/TSKANT304/TSKANT304_awepF01.sca',
+            ,
             Audio = {
                 BarrelLoop = Sound {
                     Bank = 'UAS',
@@ -559,7 +550,7 @@ UnitBlueprint {
         },
         {
             AboveWaterTargetsOnly = true,
-            AnimationOpen = '/mods/TSK/units/TSKANT304/TSKANT304_awepF01.sca',
+            ,
             Audio = {
                 BarrelLoop = Sound {
                     Bank = 'UAS',
@@ -645,7 +636,7 @@ UnitBlueprint {
             WeaponCategory = 'Direct Fire Naval',
         },
         {
-            AnimationOpen = '/mods/TSK/units/TSKANT304/TSKANT304_awepM01.sca',
+            ,
             Audio = {
                 BarrelLoop = Sound {
                     Bank = 'UAS',
@@ -732,7 +723,7 @@ UnitBlueprint {
         },
         {
             AboveWaterTargetsOnly = true,
-            AnimationOpen = '/mods/TSK/units/TSKANT304/TSKANT304_awepB01.sca',
+            ,
             Audio = {
                 BarrelLoop = Sound {
                     Bank = 'UAS',
@@ -820,7 +811,7 @@ UnitBlueprint {
         },
         {
             AboveWaterTargetsOnly = true,
-            AnimationOpen = '/mods/TSK/units/TSKANT304/TSKANT304_awepB01.sca',
+            ,
             Audio = {
                 BarrelLoop = Sound {
                     Bank = 'UAS',

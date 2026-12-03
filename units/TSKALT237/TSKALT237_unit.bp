@@ -74,10 +74,10 @@ UnitBlueprint {
             IconFadeInZoom = 130,
             LODs = {
                 {
-					AlbedoName = '/mods/TSK/units/TSKALT233/TSKALT233_Albedo.dds',
+					
                     MeshName = '/mods/TSK/units/TSKALT233/TSKALT233_lod0.scm',
-                    NormalsName = '/mods/TSK/units/TSKALT233/TSKALT233_normalsTS.dds',
-                    SpecularName = '/mods/TSK/units/TSKALT233/TSKALT233_SpecTeam.dds',
+                    
+                    
                     LODCutoff = 300,
                     Scrolling = true,
                     ShaderName = 'Aeon',

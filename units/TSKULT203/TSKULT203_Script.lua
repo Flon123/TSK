@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  UEF Mobile Heavy Artillery Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 local TLandUnit = import('/lua/defaultunits.lua').MobileUnit
 local TDFGaussCannonWeapon = import('/lua/terranweapons.lua').TDFGaussCannonWeapon
@@ -18,4 +18,4 @@ CSKTL0310 = Class(TLandUnit) {
     },
 }
 
-TypeClass = CSKTL0310
+TypeClass = TSKULT203

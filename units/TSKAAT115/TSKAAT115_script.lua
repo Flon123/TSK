@@ -11,12 +11,12 @@
 #****************************************************************************
 
 local AAirUnit = import('/lua/defaultunits.lua').AirUnit
-local AIFMediumArtilleryStrike = import('/mods/TSK/lua/CSK/FireSupportBarrages.lua').AIFMediumArtilleryStrike
+local AIFArtilleryWeapon = import('/lua/aeonweapons.lua').AIFArtilleryWeapon
 
 TSKAAT115 = Class(AAirUnit) {
 
     Weapons = {
-        Turret01 = Class(AIFMediumArtilleryStrike) {
+        Turret01 = Class(AIFArtilleryWeapon) {
 		OnWeaponFired = function(self)
 		self.unit:Destroy()
 		end,

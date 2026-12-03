@@ -2,7 +2,7 @@
 -- File     :  /cdimage/mods/TSK/units/TSKULT119/TSKULT119_script.lua
 -- Author(s):  John Comes, Dave Tomandl, Jessica St. Croix
 -- Summary  :  Cybran Hydrocarbon Power Plant Script
--- Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+-- Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 -----------------------------------------------------------------
 
 local CEnergyCreationUnit = import('/lua/cybranunits.lua').CEnergyCreationUnit
@@ -68,4 +68,4 @@ TSKULT119 = Class(CEnergyCreationUnit) {
     },
 }
 
-TypeClass = TSKULT119
+TypeClass = TSKKST319

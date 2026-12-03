@@ -51,4 +51,4 @@ TSKAST328 = Class(ALandUnit) {
     end,
 }
 
-TypeClass = TSKAST328
+TypeClass = TSKALT326

@@ -36,12 +36,7 @@
             '<LOC ability_omni>Omni Sensor',
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/tsksst315/tsksst315_adeath.sca',
-                AnimationRateMax = 2,
-                AnimationRateMin = 1.5,
-                Weight = 100,
-            },
+            ,
         },
         IdleEffects = {
             Land = {

@@ -88,16 +88,10 @@
             '<LOC ability_torpedodef>Torpedo Defense',
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/tskant401/tskant401_adeath01.sca',
-                Mesh = '/mods/TSK/units/tskant401/tskant401_death01_mesh',
-                AnimationRateMax = 0.17,
-                AnimationRateMin = 0.15,
-                Weight = 50
-            },
-            {Animation = '/mods/TSK/units/tskant401/tskant401_adeath02.sca', Weight = 50},
-            {Animation = '/mods/TSK/units/tskant401/tskant401_adeath03.sca', Weight = 50},
-            {Animation = '/mods/TSK/units/tskant401/tskant401_adeath04.sca', Weight = 50},
+            ,
+            ,
+            ,
+            ,
         },
         IdleEffects = {
             Water = {
@@ -168,8 +162,10 @@
     LifeBarOffset = 10,
     LifeBarSize = 4,
     Physics = {
-        BackUpDistance = 10,
-        CatchUpAcc = 10,
+        BackUpDistance = 10,
+
+        CatchUpAcc = 10,
+
         MaxAcceleration = 0.5,
         MaxBrake = 0.5,
         MaxSpeed = 5.8,
@@ -177,7 +173,8 @@
         MaxSteerForce = 5,
         MeshExtentsX = 3.25,
         MeshExtentsY = 5,
-        MeshExtentsZ = 15,
+        MeshExtentsZ = 15,
+
         MotionType = 'RULEUMT_Water',
         SkirtOffsetZ = -4.5,
         SkirtSizeZ = 40,

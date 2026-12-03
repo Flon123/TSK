@@ -76,7 +76,7 @@
             IconFadeInZoom = 130,
             LODs = {
                 {
-                    AlbedoName = '/mods/TSK/units/TSKANT108/AeonTexture_albedo.dds',
+                    AlbedoName = '/mods/TSK/units/TSKALT205/TSKALT205_albedo.dds',
                     LODCutoff = 300,
                     Scrolling = true,
                     ShaderName = 'Aeon',

@@ -29,4 +29,4 @@ TSKAST212 = Class(AStructureUnit) {
     },
 }
 
-TypeClass = TSKAST212
+TypeClass = TSKALT209

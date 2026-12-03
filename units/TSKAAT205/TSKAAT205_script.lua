@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  Aeon Gunship Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local AAirUnit = import('/lua/aeonunits.lua').AAirUnit
@@ -314,4 +314,4 @@ UAA0203 = Class(AAirUnit) {
 
 }
 
-TypeClass = UAA0203
+TypeClass = TSKAAT205

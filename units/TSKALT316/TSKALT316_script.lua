@@ -23,4 +23,4 @@ TSKAST319 = Class(ALandUnit) {
     end,
 }
 
-TypeClass = TSKAST319
+TypeClass = TSKALT316

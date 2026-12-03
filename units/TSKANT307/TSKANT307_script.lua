@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  Aeon Attack Sub Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local ASubUnit = import('/lua/aeonunits.lua').ASubUnit
@@ -423,4 +423,4 @@ OnKilled = function(self, instigator, type, overkillRatio)
 end,
 }
 
-TypeClass = UAS0203
+TypeClass = TSKANT307

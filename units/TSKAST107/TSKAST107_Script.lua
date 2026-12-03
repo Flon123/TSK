@@ -10,7 +10,7 @@
 
 local TStructureUnit = import('/lua/terranunits.lua').TStructureUnit
 local EffectTemplate = import('/lua/EffectTemplates.lua')
-local TMEffectTemplate = import('/mods/TSK/lua/BrewLAN/TMEffectTemplates.lua')
+local TMEffectTemplate = import('/lua/terranweapons.lua')
 
 
 TSKAST107 = Class(TStructureUnit) {

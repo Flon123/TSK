@@ -29,5 +29,5 @@ BEA0005 = Class(AirDroneUnit) {
 
 }
 
-TypeClass = BEA0005
+TypeClass = TSKUAT101
 

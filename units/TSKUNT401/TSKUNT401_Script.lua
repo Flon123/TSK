@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  UEF Battleship Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local TSeaUnit = import('/lua/terranunits.lua').TSeaUnit
@@ -211,4 +211,4 @@ MK52 = Class(TSeaUnit) {
     end,
 }
 
-TypeClass = MK52
+TypeClass = TSKUNT401

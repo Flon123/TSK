@@ -10,4 +10,4 @@ TSKAST322 = Class(ALandUnit) {
     },
 }
 
-TypeClass = TSKAST322
+TypeClass = TSKALT313

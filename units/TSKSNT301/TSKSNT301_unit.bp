@@ -79,24 +79,9 @@
             '<LOC ability_submersible>Submersible',
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/TSKSNT301/TSKSNT301_ADeath01.sca',
-                AnimationRateMax = 1.2,
-                AnimationRateMin = 0.3,
-                Weight = 100,
-            },
-            {
-                Animation = '/mods/TSK/units/TSKSNT301/TSKSNT301_ADeath02.sca',
-                AnimationRateMax = 1.2,
-                AnimationRateMin = 0.3,
-                Weight = 100,
-            },
-            {
-                Animation = '/mods/TSK/units/TSKSNT301/TSKSNT301_ADeath03.sca',
-                AnimationRateMax = 1.2,
-                AnimationRateMin = 0.3,
-                Weight = 100,
-            },
+            ,
+            ,
+            ,
         },
         IdleEffects = {
             Water = {

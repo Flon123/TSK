@@ -48,7 +48,8 @@
         ArmorType = 'Normal',
         EconomyThreatLevel = 4,
         Health = 2750,
-        MaxHealth = 2750,
+        MaxHealth = 2750,
+
     },
     Description = '<LOC tskult307_desc>Mobile Tactical Missile Defense',
     Display = {
@@ -108,7 +109,9 @@
     LifeBarOffset = 0.6,
     LifeBarSize = 1.2,
     Physics = {
-        BackUpDistance = 4,
+        BackUpDistance = 4,
+
+
         MaxAcceleration = 0.6,
         MaxBrake = 2.8,
         MaxSpeed = 2.8,
@@ -116,8 +119,10 @@
         MaxSteerForce = 5,
         MeshExtentsX = 0.54,
         MeshExtentsY = 0.54,
-        MeshExtentsZ = 1,
-        MotionType = 'RULEUMT_Amphibious',
+        MeshExtentsZ = 1,
+
+        MotionType = 'RULEUMT_Amphibious',
+
         TurnRate = 30,
     },
     SelectionSizeX = 0.5,
@@ -194,7 +199,7 @@
             Turreted = true,
             WeaponCategory = 'Defense',
             WeaponRepackTimeout = 1,
-            WeaponUnpackAnimation = '/mods/TSK/units/tskult307/tskult307_aopen.sca',
+            ,
             WeaponUnpackAnimationRate = 7.5,
             WeaponUnpacks = true,
         },

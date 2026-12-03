@@ -59,4 +59,4 @@ TSKAST320 = Class(AWalkingLandUnit) {
 
 }
 
-TypeClass = TSKAST320
+TypeClass = TSKALT309

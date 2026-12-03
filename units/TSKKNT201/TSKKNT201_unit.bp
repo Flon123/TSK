@@ -92,28 +92,13 @@ UnitBlueprint {
             '<LOC ability_omni>Omni Sensor',
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/TSKKNT201/TSKKNT201_asink01.sca',
-                AnimationRateMax = 1.5,
-                AnimationRateMin = 0.75,
-                Weight = 100,
-            },
+            ,
         },
 		LandAnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/TSKKNT201/TSKKNT201_adeath01.sca',
-				AnimationRateMax = 0.8,
-                AnimationRateMin = 0.5,
-                Weight = 100,
-            },
+            ,
         },
 		WaterAnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/TSKKNT201/TSKKNT201_asink01.sca',
-                AnimationRateMax = 1.5,
-                AnimationRateMin = 0.75,
-                Weight = 100,
-            },
+            ,
         },
         AnimationTransform = '/mods/TSK/units/TSKKNT201/TSKKNT201_transform.sca',
         AnimationWalk = '/mods/TSK/units/TSKKNT201/TSKKNT201_awalk.sca',

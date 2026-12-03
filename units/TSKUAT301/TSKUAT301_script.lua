@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  UEF Spy Plane Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local TAirUnit = import('/lua/terranunits.lua').TAirUnit
@@ -26,4 +26,4 @@ UEA0302 = Class(TAirUnit) {
 	
 }
 
-TypeClass = UEA0302
+TypeClass = TSKUAT301

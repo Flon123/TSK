@@ -67,12 +67,7 @@
             '<LOC ability_deathaoe>Volatile',
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/TSKSST202/TSKSST202_ADeath.sca',
-                AnimationRateMax = 1,
-                AnimationRateMin = 1,
-                Weight = 100,
-            },
+            ,
         },
         DamageEffects = {
             {

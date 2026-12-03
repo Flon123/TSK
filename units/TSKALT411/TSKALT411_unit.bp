@@ -71,7 +71,7 @@ UnitBlueprint {
     },
     Description = '<LOC tskalt411_desc>Experimental Assault-Bot',
     Display = {
-        AnimationOpen = '/mods/TSK/meshes/Reinforcements/Land/Cybran/DropDrillCapsules/Mesh/Mesh_aopen.sca',
+        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

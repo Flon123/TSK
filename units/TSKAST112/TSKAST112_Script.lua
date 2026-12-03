@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  Aeon Light Laser Tower Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local AStructureUnit = import('/lua/defaultunits.lua').StructureUnit
@@ -22,4 +22,4 @@ UAB2101 = Class(AStructureUnit) {
     },
 }
 
-TypeClass = UAB2101
+TypeClass = TSKAST112

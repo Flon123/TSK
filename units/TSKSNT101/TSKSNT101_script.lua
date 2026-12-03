@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  Seraphim Cruiser Script
 #**
-#**  Copyright © 2007 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2007 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local SeraphimWeapons = import('/lua/seraphimweapons.lua')
@@ -32,4 +32,4 @@ XSS0202 = Class(SSeaUnit) {
     BackWakeEffect = {},
 }
 
-TypeClass = XSS0202
+TypeClass = TSKSNT101

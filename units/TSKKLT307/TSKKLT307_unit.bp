@@ -74,7 +74,7 @@ UnitBlueprint {
             LODs = {
                 {
 					AlbedoName = '/Units/drl0204/drl0204_Albedo.dds',
-					NormalsName = '/Units/drl0204/drl0204_NormalsTS.DDS',
+					NormalsName = '/Units/drl0204/drl0204_NormalsTS.dds',
                     LODCutoff = 320,
                     ShaderName = 'Insect',
 					SpecularName = '/Units/drl0204/drl0204_SpecTeam.dds',

@@ -28,7 +28,8 @@ UnitBlueprint {
     Defense = {
         ArmorType = 'Structure',
         Health = 40000,
-        MaxHealth = 40000,
+        MaxHealth = 40000,
+
     },
     Description = '<LOC tskkst331_desc>Armored Wall Segment',
     Display = {
@@ -63,7 +64,7 @@ UnitBlueprint {
                 {
                     LODCutoff = 400,
                     ShaderName = 'Insect',
-                    MeshName = '/mods/TSK/units/TSKKST329/TSKKST329_lod1.scm',
+                    MeshName = '/mods/TSK/units/TSKKST331/TSKKST331_lod0.scm',
                     AlbedoName = '/units/XRC8001/XRC8001_lod1_albedo.dds',
                     NormalsName = '/units/XRC8001/XRC8001_lod1_normalsts.dds',
                     SpecularName = '/units/XRC8001/XRC8001_lod1_specteam.dds',
@@ -104,13 +105,17 @@ UnitBlueprint {
             'South_Buttress',
             'East_Buttress',
             'West_Buttress',
-        },
-        FlattenSkirt = false,
+        },
+
+
+        FlattenSkirt = false,
+
         MotionType = 'RULEUMT_None',
         SkirtOffsetX = -1,
         SkirtOffsetZ = -1,
         SkirtSizeX = 3,
-        SkirtSizeZ = 3,
+        SkirtSizeZ = 3,
+
     },
     SelectionSizeX = 1.8,
     SelectionSizeZ = 1.8,

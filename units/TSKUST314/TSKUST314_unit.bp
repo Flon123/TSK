@@ -53,15 +53,15 @@
                 {
                     LODCutoff = 250,
                     ShaderName = 'Unit',
-                    AlbedoName = '/mods/TSK/units/tskust313/tskust313_albedo.dds',
+                    
                     NormalsName = '/units/XEC8001/XEC8001_normalsts.dds',
-                    SpecularName = '/mods/TSK/units/tskust313/tskust313_specteam.dds',
+                    
                 },
                 {
                     LODCutoff = 500,
                     ShaderName = 'Unit',
-                    AlbedoName = '/mods/TSK/units/tskust313/tskust313_albedo.dds',
-                    SpecularName = '/mods/TSK/units/tskust313/tskust313_specteam.dds',
+                    
+                    
                 },
             },
         },

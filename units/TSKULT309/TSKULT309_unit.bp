@@ -53,18 +53,22 @@
         'RECLAIMABLE',
         'OVERLAYMISC',
     },
-    Defense = {
+    Defense = {
+
         ArmorType = 'Normal',
         EconomyThreatLevel = 4,
         Health = 1000,
-        MaxHealth = 1000,
+        MaxHealth = 1000,
+
+
+
     },
     Description = '<LOC tskult309_desc>Mobile Air Staging Platform',
     Display = {
         Abilities = {
             '<LOC ability_airstaging>Air Staging',
         },
-        AnimationOpen = '/mods/TSK/units/tskult309/tskult309_aopen.sca',
+        ,
         Mesh = {
             IconFadeInZoom = 130,
             LODs = {
@@ -123,7 +127,9 @@
     LifeBarOffset = 1.4,
     LifeBarSize = 3,
     Physics = {
-        BackUpDistance = 4,
+        BackUpDistance = 4,
+
+
         MaxAcceleration = 0.8,
         MaxBrake = 0.95,
         MaxSpeed = 0.95,
@@ -131,8 +137,10 @@
         MaxSteerForce = 5,
         MeshExtentsX = 1.45,
         MeshExtentsY = 0.75,
-        MeshExtentsZ = 1.45,
-        MotionType = 'RULEUMT_Land',
+        MeshExtentsZ = 1.45,
+
+        MotionType = 'RULEUMT_Land',
+
         TurnRate = 60,
     },
     SelectionSizeX = 0.8,

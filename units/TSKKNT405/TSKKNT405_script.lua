@@ -133,4 +133,4 @@ tskknt405 = Class(CSubUnit) {
     },
 }
 
-TypeClass = tskknt405
+TypeClass = TSKKNT405

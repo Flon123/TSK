@@ -105,18 +105,9 @@ UnitBlueprint {
             '<LOC ability_personalshield>Personal Shield',
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/TSKANT303/TSKANT303_adeath01.sca',
-                Weight = 100,
-            },
-            {
-                Animation = '/mods/TSK/units/TSKANT303/TSKANT303_adeath02.sca',
-                Weight = 100,
-            },
-            {
-                Animation = '/mods/TSK/units/TSKANT303/TSKANT303_adeath03.sca',
-                Weight = 100,
-            },
+            ,
+            ,
+            ,
         },
         IdleEffects = {
             Water = {

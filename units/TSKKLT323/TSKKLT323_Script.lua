@@ -48,4 +48,4 @@ TSKKST325 = Class(CLandUnit) {
     end,
 }
 
-TypeClass = TSKKST325
+TypeClass = TSKKLT323

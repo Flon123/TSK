@@ -57,12 +57,7 @@ UnitBlueprint {
     Description = '<LOC tskast113_desc>Wind Generator',
     Display = {
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/TSKAST113/TSKAST113_Adeath.sca',
-                AnimationRateMax = 0.2,
-                AnimationRateMin = 0.3,
-                Weight = 10,
-            },
+            ,
         },
         Mesh = {
             IconFadeInZoom = 130,

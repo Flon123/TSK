@@ -21,4 +21,4 @@ tskklt201 = Class(CWalkingLandUnit) {
     end,
 }
 
-TypeClass = tskklt201
+TypeClass = TSKKLT201

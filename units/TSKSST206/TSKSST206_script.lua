@@ -8,4 +8,4 @@ XSB1105 = Class(SEnergyStorageUnit) {
     end,
 }
 
-TypeClass = XSB1105
+TypeClass = TSKSST206

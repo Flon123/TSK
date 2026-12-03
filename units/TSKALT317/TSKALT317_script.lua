@@ -7,4 +7,4 @@ TSKAST326 = Class(DirectionalWalkingLandUnit) {
     },
 }
 
-TypeClass = TSKAST326
+TypeClass = TSKALT317

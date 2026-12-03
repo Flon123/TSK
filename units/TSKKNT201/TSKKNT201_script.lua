@@ -214,4 +214,4 @@ tskknt201 = Class(CSeaUnit) {
 
 }
 
-TypeClass = tskknt201
+TypeClass = TSKKNT201

@@ -41,7 +41,8 @@
         'PATROLHELPER',
         'SHOWQUEUE',
         'OVERLAYRADAR',
-        'OVERLAYCOUNTERINTEL',
+        'OVERLAYCOUNTERINTEL',
+
     },
     CollisionOffsetY = -0.25,
     Defense = {
@@ -78,9 +79,9 @@
                     LODCutoff = 120,
                     Scrolling = true,
                     ShaderName = 'Insect',
-                    AlbedoName = '/mods/TSK/units/TSKKST208/TSKKST208_albedo.dds',
-                    NormalsName = '/mods/TSK/units/TSKKST208/TSKKST208_normalsTS.dds',
-                    SpecularName = '/mods/TSK/units/TSKKST208/TSKKST208_specteam.dds',
+                    
+                    
+                    
                 },
                 {
                     LODCutoff = 215,
@@ -204,13 +205,17 @@
     LifeBarOffset = 0.375,
     LifeBarSize = 0.9375,
     Physics = {
-        BackUpDistance = 4,
+        BackUpDistance = 4,
+
+
         MaxAcceleration = 3,
         MaxBrake = 3,
         MaxSpeed = 3,
         MaxSpeedReverse = 16,
-        MaxSteerForce = 15,
-        MotionType = 'RULEUMT_AmphibiousFloating',
+        MaxSteerForce = 15,
+
+        MotionType = 'RULEUMT_AmphibiousFloating',
+
         TurnRate = 120,
     },
     SelectionCenterOffsetX = 0,

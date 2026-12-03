@@ -324,4 +324,4 @@ URA010 = Class(CAirUnit) {
     end,
 
 } 
-TypeClass = URA010 
+TypeClass = TSKKAT349 

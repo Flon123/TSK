@@ -45,7 +45,8 @@
         'DRAGBUILD',
         'SIZE12',
         'VISIBLETORECON',
-        'RECLAIMABLE',
+        'RECLAIMABLE',
+
         'OVERLAYOMNI',
         'SORTDEFENSE',
     },
@@ -54,7 +55,8 @@
         AirThreatLevel = 15, -- Half surface threat because it can hit low altitude air.
         ArmorType = 'Structure',
         Health = 7250,
-        MaxHealth = 7250,
+        MaxHealth = 7250,
+
         SurfaceThreatLevel = 29,
     },
     Description = '<LOC tskast310_desc>Heavy Point Defence',
@@ -63,12 +65,7 @@
             '<LOC ability_omni>Omni Sensor',
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/tskast310/tskast310_ADeath01.sca',
-                AnimationRateMax = 1.5,
-                AnimationRateMin = 1.4,
-                Weight = 100,
-            },
+            ,
         },
         IdleEffects = {
             Land = {
@@ -158,16 +155,21 @@
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.7,
     LifeBarSize = 0.9,
-    Physics = {
-        FlattenSkirt = true,
+    Physics = {
+
+
+        FlattenSkirt = true,
+
         MeshExtentsX = 1.1,
         MeshExtentsY = 2.5,
-        MeshExtentsZ = 1.1,
+        MeshExtentsZ = 1.1,
+
         MotionType = 'RULEUMT_None',
         SkirtOffsetX = -0.5,
         SkirtOffsetZ = -0.5,
         SkirtSizeX = 2,
-        SkirtSizeZ = 2,
+        SkirtSizeZ = 2,
+
     },
     SelectionSizeX = 0.85,
     SelectionSizeZ = 0.85,

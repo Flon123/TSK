@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  Aeon Destroyer Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local ASeaUnit = import('/lua/aeonunits.lua').ASeaUnit
@@ -25,4 +25,4 @@ UAS0201 = Class(ASeaUnit) {
     },
 }
 
-TypeClass = UAS0201
+TypeClass = TSKANT203

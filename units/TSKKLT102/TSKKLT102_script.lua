@@ -12,4 +12,4 @@ tskklt102 = Class(CWalkingLandUnit) {
     },
 }
 
-TypeClass = tskklt102
+TypeClass = TSKKLT102

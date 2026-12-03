@@ -46,7 +46,8 @@
         ArmorType = 'Structure',
         EconomyThreatLevel = 1,
         Health = 200,
-        MaxHealth = 200,
+        MaxHealth = 200,
+
     },
     Description = '<LOC tskast105_desc>Light Air Staging Facility',
     Display = {
@@ -54,24 +55,9 @@
             '<LOC ability_airstaging>Air Staging',
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/tskast105/tskast105_ADeath01.sca',
-                AnimationRateMax = 1.5,
-                AnimationRateMin = 1.4,
-                Weight = 15,
-            },
-            {
-                Animation = '/mods/TSK/units/tskast105/tskast105_ADeath02.sca',
-                AnimationRateMax = 1.5,
-                AnimationRateMin = 1.4,
-                Weight = 25,
-            },
-            {
-                Animation = '/mods/TSK/units/tskast105/tskast105_ADeath03.sca',
-                AnimationRateMax = 1.5,
-                AnimationRateMin = 1.4,
-                Weight = 20,
-            },
+            ,
+            ,
+            ,
         },
         Mesh = {
             IconFadeInZoom = 130,
@@ -79,7 +65,8 @@
                 {LODCutoff = 120, ShaderName = 'Aeon'},
                 {LODCutoff = 300, ShaderName = 'Aeon'},
             },
-        },
+        },
+
         Tarmacs = {
             {
                 Albedo = 'Tarmacs/Tar6x_aeon_01_albedo',
@@ -122,16 +109,21 @@
     LifeBarHeight = 0.075,
     LifeBarOffset = .3,
     LifeBarSize = 1.0,
-    Physics = {
-        FlattenSkirt = true,
+    Physics = {
+
+
+        FlattenSkirt = true,
+
         MeshExtentsX = 1,
         MeshExtentsY = 1.25,
-        MeshExtentsZ = 1,
+        MeshExtentsZ = 1,
+
         MotionType = 'RULEUMT_None',
         SkirtOffsetX = -0.5,
         SkirtOffsetZ = -0.5,
         SkirtSizeX = 2,
-        SkirtSizeZ = 2,
+        SkirtSizeZ = 2,
+
     },
     SelectionSizeX = .4,
     SelectionSizeZ = .4,

@@ -115,7 +115,7 @@ UnitBlueprint {
             LODs = {
                 {
                     AlbedoName = '/Units/xal0305/xal0305_Albedo.dds',
-					NormalsName = '/Units/xal0305/xal0305_NormalsTS.DDS',
+					NormalsName = '/Units/xal0305/xal0305_NormalsTS.dds',
                     LODCutoff = 100,
                     ShaderName = 'Aeon',
 					Scrolling = true,

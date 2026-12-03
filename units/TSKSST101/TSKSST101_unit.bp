@@ -65,7 +65,7 @@
             LODs = {
                 {
 					AlbedoName = '/Units/xsc1301/xsc1301_Albedo.dds',
-					NormalsName = '/Units/xsc1301/xsc1301_NormalsTS.DDS',
+					NormalsName = '/Units/xsc1301/xsc1301_NormalsTS.dds',
 					SpecularName = '/Units/xsc1301/xsc1301_SpecTeam.dds',
                     LODCutoff = 300,
                     ShaderName = 'Seraphim',

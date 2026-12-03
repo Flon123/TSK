@@ -113,7 +113,7 @@ UnitBlueprint {
             IconFadeInZoom = 130,
             LODs = {
                 {
-                    AlbedoName = '/mods/TSK/units/TSKKLT402/CybranTexture_albedo.dds',
+                    AlbedoName = '/mods/TSK/units/TSKKLT107/TSKKLT107_albedo.dds',
                     LODCutoff = 240,
                     ShaderName = 'Insect',
                 },

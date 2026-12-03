@@ -75,4 +75,4 @@ SRL0402 = Class(CLandUnit) {
     end,
 }
 
-TypeClass = SRL0402
+TypeClass = TSKKLT413

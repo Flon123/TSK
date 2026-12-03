@@ -9,7 +9,7 @@
 #****************************************************************************
 local EffectTemplate = import('/lua/EffectTemplates.lua')
 local ALandUnit = import('/lua/defaultunits.lua').MobileUnit
-local ADFPhasonLaser = import('/mods/TSK/lua/CSK/FireSupportBarrages.lua').ADFMiniPhasonLaser
+local ADFPhasonLaser = import('/lua/aeonweapons.lua').ADFLaserLightWeapon
 local EffectUtils = import('/lua/effectutilities.lua')
 local Effects = import('/lua/effecttemplates.lua')
 local ModeffectPath = '/mods/TSK/effects/emitters/'

@@ -64,7 +64,7 @@
             LODs = {
                 {
 					AlbedoName = '/Units/xec1401/xec1401_Albedo.dds',
-					NormalsName = '/Units/xec1401/xec1401_NormalsTS.DDS',
+					NormalsName = '/Units/xec1401/xec1401_NormalsTS.dds',
 					SpecularName = '/Units/xec1401/xec1401_SpecTeam.dds',
                     LODCutoff = 300,
                     ShaderName = 'Unit',

@@ -22,4 +22,4 @@ URS0103 = Class(CSeaUnit) {
 }
 
 
-TypeClass = URS0103
+TypeClass = TSKKNT101

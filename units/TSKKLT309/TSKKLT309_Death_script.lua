@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  tskklt309 Ammo Cook off script
 #**
-#**  Copyright © 2008
+#**  Copyright ï¿½ 2008
 #****************************************************************************
 
 local NullShell = import('/lua/sim/defaultprojectiles.lua').NullShell
@@ -79,5 +79,5 @@ tskklt309_Death = Class(NullShell) {
     end, 
 }
 
-TypeClass = tskklt309_Death
+TypeClass = TSKKLT309
 

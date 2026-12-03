@@ -7,7 +7,7 @@
 
 local AirTransport = import('/lua/defaultunits.lua').AirTransport
 local explosion = import('/lua/defaultexplosions.lua')
-local weaponfile2 = import('/mods/TSK/lua/BrewLAN/BlackOpsWeapons.lua')
+local weaponfile2 = import('/lua/terranweapons.lua')
 local MartyrHeavyMicrowaveLaserGenerator = weaponfile2.MartyrHeavyMicrowaveLaserGenerator
 local CIFMissileStrategicWeapon = import('/lua/cybranweapons.lua').CIFMissileStrategicWeapon
 local RedHeavyTurboLaserWeapon = weaponfile2.RedHeavyTurboLaserWeapon

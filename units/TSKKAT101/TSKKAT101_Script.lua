@@ -40,4 +40,4 @@ tskkat101 = Class(CAirUnit) {
    
 }
 
-TypeClass = tskkat101
+TypeClass = TSKKAT101

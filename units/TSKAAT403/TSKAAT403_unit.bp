@@ -137,7 +137,7 @@ UnitBlueprint {
             '<LOC ability_sonar>Sonar',
             '<LOC ability_cleanse>Planetary Cleansing Mode',
         },
-        AnimationOpen = '/mods/TSK/units/TSKAAT403/TSKAAT403_aopen.sca',
+        ,
         AnimationActivate = '/mods/TSK/units/TSKAAT403/TSKAAT403_AOpen.sca',
         Mesh = {
             IconFadeInZoom = 130,

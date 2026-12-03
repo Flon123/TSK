@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  UEF Mobile Shield Generator Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local TRadarUnit = import('/lua/terranunits.lua').TRadarUnit
@@ -30,4 +30,4 @@ UEL0307 = Class(TRadarUnit) {
 
 }
 
-TypeClass = UEL0307
+TypeClass = TSKULT204

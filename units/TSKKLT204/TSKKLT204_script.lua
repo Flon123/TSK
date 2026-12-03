@@ -44,4 +44,4 @@ TSKKST208 = Class(CConstructionUnit) {
     end,
 }
 
-TypeClass = TSKKST208
+TypeClass = TSKKLT204

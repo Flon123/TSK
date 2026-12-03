@@ -82,24 +82,9 @@ UnitBlueprint {
 			'<LOC ability_personalstealth>Personal Stealth',
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/TSKKNT107/TSKKNT107_asink.sca',
-                AnimationRateMax = 1.2,
-                AnimationRateMin = 0.8,
-                Weight = 100,
-            },
-            {
-                Animation = '/mods/TSK/units/TSKKNT107/TSKKNT107_asink02.sca',
-                AnimationRateMax = 1.2,
-                AnimationRateMin = 0.8,
-                Weight = 100,
-            },
-            {
-                Animation = '/mods/TSK/units/TSKKNT107/TSKKNT107_asink03.sca',
-                AnimationRateMax = 1.2,
-                AnimationRateMin = 0.8,
-                Weight = 100,
-            },
+            ,
+            ,
+            ,
         },
         IdleEffects = {
             Water = {

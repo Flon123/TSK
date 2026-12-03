@@ -58,7 +58,8 @@
         ArmorType = 'Normal',
         EconomyThreatLevel = 44,
         Health = 260,
-        MaxHealth = 260,
+        MaxHealth = 260,
+
     },
     Description = '<LOC tskslt313_desc>Mobile Sensor Array',
     Display = {
@@ -68,12 +69,7 @@
             '<LOC ability_radar>Radar',
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/tskslt313/tskslt313_ADeath.sca',
-                AnimationRateMax = 0.4,
-                AnimationRateMin = 0.5,
-                Weight = 100,
-            },
+            ,
         },
         IdleEffects = {
             Land = {
@@ -209,18 +205,21 @@
     LifeBarOffset = 0.5,
     LifeBarSize = 1.25,
     Physics = {
-        BankingSlope = 0.5,
+        BankingSlope = 0.5,
+
         Elevation = 0.25,
         MaxAcceleration = 3.5,
         MaxBrake = 3.5,
         MaxSpeed = 3.5,
         MaxSpeedReverse = 0,
-        MaxSteerForce = 1000,
+        MaxSteerForce = 1000,
+
         MotionType = 'RULEUMT_Hover',
         RotateBodyWhileMoving = true,
         RotateOnSpot = true,
         RotateOnSpotThreshold = 0.5,
-        TurnFacingRate = 120,
+        TurnFacingRate = 120,
+
         TurnRate = 120,
         WobbleFactor = 0.015,
         WobbleSpeed = 0.001,

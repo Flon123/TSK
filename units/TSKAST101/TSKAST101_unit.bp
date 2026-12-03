@@ -73,7 +73,7 @@
             LODs = {
                 {
 					AlbedoName = '/Units/uab0302/uab0302_Albedo.dds',
-					NormalsName = '/Units/uab0302/uab0302_NormalsTS.DDS',
+					NormalsName = '/Units/uab0302/uab0302_NormalsTS.dds',
 					SpecularName = '/Units/uab0302/uab0302_SpecTeam.dds',
                     LODCutoff = 300,
                     ShaderName = 'Insect',

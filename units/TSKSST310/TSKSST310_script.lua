@@ -27,4 +27,4 @@ XSB1303 = Class(SMassFabricationUnit) {
     end,
 }
 
-TypeClass = XSB1303
+TypeClass = TSKSST310

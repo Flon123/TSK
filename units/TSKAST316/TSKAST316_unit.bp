@@ -79,12 +79,7 @@ UnitBlueprint {
             '<LOC ability_hugeshielddome>Huge Shield Dome',
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/TSKAST316/TSKAST316_ADeath.sca',
-                AnimationRateMax = 0.5,
-                AnimationRateMin = 0.5,
-                Weight = 1,
-            },
+            ,
         },
         Mesh = {
             IconFadeInZoom = 130,

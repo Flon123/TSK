@@ -9,7 +9,8 @@
     Categories = {
         'SELECTABLE',
         'BUILTBYTIER3FIELD',
-        'OVERLAYRADAR',
+        'OVERLAYRADAR',
+
         'OVERLAYMISC',
         'CYBRAN',
         'STRUCTURE',
@@ -25,7 +26,8 @@
         ArmorType = 'Structure',
         EconomyThreatLevel = 5,
         Health = 250,
-        MaxHealth = 250,
+        MaxHealth = 250,
+
         SurfaceThreatLevel = 7000,
     },
     Description = '<LOC tskkst308_desc>Nuke Mine',
@@ -97,19 +99,26 @@
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.2,
     LifeBarSize = 0.8,
-    Physics = {
+    Physics = {
+
         BuildOnLayerCaps = {
             LAYER_Land = true,
             LAYER_Sub = true,
-        },
-        MaxGroundVariation = 50,
+        },
+
+        MaxGroundVariation = 50,
+
         MeshExtentsX = 0.5,
         MeshExtentsY = 0.25,
-        MeshExtentsZ = 0.5,
-        MotionType = 'RULEUMT_None',
+        MeshExtentsZ = 0.5,
+
+        MotionType = 'RULEUMT_None',
+
+
         SkirtSizeX = 1,
         SkirtSizeZ = 1,
-        SlopeToTerrain = true,
+        SlopeToTerrain = true,
+
     },
     SelectionSizeX = 0.4,
     SelectionSizeZ = 0.4,
@@ -154,7 +163,7 @@
             NukeOuterRingDamage = 500,
             NukeOuterRingRadius = 40,
 
-            ProjectileId = '/mods/TSK/effects/entities/EMPFluxWarheadEffectController/EMPFluxWarheadEffectController_proj.bp',
+            ProjectileId = '/projectiles/CIFEMPFluxWarhead01/CIFEMPFluxWarhead01_proj.bp',
             RackBones = {
                 {MuzzleBones = {0}, RackBone = 0},
             },

@@ -125,4 +125,4 @@ UAL0401 = Class(AWalkingLandUnit) {
 	
 }
 
-TypeClass = UAL0401
+TypeClass = TSKALT410

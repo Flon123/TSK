@@ -79,9 +79,9 @@ UnitBlueprint {
                     LODCutoff = 120,
                     Scrolling = true,
                     ShaderName = 'Insect',
-                    AlbedoName = '/mods/TSK/units/TSKKLT209/TSKKLT209_albedo.dds',
-                    NormalsName = '/mods/TSK/units/TSKKLT209/TSKKLT209_normalsTS.dds',
-                    SpecularName = '/mods/TSK/units/TSKKLT209/TSKKLT209_specteam.dds',
+                    
+                    
+                    
                 },
                 {
                     LODCutoff = 215,
@@ -205,13 +205,17 @@ UnitBlueprint {
     LifeBarOffset = 0.375,
     LifeBarSize = 0.9375,
     Physics = {
-        BackUpDistance = 4,
+        BackUpDistance = 4,
+
+
         MaxAcceleration = 3,
         MaxBrake = 3,
         MaxSpeed = 3,
         MaxSpeedReverse = 16,
-        MaxSteerForce = 15,
-        MotionType = 'RULEUMT_AmphibiousFloating',
+        MaxSteerForce = 15,
+
+        MotionType = 'RULEUMT_AmphibiousFloating',
+
         TurnRate = 120,
     },
     SelectionCenterOffsetX = 0,

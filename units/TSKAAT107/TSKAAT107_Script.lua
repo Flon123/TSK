@@ -366,5 +366,5 @@ TSKANT109 = Class(AAirUnit) {
     end,
 }
 
-TypeClass = TSKANT109
+TypeClass = TSKAAT107
 

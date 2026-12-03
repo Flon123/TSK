@@ -73,4 +73,4 @@ tsksst404 = Class(AStructureUnit) {
     end,
 }
 
-TypeClass = tsksst404
+TypeClass = TSKSST404

@@ -125,10 +125,7 @@ UnitBlueprint {
         PlaceholderMeshName = 'UXB0000',
         SpawnRandomRotation = true,
         TransportAnimation = {
-            {
-                Animation = '/mods/TSK/units/TSKKLT102/TSKKLT102_afold01.sca',
-                Weight = 100,
-            },
+            ,
         },
         UniformScale = 0.04,
     },

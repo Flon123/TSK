@@ -9,7 +9,7 @@
 #  Revis.by :  Manimal
 #  Rev.Date :  18 mars 2010 -- minor bug fixes
 #  -----------------------------
-#  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #######################################################################]]--
 
 local AAirUnit = import( '/lua/aeonunits.lua' ).AAirUnit
@@ -27,4 +27,4 @@ tskaat201 = Class( AAirUnit ) {
     },
 }
 
-TypeClass = tskaat201
+TypeClass = TSKAAT201

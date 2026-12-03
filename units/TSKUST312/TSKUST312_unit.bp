@@ -42,7 +42,8 @@
         ArmorType = 'Structure',
         EconomyThreatLevel = 309,
         Health = 1250,
-        MaxHealth = 1250,
+        MaxHealth = 1250,
+
         Shield = {
             AntiArtilleryShield = true,
             ImpactEffects = 'UEFAntiArtilleryShieldHit01',
@@ -66,12 +67,7 @@
             '<LOC ability_artillerydef>Artillery Defense',
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/tskust312/tskust312_Adeath01.sca',
-                AnimationRateMax = 2.25,
-                AnimationRateMin = 1.75,
-                Weight = 10,
-            },
+            ,
         },
         Mesh = {
             IconFadeInZoom = 130,
@@ -127,16 +123,21 @@
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.6,
     LifeBarSize = 3,
-    Physics = {
-        FlattenSkirt = true,
+    Physics = {
+
+
+        FlattenSkirt = true,
+
         MeshExtentsX = 4.25,
         MeshExtentsY = 4.25,
-        MeshExtentsZ = 4.5,
+        MeshExtentsZ = 4.5,
+
         MotionType = 'RULEUMT_None',
         SkirtOffsetX = -1.5,
         SkirtOffsetZ = -1.5,
         SkirtSizeX = 6,
-        SkirtSizeZ = 6,
+        SkirtSizeZ = 6,
+
     },
     SelectionSizeX = 1.7,
     SelectionSizeZ = 2.2,

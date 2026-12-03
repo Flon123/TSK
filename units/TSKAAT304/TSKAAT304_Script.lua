@@ -60,6 +60,6 @@ TSKAST329 = Class(AHoverLandUnit) {
     end,
 }
 
-TypeClass = TSKAST329
+TypeClass = TSKAAT304
 
 

@@ -113,7 +113,7 @@
             IconFadeInZoom = 130,
             LODs = {
                 {
-                    AlbedoName = '/mods/TSK/units/TSKKLT402/CybranTexture_albedo.dds',
+                    AlbedoName = '/mods/TSK/units/TSKKLT403/TSKKLT403_Albedo.dds',
                     LODCutoff = 500,
                     ShaderName = 'Insect',
                 },

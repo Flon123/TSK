@@ -18,4 +18,4 @@ SMP0021 = Class(AAirUnit) {
     },
 }
 
-TypeClass = SMP0021
+TypeClass = TSKAAT101

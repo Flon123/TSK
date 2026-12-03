@@ -71,7 +71,7 @@ UnitBlueprint {
     },
     Description = '<LOC tskalt348_desc>Sniper Bot',
     Display = {
-        AnimationOpen = '/mods/TSK/meshes/Reinforcements/Land/Cybran/DropDrillCapsules/Mesh/Mesh_aopen.sca',
+        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

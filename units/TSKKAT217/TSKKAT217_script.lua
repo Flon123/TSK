@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  Cybran T2 Air Transport Script
 #**
-#**  Copyright © 2006 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2006 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local CAirUnit = import('/lua/defaultunits.lua').AirUnit
@@ -113,5 +113,5 @@ URA0104 = Class(CAirUnit) {
     end,
 }
 
-TypeClass = URA0104
+TypeClass = TSKKAT217
 

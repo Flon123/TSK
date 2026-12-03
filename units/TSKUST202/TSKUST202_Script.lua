@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  UEF Heavy Gun Tower Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local TStructureUnit = import('/lua/terranunits.lua').TStructureUnit
@@ -17,4 +17,4 @@ Mk16 = Class(TStructureUnit) {
     },
 }
 
-TypeClass = Mk16
+TypeClass = TSKUST202

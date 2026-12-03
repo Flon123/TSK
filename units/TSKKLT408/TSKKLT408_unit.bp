@@ -118,10 +118,7 @@ UnitBlueprint {
         },
         AnimationActivate = '/mods/TSK/units/TSKKLT408/TSKKLT408_awake.sca',
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/TSKKLT408/TSKKLT408_adeath.sca',
-                Weight = 100,
-            },
+            ,
         },
         AnimationWalk = '/mods/TSK/units/TSKKLT408/TSKKLT408_AWalk.sca',
         AnimationWalkRate = 2,

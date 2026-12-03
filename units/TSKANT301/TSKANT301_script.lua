@@ -5,7 +5,7 @@
 --**
 --**  Summary  :  Aeon Frigate Script: UAS0103
 --**
---**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+--**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 --****************************************************************************
 
 local ASeaUnit = import('/lua/aeonunits.lua').ASeaUnit
@@ -68,4 +68,4 @@ tskant301 = Class(ASeaUnit) {
 
 }
 
-TypeClass = tskant301
+TypeClass = TSKANT301

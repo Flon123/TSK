@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  UEF Heavy Tank Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local SLandUnit = import('/lua/seraphimunits.lua').SLandUnit
@@ -22,4 +22,4 @@ UEL0202 = Class(SLandUnit) {
     },
 }
 
-TypeClass = UEL0202
+TypeClass = TSKSLT308

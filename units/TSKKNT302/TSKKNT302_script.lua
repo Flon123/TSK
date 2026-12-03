@@ -57,4 +57,4 @@ tskknt302 = Class(CSeaUnit) {
         self.Trash:Add(CreateRotator(self, 'Spinner03', 'y', nil, 180, 0, 180))
     end,
 }
-TypeClass = tskknt302
+TypeClass = TSKKNT302

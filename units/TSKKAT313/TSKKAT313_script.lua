@@ -13,4 +13,4 @@ TSKKST332 = Class(CAirUnit) {
     end,
 }
 
-TypeClass = TSKKST332
+TypeClass = TSKKAT313

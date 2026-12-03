@@ -52,13 +52,16 @@
         'ANTIMISSILE',
         'HOVER',
         'VISIBLETORECON',
-        'RECLAIMABLE',
-    },
+        'RECLAIMABLE',
+
+    },
+
     Defense = {
         AirThreatLevel = 15,
         ArmorType = 'Normal',
         Health = 4160,
-        MaxHealth = 4160,
+        MaxHealth = 4160,
+
     },
     Description = '<LOC tskslt311_desc>Mobile Anti-Air Defense',
     Display = {
@@ -68,12 +71,7 @@
             '<LOC ability_tacmissiledef>Tactical Missile Defense',
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/tskslt311/tskslt311_adeath.sca',
-                AnimationRateMax = 1,
-                AnimationRateMin = 1,
-                Weight = 1,
-            },
+            ,
         },
         IdleEffects = {
             Land = {
@@ -183,7 +181,8 @@
     LifeBarOffset = 0.696,
     LifeBarSize = 0.96,
     Physics = {
-        BankingSlope = 0.5,
+        BankingSlope = 0.5,
+
         Elevation = 0.25,
         MaxAcceleration = 3.6,
         MaxBrake = 3.6,
@@ -192,12 +191,16 @@
         MaxSteerForce = 1000,
         MeshExtentsX = 1.32,
         MeshExtentsY = 0.6,
-        MeshExtentsZ = 1.5,
+        MeshExtentsZ = 1.5,
+
         MotionType = 'RULEUMT_Hover',
         RotateBodyWhileMoving = true,
         RotateOnSpot = false,
-        TurnFacingRate = 180,
-        TurnRate = 120,
+        TurnFacingRate = 180,
+
+        TurnRate = 120,
+
+
     },
     SelectionSizeX = 0.6,
     SelectionSizeZ = 0.96,

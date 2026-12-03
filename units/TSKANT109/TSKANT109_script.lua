@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  Aeon Spy Plane Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local ASubUnit = import('/lua/aeonunits.lua').ASubUnit
@@ -223,4 +223,4 @@ UAA0302 = Class(ASubUnit) {
     end,
 
 }
-TypeClass = UAA0302
+TypeClass = TSKANT109

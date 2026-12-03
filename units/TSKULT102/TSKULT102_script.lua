@@ -55,4 +55,4 @@ TSKULT303 = Class(TConstructionUnit) {
     end,
 }
 
-TypeClass = TSKULT303
+TypeClass = TSKULT102

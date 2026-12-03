@@ -12,4 +12,4 @@ tskant302 = Class(ASubUnit) {
     --BackWakeEffect = {},
 }
 
-TypeClass = tskant302
+TypeClass = TSKANT302

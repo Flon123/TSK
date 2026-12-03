@@ -219,5 +219,5 @@ MK75 = Class(TWalkingLandUnit) {
     end,
 }
 
-TypeClass = MK75
+TypeClass = TSKULT403
 

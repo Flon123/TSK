@@ -71,7 +71,7 @@ UnitBlueprint {
     },
     Description = '<LOC tskalt240_desc>Heavy Tank',
     Display = {
-        AnimationOpen = '/mods/TSK/meshes/Reinforcements/Land/Cybran/DropDrillCapsules/Mesh/Mesh_aopen.sca',
+        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

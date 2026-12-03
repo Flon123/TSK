@@ -56,17 +56,20 @@
         'EXPERIMENTAL',
         'NEEDMOBILEBUILD',
         'VISIBLETORECON',
-        'RECLAIMABLE',
+        'RECLAIMABLE',
+
         'DRAGBUILD',
     },
     CollisionOffsetY = 1,
     CollisionOffsetZ = -0.5,
-    Defense = {
+    Defense = {
+
         ArmorType = 'Experimental',
         EconomyThreatLevel = 2268,
         Health = 21000,
         MaxHealth = 21000,
-        RegenRate = 20,
+        RegenRate = 20,
+
         SurfaceThreatLevel = 12,
     },
     Description = '<LOC tskslt403_desc>Experimental Sniper Bot',
@@ -79,12 +82,7 @@
             '<LOC ability_deathaoe>Volatile',
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/tskslt403/tskslt403_adeath01.sca',
-                AnimationRateMax = 3,
-                AnimationRateMin = 3,
-                Weight = 1,
-            },
+            ,
         },
         AnimationWalk = '/mods/TSK/units/tskslt403/tskslt403_awalk01.sca',
         AnimationWalkRate = 2.88,
@@ -243,7 +241,9 @@
     LifeBarHeight = 0.075,
     LifeBarOffset = 3,
     LifeBarSize = 6.25,
-    Physics = {
+    Physics = {
+
+
         MaxAcceleration = 1.6,
         MaxBrake = 2.4,
         MaxSpeed = 2.4,
@@ -251,7 +251,8 @@
         MaxSteerForce = 10,
         MeshExtentsX = 4,
         MeshExtentsY = 3,
-        MeshExtentsZ = 5,
+        MeshExtentsZ = 5,
+
         MotionType = 'RULEUMT_Amphibious',
         SinkLower = true,
         SkirtOffsetX = -2.5,

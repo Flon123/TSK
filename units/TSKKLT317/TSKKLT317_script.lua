@@ -2,7 +2,7 @@
 -- File     :  /cdimage/units/XRL0307/XRL0307_script.lua
 -- Author(s):  John Comes, David Tomandl, Jessica St. Croix
 -- Summary  :  Cybran Mobile Missile Launcher Script
--- Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+-- Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 -----------------------------------------------------------------
 
 local CWalkingLandUnit = import('/lua/cybranunits.lua').CWalkingLandUnit
@@ -14,4 +14,4 @@ TSKKST320 = Class(CWalkingLandUnit) {
     },
 }
 
-TypeClass = TSKKST320
+TypeClass = TSKKLT317

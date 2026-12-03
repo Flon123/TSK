@@ -11,13 +11,13 @@
 #****************************************************************************
 
 local CAirUnit = import('/lua/defaultunits.lua').AirUnit
-local CIFMediumArtilleryStrike = import('/mods/TSK/lua/CSK/FireSupportBarrages.lua').CIFMediumArtilleryStrike
+local CIFMissileLoaTacticalWeapon = import('/lua/cybranweapons.lua').CIFMissileLoaTacticalWeapon
 local R, Ceil = Random, math.ceil
 local Util = import('/lua/utilities.lua')
 TSKKAT348 = Class(CAirUnit) {
 
     Weapons = {
-        Turret01 = Class(CIFMediumArtilleryStrike) {},
+        Turret01 = Class(CIFMissileLoaTacticalWeapon) {},
     },
     OnCreate = function(self)
         CAirUnit.OnCreate(self)

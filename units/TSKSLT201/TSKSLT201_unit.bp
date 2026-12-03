@@ -91,7 +91,7 @@
             LODs = {
                 {
 					AlbedoName = '/Units/xsl0401/xsl0401_Albedo.dds',
-					NormalsName = '/Units/xsl0401/xsl0401_NormalsTS.DDS',
+					NormalsName = '/Units/xsl0401/xsl0401_NormalsTS.dds',
                     LODCutoff = 300,
 					LookupName = '/textures/environment/Falloff_seraphim_lookup.dds',
 					Scrolling = true,

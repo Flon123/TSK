@@ -125,7 +125,7 @@
             LODs = {
                 {
 					AlbedoName = '/Units/urs0103/urs0103_Albedo.dds',
-					NormalsName = '/Units/urs0103/urs0103_NormalsTS.DDS',
+					NormalsName = '/Units/urs0103/urs0103_NormalsTS.dds',
                     LODCutoff = 320,
                     #MeshName = '/Units/urs0103/urs0103_LOD0.scm',
                     ShaderName = 'Insect',

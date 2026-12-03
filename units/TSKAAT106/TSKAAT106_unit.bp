@@ -89,7 +89,7 @@ UnitBlueprint {
             LODs = {
                 {
 					AlbedoName = '/Units/uab2101/uab2101_Albedo.dds',
-					NormalsName = '/Units/uab2101/uab2101_NormalsTS.DDS',
+					NormalsName = '/Units/uab2101/uab2101_NormalsTS.dds',
                     LODCutoff = 320,
                     --MeshName = '/Units/uab2101/uab2101_LOD0.scm',
                     ShaderName = 'Aeon',

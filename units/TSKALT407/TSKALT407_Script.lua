@@ -6,12 +6,12 @@
 -----------------------------------------------------------------
 
 local AWalkingLandUnit = import('/lua/aeonunits.lua').AWalkingLandUnit
-local WeaponsFile = import('/mods/TSK/lua/BrewLAN/BlackOpsWeapons.lua')
+local WeaponsFile = import('/lua/terranweapons.lua')
 local GoldenLaserGenerator = WeaponsFile.GoldenLaserGenerator
 local cWeapons = import('/lua/cybranweapons.lua')
 local CDFLaserHeavyWeapon = cWeapons.CDFLaserHeavyWeapon
 local explosion = import('/lua/defaultexplosions.lua')
-local BlackOpsEffectTemplate = import('/mods/TSK/lua/BrewLAN/BlackOpsEffectTemplates.lua')
+local BlackOpsEffectTemplate = import('/lua/terranweapons.lua')
 
 TSKALT407 = Class(AWalkingLandUnit) {
     ChargeEffects01 = {

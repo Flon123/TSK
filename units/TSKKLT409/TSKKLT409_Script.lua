@@ -8,7 +8,7 @@
 local CWalkingLandUnit = import('/lua/cybranunits.lua').CWalkingLandUnit
 local Weapon = import('/lua/sim/Weapon.lua').Weapon
 local cWeapons = import('/lua/cybranweapons.lua')
-local CybranWeaponsFile2 = import('/mods/TSK/lua/BrewLAN/BlackOpsWeapons.lua')
+local CybranWeaponsFile2 = import('/lua/terranweapons.lua')
 local CDFLaserHeavyWeapon = cWeapons.CDFLaserHeavyWeapon
 local BassieCannonWeapon01 = CybranWeaponsFile2.BassieCannonWeapon01
 local BasiliskAAMissile01 = CybranWeaponsFile2.BasiliskAAMissile01
@@ -25,7 +25,7 @@ local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
 local Util = import('/lua/utilities.lua')
 local explosion = import('/lua/defaultexplosions.lua')
 local EffectTemplate = import('/lua/EffectTemplates.lua')
-local BlacOpsEffectTemplate = import('/mods/TSK/lua/BrewLAN/BlackOpsEffectTemplates.lua')
+local BlacOpsEffectTemplate = import('/lua/terranweapons.lua')
 local CreateDeathExplosion = explosion.CreateDefaultHitExplosionAtBone
 
 TSKKLT409 = Class(CWalkingLandUnit) {

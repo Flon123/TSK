@@ -79,18 +79,9 @@
             '<LOC ability_sonar>Sonar',
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/tskant210/tskant210_adeath01.sca',
-                Weight = 100,
-            },
-            {
-                Animation = '/mods/TSK/units/tskant210/tskant210_adeath02.sca',
-                Weight = 100,
-            },
-            {
-                Animation = '/mods/TSK/units/tskant210/tskant210_adeath03.sca',
-                Weight = 100,
-            },
+            ,
+            ,
+            ,
         },
         IdleEffects = {
             Water = {

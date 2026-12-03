@@ -11,12 +11,12 @@
 #****************************************************************************
 
 local CAirUnit = import('/lua/defaultunits.lua').AirUnit
-local TIFMediumArtilleryStrike = import('/mods/TSK/lua/CSK/FireSupportBarrages.lua').TIFMediumArtilleryStrike
+local TIFArtilleryWeapon = import('/lua/terranweapons.lua').TIFArtilleryWeapon
 
 TSKKAT340 = Class(CAirUnit) {
 
     Weapons = {
-        Turret01 = Class(TIFMediumArtilleryStrike) {},
+        Turret01 = Class(TIFArtilleryWeapon) {},
     },
     OnCreate = function(self)
         CAirUnit.OnCreate(self)

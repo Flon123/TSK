@@ -17,4 +17,4 @@ TSKAST319 = Class(AWalkingLandUnit) {
         Missile = Class(AAAZealotMissileWeapon) {},
     },
 }
-TypeClass = TSKAST319
+TypeClass = TSKALT308

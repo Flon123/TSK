@@ -116,4 +116,4 @@ DestructionEffectBones = {
    end,        
 }
 
-TypeClass = tskklt304
+TypeClass = TSKKLT304

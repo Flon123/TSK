@@ -11,12 +11,12 @@
 #****************************************************************************
 
 local CAirUnit = import('/lua/defaultunits.lua').AirUnit
-local CIFMediumArtilleryStrike = import('/mods/TSK/lua/CSK/FireSupportBarrages.lua').CIFMediumArtilleryStrike
+local CIFMissileLoaTacticalWeapon = import('/lua/cybranweapons.lua').CIFMissileLoaTacticalWeapon
 
 TSKKAT346 = Class(CAirUnit) {
 
     Weapons = {
-        Turret01 = Class(CIFMediumArtilleryStrike) {
+        Turret01 = Class(CIFMissileLoaTacticalWeapon) {
 		OnWeaponFired = function(self)
 		self.unit:Destroy()
 		end,

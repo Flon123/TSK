@@ -101,5 +101,5 @@ TSKKST322 = Class(CWalkingLandUnit) {
     end,
 
 }
-TypeClass = TSKKST322
+TypeClass = TSKKLT320
 

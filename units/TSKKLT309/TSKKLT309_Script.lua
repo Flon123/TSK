@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  Cybran Vulcanizer Artillery Script
 #**
-#**  Copyright © 2009 4th Dimension
+#**  Copyright ï¿½ 2009 4th Dimension
 #****************************************************************************
 
 ### Misc Lua called ###
@@ -357,4 +357,4 @@ tskklt309 = Class(CLandUnit) {
         self:Destroy()
     end,
 }
-TypeClass = tskklt309
+TypeClass = TSKKLT309

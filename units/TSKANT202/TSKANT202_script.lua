@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  Aeon Naval Hydrocarbon Power Plant Script
 #**
-#**  Copyright © 2005 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2005 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local AEnergyCreationUnit = import( '/lua/aeonunits.lua' ).AEnergyCreationUnit
@@ -42,4 +42,4 @@ TSKANT104 = Class( AEnergyCreationUnit ) {
     end,
 }
 
-TypeClass = TSKANT104
+TypeClass = TSKANT202

@@ -11,7 +11,7 @@
 #****************************************************************************
 
 local CAirUnit = import('/lua/defaultunits.lua').AirUnit
-local AIFMediumArtilleryStrike = import('/mods/TSK/lua/CSK/FireSupportBarrages.lua').AIFMediumArtilleryStrike
+local AIFArtilleryWeapon = import('/lua/aeonweapons.lua').AIFArtilleryWeapon
 local R, Ceil = Random, math.ceil
 local Util = import('/lua/utilities.lua')
 local RandomFloat = Util.GetRandomFloat
@@ -19,8 +19,8 @@ local RandomFloat = Util.GetRandomFloat
 TSKAAT327 = Class(CAirUnit) {
 
     Weapons = {
-        Turret01 = Class(AIFMediumArtilleryStrike) {},
-		Turret02 = Class(AIFMediumArtilleryStrike) {},
+        Turret01 = Class(AIFArtilleryWeapon) {},
+		Turret02 = Class(AIFArtilleryWeapon) {},
     },
     OnCreate = function(self)
         CAirUnit.OnCreate(self)

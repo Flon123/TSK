@@ -107,12 +107,7 @@
             '<LOC ability_aa>Anti-Air',
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/tskunt302/tskunt302_ADeath01.sca',
-                AnimationRateMax = 2.0,
-                AnimationRateMin = 0.75,
-                Weight = 100,
-            },
+            ,
         },
         AnimationSurface = '/mods/TSK/units/tskunt302/tskunt302_aopen.sca',
         IdleEffects = {

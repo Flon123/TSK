@@ -105,12 +105,7 @@ UnitBlueprint {
             '<LOC ability_torpedo>Torpedoes',
         },
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/Units/TSKKNT105/TSKKNT105_asink.sca',
-                AnimationRateMax = 0.6,
-                AnimationRateMin = 0.2,
-                Weight = 100,
-            },
+            ,
         },
         IdleEffects = {
             Sub = {

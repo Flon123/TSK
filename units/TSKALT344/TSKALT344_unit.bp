@@ -71,7 +71,7 @@ UnitBlueprint {
     },
     Description = '<LOC tskalt344_desc>Drop Beam Support Turret',
     Display = {
-        AnimationOpen = '/mods/TSK/meshes/Reinforcements/Land/Cybran/DropDrillCapsules/Mesh/Mesh_aopen.sca',
+        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

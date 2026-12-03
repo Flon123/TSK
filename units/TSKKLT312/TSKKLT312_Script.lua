@@ -75,4 +75,4 @@ tskklt312 = Class(CWalkingLandUnit)
 	
 	
 }
-TypeClass = tskklt312
+TypeClass = TSKKLT312

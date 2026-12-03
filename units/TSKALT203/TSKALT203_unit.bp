@@ -111,11 +111,11 @@ UnitBlueprint {
             IconFadeInZoom = 130,
             LODs = {
                 {
-                    AlbedoName = '/mods/TSK/Units/TSKALT203/TSKALT203_Albedo.dds',
-					NormalsName = '/mods/TSK/Units/TSKALT203/TSKALT203_NormalsTS.DDS',
+                    AlbedoName = '/mods/TSK/units/TSKALT203/TSKALT203_Albedo.dds',
+					NormalsName = '/mods/TSK/units/TSKALT203/TSKALT203_NormalsTS.dds',
                     LODCutoff = 320,
                     ShaderName = 'Aeon',
-					SpecularName = '/mods/TSK/Units/TSKALT203/TSKALT203_SpecTeam.dds',
+					SpecularName = '/mods/TSK/units/TSKALT203/TSKALT203_SpecTeam.dds',
                 },
             },
         },

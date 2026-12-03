@@ -5,7 +5,7 @@
 #** 
 #** Summary : Aeon light assault unit 
 #** 
-#** Copyright © 2007, 4th Dimension 
+#** Copyright ï¿½ 2007, 4th Dimension 
 #**************************************************************************** 
 
 local AWalkingLandUnit = import('/lua/aeonunits.lua').AWalkingLandUnit 
@@ -19,4 +19,4 @@ est0002 = Class(AWalkingLandUnit) {
     }, 
 } 
 
-TypeClass = est0002
+TypeClass = TSKALT101

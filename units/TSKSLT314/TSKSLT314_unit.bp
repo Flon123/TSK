@@ -45,13 +45,15 @@
         'NEEDMOBILEBUILD',
         'VISIBLETORECON',
         'RECLAIMABLE',
-        'OVERLAYSONAR',
+        'OVERLAYSONAR',
+
         'SORTDEFENSE',
     },
     Defense = {
         ArmorType = 'Normal',
         Health = 11500,
-        MaxHealth = 11500,
+        MaxHealth = 11500,
+
         SubThreatLevel = 13,
     },
     Description = '<LOC tskslt314_desc>Heavy Torpedo Platform',
@@ -174,10 +176,7 @@
             },
         },
         TransportAnimation = {
-            {
-                Animation = '/mods/TSK/units/tskslt314/tskslt314_afold.sca',
-                Weight = 100,
-            },
+            ,
         },
         UniformScale = 0.05,
     },
@@ -216,8 +215,10 @@
     LifeBarHeight = 0.075,
     LifeBarOffset = 1.1,
     LifeBarSize = 1.6,
-    Physics = {
-        CatchUpAcc = 10,
+    Physics = {
+
+        CatchUpAcc = 10,
+
         Elevation = 0.25,
         MaxAcceleration = 4.5,
         MaxBrake = 4.5,
@@ -226,7 +227,8 @@
         MaxSteerForce = 5,
         MeshExtentsX = 1.75,
         MeshExtentsY = 1,
-        MeshExtentsZ = 1.75,
+        MeshExtentsZ = 1.75,
+
         MotionType = 'RULEUMT_Hover',
         SkirtOffsetX = -0.5,
         SkirtOffsetZ = -0.5,

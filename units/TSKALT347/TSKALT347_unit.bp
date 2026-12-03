@@ -71,7 +71,7 @@ UnitBlueprint {
     },
     Description = '<LOC tskalt347_desc>Mobile Heavy Artillery',
     Display = {
-        AnimationOpen = '/mods/TSK/meshes/Reinforcements/Land/Cybran/DropDrillCapsules/Mesh/Mesh_aopen.sca',
+        ,
         BuildAttachBone = 'AttachPoint',
         Mesh = {
             IconFadeInZoom = 130,

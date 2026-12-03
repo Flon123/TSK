@@ -12,7 +12,7 @@ local CWalkingLandUnit = import('/lua/cybranunits.lua').CWalkingLandUnit
 local WeaponsFile2 = import('/lua/terranweapons.lua')
 local TDFGaussCannonWeapon = WeaponsFile2.TDFLandGaussCannonWeapon
 local EffectTemplate = import('/lua/EffectTemplates.lua')
-local TMEffectTemplate = import('/mods/TSK/lua/BrewLAN/TMEffectTemplates.lua')
+local TMEffectTemplate = import('/lua/terranweapons.lua')
 
 TSKKLT410 = Class(CWalkingLandUnit) {
 

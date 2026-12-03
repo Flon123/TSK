@@ -71,4 +71,4 @@ tskknt404 = Class(CSeaUnit) {
     },
 }
 
-TypeClass = tskknt404
+TypeClass = TSKKNT404

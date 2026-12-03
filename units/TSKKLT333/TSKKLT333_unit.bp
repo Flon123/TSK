@@ -54,7 +54,8 @@ UnitBlueprint {
         ArmorType = 'Normal',
         EconomyThreatLevel = 85,
         Health = 2800,
-        MaxHealth = 2800,
+        MaxHealth = 2800,
+
     },
     Description = '<LOC tskklt333_desc>Mobile Strategic Missile Defense',
     Display = {
@@ -94,10 +95,7 @@ UnitBlueprint {
             },
         },
         TransportAnimation = {
-            {
-                Animation = '/mods/TSK/units/TSKKLT333/TSKKLT333_afold.sca',
-                Weight = 100,
-            },
+            ,
         },
         UniformScale = 0.030,--0.18*1.3,
     },
@@ -131,13 +129,17 @@ UnitBlueprint {
     LifeBarOffset = 1,
     LifeBarSize = 1*1.3,
     Physics = {
-        BackUpDistance = 4,
+        BackUpDistance = 4,
+
+
         MaxAcceleration = 0.8,
         MaxBrake = 0.8,
         MaxSpeed = 0.8,
         MaxSpeedReverse = 0.6,
-        MaxSteerForce = 5,
-        MotionType = 'RULEUMT_Land',
+        MaxSteerForce = 5,
+
+        MotionType = 'RULEUMT_Land',
+
         TurnRate = 60,
     },
     SelectionCenterOffsetX = 0,

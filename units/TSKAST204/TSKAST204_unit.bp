@@ -79,14 +79,9 @@
             '<LOC ability_aquatic>Aquatic',
             '<LOC ability_engineeringsuite>Engineering Suite',
         },
-        AnimationOpen = '/mods/TSK/units/tskast204/tskast204_aopen.sca',
+        ,
         AnimationDeath = {
-            {
-                Animation = '/mods/TSK/units/tskast204/tskast204_Adeath.sca',
-                AnimationRateMax = 2.25,
-                AnimationRateMin = 1.75,
-                Weight = 1,
-            },
+            ,
         },
         Mesh = {
             IconFadeInZoom = 130,

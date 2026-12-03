@@ -128,16 +128,22 @@
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,
     LifeBarSize = 0.9,
-    Physics = {
+    Physics = {
+
+
         Elevation = 0.25,
         MaxAcceleration = 3.6,
         MaxBrake = 3.6,
         MaxSpeed = 3.6,
         MaxSpeedReverse = 0,
-        MaxSteerForce = 1000,
+        MaxSteerForce = 1000,
+
         MotionType = 'RULEUMT_Hover',
-        TurnFacingRate = 180,
-        TurnRate = 120,
+        TurnFacingRate = 180,
+
+        TurnRate = 120,
+
+
     },
     SelectionSizeX = 0.6,
     SelectionSizeZ = 0.7,
@@ -204,7 +210,7 @@
             Turreted = false,
             WeaponCategory = 'Defense',
             WeaponRepackTimeout = 1,
-            WeaponUnpackAnimation = '/mods/TSK/units/tskast212/tskast212_aopen.sca',
+            ,
             WeaponUnpackAnimationRate = 10,
             WeaponUnpacks = true,
         },

@@ -37,4 +37,4 @@ UAL0103 = Class(AHoverLandUnit) {
 
 }
 
-TypeClass = UAL0103
+TypeClass = TSKALT103

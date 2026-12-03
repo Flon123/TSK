@@ -20,4 +20,4 @@ tskast106 = Class(AEnergyCreationUnit) {
     end,  
 }
 
-TypeClass = tskast106
+TypeClass = TSKAST106

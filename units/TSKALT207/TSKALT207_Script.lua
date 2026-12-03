@@ -13,7 +13,7 @@ local WeaponsFile = import('/lua/terranweapons.lua')
 local TDFGaussCannonWeapon = WeaponsFile.TDFLandGaussCannonWeapon
 local SCUDeathWeapon = import('/lua/sim/defaultweapons.lua').SCUDeathWeapon
 local EffectTemplate = import('/lua/EffectTemplates.lua')
-local TMEffectTemplate = import('/mods/TSK/lua/BrewLAN/TMEffectTemplates.lua')
+local TMEffectTemplate = import('/lua/terranweapons.lua')
 
 TSKALT207 = Class(TLandUnit) {
 

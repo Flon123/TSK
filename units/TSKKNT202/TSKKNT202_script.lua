@@ -5,7 +5,7 @@
 #**
 #**  Summary  :  Cybran Frigate Script
 #**
-#**  Copyright © 2006 Gas Powered Games, Inc.  All rights reserved.
+#**  Copyright ï¿½ 2006 Gas Powered Games, Inc.  All rights reserved.
 #****************************************************************************
 
 local CSeaUnit = import('/lua/cybranunits.lua').CSeaUnit
@@ -52,4 +52,4 @@ TSKKST221 = Class(CSeaUnit) {
     end,
 }
 
-TypeClass = TSKKST221
+TypeClass = TSKKNT202

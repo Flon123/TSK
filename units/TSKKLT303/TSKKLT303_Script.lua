@@ -119,4 +119,4 @@ tskklt303 = Class(CRadarUnit) {
     end,
 }
 
-TypeClass = tskklt303
+TypeClass = TSKKLT303
