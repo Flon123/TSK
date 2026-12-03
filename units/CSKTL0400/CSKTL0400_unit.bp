@@ -86,7 +86,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 500,
     },
-    Description = 'Experimental Assault Mech',
+    Description = '<LOC csktl0400_desc>Experimental Assault Mech',
     Display = {
         AnimationDeath = {
             {
@@ -264,7 +264,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Gipsy Omega',
+        UnitName = '<LOC csktl0400_name>Gipsy Omega',
         UnitWeight = 1,
     },
     Intel = {

@@ -220,7 +220,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Eurypterit',
+        UnitName = '<LOC urfsas09_name>Eurypterit',
         UnitWeight = 1,
     },
     Intel = {

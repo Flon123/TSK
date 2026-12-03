@@ -56,7 +56,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Flamethrower',
+    Description = '<LOC uebtb0201_desc>Flamethrower',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -117,7 +117,7 @@ UnitBlueprint {
         Icon = 'land',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Burner',
+        UnitName = '<LOC uebtb0201_name>Burner',
         UnitWeight = 1,
     },
     Intel = {

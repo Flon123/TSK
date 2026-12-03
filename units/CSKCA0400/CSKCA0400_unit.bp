@@ -120,7 +120,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 500,
     },
-    Description = 'Experimental Fighter/Bomber',
+    Description = '<LOC cskca0400_desc>Experimental Fighter/Bomber',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -220,7 +220,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Rodanit',
+        UnitName = '<LOC cskca0400_name>Rodanit',
         UnitWeight = 1,
     },
     Intel = {

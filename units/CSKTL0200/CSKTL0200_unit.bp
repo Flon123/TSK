@@ -70,7 +70,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Amphibious Transport',
+    Description = '<LOC csktl0200_desc>Amphibious Transport',
     Display = {
 	    Abilities = {
             '<LOC ability_transport>Transport',
@@ -186,7 +186,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Amtrac MKI',
+        UnitName = '<LOC csktl0200_name>Amtrac MKI',
         UnitWeight = 1,
     },
     Intel = {

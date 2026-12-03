@@ -68,7 +68,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Armored Support Amphibious Tank',
+    Description = '<LOC cfcsktl0303_desc>Armored Support Amphibious Tank',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -154,7 +154,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'T-7C Icarus',
+        UnitName = '<LOC cfcsktl0303_name>T-7C Icarus',
         UnitWeight = 1,
     },
     Intel = {

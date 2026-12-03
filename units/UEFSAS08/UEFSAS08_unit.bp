@@ -113,7 +113,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Advanced Strategic Bomber',
+    Description = '<LOC uefsas08_desc>Advanced Strategic Bomber',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -187,7 +187,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Knockheed C140',
+        UnitName = '<LOC uefsas08_name>Knockheed C140',
         UnitWeight = 1,
     },
     Intel = {

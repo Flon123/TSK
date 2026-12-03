@@ -65,7 +65,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 9,
     },
-    Description = 'Devastator Truck',
+    Description = '<LOC csktl0302_desc>Devastator Truck',
     Display = {
         Abilities = {
             '<LOC ability_suicideweapon>Suicide Weapon',
@@ -150,7 +150,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'MB23: Skull Breaker',
+        UnitName = '<LOC csktl0302_name>MB23: Skull Breaker',
         UnitWeight = 1,
 		InstantDeathOnSelfDestruct = true,
     },

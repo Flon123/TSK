@@ -23,6 +23,7 @@ function ModBlueprints(all_blueprints)
     TSKGateFactoriesByEngineer(all_blueprints.Unit)
     TSKGiveEngineersFactoryTags(all_blueprints.Unit)
     TSKFixFieldEngineerCats(all_blueprints.Unit)
+    TSKRetireLegacySystems(all_blueprints.Unit)
     GenerateResearchItemBPs(all_blueprints.Unit)
     GenerateTSKUpgradeResearchBPs(all_blueprints.Unit)
 end
@@ -115,6 +116,57 @@ local function TSKIsVanillaId(id)
         return true
     end
     return false
+end
+
+-- v22 (user): убрать из меню строительства исследовательские центры и всю
+-- систему боеприпасов (заводы/склады/подвозчики боеприпасов). Ресурсное
+-- исследование давно живёт в панели исследований, а боеприпасы в мод не
+-- переносятся целиком — мёртвые кнопки только захламляют меню. Юниты остаются
+-- в игре (уже построенные продолжают работать), но теряют BUILTBY*-категории
+-- и RESEARCHLOCKED, чтобы по ним не создавались исследования.
+local TSKRetiredSystemIds = {
+    -- исследовательские центры (устарели: исследование ресурсное, из панели)
+    'UAB8510', 'UEB8510', 'URB8510', 'XSB8510',
+    -- заводы и склады боеприпасов
+    'UEB9000', 'UEB9001', 'URB9000', 'URB9001',
+    'TSKKAT120', 'TSKKAT121',
+    -- мобильные цистерны/ грузовики боеприпасов
+    'TSKALT128', 'TSKALT244', 'TSKALT350',
+    'TSKKLT122', 'TSKKLT233', 'TSKKLT386',
+}
+
+function TSKRetireLegacySystems(all_bps)
+    if not all_bps then return end
+    local retired = {}
+    for _, id in TSKRetiredSystemIds do retired[string.lower(id)] = true end
+    local n = 0
+    for id, bp in pairs(all_bps) do
+        local sid = string.lower(tostring(id))
+        local cats = bp and bp.Categories or nil
+        if not cats then
+            -- пропускаем: не юнит или без категорий
+        elseif retired[sid]
+            or table.find(cats, 'RESEARCHCENTER')
+            or table.find(cats, 'AMMUNITIONREFUELUNIT') then
+            local keep = {}
+            for _, c in cats do
+                local s = tostring(c)
+                if not string.find(s, 'BUILTBY', 1, true) and s ~= 'RESEARCHLOCKED' then
+                    table.insert(keep, s)
+                end
+            end
+            table.insert(keep, 'TSKRETIRED')
+            bp.Categories = keep
+            if bp.Economy then bp.Economy.BuildableCategory = {} end
+            if bp.General then
+                bp.General.UpgradesTo = nil
+                bp.General.UpgradesFrom = nil
+                bp.General.UpgradesFromBase = nil
+            end
+            n = n + 1
+        end
+    end
+    LOG('TSK research: retired ' .. tostring(n) .. ' legacy research-center / ammunition-system units')
 end
 
 function TSKQuarantineNonVanillaUnits(all_bps)
@@ -826,7 +878,8 @@ function RNDGenerateBaseResearchItemBlueprint(all_bps, newid, id, bp)
             Health = 5000,
             MaxHealth = 5000,
         },
-        Description = '<LOC ' .. locid .. '_desc>Исследование: ' .. unitname,
+        -- v22 (user): RU берётся из строк <locid>_desc/_help в loc/RU, фолбэк — английский.
+        Description = '<LOC ' .. locid .. '_desc>Research: ' .. unitname,
         Display = {
             Abilities = {
                 '<LOC ability_rnd_unlock>Research Unlock',
@@ -848,7 +901,7 @@ function RNDGenerateBaseResearchItemBlueprint(all_bps, newid, id, bp)
                 * (econ.ResearchMultTime or econ.ResearchMult or 1),
         },
         Interface = {
-            HelpText = '<LOC ' .. locid .. '_help>Исследование открывает постройку юнита ' .. unitname,
+            HelpText = '<LOC ' .. locid .. '_help>Research unlocks the construction of unit ' .. unitname,
         },
         LifeBarHeight = 0.075,
         LifeBarOffset = 1.25,

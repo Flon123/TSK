@@ -12,7 +12,7 @@ UnitBlueprint {
         Health = 10,
         MaxHealth = 10,
     },
-    Description = 'Reinforcement Plane',
+    Description = '<LOC uear0350_desc>Reinforcement Plane',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -40,7 +40,7 @@ UnitBlueprint {
         }
     },
     General = {
-	    UnitName = 'BC-77 Globemaster',
+	    UnitName = '<LOC uear0350_name>BC-77 Globemaster',
         FactionName = 'UEF',
         Icon = 'land',
         SelectionPriority = 5,

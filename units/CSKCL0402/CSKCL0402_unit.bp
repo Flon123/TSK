@@ -69,7 +69,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 500,
     },
-    Description = 'Experimental Cyber Worm',
+    Description = '<LOC cskcl0402_desc>Experimental Cyber Worm',
     Display = {
         Abilities = {
             '<LOC ability_deathaoe>Volatile',
@@ -162,7 +162,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Model: C-1000X',
+        UnitName = '<LOC cskcl0402_name>Model: C-1000X',
         UnitWeight = 1,
     },
     Intel = {

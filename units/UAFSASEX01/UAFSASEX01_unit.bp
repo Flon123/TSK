@@ -214,7 +214,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Hathor',
+        UnitName = '<LOC uafsasex01_name>Hathor',
         UnitWeight = 1,
     },
     Intel = {

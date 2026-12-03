@@ -81,7 +81,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 225,
     },
-    Description = 'Advanced Battleship',
+    Description = '<LOC cskts0301_desc>Advanced Battleship',
     Display = {
 	    Abilities = {
             '<LOC ability_airstaging>Air Staging',
@@ -210,7 +210,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Missouri Class',
+        UnitName = '<LOC cskts0301_name>Missouri Class',
         UnitWeight = 1,
     },
     Intel = {

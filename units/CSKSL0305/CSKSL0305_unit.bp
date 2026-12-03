@@ -61,7 +61,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Deployable Rapid Fire Turret',
+    Description = '<LOC csksl0305_desc>Deployable Rapid Fire Turret',
     Display = {
 	    Abilities = {
 		    '<LOC ability_amphibious>Amphibious',
@@ -165,7 +165,7 @@ UnitBlueprint {
         FactionName = 'Seraphim',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Isanthu Defanthum',
+        UnitName = '<LOC csksl0305_name>Isanthu Defanthum',
         UnitWeight = 1,
     },
     Intel = {

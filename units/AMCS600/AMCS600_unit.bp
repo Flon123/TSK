@@ -108,7 +108,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 225,
     },
-    Description = 'Experimental SeaFortress MKIII',
+    Description = '<LOC amcs600_desc>Experimental SeaFortress MKIII',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -202,7 +202,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Fortress Class',
+        UnitName = '<LOC amcs600_name>Fortress Class',
         UnitWeight = 1,
     },
     Intel = {

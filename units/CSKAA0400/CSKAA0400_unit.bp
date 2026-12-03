@@ -127,7 +127,7 @@ UnitBlueprint {
         SubThreatLevel = 40,
         SurfaceThreatLevel = 600,
     },
-    Description = 'Experimental Flying Saucer',
+    Description = '<LOC cskaa0400_desc>Experimental Flying Saucer',
     Display = {
 	    Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -184,7 +184,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'The Illuminate Companion',
+        UnitName = '<LOC cskaa0400_name>The Illuminate Companion',
         UnitWeight = 1,
     },
     Intel = {

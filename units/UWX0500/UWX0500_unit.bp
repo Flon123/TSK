@@ -106,7 +106,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = 'Super Cell(F5)',
+    Description = '<LOC uwx0500_desc>Super Cell(F5)',
     Display = {
 	    Abilities = {
             'Creates an Tornado',
@@ -156,7 +156,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Super Cell(F5)',
+        UnitName = '<LOC uwx0500_name>Super Cell(F5)',
         UnitWeight = 0.8,
     },
     Intel = {

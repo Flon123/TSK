@@ -105,7 +105,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Heavy Missile Gunship',
+    Description = '<LOC cskta0310_desc>Heavy Missile Gunship',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -180,7 +180,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Aoeing AH-135 Apache',
+        UnitName = '<LOC cskta0310_name>Aoeing AH-135 Apache',
         UnitWeight = 1,
     },
     Intel = {

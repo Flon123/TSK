@@ -40,7 +40,7 @@ UnitBlueprint {
         SurfaceThreatLevel = 0,
         ThreatLevel = 0,
     },
-    Description = 'Shield Fence Beam Dummy',
+    Description = '<LOC uebtb0202a_desc>Shield Fence Beam Dummy',
     Display = {
 	AnimationOpen = '/mods/Commander Survival Kit Units/units/UEF/Structures/Fences/UEBTB0202/UEBTB0202_Aopen2.sca',
         DamageEffects = {

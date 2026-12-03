@@ -57,7 +57,7 @@ UnitBlueprint {
         SubThreatLevel = 60,
         SurfaceThreatLevel = 500,
     },
-    Description = 'Experimental Point Defense',
+    Description = '<LOC urbcb0401_desc>Experimental Point Defense',
     Display = {
 		AnimationPermOpen = '/mods/Commander Survival Kit Units/units/Cybran/Structures/URBCB0401/URBCB0401_aactivate.sca',
 	    Abilities = {
@@ -139,7 +139,7 @@ UnitBlueprint {
         Icon = 'land',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'The Kings Stinger Mark-12',
+        UnitName = '<LOC urbcb0401_name>The Kings Stinger Mark-12',
         UnitWeight = 1,
     },
     Intel = {

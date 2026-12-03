@@ -40,7 +40,7 @@ UnitBlueprint {
         SurfaceThreatLevel = 0,
         ThreatLevel = 0,
     },
-    Description = 'Shield Fence',
+    Description = '<LOC uebtb0202_desc>Shield Fence',
     Display = {
 	AnimationOpen = '/mods/Commander Survival Kit Units/units/UEF/Structures/Fences/UEBTB0202/UEBTB0202_Aopen.sca',
         DamageEffects = {

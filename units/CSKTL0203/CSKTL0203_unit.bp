@@ -68,7 +68,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 3,
     },
-    Description = 'Mobile Artillery',
+    Description = '<LOC csktl0203_desc>Mobile Artillery',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -142,7 +142,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Howitzer 4000',
+        UnitName = '<LOC csktl0203_name>Howitzer 4000',
         UnitWeight = 1,
     },
     Intel = {

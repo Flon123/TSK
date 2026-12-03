@@ -107,7 +107,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Patrol Gunship',
+    Description = '<LOC cskta0313b_desc>Patrol Gunship',
     Display = {
         LayerChangeEffects = {
             AirLand = {
@@ -178,7 +178,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'BV-AC140 Osprey',
+        UnitName = '<LOC cskta0313b_name>BV-AC140 Osprey',
         UnitWeight = 1,
     },
     Intel = {

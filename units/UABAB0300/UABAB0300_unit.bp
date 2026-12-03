@@ -54,7 +54,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Beam Defense',
+    Description = '<LOC uabab0300_desc>Beam Defense',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -119,7 +119,7 @@ UnitBlueprint {
         Icon = 'land',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Osiris',
+        UnitName = '<LOC uabab0300_name>Osiris',
         UnitWeight = 1,
     },
     Intel = {

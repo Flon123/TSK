@@ -163,7 +163,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Valkyrie',
+        UnitName = '<LOC urfsas10_name>Valkyrie',
         UnitWeight = 1,
     },
     Intel = {

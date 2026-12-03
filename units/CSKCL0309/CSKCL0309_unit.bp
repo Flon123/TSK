@@ -62,7 +62,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 3,
     },
-    Description = 'Assault Tank Bot',
+    Description = '<LOC cskcl0309_desc>Assault Tank Bot',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -137,7 +137,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Terminator Mark III Version A',
+        UnitName = '<LOC cskcl0309_name>Terminator Mark III Version A',
         UnitWeight = 1,
     },
     Intel = {

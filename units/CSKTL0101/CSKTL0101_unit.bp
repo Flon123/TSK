@@ -62,7 +62,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0.33,
     },
-    Description = 'Light Jetpack Ambush Bot',
+    Description = '<LOC csktl0101_desc>Light Jetpack Ambush Bot',
     Display = {
 		AirDummyUnit = 'CSKUJP0100',
 		Abilities = {
@@ -153,7 +153,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'land',
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Mech Marine JP-X1',
+        UnitName = '<LOC csktl0101_name>Mech Marine JP-X1',
         UnitWeight = 1,
     },
     Intel = {

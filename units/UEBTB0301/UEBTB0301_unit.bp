@@ -60,7 +60,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Advanced Tactical Missile Launcher',
+    Description = '<LOC uebtb0301_desc>Advanced Tactical Missile Launcher',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -125,7 +125,7 @@ UnitBlueprint {
         Icon = 'land',
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Mauna Loa',
+        UnitName = '<LOC uebtb0301_name>Mauna Loa',
         UnitWeight = 1,
     },
     Intel = {

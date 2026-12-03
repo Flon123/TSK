@@ -69,7 +69,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 3,
     },
-    Description = 'Mobile Tactical Missile Defense',
+    Description = '<LOC csktl0204_desc>Mobile Tactical Missile Defense',
     Display = {
 	    Abilities = {
             '<LOC ability_tacmissiledef>Tactical Missile Defense',
@@ -146,7 +146,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'K280 Vigilante',
+        UnitName = '<LOC csktl0204_name>K280 Vigilante',
         UnitWeight = 1,
     },
     Intel = {

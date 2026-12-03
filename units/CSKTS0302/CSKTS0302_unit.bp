@@ -84,7 +84,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = 'Aircraft Carrier',
+    Description = '<LOC cskts0302_desc>Aircraft Carrier',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -197,7 +197,7 @@ UnitBlueprint {
             },
         },
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Samantha Clarke Class',
+        UnitName = '<LOC cskts0302_name>Samantha Clarke Class',
         UnitWeight = 1,
     },
     Intel = {

@@ -73,7 +73,7 @@ UnitBlueprint {
         SubThreatLevel = 21,
         SurfaceThreatLevel = 45,
     },
-    Description = 'Dreadnought',
+    Description = '<LOC cskts0110_desc>Dreadnought',
     Display = {
         AnimationDeath = {
             {
@@ -177,7 +177,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Mikasa Class',
+        UnitName = '<LOC cskts0110_name>Mikasa Class',
         UnitWeight = 1,
     },
     Intel = {

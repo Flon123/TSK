@@ -70,7 +70,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Heavy Siege Tank',
+    Description = '<LOC csktl0315_desc>Heavy Siege Tank',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -147,7 +147,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Leopard 200',
+        UnitName = '<LOC csktl0315_name>Leopard 200',
         UnitWeight = 1,
     },
     Intel = {

@@ -98,7 +98,7 @@ UnitBlueprint {
         SubThreatLevel = 40,
         SurfaceThreatLevel = 250,
     },
-    Description = 'Heavy Support Walker',
+    Description = '<LOC cskal0303_desc>Heavy Support Walker',
     Display = {
 	    AnimationActivate = '/mods/Commander Survival Kit Units/units/Aeon/Land/CSKAL0303/CSKAL0303_adrop.sca',
         Abilities = {
@@ -640,7 +640,7 @@ UnitBlueprint {
             RULEUTC_ShieldToggle = true,
         },
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Calypso',
+        UnitName = '<LOC cskal0303_name>Calypso',
         UnitWeight = 1,
     },
     Intel = {

@@ -203,7 +203,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Oberon',
+        UnitName = '<LOC uafsas09_name>Oberon',
         UnitWeight = 1,
     },
     Intel = {

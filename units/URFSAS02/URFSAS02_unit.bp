@@ -192,7 +192,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Firehacker',
+        UnitName = '<LOC urfsas02_name>Firehacker',
         UnitWeight = 1,
     },
     Intel = {

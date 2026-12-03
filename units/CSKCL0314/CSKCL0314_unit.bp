@@ -63,7 +63,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 3,
     },
-    Description = 'Heavy Quad Autocannon Tank',
+    Description = '<LOC cskcl0314_desc>Heavy Quad Autocannon Tank',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -146,7 +146,7 @@ UnitBlueprint {
             RULEUTC_WeaponToggle = true,
         },
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Ceretinator Mark I Version A',
+        UnitName = '<LOC cskcl0314_name>Ceretinator Mark I Version A',
         UnitWeight = 1,
     },
     Intel = {

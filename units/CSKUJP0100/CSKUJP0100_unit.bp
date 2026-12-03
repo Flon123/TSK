@@ -92,7 +92,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = 'JetPack AirDummy',
+    Description = '<LOC cskujp0100_desc>JetPack AirDummy',
     Display = {
         LayerChangeEffects = {
             AirLand = {

@@ -71,7 +71,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Drill Tank',
+    Description = '<LOC csktl0320_desc>Drill Tank',
     Display = {
 		AnimationActivate = '/mods/Commander Survival Kit Units/units/UEF/Land Units/CSKTL0320/CSKTL0320_aopen.sca',
         Mesh = {
@@ -144,7 +144,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Mole Mark-1',
+        UnitName = '<LOC csktl0320_name>Mole Mark-1',
         UnitWeight = 1,
     },
     Intel = {

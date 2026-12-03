@@ -67,7 +67,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 225,
     },
-    Description = 'Advanced Battleship',
+    Description = '<LOC cskas0300_desc>Advanced Battleship',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -155,7 +155,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Illumination Class',
+        UnitName = '<LOC cskas0300_name>Illumination Class',
         UnitWeight = 1,
     },
     Intel = {

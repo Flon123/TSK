@@ -72,7 +72,7 @@ UnitBlueprint {
         SubThreatLevel = 21,
         SurfaceThreatLevel = 45,
     },
-    Description = 'Dreadnought',
+    Description = '<LOC cskts0202_desc>Dreadnought',
     Display = {
         AnimationDeath = {
             {
@@ -176,7 +176,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Nassau Class',
+        UnitName = '<LOC cskts0202_name>Nassau Class',
         UnitWeight = 1,
     },
     Intel = {

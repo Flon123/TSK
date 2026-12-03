@@ -114,7 +114,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 300,
     },
-    Description = 'Experimental Gunship',
+    Description = '<LOC cskta0401_desc>Experimental Gunship',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -251,7 +251,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Gryphon',
+        UnitName = '<LOC cskta0401_name>Gryphon',
         UnitWeight = 1,
     },
     Intel = {

@@ -102,7 +102,7 @@ UnitBlueprint {
         SubThreatLevel = 60,
         SurfaceThreatLevel = 500,
     },
-    Description = 'Experimental Habitat Walker',
+    Description = '<LOC cskal0400_desc>Experimental Habitat Walker',
     Display = {
 	    AnimationActivate = '/mods/Commander Survival Kit Units/units/Aeon/Land/CSKAL0400/CSKAL0400_adrop.sca',
 	    BuildAttachBone = 'Attachpoint',
@@ -865,7 +865,7 @@ UnitBlueprint {
         ToggleCaps = {
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = 'Behemoth',
+        UnitName = '<LOC cskal0400_name>Behemoth',
         UnitWeight = 1,
     },
     Intel = {

@@ -41,7 +41,7 @@ UnitBlueprint {
     },
     General = {
 		CapCost = 0,
-		UnitName = 'Ace',
+		UnitName = '<LOC uers0304_name>Ace',
         FactionName = 'UEF',
         Icon = 'sea',
         SelectionPriority = 5,

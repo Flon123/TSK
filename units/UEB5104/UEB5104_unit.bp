@@ -67,7 +67,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = 'Basic Land Reinforcement',
+    Description = '<LOC ueb5104_desc>Basic Land Reinforcement',
     Display = {
         AnimationOpen = '/mods/Commander Survival kit Units/units/UEF/CARGO/UEB5104/UEB5104_aopen.sca',
         BuildAttachBone = 'AttachPoint',

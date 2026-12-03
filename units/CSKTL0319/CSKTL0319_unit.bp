@@ -66,7 +66,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Mobile AA Flak Artillery',
+    Description = '<LOC csktl0319_desc>Mobile AA Flak Artillery',
     Display = {
 	    Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -143,7 +143,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'M15-A Sky Preventer',
+        UnitName = '<LOC csktl0319_name>M15-A Sky Preventer',
         UnitWeight = 1,
     },
     Intel = {

@@ -120,7 +120,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 500,
     },
-    Description = 'Experimental Bomber',
+    Description = '<LOC cskta0400_desc>Experimental Bomber',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -234,7 +234,7 @@ UnitBlueprint {
             RULEUTC_WeaponToggle = true,
         },
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'BX-2000 Phoenix',
+        UnitName = '<LOC cskta0400_name>BX-2000 Phoenix',
         UnitWeight = 1,
     },
     Intel = {

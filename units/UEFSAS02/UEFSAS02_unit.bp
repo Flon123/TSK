@@ -118,7 +118,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 4,
     },
-    Description = 'Bomber',
+    Description = '<LOC uefsas02_desc>Bomber',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',

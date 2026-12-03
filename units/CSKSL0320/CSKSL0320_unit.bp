@@ -82,7 +82,7 @@ UnitBlueprint {
             ShieldVerticalOffset = 3,
         },
     },
-    Description = 'Super Heavy Assault Tripod',
+    Description = '<LOC csksl0320_desc>Super Heavy Assault Tripod',
     Display = {
 	    Abilities = {
 		    '<LOC ability_amphibious>Amphibious',
@@ -187,7 +187,7 @@ UnitBlueprint {
         FactionName = 'Seraphim',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Isanthu Mayatha',
+        UnitName = '<LOC csksl0320_name>Isanthu Mayatha',
         UnitWeight = 1,
 		OrderOverrides = {
             RULEUTC_ShieldToggle = {

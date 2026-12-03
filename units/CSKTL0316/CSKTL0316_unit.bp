@@ -74,7 +74,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Mobile Heavy Maser Cannon',
+    Description = '<LOC csktl0316_desc>Mobile Heavy Maser Cannon',
     Display = {
 		Abilities = {
 			'Has Freezer Grenade Launchers',
@@ -143,7 +143,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'land',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'MC-500 Pulsar',
+        UnitName = '<LOC csktl0316_name>MC-500 Pulsar',
         UnitWeight = 1,
     },
     Intel = {

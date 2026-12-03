@@ -62,7 +62,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 3,
     },
-    Description = 'Ammunition Truck',
+    Description = '<LOC cskacl0100_desc>Ammunition Truck',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,

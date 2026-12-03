@@ -109,7 +109,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Patrol Gunship',
+    Description = '<LOC cskaa0302_desc>Patrol Gunship',
     Display = {
         LayerChangeEffects = {
             AirLand = {
@@ -177,7 +177,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Sagittarius',
+        UnitName = '<LOC cskaa0302_name>Sagittarius',
         UnitWeight = 1,
     },
     Intel = {

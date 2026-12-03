@@ -39,7 +39,7 @@ UnitBlueprint {
         MaxHealth = 1650,
         RegenRate = 0,
     },
-    Description = 'Ammunition Depot',
+    Description = '<LOC ueb9001_desc>Ammunition Depot',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,

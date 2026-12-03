@@ -42,7 +42,7 @@ UnitBlueprint {
         MaxHealth = 2000,
         RegenRate = 0,
     },
-    Description = 'Seraphim Research Center',
+    Description = '<LOC xsb8510_desc>Seraphim Research Center',
     Display = {
 		Abilities = {
             'Generates 1 Research Point.',

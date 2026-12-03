@@ -106,7 +106,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = 'Acid rain storm',
+    Description = '<LOC uwx0300_desc>Acid rain storm',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -153,7 +153,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Acid rain storm',
+        UnitName = '<LOC uwx0300_name>Acid rain storm',
         UnitWeight = 0.8,
     },
     Intel = {

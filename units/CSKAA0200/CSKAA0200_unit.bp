@@ -111,7 +111,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 4,
     },
-    Description = 'Bomber',
+    Description = '<LOC cskaa0200_desc>Bomber',
     Display = {
         LayerChangeEffects = {
             AirLand = {
@@ -199,7 +199,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Fugion',
+        UnitName = '<LOC cskaa0200_name>Fugion',
         UnitWeight = 1,
     },
     Intel = {

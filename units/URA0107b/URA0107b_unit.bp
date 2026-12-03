@@ -112,7 +112,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = 'Light Air Transport',
+    Description = '<LOC ura0107b_desc>Light Air Transport',
     Display = {
         Abilities = {
             '<LOC ability_transport>Transport',
@@ -216,7 +216,7 @@ UnitBlueprint {
         Icon = 'air',
         SelectionPriority = 2,
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Skyhook',
+        UnitName = '<LOC ura0107b_name>Skyhook',
         UnitWeight = 1,
     },
     Intel = {

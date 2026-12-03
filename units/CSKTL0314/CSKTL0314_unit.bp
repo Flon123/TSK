@@ -68,7 +68,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Ammo Tank',
+    Description = '<LOC csktl0314_desc>Ammo Tank',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -151,7 +151,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'M88-AM Supplyier',
+        UnitName = '<LOC csktl0314_name>M88-AM Supplyier',
         UnitWeight = 1,
     },
     Intel = {

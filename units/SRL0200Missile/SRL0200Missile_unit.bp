@@ -21,7 +21,7 @@ UnitBlueprint {
         MaxHealth = 570,
         RegenRate = 0,
     },
-    Description = 'Tactical Ballistic Missile',
+    Description = '<LOC srl0200missile_desc>Tactical Ballistic Missile',
     Display = {
 	HideLifebars=true,
         Mesh = {
@@ -64,7 +64,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Proton Missile',
+        UnitName = '<LOC srl0200missile_name>Proton Missile',
         UnitWeight = 1,
     },
     Intel = {

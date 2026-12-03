@@ -65,7 +65,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Super Heavy Missile Walker',
+    Description = '<LOC csksl0321_desc>Super Heavy Missile Walker',
     Display = {
 	    Abilities = {
 			'Can switch to Mini Tactical Nuke Mode',
@@ -171,7 +171,7 @@ UnitBlueprint {
         FactionName = 'Seraphim',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Isthu Yhona',
+        UnitName = '<LOC csksl0321_name>Isthu Yhona',
         UnitWeight = 1,
     },
     Intel = {

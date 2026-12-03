@@ -76,7 +76,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 45,
     },
-    Description = 'Ekranoplan',
+    Description = '<LOC cskts0200_desc>Ekranoplan',
     Display = {
         Abilities = {
             '<LOC ability_radar>Radar',
@@ -243,7 +243,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'sea',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'Sea Dragon MKI',
+        UnitName = '<LOC cskts0200_name>Sea Dragon MKI',
         UnitWeight = 1,
     },
     Intel = {

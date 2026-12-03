@@ -109,7 +109,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 12,
     },
-    Description = 'Type 2 Attack Drone',
+    Description = '<LOC csksa0301_desc>Type 2 Attack Drone',
     Display = {
         LayerChangeEffects = {
             AirLand = {
@@ -187,7 +187,7 @@ UnitBlueprint {
         FactionName = 'Seraphim',
         Icon = 'air',
         TechLevel = 'RULEUTL_Sectet',
-        UnitName = 'Mithoo',
+        UnitName = '<LOC csksa0301_name>Mithoo',
         UnitWeight = 1,
     },
     Intel = {

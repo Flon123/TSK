@@ -63,7 +63,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 9,
     },
-    Description = 'Combat Scout',
+    Description = '<LOC cskcl0302_desc>Combat Scout',
     Display = {
 	    Abilities = {
             '<LOC ability_cloak>Cloaking',
@@ -156,7 +156,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'land',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'The Gear',
+        UnitName = '<LOC cskcl0302_name>The Gear',
         UnitWeight = 1,
     },
     Intel = {

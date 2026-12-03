@@ -77,7 +77,7 @@ UnitBlueprint {
             ShieldVerticalOffset = -1,
         },
     },
-    Description = 'Heavy Assault Walker',
+    Description = '<LOC csksl0300_desc>Heavy Assault Walker',
     Display = {
 	    Abilities = {
 		    #'<LOC ability_aa>Anti-Air',
@@ -199,7 +199,7 @@ UnitBlueprint {
 			RULEUTC_WeaponToggle = true,
             RULEUTC_ShieldToggle = true,
         },
-        UnitName = 'Isthu Asama',
+        UnitName = '<LOC csksl0300_name>Isthu Asama',
         UnitWeight = 1,
     },
     Intel = {

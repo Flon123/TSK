@@ -67,7 +67,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Mobile Missile Battery',
+    Description = '<LOC csktl0312_desc>Mobile Missile Battery',
     Display = {
 	    Abilities = {
             '<LOC ability_manuallaunch>Manual Launch',
@@ -156,7 +156,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'M720 HIMARS',
+        UnitName = '<LOC csktl0312_name>M720 HIMARS',
         UnitWeight = 1,
     },
     Intel = {

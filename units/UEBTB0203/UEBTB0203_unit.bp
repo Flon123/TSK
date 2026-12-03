@@ -57,7 +57,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = 'Multi Defense Turret',
+    Description = '<LOC uebtb0203_desc>Multi Defense Turret',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -132,7 +132,7 @@ UnitBlueprint {
         },
         SelectionPriority = 5,
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'TB-X1: Turboplasma',
+        UnitName = '<LOC uebtb0203_name>TB-X1: Turboplasma',
         UnitWeight = 1,
     },
     Intel = {

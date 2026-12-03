@@ -66,7 +66,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Heavy Tankhunter',
+    Description = '<LOC csktl0311_desc>Heavy Tankhunter',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -140,7 +140,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'M90 Assasin',
+        UnitName = '<LOC csktl0311_name>M90 Assasin',
         UnitWeight = 1,
     },
     Intel = {

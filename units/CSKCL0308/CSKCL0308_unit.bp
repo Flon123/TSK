@@ -65,7 +65,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 3,
     },
-    Description = 'Anti Naval Tank Bot',
+    Description = '<LOC cskcl0308_desc>Anti Naval Tank Bot',
     Display = {
 	    Abilities = {
             '<LOC ability_sonar>Sonar',
@@ -145,7 +145,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Exterminator Mark I-B Version N',
+        UnitName = '<LOC cskcl0308_name>Exterminator Mark I-B Version N',
         UnitWeight = 1,
     },
     Intel = {

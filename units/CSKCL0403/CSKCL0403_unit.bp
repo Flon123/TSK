@@ -80,7 +80,7 @@ UnitBlueprint {
         SubThreatLevel = 60,
         SurfaceThreatLevel = 500,
     },
-    Description = 'Experimental Attack Cyborg',
+    Description = '<LOC cskcl0403_desc>Experimental Attack Cyborg',
     Display = {
 		AnimationsMove = {
             Walk = '/mods/Commander Survival Kit Units/units/Cybran/Land/CSKCL0403/CSKCL0403_awalk.sca',
@@ -185,7 +185,7 @@ UnitBlueprint {
         FactionName = 'Cybran',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Cyrox 3000',
+        UnitName = '<LOC cskcl0403_name>Cyrox 3000',
         UnitWeight = 1,
     },
     Intel = {

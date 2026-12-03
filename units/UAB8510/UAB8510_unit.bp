@@ -42,7 +42,7 @@ UnitBlueprint {
         MaxHealth = 2000,
         RegenRate = 0,
     },
-    Description = 'Aeon Research Center',
+    Description = '<LOC uab8510_desc>Aeon Research Center',
     Display = {
 		Abilities = {
             'Generates 1 Research Point.',

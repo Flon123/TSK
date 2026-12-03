@@ -70,7 +70,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 9,
     },
-    Description = 'Multifunctional Assault Bot',
+    Description = '<LOC csktl0301_desc>Multifunctional Assault Bot',
     Display = {
 		AirDummyUnit = 'CSKUJP0100',
         Abilities = {
@@ -840,7 +840,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Nix',
+        UnitName = '<LOC csktl0301_name>Nix',
         UnitWeight = 1,
     },
     Intel = {

@@ -177,7 +177,7 @@ UnitBlueprint {
         FactionName = 'Aeon',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Sagittarius',
+        UnitName = '<LOC uafsas10_name>Sagittarius',
         UnitWeight = 1,
     },
     Intel = {

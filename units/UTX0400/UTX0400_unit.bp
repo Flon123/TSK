@@ -28,7 +28,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 1,
     },
-    Description = 'Pyroclastic Flow',
+    Description = '<LOC utx0400_desc>Pyroclastic Flow',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -73,7 +73,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'amph',
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Pyroclastic Flow',
+        UnitName = '<LOC utx0400_name>Pyroclastic Flow',
         UnitWeight = 1,
     },
     Intel = {

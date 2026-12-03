@@ -103,7 +103,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 6,
     },
-    Description = 'Flying Saucer',
+    Description = '<LOC csksa0200_desc>Flying Saucer',
     Display = {
         LayerChangeEffects = {
             AirLand = {
@@ -172,7 +172,7 @@ UnitBlueprint {
         FactionName = 'Seraphim',
         Icon = 'air',
         TechLevel = 'RULEUTL_Advanced',
-        UnitName = 'ASham Ithum',
+        UnitName = '<LOC csksa0200_name>ASham Ithum',
         UnitWeight = 1,
     },
     Intel = {

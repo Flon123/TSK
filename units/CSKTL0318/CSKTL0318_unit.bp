@@ -66,7 +66,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 24,
     },
-    Description = 'Heavy Flamethrower Tank',
+    Description = '<LOC csktl0318_desc>Heavy Flamethrower Tank',
     Display = {
         Mesh = {
             IconFadeInZoom = 130,
@@ -140,7 +140,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'land',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'M25F Scorcher',
+        UnitName = '<LOC csktl0318_name>M25F Scorcher',
         UnitWeight = 1,
     },
     Intel = {

@@ -85,7 +85,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = 'Amphibious Assault Ship',
+    Description = '<LOC cskts0303_desc>Amphibious Assault Ship',
     Display = {
         Abilities = {
             '<LOC ability_aa>Anti-Air',
@@ -208,7 +208,7 @@ UnitBlueprint {
             RULEUTC_WeaponToggle = true,
         },
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'Riley Class',
+        UnitName = '<LOC cskts0303_name>Riley Class',
         UnitWeight = 1,
     },
     Intel = {

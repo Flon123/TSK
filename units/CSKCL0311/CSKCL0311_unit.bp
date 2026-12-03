@@ -64,7 +64,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 3,
     },
-    Description = 'Ambush Tank Bot',
+    Description = '<LOC cskcl0311_desc>Ambush Tank Bot',
     Display = {
 	    Abilities = {
             '<LOC ability_cloak>Cloaking',
@@ -146,7 +146,7 @@ UnitBlueprint {
             RULEUTC_CloakToggle = true,
         },
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'R-1 Terrorizer',
+        UnitName = '<LOC cskcl0311_name>R-1 Terrorizer',
         UnitWeight = 1,
     },
     Intel = {

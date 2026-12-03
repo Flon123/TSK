@@ -115,7 +115,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 0,
     },
-    Description = 'Armored Combat Drone',
+    Description = '<LOC xea0011_desc>Armored Combat Drone',
     Display = {
         Abilities = {
             '<LOC ability_engineeringsuite>Engineering Suite',
@@ -180,7 +180,7 @@ UnitBlueprint {
         },
         SelectionPriority = 6,
         TechLevel = 'RULEUTL_Basic',
-        UnitName = 'Guard Eagle Mark I',
+        UnitName = '<LOC xea0011_name>Guard Eagle Mark I',
         UnitWeight = 1,
     },
     Intel = {

@@ -116,7 +116,7 @@ UnitBlueprint {
         SubThreatLevel = 0,
         SurfaceThreatLevel = 18,
     },
-    Description = 'Cargo Gunship Squadron',
+    Description = '<LOC ues0401_cargogunship_squadron_desc>Cargo Gunship Squadron',
     Display = {
         ForcedBuildSpin = 0,
         Mesh = {
@@ -164,7 +164,7 @@ UnitBlueprint {
         FactionName = 'UEF',
         Icon = 'air',
         TechLevel = 'RULEUTL_Secret',
-        UnitName = 'A Squadron of Vertol CH-150',
+        UnitName = '<LOC ues0401_cargogunship_squadron_name>A Squadron of Vertol CH-150',
         UnitWeight = 1,
     },
     Intel = {
