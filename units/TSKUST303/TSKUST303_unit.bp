@@ -29,6 +29,7 @@
         'STRUCTURE',
         'DEFENSE',
         'TECH3',
+        'EXPERIMENTAL',
         'SHIELD',
         'DRAGBUILD',
         'SIZE12',

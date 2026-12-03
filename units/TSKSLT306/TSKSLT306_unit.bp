@@ -45,6 +45,7 @@
         'LAND',
        'NEEDMOBILEBUILD',
         'TECH3',
+        'TECH4',
         'CONSTRUCTION',
         'ENGINEER',
         'REPAIR',

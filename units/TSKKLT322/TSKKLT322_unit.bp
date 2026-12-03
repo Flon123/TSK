@@ -26,6 +26,7 @@
         'MOBILE',
         'LAND',
         'TECH3',
+        'TECH4',
         'INDIRECTFIRE',
         'SILO',
         'VISIBLETORECON',

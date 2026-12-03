@@ -35,6 +35,7 @@
         'STRUCTURE',
         'ECONOMIC',
         'TECH3',
+        'EXPERIMENTAL',
         'MASSPRODUCTION',
         'MASSEXTRACTION',
         'SIZE4',
@@ -42,13 +43,17 @@
         'RECLAIMABLE',
         'SORTECONOMY',
         'RESEARCHLOCKED',
-    },
-    Defense = {
+    },
+
+    Defense = {
+
         ArmorType = 'Structure',
         EconomyThreatLevel = 1253,
         Health = 21000,
         MaxHealth = 21000,
-        RegenRate = 10,
+        RegenRate = 10,
+
+
     },
     Description = '<LOC tsksst309_desc>Armored Mass Extractor',
     Display = {
@@ -125,21 +130,26 @@
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.35,
     LifeBarSize = 1.2,
-    Physics = {
+    Physics = {
+
         BuildOnLayerCaps = {
             LAYER_Land = true,
             LAYER_Seabed = true,
         },
-        BuildRestriction = 'RULEUBR_OnMassDeposit',
-        FlattenSkirt = true,
+        BuildRestriction = 'RULEUBR_OnMassDeposit',
+
+        FlattenSkirt = true,
+
         MeshExtentsX = 2,
         MeshExtentsY = 2,
-        MeshExtentsZ = 2,
+        MeshExtentsZ = 2,
+
         MotionType = 'RULEUMT_None',
         SkirtOffsetX = -0.5,
         SkirtOffsetZ = -0.5,
         SkirtSizeX = 2,
-        SkirtSizeZ = 2,
+        SkirtSizeZ = 2,
+
     },
     SelectionSizeX = 0.65,
     SelectionSizeZ = 0.65,
@@ -147,7 +157,7 @@
     SizeX = 0.75,
     SizeY = 1,
     SizeZ = 0.75,
-    StrategicIconName = 'icon_structure3_mass',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 245,
     Wreckage = {
         Blueprint = '/props/DefaultWreckage/DefaultWreckage_prop.bp',

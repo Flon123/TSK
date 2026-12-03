@@ -39,6 +39,7 @@
         'STRUCTURE',
         'STRATEGIC',
         'TECH3',
+        'EXPERIMENTAL',
         'INDIRECTFIRE',
         'TACTICALMISSILEPLATFORM',
         'DRAGBUILD',
@@ -177,7 +178,7 @@
     SizeX = 4,
     SizeY = 3,
     SizeZ = 4,
-    StrategicIconName = 'icon_structure3_missile',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 175,
     Veteran = {
         Level1 = 30,

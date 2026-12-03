@@ -51,6 +51,7 @@
         'MOBILE',
         'NAVAL',
         'TECH3',
+        'TECH4',
         'ANTIAIR',
         'DIRECTFIRE',
         'INTELLIGENCE',

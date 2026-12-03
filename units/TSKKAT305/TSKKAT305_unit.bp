@@ -119,6 +119,7 @@ UnitBlueprint {
         'TACTICALMISSILEPLATFORM',          
         'VISIBLETORECON',
 		'TECH3',
+        'EXPERIMENTAL',
         'RESEARCHLOCKED',
             'CYBRAN',
     },

@@ -82,6 +82,7 @@
         'MOBILE',
         'NAVAL',
         'TECH3',
+        'TECH4',
         'VISIBLETORECON',
         'RECLAIMABLE',
         'FAVORSWATER',

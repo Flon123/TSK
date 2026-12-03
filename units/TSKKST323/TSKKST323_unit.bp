@@ -29,6 +29,7 @@ UnitBlueprint {
         'STRUCTURE',
         'ECONOMIC',
         'TECH3',
+        'EXPERIMENTAL',
         'MASSPRODUCTION',
         'MASSFABRICATION',
         'DRAGBUILD',
@@ -40,11 +41,15 @@ UnitBlueprint {
             'CYBRAN',
     },
     CollisionOffsetY = -0.25,
-    Defense = {
+    Defense = {
+
         ArmorType = 'Structure',
         EconomyThreatLevel = 625,
         Health = 9000,
-        MaxHealth = 9000,
+        MaxHealth = 9000,
+
+
+
     },
     Description = '<LOC TSKKST323_desc>Cloakable Mass Fabricator',
     Display = {
@@ -128,13 +133,18 @@ UnitBlueprint {
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.95,
     LifeBarSize = 2.75,
-    Physics = {
-        FlattenSkirt = true,
+    Physics = {
+
+
+        FlattenSkirt = true,
+
+
         MotionType = 'RULEUMT_None',
         SkirtOffsetX = -1.5,
         SkirtOffsetZ = -1.5,
         SkirtSizeX = 6,
-        SkirtSizeZ = 6,
+        SkirtSizeZ = 6,
+
     },
     SelectionSizeX = 1.55,
     SelectionSizeZ = 1.55,
@@ -142,7 +152,7 @@ UnitBlueprint {
     SizeX = 1.6,
     SizeY = 2.3,
     SizeZ = 1.6,
-    StrategicIconName = 'icon_structure3_mass',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 240,
     Weapon = {
         {

@@ -64,6 +64,7 @@ UnitBlueprint {
         'AMPHIBIOUS',
         'SUBMERSIBLE',
         'TECH3',
+        'TECH4',
         'DIRECTFIRE',
         'VISIBLETORECON',
         'RECLAIMABLE',
@@ -71,10 +72,14 @@ UnitBlueprint {
         'RESEARCHLOCKED',
             'AEON',
     },
-    Defense = {
-        ArmorType = 'Normal',
+    Defense = {
+
+        ArmorType = 'Normal',
+
         Health = 9000,
-        MaxHealth = 9000,
+        MaxHealth = 9000,
+
+
         SurfaceThreatLevel = 33,
     },
     Description = '<LOC TSKALT319_desc>Armored Assault Tank',
@@ -198,7 +203,9 @@ UnitBlueprint {
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.5,
     LifeBarSize = 0.95,
-    Physics = {
+    Physics = {
+
+
         MaxAcceleration = 2,
         MaxBrake = 2,
         MaxSpeed = 2,
@@ -206,10 +213,12 @@ UnitBlueprint {
         MaxSteerForce = 5,
         MeshExtentsX = 1,
         MeshExtentsY = 0.5,
-        MeshExtentsZ = 1,
+        MeshExtentsZ = 1,
+
         MotionType = 'RULEUMT_Amphibious',
         RotateOnSpot = true,
-        RotateOnSpotThreshold = 0.1,
+        RotateOnSpotThreshold = 0.1,
+
         TurnRate = 60,
     },
     SelectionSizeX = 0.7,

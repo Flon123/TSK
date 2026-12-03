@@ -42,6 +42,7 @@
         'STRUCTURE',
         'STRATEGIC',
         'TECH3',
+        'EXPERIMENTAL',
         'SHOWATTACKRETICLE',
         'INDIRECTFIRE',
         'ARTILLERY',
@@ -182,7 +183,7 @@
     SizeX = 1,
     SizeY = 1.4,
     SizeZ = 1,
-    StrategicIconName = 'icon_structure3_artillery',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 180,
     Veteran = {
         Level1 = 15,

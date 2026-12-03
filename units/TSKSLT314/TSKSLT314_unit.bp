@@ -40,6 +40,7 @@
         'MOBILE',
         'DEFENSE',
         'TECH3',
+        'EXPERIMENTAL',
         'ANTINAVY',
         'DRAGBUILD',
         'NEEDMOBILEBUILD',
@@ -243,7 +244,7 @@
     SizeX = 1.5,
     SizeY = 1.5,
     SizeZ = 1.5,
-    StrategicIconName = 'icon_structure3_antinavy',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 200,
     Veteran = {
         Level1 = 18,

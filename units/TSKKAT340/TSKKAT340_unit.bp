@@ -95,6 +95,7 @@ UnitBlueprint {
 		'STRATEGIC',
         'AIR',
         'TECH3',
+        'EXPERIMENTAL',
 		'NUKE',
 		'INVULNERABLE',
 		'UNTARGETABLE',
@@ -203,7 +204,7 @@ UnitBlueprint {
     SizeX = 1,
     SizeY = 0.5,
     SizeZ = 1,
-    StrategicIconName = 'icon_structure3_missile',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 65,
     Transport = {
         AirClass = true,

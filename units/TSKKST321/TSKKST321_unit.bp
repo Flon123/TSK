@@ -45,6 +45,7 @@ UnitBlueprint {
         'STRUCTURE',
         'ECONOMIC',
         'TECH3',
+        'EXPERIMENTAL',
         'ENERGYPRODUCTION',
         'DRAGBUILD',
         'SIZE16',
@@ -55,12 +56,16 @@ UnitBlueprint {
             'CYBRAN',
     },
     CollisionOffsetY = -0.25,
-    Defense = {
+    Defense = {
+
         ArmorType = 'Structure',
         EconomyThreatLevel = 498,
         Health = 14580,
         MaxHealth = 14580,
-        RegenRate = 40
+        RegenRate = 40
+
+
+
     },
     Description = '<LOC TSKKST321_desc>Cloakable Power Generator',
     Display = {
@@ -121,13 +126,18 @@ UnitBlueprint {
     LifeBarHeight = 0.075,
     LifeBarOffset = 2.25,
     LifeBarSize = 5,
-    Physics = {
-        FlattenSkirt = true,
+    Physics = {
+
+
+        FlattenSkirt = true,
+
+
         MotionType = 'RULEUMT_None',
         SkirtOffsetX = -1.5,
         SkirtOffsetZ = -1.5,
         SkirtSizeX = 8,
-        SkirtSizeZ = 8,
+        SkirtSizeZ = 8,
+
     },
     SelectionSizeX = 3.1,
     SelectionSizeZ = 3.1,
@@ -135,7 +145,7 @@ UnitBlueprint {
     SizeX = 4.5,
     SizeY = 3.5,
     SizeZ = 4.5,
-    StrategicIconName = 'icon_structure3_energy',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 240,
     Weapon = {
         {

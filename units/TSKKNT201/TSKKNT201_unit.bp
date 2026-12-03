@@ -49,6 +49,7 @@ UnitBlueprint {
         'MOBILE',
         'NAVAL',
         'TECH3',
+        'EXPERIMENTAL',
         'ANTIAIR',
         'DIRECTFIRE',
         'INTELLIGENCE',
@@ -294,7 +295,7 @@ UnitBlueprint {
     SizeX = 1,
     SizeY = 1.2,
     SizeZ = 6,
-    StrategicIconName = 'icon_ship3_antinavy',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 165,
     Veteran = {
         Level1 = 16,

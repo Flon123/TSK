@@ -31,6 +31,7 @@ UnitBlueprint {
         'NAVAL',
         'ECONOMIC',
         'TECH3',
+        'EXPERIMENTAL',
         'ENERGYPRODUCTION',
         'MASSPRODUCTION',
         'MASSEXTRACTION',
@@ -164,7 +165,7 @@ UnitBlueprint {
     SizeX = 2.5,
     SizeY = 2.3,
     SizeZ = 2.5,
-    StrategicIconName = 'icon_structure3_energy',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 250,
     Wreckage = {
         Blueprint = '/props/DefaultWreckage/DefaultWreckage_prop.bp',

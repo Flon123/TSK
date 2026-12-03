@@ -32,6 +32,7 @@
         'HYDROCARBON',
         'ECONOMIC',
         'TECH3',
+        'EXPERIMENTAL',
         'MASSSTORAGE',
         'ENERGYSTORAGE',
         'DRAGBUILD',
@@ -222,7 +223,7 @@
     SizeX = 3,
     SizeY = 3,
     SizeZ = 3,
-    StrategicIconName = 'icon_structure3_mass',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 250,
     Wreckage = {
         Blueprint = '/props/DefaultWreckage/DefaultWreckage_prop.bp',

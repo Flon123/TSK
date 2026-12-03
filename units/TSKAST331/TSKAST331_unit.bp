@@ -3,6 +3,7 @@ UnitBlueprint {
 		'PREINFORCEMENTLEVEL3',
         'STRUCTURE',
         'TECH3',
+        'TECH4',
         'SIZE4',
         'VISIBLETORECON',
         'RESEARCHLOCKED',

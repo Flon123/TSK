@@ -42,6 +42,7 @@ UnitBlueprint {
         'MOBILE',
         'LAND',
         'TECH3',
+        'EXPERIMENTAL',
         'DIRECTFIRE',
         'VISIBLETORECON',
         'RECLAIMABLE',
@@ -179,7 +180,7 @@ UnitBlueprint {
     SizeX = 1.6,
     SizeY = 1.2,
     SizeZ = 2.0,
-    StrategicIconName = 'icon_land3_directfire',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 115,
     Transport = {
         CanFireFromTransport = false,

@@ -92,9 +92,12 @@
         'MOBILE',
         'AIR',
         'TECH3',
+        'TECH4',
         'GROUNDATTACK',
         'VISIBLETORECON',
-        'RECLAIMABLE',
+        'RECLAIMABLE',
+
+
     },
     CollisionOffsetY = -0.075,
     Defense = {

@@ -35,6 +35,7 @@
         'STRUCTURE',
         'ECONOMIC',
         'TECH3',
+        'EXPERIMENTAL',
         'ENERGYPRODUCTION',
         'DRAGBUILD',
         'SIZE12',
@@ -179,7 +180,7 @@
     SizeX = 3,
     SizeY = 3,
     SizeZ = 3,
-    StrategicIconName = 'icon_structure3_energy',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 240,
     Weapon = {
         {

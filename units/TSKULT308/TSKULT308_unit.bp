@@ -55,10 +55,12 @@
         'MOBILE',
         'LAND',
         'TECH3',
+        'TECH4',
         'ANTIAIR',
         'RADAR',
         'VISIBLETORECON',
-        'RECLAIMABLE',
+        'RECLAIMABLE',
+
         'OVERLAYRADAR',
         'OVERLAYOMNI',
     },
@@ -66,7 +68,8 @@
         AirThreatLevel = 11,
         ArmorType = 'Normal',
         Health = 5250,
-        MaxHealth = 5250,
+        MaxHealth = 5250,
+
     },
     Description = '<LOC tskult308_desc>Mobile Anti-Air SAM Launcher',
     Display = {
@@ -152,7 +155,9 @@
     LifeBarOffset = 1,
     LifeBarSize = 1.2,
     Physics = {
-        BackUpDistance = 4,
+        BackUpDistance = 4,
+
+
         MaxAcceleration = 0.7,
         MaxBrake = 1,
         MaxSpeed = 3.7,
@@ -160,8 +165,10 @@
         MaxSteerForce = 2.5,
         MeshExtentsX = 1,
         MeshExtentsY = 1.5,
-        MeshExtentsZ = 1.25,
-        MotionType = 'RULEUMT_Land',
+        MeshExtentsZ = 1.25,
+
+        MotionType = 'RULEUMT_Land',
+
         TurnRate = 60,
     },
     SelectionCenterOffsetZ = -0.02,

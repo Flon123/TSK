@@ -57,6 +57,7 @@ UnitBlueprint {
         'MOBILE',
         'AIR',
         'TECH3',
+        'EXPERIMENTAL',
         'TRANSPORTATION',
         'VISIBLETORECON',
         'CANTRANSPORTCOMMANDER',
@@ -88,7 +89,8 @@ UnitBlueprint {
             ShieldSpillOverDamageMod = 0.5,
             ShieldVerticalOffset = -2,
             TransportShield = true,
-        },
+        },
+
     },
     Description = '<LOC tskaat306_desc>Heavy Air Transport',
     Display = {
@@ -181,7 +183,7 @@ UnitBlueprint {
     SizeX = 5,
     SizeY = 1,
     SizeZ = 5,
-    StrategicIconName = 'icon_gunship3_transport',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 65,
     Transport = {
         AirClass = true,

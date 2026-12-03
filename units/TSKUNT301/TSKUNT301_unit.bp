@@ -54,6 +54,7 @@
         'MOBILE',
         'NAVAL',
         'TECH3',
+        'TECH4',
         'INDIRECTFIRE',
         'SILO',
         'VISIBLETORECON',

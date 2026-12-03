@@ -32,6 +32,7 @@
         'STRUCTURE',
         'ECONOMIC',
         'TECH3',
+        'EXPERIMENTAL',
         'ENERGYPRODUCTION',
         'HYDROCARBON',
         'SIZE16',
@@ -162,7 +163,7 @@
     SizeX = 2.5,
     SizeY = 1.3,
     SizeZ = 2.5,
-    StrategicIconName = 'icon_structure3_energy',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 250,
     Weapon = {
         {

@@ -30,6 +30,7 @@ UnitBlueprint {
         'STRUCTURE',
         'INTELLIGENCE',
         'TECH3',
+        'EXPERIMENTAL',
         'HYDROCARBON',
         'COUNTERINTELLIGENCE',
         'DRAGBUILD',
@@ -178,7 +179,7 @@ UnitBlueprint {
     SizeX = 3,
     SizeY = 3,
     SizeZ = 3,
-    StrategicIconName = 'icon_structure3_counterintel',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 200,
     Wreckage = {
         Blueprint = '/props/DefaultWreckage/DefaultWreckage_prop.bp',

@@ -30,6 +30,7 @@
         'STRUCTURE',
         'DEFENSE',
         'TECH3',
+        'TECH4',
         'SHIELD',
         'ANTIARTILLERY',
         'DRAGBUILD',

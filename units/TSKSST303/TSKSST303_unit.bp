@@ -33,6 +33,7 @@
         'INTELLIGENCE',
         'RADAR',
         'TECH3',
+        'EXPERIMENTAL',
         'DRAGBUILD',
         'SIZE12',
         'VISIBLETORECON',
@@ -218,7 +219,7 @@
     SizeX = 3,
     SizeY = 3,
     SizeZ = 3,
-    StrategicIconName = 'icon_structure3_intel',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 225,
     Weapon = {
         {

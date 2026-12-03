@@ -46,6 +46,7 @@
         'MOBILE',
         'LAND',
         'TECH3',
+        'TECH4',
         'ANTINAVY',
         'HOVER',
         'DIRECTFIRE',

@@ -33,6 +33,7 @@ UnitBlueprint {
         'STRUCTURE',
         'DEFENSE',
         'TECH3',
+        'TECH4',
         'DIRECTFIRE',
         'DRAGBUILD',
         'SIZE4',

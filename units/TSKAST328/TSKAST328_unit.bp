@@ -44,6 +44,7 @@ UnitBlueprint {
         'STRUCTURE',
         'STRATEGIC',
         'TECH3',
+        'TECH4',
 		'INDIRECTFIRE',
         'SILO',
         'SIZE8',

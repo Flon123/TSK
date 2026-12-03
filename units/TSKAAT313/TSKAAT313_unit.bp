@@ -92,6 +92,7 @@ UnitBlueprint {
         'MOBILE',
         'AIR',
         'TECH3',
+        'EXPERIMENTAL',
         'GROUNDATTACK',
         'VISIBLETORECON',
         'RECLAIMABLE',
@@ -214,7 +215,7 @@ UnitBlueprint {
     SizeX = 1,
     SizeY = 0.5,
     SizeZ = 1,
-    StrategicIconName = 'icon_gunship3_directfire',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 65,
     Transport = {
         AirClass = true,

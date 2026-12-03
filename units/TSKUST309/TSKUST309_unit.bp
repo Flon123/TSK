@@ -37,11 +37,13 @@
         'STRUCTURE',
         'DEFENSE',
         'TECH3',
+        'EXPERIMENTAL',
         'ANTINAVY',
         'DRAGBUILD',
         'SIZE4',
         'VISIBLETORECON',
-        'RECLAIMABLE',
+        'RECLAIMABLE',
+
         'OVERLAYSONAR',
         'SORTDEFENSE',
     },
@@ -49,7 +51,8 @@
     Defense = {
         ArmorType = 'Structure',
         Health = 12100,
-        MaxHealth = 12100,
+        MaxHealth = 12100,
+
         SubThreatLevel = 8,
     },
     Description = '<LOC tskust309_desc>Heavy Torpedo Launcher',
@@ -133,20 +136,25 @@
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.6,
     LifeBarSize = 1.25,
-    Physics = {
+    Physics = {
+
         BuildOnLayerCaps = {
             LAYER_Land = true,
             LAYER_Seabed = true,
-        },
-        FlattenSkirt = true,
+        },
+
+        FlattenSkirt = true,
+
         MeshExtentsX = 1.65,
         MeshExtentsY = 1.15,
-        MeshExtentsZ = 1.65,
+        MeshExtentsZ = 1.65,
+
         MotionType = 'RULEUMT_None',
         SkirtOffsetX = -0.5,
         SkirtOffsetZ = -0.5,
         SkirtSizeX = 3,
-        SkirtSizeZ = 3,
+        SkirtSizeZ = 3,
+
     },
     SelectionSizeX = 1,
     SelectionSizeZ = 1,
@@ -154,7 +162,7 @@
     SizeX = 1.1,
     SizeY = 2.2,
     SizeZ = 1.1,
-    StrategicIconName = 'icon_structure3_antinavy',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 200,
     Veteran = {
         Level1 = 18,

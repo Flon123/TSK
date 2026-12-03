@@ -71,6 +71,7 @@
         'STRUCTURE',
         'ECONOMIC',
         'TECH3',
+        'TECH4',
         'CONSTRUCTION',
         'ENGINEER',
         'REPAIR',
@@ -89,11 +90,15 @@
         'SORTECONOMY',
         'RESEARCHLOCKED',
     },
-    Defense = {
+    Defense = {
+
         ArmorType = 'Structure',
         EconomyThreatLevel = 646,
         Health = 9000,
-        MaxHealth = 9000,
+        MaxHealth = 9000,
+
+
+
     },
     Description = '<LOC tskust307_desc>Engineering Mass Fabricator',
     Display = {
@@ -219,16 +224,21 @@
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.95,
     LifeBarSize = 2.5,
-    Physics = {
-        FlattenSkirt = true,
+    Physics = {
+
+
+        FlattenSkirt = true,
+
         MeshExtentsX = 3.2,
         MeshExtentsY = 2,
-        MeshExtentsZ = 3.2,
+        MeshExtentsZ = 3.2,
+
         MotionType = 'RULEUMT_None',
         SkirtOffsetX = -1.5,
         SkirtOffsetZ = -1.5,
         SkirtSizeX = 6,
-        SkirtSizeZ = 6,
+        SkirtSizeZ = 6,
+
     },
     SelectionSizeX = 1.55,
     SelectionSizeZ = 1.55,

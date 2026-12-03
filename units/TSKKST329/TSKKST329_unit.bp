@@ -36,6 +36,7 @@ UnitBlueprint {
         'DRAGBUILD',
         'SIZE4',
         'TECH3',
+        'EXPERIMENTAL',
         'VISIBLETORECON',
         'RECLAIMABLE',
         'SORTDEFENSE',
@@ -47,7 +48,8 @@ UnitBlueprint {
     Defense = {
         ArmorType = 'Structure',
         Health = 40000,
-        MaxHealth = 40000,
+        MaxHealth = 40000,
+
     },
     Description = '<LOC TSKKST329_desc>Armored Wall Segment',
     Display = {
@@ -158,15 +160,22 @@ UnitBlueprint {
             'South_Buttress',
             'East_Buttress',
             'West_Buttress',
-        },
+        },
+
+
         MaxGroundVariation = 2,
-        FlattenSkirt = false,
+        FlattenSkirt = false,
+
         MeshExtentsX = 3.2,
         MeshExtentsY = 2.2,
-        MeshExtentsZ = 3.2,
-        MotionType = 'RULEUMT_None',
+        MeshExtentsZ = 3.2,
+
+        MotionType = 'RULEUMT_None',
+
+
         SkirtSizeX = 0,
-        SkirtSizeZ = 0,
+        SkirtSizeZ = 0,
+
     },
     SelectionSizeX = 1.8,
     SelectionSizeZ = 1.8,
@@ -174,7 +183,7 @@ UnitBlueprint {
     SizeX = 3,
     SizeY = 3,
     SizeZ = 3,
-    StrategicIconName = 'icon_structure_generic',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 207,
     Wreckage = {
         Blueprint = '/props/DefaultWreckage/DefaultWreckage_prop.bp',

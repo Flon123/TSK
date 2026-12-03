@@ -71,6 +71,7 @@ UnitBlueprint {
         'MOBILE',
         'NAVAL',
         'TECH3',
+        'EXPERIMENTAL',
         'SUBMERSIBLE',
         'VISIBLETORECON',
         'RECLAIMABLE',
@@ -308,7 +309,7 @@ UnitBlueprint {
     SizeX = 6,
     SizeY = 2,
     SizeZ = 9.5,
-    StrategicIconName = 'icon_sub3_antinavy',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 165,
     Veteran = {
         Level1 = 4,

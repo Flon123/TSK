@@ -75,6 +75,7 @@
         'MOBILE',
         'LAND',
         'TECH3',
+        'TECH4',
         'DIRECTFIRE',
         'VISIBLETORECON',
         'RECLAIMABLE',

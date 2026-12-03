@@ -59,6 +59,7 @@
         'MOBILE',
         'NAVAL',
         'TECH3',
+        'EXPERIMENTAL',
         'ANTIAIR',
         'DIRECTFIRE',
         'ANTIMISSILE',
@@ -241,7 +242,7 @@
     SizeX = 2.3,
     SizeY = 1.5,
     SizeZ = 9,
-    StrategicIconName = 'icon_ship3_antiair',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 155,
     Transport = {
         Class1AttachSize = 1,

@@ -38,6 +38,7 @@ UnitBlueprint {
         'STRUCTURE',
         'ECONOMIC',
         'TECH3',
+        'EXPERIMENTAL',
         'ENERGYPRODUCTION',
         'HYDROCARBON',
         'SIZE16',
@@ -171,7 +172,7 @@ UnitBlueprint {
     SizeX = 1.75,
     SizeY = 2.5,
     SizeZ = 1.75,
-    StrategicIconName = 'icon_structure3_energy',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 250,
     Weapon = {
         {

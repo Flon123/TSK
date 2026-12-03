@@ -35,6 +35,7 @@ UnitBlueprint {
         'MOBILE',
         'LAND',
         'TECH3',
+        'TECH4',
         'VISIBLETORECON',
         'RECLAIMABLE',
 		'OVERLAYDIRECTFIRE',

@@ -93,6 +93,7 @@ UnitBlueprint {
 		'SILO',
         'AIR',
         'TECH3',
+        'EXPERIMENTAL',
         'GROUNDATTACK',
         'VISIBLETORECON',
         'RECLAIMABLE',
@@ -206,7 +207,7 @@ UnitBlueprint {
     SizeX = 1.2,
     SizeY = 0.5,
     SizeZ = 1.8,
-    StrategicIconName = 'icon_gunship3_directfire',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 55,
     Transport = {
         AirClass = true,

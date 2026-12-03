@@ -119,6 +119,7 @@ UnitBlueprint {
         'MOBILE',
         'AIR',
         'TECH3',
+        'TECH4',
         'GROUNDATTACK',
         'ANTIAIR',
         'VISIBLETORECON',

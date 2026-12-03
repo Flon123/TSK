@@ -53,6 +53,7 @@ UnitBlueprint {
         'MOBILE',
         'LAND',
         'TECH3',
+        'EXPERIMENTAL',
         'DIRECTFIRE',
         'AMPHIBIOUS',
         'ANTINAVY',

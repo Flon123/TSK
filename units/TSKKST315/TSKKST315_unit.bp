@@ -19,6 +19,7 @@
         'CYBRAN',
         'STRUCTURE',
         'TECH3',
+        'EXPERIMENTAL',
         'VISIBLETORECON',
         'RECLAIMABLE',
         'SORTDEFENSE',
@@ -122,7 +123,7 @@
     SizeX = 3,
     SizeY = 3,
     SizeZ = 3,
-    StrategicIconName = 'icon_structure_generic',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 207,
     Wreckage = {
         Blueprint = '/props/DefaultWreckage/DefaultWreckage_prop.bp',

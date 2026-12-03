@@ -119,6 +119,7 @@ UnitBlueprint { -- Aeon T4 Experemental hunter killer gunship
         'RECLAIM',
         'HOVER',
         'TECH3',
+        'TECH4',
         'ENGINEER',
         'FIELDENGINEER',
         'VISIBLETORECON',

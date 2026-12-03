@@ -45,6 +45,7 @@
         'DEFENSE',
         'DRAGBUILD',
         'TECH3',
+        'EXPERIMENTAL',
         'SHIELD',
         'SIZE12',
         'VISIBLETORECON',

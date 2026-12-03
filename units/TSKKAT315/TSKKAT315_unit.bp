@@ -103,6 +103,7 @@ UnitBlueprint {
         'AIR',
         'HIGHALTAIR',
         'TECH3',
+        'TECH4',
         'BOMBER',
         'VISIBLETORECON',
         'SHOWATTACKRETICLE',

@@ -71,6 +71,7 @@
         'STRUCTURE',
         'ECONOMIC',
         'TECH3',
+        'EXPERIMENTAL',
         'CONSTRUCTION',
         'ENGINEER',
         'REPAIR',
@@ -88,12 +89,15 @@
         'SORTECONOMY',
         'RESEARCHLOCKED',
     },
-    Defense = {
+    Defense = {
+
         ArmorType = 'Structure',
         EconomyThreatLevel = 863,
         Health = 12600,
         MaxHealth = 12600,
-        RegenRate = 5,
+        RegenRate = 5,
+
+
     },
     Description = '<LOC tskust306_desc>Engineering Mass Extractor',
     Display = {
@@ -187,21 +191,26 @@
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.35,
     LifeBarSize = 1.1,
-    Physics = {
+    Physics = {
+
         BuildOnLayerCaps = {
             LAYER_Land = true,
             LAYER_Seabed = true,
         },
-        BuildRestriction = 'RULEUBR_OnMassDeposit',
-        FlattenSkirt = true,
+        BuildRestriction = 'RULEUBR_OnMassDeposit',
+
+        FlattenSkirt = true,
+
         MeshExtentsX = 1.2,
         MeshExtentsY = 1.35,
-        MeshExtentsZ = 1.2,
+        MeshExtentsZ = 1.2,
+
         MotionType = 'RULEUMT_None',
         SkirtOffsetX = -0.5,
         SkirtOffsetZ = -0.5,
         SkirtSizeX = 2,
-        SkirtSizeZ = 2,
+        SkirtSizeZ = 2,
+
     },
     SelectionSizeX = 0.65,
     SelectionSizeZ = 0.65,
@@ -209,7 +218,7 @@
     SizeX = 0.75,
     SizeY = 1.4,
     SizeZ = 0.75,
-    StrategicIconName = 'icon_structure3_mass',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 245,
     Wreckage = {
         Blueprint = '/props/DefaultWreckage/DefaultWreckage_prop.bp',

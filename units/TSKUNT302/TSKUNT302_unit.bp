@@ -76,6 +76,7 @@
         'MOBILE',
         'NAVAL',
         'TECH3',
+        'EXPERIMENTAL',
         'SUBMERSIBLE',
         'INDIRECTFIRE',
         'NUKE',
@@ -299,7 +300,7 @@
     SizeX = 0.7,
     SizeY = 0.7,
     SizeZ = 3.5,
-    StrategicIconName = 'icon_sub3_missile',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 145,
     Veteran = {
         Level1 = 12,

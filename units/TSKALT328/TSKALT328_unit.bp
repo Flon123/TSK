@@ -47,6 +47,7 @@ UnitBlueprint {
         'STRUCTURE',
         'LAND',
         'TECH3',
+        'EXPERIMENTAL',
         'CONSTRUCTION',
         'FACTORY',
         'RALLYPOINT',
@@ -292,7 +293,7 @@ UnitBlueprint {
     SizeX = 5.6,
     SizeY = 1,
     SizeZ = 4.8,
-    StrategicIconName = 'icon_factory3_land',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 210,
     Wreckage = {
         Blueprint = '/props/DefaultWreckage/DefaultWreckage_prop.bp',

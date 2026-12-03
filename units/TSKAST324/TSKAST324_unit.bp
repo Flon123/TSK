@@ -29,6 +29,7 @@ UnitBlueprint {
         'STRUCTURE',
         'ECONOMIC',
         'TECH3',
+        'TECH4',
         'MASSPRODUCTION',
         'MASSFABRICATION',
         'DRAGBUILD',
@@ -41,7 +42,8 @@ UnitBlueprint {
             'AEON',
     },
     CollisionOffsetY = -0.25,
-    Defense = {
+    Defense = {
+
         ArmorType = 'Structure',
         EconomyThreatLevel = 925,
         Health = 9000,
@@ -59,7 +61,10 @@ UnitBlueprint {
             ShieldRegenStartTime = 1,
             ShieldSize = 3,
             ShieldVerticalOffset = -.3,
-        },
+        },
+
+
+
     },
     Description = '<LOC TSKAST324_desc>Shielded Mass Fabricator',
     Display = {
@@ -137,7 +142,8 @@ UnitBlueprint {
                     NormalsName = '/units/UaB1303/UAB1303_lod1_normalsTS.dds',
                 },
             },
-        },
+        },
+
         Tarmacs = {
             {
                 Albedo = 'Tarmacs/Tar8x_aeon_01_albedo',
@@ -192,16 +198,21 @@ UnitBlueprint {
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.95,
     LifeBarSize = 2.5,
-    Physics = {
-        FlattenSkirt = true,
+    Physics = {
+
+
+        FlattenSkirt = true,
+
         MeshExtentsX = 3,
         MeshExtentsY = 3,
-        MeshExtentsZ = 3,
+        MeshExtentsZ = 3,
+
         MotionType = 'RULEUMT_None',
         SkirtOffsetX = -1.5,
         SkirtOffsetZ = -1.5,
         SkirtSizeX = 6,
-        SkirtSizeZ = 6,
+        SkirtSizeZ = 6,
+
     },
     SelectionSizeX = 1.55,
     SelectionSizeZ = 1.55,

@@ -120,6 +120,7 @@
         'RECLAIM',
         'HOVER',
         'TECH3',
+        'TECH4',
         'ENGINEER',
         'FIELDENGINEER',
         'VISIBLETORECON',

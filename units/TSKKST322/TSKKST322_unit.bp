@@ -29,6 +29,7 @@ UnitBlueprint {
         'STRUCTURE',
         'ECONOMIC',
         'TECH3',
+        'EXPERIMENTAL',
         'MASSPRODUCTION',
         'MASSEXTRACTION',
         'SIZE4',
@@ -37,12 +38,17 @@ UnitBlueprint {
         'SORTECONOMY',
         'RESEARCHLOCKED',
             'CYBRAN',
-    },
-    Defense = {
+    },
+
+    Defense = {
+
         ArmorType = 'Structure',
         EconomyThreatLevel = 2500,
         Health = 14600,
-        MaxHealth = 14600,        RegenRate = 40
+        MaxHealth = 14600,
+        RegenRate = 40
+
+
     },
     Description = '<LOC TSKKST322_desc>Cloakable Mass Extractor',
     Display = {
@@ -102,18 +108,23 @@ UnitBlueprint {
     LifeBarHeight = 0.075,
     LifeBarOffset = 0.55,
     LifeBarSize = 1.25,
-    Physics = {
+    Physics = {
+
         BuildOnLayerCaps = {
             LAYER_Land = true,
             LAYER_Seabed = true,
         },
-        BuildRestriction = 'RULEUBR_OnMassDeposit',
-        FlattenSkirt = true,
+        BuildRestriction = 'RULEUBR_OnMassDeposit',
+
+        FlattenSkirt = true,
+
+
         MotionType = 'RULEUMT_None',
         SkirtOffsetX = -0.5,
         SkirtOffsetZ = -0.5,
         SkirtSizeX = 2,
-        SkirtSizeZ = 2,
+        SkirtSizeZ = 2,
+
     },
     SelectionSizeX = 0.65,
     SelectionSizeZ = 0.65,
@@ -121,7 +132,7 @@ UnitBlueprint {
     SizeX = 0.75,
     SizeY = 1.8,
     SizeZ = 0.75,
-    StrategicIconName = 'icon_structure3_mass',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 245,
     Wreckage = {
         Blueprint = '/props/DefaultWreckage/DefaultWreckage_prop.bp',

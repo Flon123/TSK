@@ -94,6 +94,7 @@ UnitBlueprint {
         'MOBILE',
         'AIR',
         'TECH3',
+        'TECH4',
 		'INVULNERABLE',
 		'UNTARGETABLE',
         'INDIRECTFIRE',

@@ -114,6 +114,7 @@ UnitBlueprint {
         'MOBILE',
         'AIR',
         'TECH3',
+        'TECH4',
         'GROUNDATTACK',
         'VISIBLETORECON',
         'RECLAIMABLE',

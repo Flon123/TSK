@@ -102,6 +102,7 @@ UnitBlueprint {
         'AIR',
 		'NEEDMOBILEBUILD',
         'TECH3',
+        'EXPERIMENTAL',
         'HIGHALTAIR',
         'BOMBER',
         'VISIBLETORECON',

@@ -29,6 +29,7 @@
         'STRUCTURE',
         'ECONOMIC',
         'TECH3',
+        'EXPERIMENTAL',
         'CONSTRUCTION',
         'ENGINEER',
         'REPAIR',
@@ -50,7 +51,8 @@
         ArmorType = 'Structure',
         EconomyThreatLevel = 528,
         Health = 14580,
-        MaxHealth = 14580,
+        MaxHealth = 14580,
+
     },
     Description = '<LOC tskust305_desc>Engineering Power Generator',
     Display = {
@@ -169,7 +171,8 @@
     LifeBarHeight = 0.075,
     LifeBarOffset = 2.2,
     LifeBarSize = 5,
-    Physics = {
+    Physics = {
+
         FlattenSkirt = true,
         MeshExtentsX = 5.2,
         MeshExtentsY = 4.2,
@@ -186,7 +189,7 @@
     SizeX = 3.5,
     SizeY = 3.5,
     SizeZ = 3.5,
-    StrategicIconName = 'icon_structure3_energy',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 240,
     Weapon = {
         {

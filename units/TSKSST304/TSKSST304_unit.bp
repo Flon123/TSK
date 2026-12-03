@@ -45,6 +45,7 @@
         'STRUCTURE',
         'STRATEGIC',
         'TECH3',
+        'EXPERIMENTAL',
         'AIRSTAGINGPLATFORM',
         'DRAGBUILD',
         'SIZE12',
@@ -218,7 +219,7 @@
     SizeX = 9,
     SizeY = 7,
     SizeZ = 9,
-    StrategicIconName = 'icon_structure3_air',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 175,
     Transport = {
         Class2AttachSize = 2,

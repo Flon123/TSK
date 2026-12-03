@@ -87,6 +87,7 @@
         'MOBILE',
         'NAVAL',
         'TECH3',
+        'EXPERIMENTAL',
         'ANTINAVY',
         'SUBMERSIBLE',
         'VISIBLETORECON',
@@ -317,7 +318,7 @@
     SizeX = 1.3,
     SizeY = 2,
     SizeZ = 4,
-    StrategicIconName = 'icon_sub3_antinavy',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 45,
     Veteran = {
         Level1 = 30,

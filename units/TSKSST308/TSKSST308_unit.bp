@@ -40,6 +40,7 @@
         'STRUCTURE',
         'ECONOMIC',
         'TECH3',
+        'EXPERIMENTAL',
         'ENERGYPRODUCTION',
         'DRAGBUILD',
         'SIZE16',
@@ -182,16 +183,21 @@
     LifeBarHeight = 0.075,
     LifeBarOffset = 2,
     LifeBarSize = 4.5,
-    Physics = {
-        FlattenSkirt = true,
+    Physics = {
+
+
+        FlattenSkirt = true,
+
         MeshExtentsX = 5.75,
         MeshExtentsY = 4.25,
-        MeshExtentsZ = 5.75,
+        MeshExtentsZ = 5.75,
+
         MotionType = 'RULEUMT_None',
         SkirtOffsetX = -1.5,
         SkirtOffsetZ = -1.5,
         SkirtSizeX = 8,
-        SkirtSizeZ = 8,
+        SkirtSizeZ = 8,
+
     },
     SelectionSizeX = 2.75,
     SelectionSizeZ = 2.75,
@@ -199,7 +205,7 @@
     SizeX = 3,
     SizeY = 4.5,
     SizeZ = 3,
-    StrategicIconName = 'icon_structure3_energy',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 240,
     Weapon = {
         {

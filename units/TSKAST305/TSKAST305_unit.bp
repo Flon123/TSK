@@ -34,6 +34,7 @@
         'STRUCTURE',
         'STRATEGIC',
         'TECH3',
+        'TECH4',
         'INDIRECTFIRE',
         'ARTILLERY',
         'DRAGBUILD',

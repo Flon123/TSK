@@ -21,6 +21,7 @@
         'DRAGBUILD',
         'SIZE4',
         'TECH3',
+        'EXPERIMENTAL',
         'VISIBLETORECON',
         'RECLAIMABLE',
         'SORTDEFENSE',
@@ -29,7 +30,8 @@
     Defense = {
         ArmorType = 'Structure',
         Health = 40000,
-        MaxHealth = 40000,
+        MaxHealth = 40000,
+
     },
     Description = '<LOC tskkst314_desc>Armored Gate Segment',
     Display = {
@@ -121,12 +123,18 @@
             'South',
             'East',
             'West',
-        },
+        },
+
+
         MaxGroundVariation = 2,
-        FlattenSkirt = false,
-        MotionType = 'RULEUMT_None',
+        FlattenSkirt = false,
+
+        MotionType = 'RULEUMT_None',
+
+
         SkirtSizeX = 3,
-        SkirtSizeZ = 3,
+        SkirtSizeZ = 3,
+
     },
     SelectionSizeX = 1.8,
     SelectionSizeZ = 1.8,
@@ -134,7 +142,7 @@
     SizeX = 3,
     SizeY = 3,
     SizeZ = 3,
-    StrategicIconName = 'icon_structure_generic',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 207,
     Wreckage = {
         Blueprint = '/props/DefaultWreckage/DefaultWreckage_prop.bp',

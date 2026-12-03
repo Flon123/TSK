@@ -46,6 +46,7 @@ UnitBlueprint {
         'STRUCTURE',
         'STRATEGIC',
         'TECH3',
+        'EXPERIMENTAL',
         'INDIRECTFIRE',
         'TACTICALMISSILEPLATFORM',
         'DRAGBUILD',
@@ -215,7 +216,7 @@ UnitBlueprint {
         DamageAmount = 2000,
         DamageRadius = 6,
     },
-    StrategicIconName = 'icon_structure3_missile',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 180,
     Veteran = {
         Level1 = 18,

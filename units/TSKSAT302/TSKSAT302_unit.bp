@@ -113,6 +113,7 @@
         'MOBILE',
         'AIR',
         'TECH3',
+        'EXPERIMENTAL',
 		'GROUNDATTACK',
         'VISIBLETORECON',
         'RECLAIMABLE',
@@ -269,7 +270,7 @@
     SizeX = 4.5,
     SizeY = 2.8,
     SizeZ = 7,
-    StrategicIconName = 'icon_gunship3_directfire',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 65,
     Transport = {
         AirClass = true,

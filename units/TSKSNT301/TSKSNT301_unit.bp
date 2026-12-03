@@ -44,6 +44,7 @@
         'MOBILE',
         'NAVAL',
         'TECH3',
+        'EXPERIMENTAL',
         'INTELLIGENCE',
         'RADAR',
         'SONAR',
@@ -202,7 +203,7 @@
     SizeX = 3.5,
     SizeY = 2,
     SizeZ = 10,
-    StrategicIconName = 'icon_ship3_intel',
+    StrategicIconName = 'icon_experimental_generic',
     StrategicIconSortPriority = 165,
     Veteran = {
         Level1 = 16,
