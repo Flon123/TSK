@@ -1,0 +1,17 @@
+# Junk files
+Thumbs.db
+.DS_Store
+*.tmp
+*.bak
+*~
+*.log
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+ehthumbs.db
+desktop.ini
