@@ -370,13 +370,24 @@ function TSKBalanceCustomUnits(all_bps)
     LOG('TSK research: balanced ' .. tostring(done) .. ' custom units against vanilla stats')
 end
 
+-- System dummies (parachute pods, hero/elite placeholders) are engine helpers,
+-- never shown to the player: no research, no locks.
+function TSKIsSystemDummy(id, bp)
+    local sid = string.lower(tostring(id or ''))
+    if string.find(sid, 'dummy', 1, true) then return true end
+    return bp and bp.Categories and (TSKHas(bp.Categories, 'DUMMY') or TSKHas(bp.Categories, 'TARGETCHASSIS')) or false
+end
+
 function TSKLockAllButBasicEconomy(all_bps)
     local n = 0
     for id, bp in pairs(all_bps) do
         local sid = string.lower(id)
-        -- Ванильные юниты не блокируются исследованиями вообще.
-        if not TSKIsVanillaId(id) and not TSKAllowedAtStart[sid] and string.sub(sid, -3) ~= 'rnd'
-           and TSKIsBuildableBP(bp) and not TSKHas(bp.Categories, 'TSKBROKENQUARANTINE') then
+        -- 04.01 (user): EVERY unit shipped in /units gets its own research item,
+        -- including vanilla-named variants (uaa0104b, uaar0101, ...).
+        if not TSKAllowedAtStart[sid] and string.sub(sid, -3) ~= 'rnd'
+           and not TSKIsSystemDummy(id, bp)
+           and not TSKHas(bp.Categories, 'TSKRETIRED')
+           and not TSKHas(bp.Categories, 'TSKBROKENQUARANTINE') then
             -- 28.12 (user): T2/T3 field engineers are research units too —
             -- every mod unit must be unlocked through its own research item.
             if not TSKHas(bp.Categories, 'RESEARCHLOCKED') then
@@ -396,21 +407,14 @@ function TSKLockCustomUnitBPs(all_bps)
     local vanilla = (ob and ob.Unit) or {}
     for id, bp in pairs(all_bps) do
         local sid0 = string.lower(id or '')
-        local isVanilla = TSKIsVanillaId(id)
-        if not isVanilla and bp and bp.Categories and not table.find(bp.Categories, 'RESEARCHLOCKED') then
+        if bp and bp.Categories and not table.find(bp.Categories, 'RESEARCHLOCKED') then
             local sid = string.lower(id)
             -- research items themselves and the generated upgrade tree
             if string.sub(sid, -3) ~= 'rnd' and not (string.sub(sid, 1, 3) == 'tsk'
                and string.sub(sid, 7, 7) == '9' and string.sub(sid, -2) == '00') then
-                local buildable = false
-                for _, c in bp.Categories do
-                    local s = tostring(c)
-                    if string.sub(s, 1, 7) == 'BUILTBY' or string.find(s, 'BUILTBY', 1, true) then buildable = true end
-                end
-                if not buildable and bp.General and bp.General.UpgradesFrom then buildable = true end
-                if not buildable and bp.Economy and bp.Economy.BuildableCategory
-                   and table.getn(bp.Economy.BuildableCategory) > 0 then buildable = true end
-                if buildable and not TSKHas(bp.Categories, 'TSKBROKENQUARANTINE') then
+                if not TSKAllowedAtStart[sid] and not TSKIsSystemDummy(id, bp)
+                   and not TSKHas(bp.Categories, 'TSKRETIRED')
+                   and not TSKHas(bp.Categories, 'TSKBROKENQUARANTINE') then
                     table.insert(bp.Categories, 'RESEARCHLOCKED')
                 end
             end
@@ -869,18 +873,14 @@ function GenerateResearchItemBPs(all_bps)
     -- items were generated in game 506238). Two passes keep every unit.
     local ids = {}
     for id, bp in all_bps do
-        -- Ванильные юниты не участвуют в исследованиях: никаких RESEARCHLOCKED
-        -- и rnd-предметов для них не создаём.
-        if not TSKIsVanillaId(id) then
-            local sid = string.lower(id)
-            local shouldHave = bp.Categories and table.find(bp.Categories, 'RESEARCHLOCKED')
-            if TSKIsExtraT4Upgrade(sid) and sid ~= 'tskult405'
-               and not TSKHas(bp.Categories, 'TECH4') then
-                table.insert(bp.Categories, 'TECH4')
-            end
-            if shouldHave then
-                table.insert(ids, id)
-            end
+        local sid = string.lower(id)
+        local shouldHave = bp.Categories and table.find(bp.Categories, 'RESEARCHLOCKED')
+        if TSKIsExtraT4Upgrade(sid) and sid ~= 'tskult405'
+           and not TSKHas(bp.Categories, 'TECH4') then
+            table.insert(bp.Categories, 'TECH4')
+        end
+        if shouldHave then
+            table.insert(ids, id)
         end
     end
     local gen, faGen, faSeen = 0, 0, 0
