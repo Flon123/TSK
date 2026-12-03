@@ -1,10 +1,8 @@
--- TSKKNPJ01: Cybran Strategic MIRV Nuke
--- Mirrors the working Preservation GMRS401 scheme:
--- the missile dives, detonates 45 units above the ground and splits into
--- 7 child nuclear warheads that fall in a wide pattern around the target.
+-- TSKKNPJ01: Cybran Strategic Nuke
+-- Inherits nuke explosion from CEMPFluxWarheadProjectile
+-- Has MovementThread for proper flight trajectory (fly up → turn → dive)
 local CEMPFluxWarheadProjectile = import('/lua/cybranprojectiles.lua').CEMPFluxWarheadProjectile
 local EffectTemplate = import('/lua/EffectTemplates.lua')
-local RandomFloat = import('/lua/utilities.lua').GetRandomFloat
 
 TSKKNPJ01 = Class(CEMPFluxWarheadProjectile) {
     FxSplashScale = 0.5,
@@ -18,68 +16,59 @@ TSKKNPJ01 = Class(CEMPFluxWarheadProjectile) {
     LaunchEffects = {'/effects/emitters/nuke_munition_launch_trail_03_emit.bp',},
     ThrustEffects = {'/effects/emitters/nuke_munition_launch_trail_04_emit.bp',},
 
-    ChildProjectileBP = '/mods/TSK/projectiles/TSKKNPJ02/TSKKNPJ02_proj.bp',
-    NumChildProjectiles = 7,
-
     OnCreate = function(self)
         CEMPFluxWarheadProjectile.OnCreate(self)
-        self.Nuke = true
-        self.SplitDone = false
-        self.effectEntityPath = '/mods/TSK/effects/Entities/CIFEMPFluxWarhead02/CIFEMPFluxWarhead02_proj.bp'
-        -- Base LauncherCallbacks forks the stock NukeProjectile MovementThread
-        -- (WaitTicks based, turns the missile down near the target).
-        self:LauncherCallbacks()
-    end,
-
-    PassDamageData = function(self, damageData)
-        CEMPFluxWarheadProjectile.PassDamageData(self, damageData)
-        self.ChildDamageData = table.copy(self.DamageData)
+        self:SetCollisionShape('Sphere', 0, 0, 0, 2.0)
+        self.MoveThread = self:ForkThread(self.MovementThread)
     end,
 
     CreateEffects = function(self, EffectTable, army, scale)
-        if not EffectTable then return end
         for k, v in EffectTable do
             self.Trash:Add(CreateAttachedEmitter(self, -1, army, v):ScaleEmitter(scale))
         end
     end,
 
-    --- Called at 45 units altitude, i.e. after the downward turn.
-    OnImpact = function(self, TargetType, TargetEntity)
-        if self.SplitDone then return end
-        self.SplitDone = true
-
-        -- Split effect, same as the Preservation MIRV
-        for k, v in EffectTemplate.TFragmentationSensorShellFrag do
-            CreateEmitterAtEntity(self, self:GetArmy(), v)
+    MovementThread = function(self)
+        local army = self:GetArmy()
+        self.CreateEffects(self, self.InitialEffects, army, 1)
+        self:TrackTarget(false)
+        WaitSeconds(2.5)
+        self:SetCollision(true)
+        self.CreateEffects(self, self.LaunchEffects, army, 1)
+        WaitSeconds(2.5)
+        self.CreateEffects(self, self.ThrustEffects, army, 3)
+        WaitSeconds(2.5)
+        self:TrackTarget(true)
+        self:SetDestroyOnWater(true)
+        self:SetTurnRate(47.36)
+        WaitSeconds(2)
+        self:SetTurnRate(0)
+        self:SetAcceleration(0.001)
+        self.WaitTime = 0.5
+        while not self:BeenDestroyed() do
+            self:SetTurnRateByDist()
+            WaitSeconds(self.WaitTime)
         end
+    end,
 
-        local vx, vy, vz = self:GetVelocity()
-        local velocity = 6
-        local spreadMul = 2.5
-        local num = self.NumChildProjectiles
-
-        -- One warhead continues along the original diving path
-        local lead = self:CreateChildProjectile(self.ChildProjectileBP)
-        lead:SetVelocity(vx, vy, vz)
-        lead:SetVelocity(velocity)
-        lead:PassDamageData(self.ChildDamageData or self.DamageData)
-
-        -- The other six fan out around it
-        local angle = (2 * math.pi) / (num - 1)
-        local initial = RandomFloat(0, angle)
-        local variation = angle * 0.35
-        for i = 0, (num - 2) do
-            local a = initial + (i * angle) + RandomFloat(-variation, variation)
-            local x = vx + math.sin(a) * spreadMul
-            local z = vz + math.cos(a) * spreadMul
-            local child = self:CreateChildProjectile(self.ChildProjectileBP)
-            child:SetVelocity(x, vy, z)
-            child:SetVelocity(velocity)
-            child:PassDamageData(self.ChildDamageData or self.DamageData)
+    SetTurnRateByDist = function(self)
+        local dist = self:GetDistanceToTarget()
+        if dist > 150 then
+            self:SetTurnRate(0)
+        elseif dist > 75 and dist <= 150 then
+            self.WaitTime = 0.3
+        elseif dist > 32 and dist <= 75 then
+            self.WaitTime = 0.1
+        elseif dist < 15 then
+            self:SetTurnRate(95)
         end
+    end,
 
-        -- No parent airburst: the children carry the nuke damage and effects.
-        self:Destroy()
+    GetDistanceToTarget = function(self)
+        local tpos = self:GetCurrentTargetPosition()
+        local mpos = self:GetPosition()
+        local dist = VDist2(mpos[1], mpos[3], tpos[1], tpos[3])
+        return dist
     end,
 }
 

@@ -4742,3 +4742,6 @@ tskust403_desc="Experimental Drop-Pod Artillery"
 tskust403_help="Experimental Drop-Pod Artillery"
 
 tskalt101_name="tskalt101"
+tskknex01_name="Typhoon MkII"
+tskknex01_desc="Experimental Strategic Missile Submarine."
+tskknex01_help="Experimental Strategic Missile Submarine. 12 MIRV nukes and nanite torpedoes. Submersible, sonar, manual launch."
