@@ -111,7 +111,7 @@ UnitBlueprint {
 					LODCutoff = 60,
 					NormalsName = '/mods/TSK/units/TSKKLT111/TSKKLT111_NormalsTS.dds',
 					ShaderName = 'Insect',
-					SpecularName = '/mods/TSK/units/TSKKLT111/TSKKLT111_Specteam.dds',
+					SpecularName = '/mods/TSK/units/TSKKLT111/TSKKLT111_SpecTeam.dds',
 				},
 				{
 					AlbedoName = '/mods/TSK/units/TSKKLT111/TSKKLT111_lod1_Albedo.dds',
@@ -119,7 +119,7 @@ UnitBlueprint {
 					LODCutoff = 215,
 					NormalsName = '/mods/TSK/units/TSKKLT111/TSKKLT111_lod1_NormalsTS.dds',
 					ShaderName = 'Insect',
-					SpecularName = '/mods/TSK/units/TSKKLT111/TSKKLT111_lod1_Specteam.dds',
+					SpecularName = '/mods/TSK/units/TSKKLT111/TSKKLT111_lod1_SpecTeam.dds',
 				},
 			},
 		},

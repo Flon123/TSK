@@ -107,10 +107,10 @@ UnitBlueprint {
                     ShaderName = 'Insect',
                 },
                 {
-                    AlbedoName = '/mods/TSK/units/TSKKLT302/TSKKLT302_lod1_albedo.dds',
+                    AlbedoName = '/mods/TSK/units/TSKKLT302/TSKKLT302_lod1_Albedo.dds',
                     LODCutoff = 315,
                     ShaderName = 'Insect',
-                    SpecularName = '/mods/TSK/units/TSKKLT302/TSKKLT302_lod1_specteam.dds',
+                    SpecularName = '/mods/TSK/units/TSKKLT302/TSKKLT302_lod1_SpecTeam.dds',
                 },
             },
         },

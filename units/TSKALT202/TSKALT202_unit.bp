@@ -90,34 +90,34 @@ UnitBlueprint {
         AnimationDeath = {
            {
            -- Knocked back and falls forward...one leg lingers then falls
-               Animation = '/mods/TSK/units/TSKALT202/TSKALT202_Adeath01.sca',
+               Animation = '',
                AnimationRateMax = 1.75,
                AnimationRateMin = 1.15,
                Weight = 25,
            },
            {
            -- Knocked on back with legs sticking up.
-               Animation = '/mods/TSK/units/TSKALT202/TSKALT202_Adeath02.sca',
+               Animation = '',
                AnimationRateMax = 1.25,
                AnimationRateMin = 0.75,
                Weight = 25,
            },
            {
            -- Falls forward, face plants.
-               Animation = '/mods/TSK/units/TSKALT202/TSKALT202_Adeath03.sca',
+               Animation = '',
                AnimationRateMax = 1.15,
                AnimationRateMin = 0.75,
                Weight = 25,
            },
            {
            -- Falls to the side
-               Animation = '/mods/TSK/units/TSKALT202/TSKALT202_Adeath04.sca',
+               Animation = '',
                AnimationRateMax = 1.45,
                AnimationRateMin = 1.35,
                Weight = 25,
            },
        },
-       AnimationWalk = '/mods/TSK/units/TSKALT202/TSKALT202_walk.sca',
+       AnimationWalk = '',
        AnimationWalkRate = 1.5,
        Mesh = {
            IconFadeInZoom = 130,
@@ -449,7 +449,7 @@ UnitBlueprint {
            Turreted = false,
            WeaponCategory = 'Anti Air',
            WeaponRepackTimeout = 3,
-           WeaponUnpackAnimation = '/mods/TSK/units/TSKALT202/TSKALT202_rearHatchOpen.sca',
+           WeaponUnpackAnimation = '',
            WeaponUnpackAnimationRate = 0.5,
            WeaponUnpackAnimatorPrecedence = 0,
            WeaponUnpackLocksMotion = false,
@@ -527,7 +527,7 @@ UnitBlueprint {
            Turreted = true,
            WeaponCategory = 'Defense',
            WeaponRepackTimeout = 2,
-           WeaponUnpackAnimation = '/mods/TSK/units/TSKALT202/TSKALT202_topGunOpen.sca',
+           WeaponUnpackAnimation = '',
            WeaponUnpackAnimationRate = 2,
            WeaponUnpackAnimatorPrecedence = 0,
            WeaponUnpackLocksMotion = false,
