@@ -204,7 +204,7 @@
             NukeOuterRingRadius = 40,
             NukeOuterRingTicks = 1,
             NukeOuterRingTotalTime = 5,
-            ProjectileId = '/mods/TSK/effects/Entities/TSKAEXFX01/TSKAEXFX01_proj.bp',
+            ProjectileId = '/projectiles/TIFSmallYieldNuclearBomb01/TIFSmallYieldNuclearBomb01_proj.bp',
             RackBones = {
                 {
                     MuzzleBones = {

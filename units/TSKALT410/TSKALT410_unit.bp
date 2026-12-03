@@ -117,10 +117,10 @@ UnitBlueprint {
             '<LOC ability_deathaoe>Volatile',
         },
 		AnimationBuild = '/mods/TSK/units/TSKALT410/UAS0408_Build.sca',
-        --AnimationActivate = '/mods/TSK/units/TSKALT410/TSKALT410_aactivate.sca',
+        --AnimationActivate = '',
         --[[AnimationDeath = {
             {
-                --Animation = '/mods/TSK/units/TSKALT410/TSKALT410_Adeath01.sca',
+                --Animation = '',
                 AnimationRateMax = 1,
                 AnimationRateMin = 1,
                 Weight = 1,

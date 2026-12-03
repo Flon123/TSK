@@ -297,7 +297,7 @@ UnitBlueprint {
             Turreted = true,
             WeaponCategory = 'Anti Air',
             WeaponRepackTimeout = 5,
-            --WeaponUnpackAnimation = '/mods/TSK/units/TSKKLT335/TSKKLT335_Adeploy01.sca',
+            --WeaponUnpackAnimation = '',
             --WeaponUnpackAnimationRate = 1,
             --WeaponUnpacks = true,
         },

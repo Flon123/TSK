@@ -567,7 +567,7 @@ UnitBlueprint {
             MuzzleSalvoSize = 1,
             MuzzleVelocity = 40,
 			PrefersPrimaryWeaponTarget = true,
-            ProjectileId = '/mods/TSK/projectiles/NullWeapon/NULLWEAPON_proj.bp',
+
             ProjectileLifetimeUsesMultiplier = 1,
             ProjectilesPerOnFire = 1,
             RackBones = {

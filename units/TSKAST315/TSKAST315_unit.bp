@@ -140,7 +140,7 @@ UnitBlueprint {
             NukeOuterRingRadius = 20,
             NukeOuterRingTicks = 1,
             NukeOuterRingTotalTime = 5,
-            ProjectileId = '/mods/TSK/effects/Entities/TSKAEXFX02/TSKAEXFX02_proj.bp',
+            ProjectileId = '/projectiles/TIFSmallYieldNuclearBomb01/TIFSmallYieldNuclearBomb01_proj.bp',
             RackBones = {
                 {
                     MuzzleBones = {

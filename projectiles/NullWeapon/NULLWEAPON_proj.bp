@@ -1,29 +1,16 @@
-ProjectileBlueprint{
-    Categories = { 'CYBRAN', 'PROJECTILE', 'INDIRECTFIRE' },
-    Display = {
-        ImpactEffects = {
-            Scale = 0.5,
-            Type = 'Large01',
-        },
-        StrategicIconSize = 0,
-        UniformScale = 0.25,
-    },
-    General = {
-        Category = 'Artillery',
-        EntityCategory = { 'CYBRAN', 'PROJECTILE', 'INDIRECTFIRE' },
-        Faction = 'Cybran',
-        Weapon = 'Iridium Rocket Pack',
-    },
-    Interface = { HelpText = 0 },
+ProjectileBlueprint {
+    Categories = {'PROJECTILE'},
+    Defense = {Health = 1, MaxHealth = 1},
+    Display = {StrategicIconSize = 0},
+    General = {Category = 'Missile', Faction = 'UEF'},
+    Interface = {HelpText = 'Null Weapon'},
     Physics = {
         Acceleration = 0,
-        DestroyOnWater = true,
-        InitialSpeed = 65,
-        MaxSpeed = 65,
-        MaxZigZag = 5,
+        InitialSpeed = 0,
+        MaxSpeed = 0,
         TrackTarget = false,
-        TurnRate = 360,
-        VelocityAlign = true,
-        ZigZagFrequency = 1,
+        TurnRate = 0,
+        UseGravity = false,
+        VelocityAlign = false,
     },
 }
